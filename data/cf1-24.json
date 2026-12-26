@@ -1,0 +1,977 @@
+{
+ "slug": "cf1-24",
+ "crumb_ar": "المستوى الأول · القسم ب · الموضوع ٥",
+ "crumb_en": "Level I · Section B · Topic 5",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التوزيع المعياري للعينة والخطأ المعياري",
+   "The sampling distribution and standard error"
+  ],
+  [
+   "فترات الثقة",
+   "Confidence intervals"
+  ],
+  [
+   "اختبار الفروض ونوعا الخطأ",
+   "Hypothesis testing and the two errors"
+  ],
+  [
+   "اختبارات شائعة في المنهج",
+   "The tests the curriculum uses"
+  ],
+  [
+   "ملخص وقواعد",
+   "Summary and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "لا نرى المجتمع كله، بل عينة. والتقدير هو الانتقال من العينة إلى المجتمع، وهو لا يأتي بنقطة واحدة مؤكدة، بل بمدى: رقم ظنّي، وخطأ حوله، وثقة في أن المدى يحتوي الحقيقة."
+    },
+    {
+     "type": "p",
+     "t": "واختبار الفرض هو الخطوة التالية: عندنا ادعاء (متوسط العائد ٨٪ مثلًا)، وعينة تقول شيئًا آخر. الاختبار يحكم: هل الفرق بين الادعاء والعينة فرق يستحق التوقف، أم مجرد صدفة عيّنة؟"
+    },
+    {
+     "type": "note",
+     "t": "سلسلة واحدة: عينة ← خطأ معياري ← فترة ثقة ← اختبار فرض ← قرار. كل خطوة تحتاج الخطوة قبلها، والرقم وحده لا يكفي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "We never see the population, only a sample. Estimation is the move from the sample to the population, and it never yields one certain point: it yields a range, an estimate, an error around it, and confidence that the range contains the truth."
+    },
+    {
+     "type": "p",
+     "t": "Hypothesis testing is the next step. There is a claim, say a mean return of 8%, and a sample that says something else. The test decides whether the gap deserves attention or is just sampling noise."
+    },
+    {
+     "type": "note",
+     "t": "One chain: sample, standard error, confidence interval, hypothesis test, decision. Each step needs the one before it, and the number alone is never enough."
+    }
+   ]
+  },
+  {
+   "h_ar": "التوزيع المعياري للعينة والخطأ المعياري",
+   "h_en": "The sampling distribution and standard error",
+   "ar": [
+    {
+     "type": "p",
+     "t": "لو أخذت مئة عينة من نفس المجتمع لحصلت على مئة متوسط مختلف. وتوزيع هذه المتوسطات هو التوزيع المعياري للعينة، وهو محور كل تقدير في المنهج."
+    },
+    {
+     "type": "p",
+     "t": "ونظرية الحد المركزية تقول: مع كبر حجم العينة (عمليًا ٣٠ أو أكثر) يقترب توزيع المتوسط من التوزيع الطبيعي مهما كان شكل المجتمع، وهذا ما يسمح باستخدام أدوات واحدة في كل الحالات."
+    },
+    {
+     "type": "calc",
+     "title": "الخطأ المعياري",
+     "lines": [
+      [
+       "الخطأ المعياري للمتوسط = الانحراف المعياري للعينة ÷ الجذر التربيعي لحجمها",
+       "المعادلة"
+      ],
+      [
+       "انحراف ١٥٪ وعينة ٢٥ → ١٥ ÷ ٥ = ٣٪",
+       "مثال"
+      ],
+      [
+       "لو صار حجم العينة ١٠٠ → ١٥ ÷ ١٠ = ١٫٥٪",
+       "أثر الحجم"
+      ],
+      [
+       "مضاعفة الدقة تحتاج مضاعفة حجم العينة أربع مرات",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الخطأ المعياري ليس انحراف العينة. الأول يقيس دقة المتوسط، والثاني يقيس تشتت المشاهدات. والخلط بينهما يسقط أكثر المرشحين."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Draw a hundred samples from the same population and you get a hundred different means. The distribution of those means is the sampling distribution, and it is the axis of every estimate in the curriculum."
+    },
+    {
+     "type": "p",
+     "t": "The central limit theorem says that as the sample grows, in practice from about 30, the distribution of the mean approaches the normal whatever shape the population has, which is what lets one set of tools work everywhere."
+    },
+    {
+     "type": "calc",
+     "title": "Standard error",
+     "lines": [
+      [
+       "Standard error of the mean = sample standard deviation / square root of the size",
+       "Formula"
+      ],
+      [
+       "A deviation of 15% with a sample of 25 gives 15 / 5 = 3%",
+       "Example"
+      ],
+      [
+       "With a sample of 100 it becomes 15 / 10 = 1.5%",
+       "Effect of size"
+      ],
+      [
+       "Doubling precision needs four times the sample",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The standard error is not the sample deviation. The first measures how precise the mean is, the second how scattered the observations are. Confusing them fails more candidates than any other error here."
+    }
+   ]
+  },
+  {
+   "h_ar": "فترات الثقة",
+   "h_en": "Confidence intervals",
+   "ar": [
+    {
+     "type": "p",
+     "t": "فترة الثقة مدى حول التقدير يُبنى بضرب الخطأ المعياري في قيمة من التوزيع (١٫٩٦ للتوزيع الطبيعي عند ثقة ٩٥٪)، ثم يُضاف ويُطرح من التقدير."
+    },
+    {
+     "type": "calc",
+     "title": "فترة ثقة ٩٥٪",
+     "lines": [
+      [
+       "متوسط عينة ١٠٪، خطأ معياري ٣٪",
+       "بيانات"
+      ],
+      [
+       "٩٥٪: ١٠ ± (١٫٩٦ × ٣) = ١٠ ± ٥٫٨٨",
+       "حساب"
+      ],
+      [
+       "الفترة من ٤٫١٢٪ إلى ١٥٫٨٨٪",
+       "نتيجة"
+      ],
+      [
+       "٩٩٪: ١٠ ± (٢٫٥٨ × ٣) = ٢٫٢٦٪ إلى ١٧٫٧٤٪",
+       "ثقة أعلى"
+      ],
+      [
+       "كل زيادة في الثقة توسّع الفترة",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وعندما يكون الانحراف المعياري للمجتمع مجهولًا والعينة صغيرة (أقل من ٣٠ عادة) يُستخدم توزيع t بدل الطبيعي، وهو أعرض عند العينات الصغيرة ويتقارب معه عند الكبر."
+    },
+    {
+     "type": "note",
+     "t": "الفترة لا تقول «احتمال أن المتوسط داخل المدى ٩٥٪». الصياغة الصحيحة: لو تكرر أخذ العينات، فإن ٩٥٪ من الفترات المبنية بهذه الطريقة تحتوي المتوسط الحقيقي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A confidence interval is a range around the estimate, built by multiplying the standard error by a value from the distribution, 1.96 for the normal at 95% confidence, then adding and subtracting it from the estimate."
+    },
+    {
+     "type": "calc",
+     "title": "A 95% confidence interval",
+     "lines": [
+      [
+       "Sample mean 10%, standard error 3%",
+       "Data"
+      ],
+      [
+       "95%: 10 +/- (1.96 x 3) = 10 +/- 5.88",
+       "Computation"
+      ],
+      [
+       "The interval runs from 4.12% to 15.88%",
+       "Result"
+      ],
+      [
+       "99%: 10 +/- (2.58 x 3) gives 2.26% to 17.74%",
+       "Higher confidence"
+      ],
+      [
+       "Every rise in confidence widens the interval",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "When the population deviation is unknown and the sample is small, usually under 30, the t distribution replaces the normal. It is wider for small samples and converges to the normal as the sample grows."
+    },
+    {
+     "type": "note",
+     "t": "The interval does not say there is a 95% chance the mean is inside it. The correct reading: if sampling were repeated, 95% of intervals built this way would contain the true mean."
+    }
+   ]
+  },
+  {
+   "h_ar": "اختبار الفروض ونوعا الخطأ",
+   "h_en": "Hypothesis testing and the two errors",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاختبار يبدأ بفرضية صفرية تقول «لا فرق» أو «المتوسط يساوي قيمة معينة»، وفرضية بديلة تقول العكس. ثم تُحسب إحصاءة الاختبار، وتُقارن بالقيمة الحرجة، أو يُقارن الاحتمال p بمستوى المعنوية."
+    },
+    {
+     "type": "calc",
+     "title": "خطوات الاختبار",
+     "lines": [
+      [
+       "١) اكتب الفرضية الصفرية والبديلة",
+       "خطوة"
+      ],
+      [
+       "٢) اختر مستوى المعنوية (٥٪ عادة)",
+       "خطوة"
+      ],
+      [
+       "٣) احسب الإحصاءة = (المتوسط − القيمة المفترضة) ÷ الخطأ المعياري",
+       "خطوة"
+      ],
+      [
+       "٤) قارن بالقيمة الحرجة أو قارن p بالمستوى",
+       "خطوة"
+      ],
+      [
+       "٥) ارفض أو لا ترفض، ثم اكتب القرار بلغة العمل",
+       "خطوة"
+      ],
+      [
+       "مثال: (١٠ − ٨) ÷ ٣ = ٠٫٦٧ مقابل ٢٫٠٦ → لا نرفض",
+       "تطبيق"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "نوعا الخطأ",
+     "head": [
+      "الخطأ",
+      "معناه",
+      "احتماله",
+      "ما يفعله المحلل"
+     ],
+     "rows": [
+      [
+       "النوع الأول",
+       "رفض فرضية صفرية صحيحة",
+       "مستوى المعنوية α",
+       "ادعاء وجود فرق غير موجود"
+      ],
+      [
+       "النوع الثاني",
+       "عدم رفض فرضية صفرية خاطئة",
+       "β",
+       "تفويت فرق موجود فعلًا"
+      ],
+      [
+       "القوة",
+       "احتمال رفض صفرية خاطئة",
+       "١ − β",
+       "تزيد بكبر العينة وقوة الأثر"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وتقليل أحد الخطأين يزيد الآخر عند حجم عينة ثابت: تشديد العتبة يقلل الإنذارات الكاذبة ويزيد تفويت الحالات الحقيقية. والحل العملي هو زيادة حجم العينة لا تحريك العتبة."
+    },
+    {
+     "type": "note",
+     "t": "الفرق المعنوي ليس الفرق الإحصائي: عينة كبيرة جدًا تجعل فرقًا تافهًا «معنويًا إحصائيًا». اقرأ حجم الأثر قبل أن تفرح بالمعنوية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A test starts with a null hypothesis saying there is no difference or that the mean equals a value, and an alternative saying the opposite. The test statistic is then computed and compared with the critical value, or the p-value is compared with the significance level."
+    },
+    {
+     "type": "calc",
+     "title": "The steps of a test",
+     "lines": [
+      [
+       "1) Write the null and the alternative",
+       "Step"
+      ],
+      [
+       "2) Choose the significance level, usually 5%",
+       "Step"
+      ],
+      [
+       "3) Compute the statistic = (mean - hypothesised value) / standard error",
+       "Step"
+      ],
+      [
+       "4) Compare with the critical value, or p with the level",
+       "Step"
+      ],
+      [
+       "5) Reject or fail to reject, then state the decision in business words",
+       "Step"
+      ],
+      [
+       "Example: (10 - 8) / 3 = 0.67 against 2.06, so we do not reject",
+       "Application"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The two errors",
+     "head": [
+      "Error",
+      "Meaning",
+      "Probability",
+      "What the analyst does"
+     ],
+     "rows": [
+      [
+       "Type I",
+       "Rejecting a true null",
+       "The significance level, alpha",
+       "Claims a difference that is not there"
+      ],
+      [
+       "Type II",
+       "Failing to reject a false null",
+       "beta",
+       "Misses a difference that is there"
+      ],
+      [
+       "Power",
+       "The chance of rejecting a false null",
+       "1 - beta",
+       "Rises with sample size and effect size"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "At a fixed sample size, cutting one error raises the other: a stricter threshold means fewer false alarms and more missed real cases. The practical fix is a larger sample, not a moving threshold."
+    },
+    {
+     "type": "note",
+     "t": "Statistical significance is not economic significance: a very large sample makes a trivial difference significant. Read the effect size before celebrating the p-value."
+    }
+   ]
+  },
+  {
+   "h_ar": "اختبارات شائعة في المنهج",
+   "h_en": "The tests the curriculum uses",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المنهج يسأل عن أربعة اختبارات رئيسة: متوسط مجتمع واحد، الفرق بين متوسطي مجتمعين، تباين مجتمع واحد، ومعامل الارتباط. وكل واحد له إحصاءته وتوزيعه ودرجات حريته."
+    },
+    {
+     "type": "calc",
+     "title": "الإحصاءات",
+     "lines": [
+      [
+       "متوسط واحد: t = (المتوسط − القيمة المفترضة) ÷ الخطأ المعياري، بدرجات حرية n − 1",
+       "متوسط"
+      ],
+      [
+       "متوسطان مستقلان: t للفرق ÷ خطأ الفرق",
+       "مقارنة"
+      ],
+      [
+       "تباين: كاي تربيع = (n − 1) × تباين العينة ÷ التباين المفترض",
+       "تباين"
+      ],
+      [
+       "ارتباط: t = r × جذر(n − 2) ÷ جذر(١ − r²)",
+       "ارتباط"
+      ],
+      [
+       "مثال: r = ٠٫٥ و n = ٢٧ → t = ٠٫٥ × ٥ ÷ ٠٫٨٦٦ = ٢٫٨٩",
+       "تطبيق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والقيمة ٢٫٨٩ تتجاوز القيمة الحرجة عند ٥٪ (نحو ٢٫٠٦ بدرجات حرية ٢٥)، فتُرفض الفرضية الصفرية بأن الارتباط صفر: الارتباط معنوي إحصائيًا."
+    },
+    {
+     "type": "table",
+     "title": "أي اختبار تستخدم",
+     "head": [
+      "السؤال",
+      "الاختبار",
+      "التوزيع"
+     ],
+     "rows": [
+      [
+       "هل متوسط العائد يختلف عن ٨٪؟",
+       "اختبار t لمتوسط واحد",
+       "t"
+      ],
+      [
+       "هل متوسطا مجموعتين مختلفان؟",
+       "اختبار t لعينتين",
+       "t"
+      ],
+      [
+       "هل تباين المحفظة أقل من حد؟",
+       "اختبار كاي تربيع",
+       "كاي تربيع"
+      ],
+      [
+       "هل الارتباط بين سهمين مختلف عن الصفر؟",
+       "اختبار t للارتباط",
+       "t"
+      ],
+      [
+       "هل تباينان متساويان؟",
+       "اختبار F",
+       "F"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القاعدة: اختبار المتوسط والارتباط بـ t، والتباين بكاي تربيع، ومقارنة تباينين بـ F. ودرجات الحرية تُكتب دائمًا مع النتيجة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The curriculum asks about four main tests: one population mean, the difference between two means, one population variance, and a correlation coefficient. Each has its statistic, distribution and degrees of freedom."
+    },
+    {
+     "type": "calc",
+     "title": "The statistics",
+     "lines": [
+      [
+       "One mean: t = (mean - hypothesised value) / standard error, with n - 1 degrees of freedom",
+       "Mean"
+      ],
+      [
+       "Two independent means: t on the difference over the standard error of the difference",
+       "Comparison"
+      ],
+      [
+       "Variance: chi-square = (n - 1) x sample variance / hypothesised variance",
+       "Variance"
+      ],
+      [
+       "Correlation: t = r x root(n - 2) / root(1 - r squared)",
+       "Correlation"
+      ],
+      [
+       "Example: r = 0.5 with n = 27 gives t = 0.5 x 5 / 0.866 = 2.89",
+       "Application"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "That value of 2.89 exceeds the 5% critical value, about 2.06 with 25 degrees of freedom, so the null of zero correlation is rejected: the correlation is statistically significant."
+    },
+    {
+     "type": "table",
+     "title": "Which test to use",
+     "head": [
+      "Question",
+      "Test",
+      "Distribution"
+     ],
+     "rows": [
+      [
+       "Does the mean return differ from 8%?",
+       "t test on one mean",
+       "t"
+      ],
+      [
+       "Are two group means different?",
+       "Two-sample t test",
+       "t"
+      ],
+      [
+       "Is portfolio variance below a limit?",
+       "Chi-square test",
+       "Chi-square"
+      ],
+      [
+       "Is the correlation between two shares different from zero?",
+       "t test on correlation",
+       "t"
+      ],
+      [
+       "Are two variances equal?",
+       "F test",
+       "F"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: means and correlation use t, a variance uses chi-square, two variances use F. Degrees of freedom always travel with the result."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص وقواعد",
+   "h_en": "Summary and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "الخطأ المعياري = الانحراف المعياري ÷ جذر(n)",
+       "دقة"
+      ],
+      [
+       "فترة الثقة = التقدير ± (القيمة الحرجة × الخطأ المعياري)",
+       "مدى"
+      ],
+      [
+       "إحصاءة t = (التقدير − القيمة المفترضة) ÷ الخطأ المعياري",
+       "اختبار"
+      ],
+      [
+       "كاي تربيع = (n − 1) × التباين ÷ التباين المفترض",
+       "تباين"
+      ],
+      [
+       "t للارتباط = r × جذر(n − 2) ÷ جذر(١ − r²)",
+       "ارتباط"
+      ],
+      [
+       "القوة = ١ − β",
+       "قدرة الاختبار"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "n ≥ ٣٠ يجعل المتوسط قريبًا من الطبيعي",
+       "قاعدة"
+      ],
+      [
+       "الخطأ المعياري يقيس دقة المتوسط لا تشتت البيانات",
+       "قاعدة"
+      ],
+      [
+       "زيادة الثقة توسّع الفترة",
+       "قاعدة"
+      ],
+      [
+       "p أقل من α تعني رفض الفرضية الصفرية",
+       "قاعدة"
+      ],
+      [
+       "α هو احتمال الخطأ الأول، وβ احتمال الخطأ الثاني",
+       "قاعدة"
+      ],
+      [
+       "المعنوية الإحصائية ليست أهمية اقتصادية",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست معادلات وست قواعد تغطي وحدة التقدير والاختبار. والامتحان يسأل عن الخطأ المعياري والفرق بين نوعي الخطأ أكثر من الحساب الطويل."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Standard error = standard deviation / root(n)",
+       "Precision"
+      ],
+      [
+       "Confidence interval = estimate +/- (critical value x standard error)",
+       "Range"
+      ],
+      [
+       "t statistic = (estimate - hypothesised value) / standard error",
+       "Test"
+      ],
+      [
+       "Chi-square = (n - 1) x variance / hypothesised variance",
+       "Variance"
+      ],
+      [
+       "t for correlation = r x root(n - 2) / root(1 - r squared)",
+       "Correlation"
+      ],
+      [
+       "Power = 1 - beta",
+       "Test strength"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "n of 30 or more brings the mean close to normal",
+       "Rule"
+      ],
+      [
+       "The standard error measures the mean's precision, not the data's scatter",
+       "Rule"
+      ],
+      [
+       "Raising confidence widens the interval",
+       "Rule"
+      ],
+      [
+       "A p-value below alpha means rejecting the null",
+       "Rule"
+      ],
+      [
+       "Alpha is the Type I error probability and beta the Type II",
+       "Rule"
+      ],
+      [
+       "Statistical significance is not economic importance",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six formulas and six rules cover estimation and testing, and the exam leans on the standard error and the two error types more than on long computation."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التقدير واختبار الفروض",
+  "sub": "الجزء الأول · القسم ب — التوزيع المعياري للعينة ونظرية الحد المركزية، فترات الثقة، خطوات اختبار الفروض ونوعا الخطأ، والاختبارات الشائعة للمتوسط والتباين والارتباط (وفق وحدة Estimation and Hypothesis Testing في منهج المستوى الأول).",
+  "tree": [
+   {
+    "t": "العينة",
+    "kids": [
+     "نظرية الحد المركزية",
+     "الخطأ المعياري",
+     "حجم العينة"
+    ]
+   },
+   {
+    "t": "التقدير",
+    "kids": [
+     "نقطة",
+     "فترة ثقة",
+     "t مقابل z"
+    ]
+   },
+   {
+    "t": "الاختبار",
+    "kids": [
+     "الفرضيتان",
+     "المعنوية",
+     "p",
+     "نوعا الخطأ"
+    ]
+   },
+   {
+    "t": "الاختبارات",
+    "kids": [
+     "المتوسط",
+     "متوسطان",
+     "التباين",
+     "الارتباط"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "انحراف معياري للعينة ١٢٪ وحجمها ٣٦. الخطأ المعياري للمتوسط:",
+    "opts": [
+     "٢٪",
+     "٠٫٣٣٪",
+     "٦٪",
+     "٣٪"
+    ],
+    "a": 0,
+    "why": "١٢ ÷ جذر(٣٦) = ١٢ ÷ ٦ = ٢٪."
+   },
+   {
+    "q": "متوسط ٨٪ وخطأ معياري ٢٪. فترة ثقة ٩٥٪:",
+    "opts": [
+     "من ٤٫٠٨٪ إلى ١١٫٩٢٪",
+     "من ٦٪ إلى ١٠٪",
+     "من ٢٪ إلى ١٤٪",
+     "من ٥٫٨٤٪ إلى ١٠٫١٦٪"
+    ],
+    "a": 0,
+    "why": "٨ ± (١٫٩٦ × ٢) = ٨ ± ٣٫٩٢."
+   },
+   {
+    "q": "متوسط ١٠٪ وقيمة مفترضة ٨٪ وخطأ معياري ٣٪. إحصاءة t:",
+    "opts": [
+     "٠٫٦٧",
+     "٢",
+     "٣",
+     "١٫٥"
+    ],
+    "a": 0,
+    "why": "(١٠ − ٨) ÷ ٣ = ٠٫٦٧، أقل من القيمة الحرجة فلا نرفض."
+   },
+   {
+    "q": "مستوى معنوية ٥٪ يعني:",
+    "opts": [
+     "احتمال رفض فرضية صفرية صحيحة ٥٪",
+     "احتمال قبول الفرضية ٩٥٪",
+     "أن الخطأ الثاني ٥٪",
+     "أن العينة صغيرة"
+    ],
+    "a": 0,
+    "why": "α هو احتمال الخطأ من النوع الأول."
+   },
+   {
+    "q": "قوة الاختبار تساوي:",
+    "opts": [
+     "١ − β",
+     "α",
+     "β",
+     "١ − α"
+    ],
+    "a": 0,
+    "why": "القوة هي احتمال رفض فرضية صفرية خاطئة، وتساوي ١ − β."
+   },
+   {
+    "q": "قيمة p = ٠٫٠٣ ومستوى معنوية ٠٫٠٥. القرار:",
+    "opts": [
+     "رفض الفرضية الصفرية",
+     "عدم رفض الفرضية الصفرية",
+     "إعادة الحساب",
+     "زيادة العينة"
+    ],
+    "a": 0,
+    "why": "p أقل من α، فتُرفض الفرضية الصفرية."
+   },
+   {
+    "q": "مضاعفة حجم العينة أربع مرات:",
+    "opts": [
+     "تنصف الخطأ المعياري",
+     "تضاعفه",
+     "لا تؤثر فيه",
+     "تصفّره"
+    ],
+    "a": 0,
+    "why": "الخطأ المعياري يتناسب عكسيًا مع جذر n، فجذر ٤ = ٢."
+   },
+   {
+    "q": "لاختبار تباين مجتمع واحد يُستخدم:",
+    "opts": [
+     "كاي تربيع",
+     "t",
+     "F",
+     "z"
+    ],
+    "a": 0,
+    "why": "اختبار التباين الواحد يعتمد توزيع كاي تربيع."
+   },
+   {
+    "q": "ارتباط ٠٫٥ على عينة ٢٧. إحصاءة t:",
+    "opts": [
+     "٢٫٨٩",
+     "١٫٥",
+     "٠٫٥",
+     "٥"
+    ],
+    "a": 0,
+    "why": "٠٫٥ × جذر(٢٥) ÷ جذر(١ − ٠٫٢٥) = ٢٫٥ ÷ ٠٫٨٦٦ = ٢٫٨٩."
+   },
+   {
+    "q": "عدم رفض فرضية صفرية خاطئة هو:",
+    "opts": [
+     "خطأ من النوع الثاني",
+     "خطأ من النوع الأول",
+     "قوة الاختبار",
+     "معنوية"
+    ],
+    "a": 0,
+    "why": "النوع الثاني هو تفويت فرق موجود، واحتماله β."
+   }
+  ]
+ },
+ "en": {
+  "title": "Estimation and hypothesis testing",
+  "sub": "Level I · Section B - the sampling distribution and the central limit theorem, confidence intervals, the steps of a hypothesis test and the two error types, and the common tests on means, variances and correlation (following the Estimation and Hypothesis Testing module of the Level I curriculum).",
+  "tree": [
+   {
+    "t": "Sampling",
+    "kids": [
+     "Central limit",
+     "Standard error",
+     "Sample size"
+    ]
+   },
+   {
+    "t": "Estimation",
+    "kids": [
+     "Point",
+     "Confidence interval",
+     "t versus z"
+    ]
+   },
+   {
+    "t": "Testing",
+    "kids": [
+     "Hypotheses",
+     "Significance",
+     "p-value",
+     "Two errors"
+    ]
+   },
+   {
+    "t": "Tests",
+    "kids": [
+     "Mean",
+     "Two means",
+     "Variance",
+     "Correlation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Sample deviation 12% with a sample of 36. The standard error of the mean:",
+    "opts": [
+     "2%",
+     "0.33%",
+     "6%",
+     "3%"
+    ],
+    "a": 0,
+    "why": "12 / root(36) = 12 / 6 = 2%."
+   },
+   {
+    "q": "A mean of 8% with a standard error of 2%. The 95% confidence interval:",
+    "opts": [
+     "4.08% to 11.92%",
+     "6% to 10%",
+     "2% to 14%",
+     "5.84% to 10.16%"
+    ],
+    "a": 0,
+    "why": "8 +/- (1.96 x 2) = 8 +/- 3.92."
+   },
+   {
+    "q": "A mean of 10% against a hypothesised 8% with a standard error of 3%. The t statistic:",
+    "opts": [
+     "0.67",
+     "2",
+     "3",
+     "1.5"
+    ],
+    "a": 0,
+    "why": "(10 - 8) / 3 = 0.67, below the critical value, so we do not reject."
+   },
+   {
+    "q": "A 5% significance level means:",
+    "opts": [
+     "a 5% chance of rejecting a true null",
+     "a 95% chance of accepting the null",
+     "the Type II error is 5%",
+     "the sample is small"
+    ],
+    "a": 0,
+    "why": "Alpha is the Type I error probability."
+   },
+   {
+    "q": "The power of a test equals:",
+    "opts": [
+     "1 - beta",
+     "alpha",
+     "beta",
+     "1 - alpha"
+    ],
+    "a": 0,
+    "why": "Power is the chance of rejecting a false null, which is 1 - beta."
+   },
+   {
+    "q": "A p-value of 0.03 against a 0.05 level. The decision:",
+    "opts": [
+     "Reject the null",
+     "Do not reject the null",
+     "Recompute",
+     "Enlarge the sample"
+    ],
+    "a": 0,
+    "why": "p is below alpha, so the null is rejected."
+   },
+   {
+    "q": "Quadrupling the sample size:",
+    "opts": [
+     "halves the standard error",
+     "doubles it",
+     "has no effect",
+     "reduces it to zero"
+    ],
+    "a": 0,
+    "why": "The standard error moves inversely with root n, and root 4 is 2."
+   },
+   {
+    "q": "Testing one population variance uses:",
+    "opts": [
+     "chi-square",
+     "t",
+     "F",
+     "z"
+    ],
+    "a": 0,
+    "why": "A single-variance test relies on the chi-square distribution."
+   },
+   {
+    "q": "A correlation of 0.5 on a sample of 27. The t statistic:",
+    "opts": [
+     "2.89",
+     "1.5",
+     "0.5",
+     "5"
+    ],
+    "a": 0,
+    "why": "0.5 x root(25) / root(1 - 0.25) = 2.5 / 0.866 = 2.89."
+   },
+   {
+    "q": "Failing to reject a false null is:",
+    "opts": [
+     "a Type II error",
+     "a Type I error",
+     "the power",
+     "significance"
+    ],
+    "a": 0,
+    "why": "The Type II error misses a difference that exists, with probability beta."
+   }
+  ]
+ }
+}

@@ -1,0 +1,931 @@
+{
+ "slug": "cf1-22",
+ "crumb_ar": "المستوى الأول · القسم ب · الموضوع ٢",
+ "crumb_en": "Level I · Section B · Topic 2",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "مؤشر السعر ومؤشر العائد الكلي",
+   "Price and total return indices"
+  ],
+  [
+   "طرق الترجيح",
+   "Weighting methods"
+  ],
+  [
+   "حساب المؤشر وتعديل المقسوم",
+   "Computing the index and the divisor"
+  ],
+  [
+   "المؤشر كمعيار",
+   "The index as a benchmark"
+  ],
+  [
+   "ملخص وقواعد",
+   "Summary and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المؤشر سلة من الأوراق المالية تُقاس بها السوق أو قطاع منها. وهو ليس رقمًا سحريًا: هو قاعدة مكتوبة تقول أي الأوراق تدخل السلة، وبأي وزن، ومتى تُراجع. غيّر القاعدة يتغيّر الرقم."
+    },
+    {
+     "type": "p",
+     "t": "وله وظيفتان: قياس السوق (كم تحرّك السوق فعلًا)، ومعيار للحكم على مدير (هل تجاوز السوق أم لا). والوظيفتان تحتاجان مؤشرًا شفافًا يمكن تقليده، وإلا صار الحكم على المدير مقارنة بشيء لا يستطيع أحد شراءه."
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة قرارات تصنع أي مؤشر: أي ورقة تدخل، وبأي وزن، وكيف تُراجع. وكل سؤال في الامتحان يعود إلى واحد منها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An index is a basket of securities used to measure a market or a segment of it. It is not a magic number: it is a written rule saying which securities enter, at what weight, and when the basket is reviewed. Change the rule and the number changes."
+    },
+    {
+     "type": "p",
+     "t": "It has two jobs: measuring the market, and acting as a benchmark for judging a manager. Both need a transparent index that can be replicated, otherwise a manager is being compared with something nobody could buy."
+    },
+    {
+     "type": "note",
+     "t": "Three decisions build any index: which securities enter, at what weight, and how it is reviewed. Every exam question returns to one of them."
+    }
+   ]
+  },
+  {
+   "h_ar": "مؤشر السعر ومؤشر العائد الكلي",
+   "h_en": "Price and total return indices",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مؤشر السعر يتابع الأسعار فقط، وهو ما تنشره الصحف عادة. ومؤشر العائد الكلي يضيف التوزيعات المعاد استثمارها، وهو الصحيح لقياس أداء المستثمر لأن المستثمر يستلم التوزيعات."
+    },
+    {
+     "type": "calc",
+     "title": "الفرق على سهم واحد",
+     "lines": [
+      [
+       "سعر البداية ٥٠، النهاية ٥٤، توزيع ١٫٥",
+       "بيانات"
+      ],
+      [
+       "مؤشر السعر = (٥٤ ÷ ٥٠) − ١ = ٨٪",
+       "سعري"
+      ],
+      [
+       "مؤشر العائد الكلي = (٥٤ + ١٫٥) ÷ ٥٠ − ١ = ١١٪",
+       "كلي"
+      ],
+      [
+       "الفرق ٣ نقاط = عائد التوزيع",
+       "تفسير"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي المقارنة بين مدير ومؤشر يجب أن يكون النوعان متطابقين: مدير يستلم توزيعات ويُقارن بمؤشر سعر يُظهر تفوقًا وهميًا بمقدار عائد التوزيع."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة المقارنة: عائد كلي مع عائد كلي، وسعري مع سعري. الخلط بينهما أشهر خطأ في تقييم الأداء."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A price index tracks prices only, which is what newspapers usually publish. A total return index adds the distributions reinvested, and that is the right measure of an investor's experience because the investor receives those distributions."
+    },
+    {
+     "type": "calc",
+     "title": "The difference on one share",
+     "lines": [
+      [
+       "Start price 50, end price 54, distribution 1.5",
+       "Data"
+      ],
+      [
+       "Price index = (54 / 50) - 1 = 8%",
+       "Price"
+      ],
+      [
+       "Total return index = (54 + 1.5) / 50 - 1 = 11%",
+       "Total"
+      ],
+      [
+       "The three-point gap is the distribution return",
+       "Reading"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "When comparing a manager with an index the two must be the same type: a manager who receives distributions compared with a price index shows a gain that is really just the distribution."
+    },
+    {
+     "type": "note",
+     "t": "Comparison rule: total with total, price with price. Mixing them is the most common error in performance evaluation."
+    }
+   ]
+  },
+  {
+   "h_ar": "طرق الترجيح",
+   "h_en": "Weighting methods",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الترجيح هو ما يحدد أي ورقة تحرّك المؤشر. والطرق الخمس التي يسأل عنها المنهج: السعري، والمتساوي، والقيمة السوقية، والقيمة السوقية المعدّلة بالأسهم الحرة، والأساسي (جوهري)."
+    },
+    {
+     "type": "table",
+     "title": "الطرق وأثرها",
+     "head": [
+      "الطريقة",
+      "الوزن",
+      "التحيّز المعروف",
+      "المراجعة"
+     ],
+     "rows": [
+      [
+       "سعري",
+       "سعر الورقة ÷ مجموع الأسعار",
+       "الورقة الغالية تسيطر مهما صغرت شركتها",
+       "تعديل المقسوم عند التجزئة"
+      ],
+      [
+       "متساوٍ",
+       "وزن متساوٍ لكل ورقة",
+       "تحيّز للشركات الصغيرة",
+       "مراجعة دورية لإعادة التساوي"
+      ],
+      [
+       "قيمة سوقية",
+       "القيمة السوقية ÷ الإجمالي",
+       "تحيّز للشركات الكبيرة",
+       "تتغير الأوزان مع الأسعار بلا تدخل"
+      ],
+      [
+       "قيمة سوقية معدّلة",
+       "الأسهم الحرة × السعر",
+       "يستبعد الحيازات الاستراتيجية",
+       "مثل القيمة السوقية"
+      ],
+      [
+       "أساسي",
+       "مبيعات أو أرباح أو دفترية",
+       "يقلل تضخم الشركات المقيمة بأعلى من قيمتها",
+       "مراجعة دورية"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: مؤشر بثلاث أوراق",
+     "lines": [
+      [
+       "أ: ٢٠ × ١٠٠ سهم = ٢٠٠٠ | ب: ٤٠ × ٥٠ = ٢٠٠٠ | ج: ١٠ × ٤٠٠ = ٤٠٠٠",
+       "قيم"
+      ],
+      [
+       "الإجمالي ٨٠٠٠، الأوزان ٢٥٪ و٢٥٪ و٥٠٪",
+       "أوزان"
+      ],
+      [
+       "عوائد الأوراق ١٠٪ و١٠٪ و−٥٪",
+       "عوائد"
+      ],
+      [
+       "عائد المؤشر = (٠٫٢٥ × ١٠) + (٠٫٢٥ × ١٠) + (٠٫٥ × −٥) = ٢٫٥٪",
+       "نتيجة"
+      ],
+      [
+       "وبالترجيح المتساوي = (١٠ + ١٠ − ٥) ÷ ٣ = ٥٪",
+       "مقارنة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الترجيح المتساوي يحتاج مراجعة متكررة لأنه ينحرف مع الأسعار، والترجيح بالقيمة السوقية لا يحتاج تدخلًا لأن الأوزان تتحرك وحدها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Weighting decides which security moves the index. The five methods the curriculum asks about are price, equal, market-capitalisation, float-adjusted market capitalisation, and fundamental."
+    },
+    {
+     "type": "table",
+     "title": "Methods and their effects",
+     "head": [
+      "Method",
+      "Weight",
+      "Known bias",
+      "Review"
+     ],
+     "rows": [
+      [
+       "Price",
+       "price / sum of prices",
+       "A high-priced share dominates however small its company",
+       "Divisor adjusted on splits"
+      ],
+      [
+       "Equal",
+       "the same weight for each",
+       "Small-cap tilt",
+       "Periodic rebalancing back to equal"
+      ],
+      [
+       "Market cap",
+       "market value / total",
+       "Large-cap tilt",
+       "Weights drift with prices, no intervention"
+      ],
+      [
+       "Float-adjusted",
+       "free-float shares x price",
+       "Excludes strategic holdings",
+       "As market cap"
+      ],
+      [
+       "Fundamental",
+       "sales, earnings or book value",
+       "Trims overvalued companies",
+       "Periodic review"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a three-stock index",
+     "lines": [
+      [
+       "A: 20 x 100 shares = 2,000 | B: 40 x 50 = 2,000 | C: 10 x 400 = 4,000",
+       "Values"
+      ],
+      [
+       "Total 8,000, so the weights are 25%, 25% and 50%",
+       "Weights"
+      ],
+      [
+       "The returns are 10%, 10% and -5%",
+       "Returns"
+      ],
+      [
+       "Index return = (0.25 x 10) + (0.25 x 10) + (0.5 x -5) = 2.5%",
+       "Result"
+      ],
+      [
+       "Equal weighted it would be (10 + 10 - 5) / 3 = 5%",
+       "Comparison"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Equal weighting needs frequent rebalancing because prices pull it away from equal, while cap weighting needs none because the weights move on their own."
+    }
+   ]
+  },
+  {
+   "h_ar": "حساب المؤشر وتعديل المقسوم",
+   "h_en": "Computing the index and the divisor",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في المؤشر السعري يُقسم مجموع الأسعار على رقم يسمى المقسوم، وظيفته الوحيدة الحفاظ على استمرارية الرقم عند أي حدث لا يغيّر القيمة الاقتصادية، مثل تجزئة السهم أو تغيير الوراق المكوّنة."
+    },
+    {
+     "type": "calc",
+     "title": "تجزئة سهم داخل مؤشر سعري",
+     "lines": [
+      [
+       "قبل: ٤٠ + ٦٠ + ١٠٠ = ٢٠٠، المقسوم ٣، المؤشر ٦٦٫٦٧",
+       "قبل"
+      ],
+      [
+       "تجزئة السهم الأخير ٢ مقابل ١: سعره يصبح ٥٠",
+       "حدث"
+      ],
+      [
+       "المجموع الجديد ٤٠ + ٦٠ + ٥٠ = ١٥٠",
+       "بعد"
+      ],
+      [
+       "المقسوم الجديد = ١٥٠ ÷ ٦٦٫٦٧ = ٢٫٢٥",
+       "تعديل"
+      ],
+      [
+       "المؤشر يبقى ٦٦٫٦٧ لأن التجزئة لا تضيف قيمة",
+       "نتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإذا دخلت ورقة جديدة إلى السلة، يُعدَّل المقسوم بنفس المنطق: احسب قيمة المؤشر قبل التغيير، ثم اختر المقسوم الذي يُنتج نفس القيمة بعد التغيير. الهدف أن يعكس الرقم تغيّر الأسعار فقط، لا تغيّر تركيبة السلة."
+    },
+    {
+     "type": "note",
+     "t": "اختبار سريع: أي حدث لا يغيّر القيمة الاقتصادية (تجزئة، توزيع أسهم) لا يغيّر مستوى المؤشر، وإنما يغيّر المقسوم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In a price index the sum of prices is divided by a number called the divisor, whose only job is to keep the index continuous through events that change no economic value, such as a share split or a change in the constituents."
+    },
+    {
+     "type": "calc",
+     "title": "A split inside a price index",
+     "lines": [
+      [
+       "Before: 40 + 60 + 100 = 200, divisor 3, index 66.67",
+       "Before"
+      ],
+      [
+       "The last share splits two for one and trades at 50",
+       "Event"
+      ],
+      [
+       "The new sum is 40 + 60 + 50 = 150",
+       "After"
+      ],
+      [
+       "New divisor = 150 / 66.67 = 2.25",
+       "Adjustment"
+      ],
+      [
+       "The index stays at 66.67 because a split adds no value",
+       "Result"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "When a new security joins the basket the divisor is adjusted the same way: compute the index before the change, then choose the divisor that reproduces that value after it. The point is that the number reflects price moves only, not a change in the basket."
+    },
+    {
+     "type": "note",
+     "t": "Quick test: an event that changes no economic value, such as a split or a stock dividend, must leave the index level unchanged and move the divisor instead."
+    }
+   ]
+  },
+  {
+   "h_ar": "المؤشر كمعيار",
+   "h_en": "The index as a benchmark",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المعيار الجيد يُحدَّد مسبقًا قبل بدء القياس، وقابل للقياس بأسعار متاحة، وغير غامض في قواعده، وقابل للاستثمار أو الوصول إليه فعليًا، ويعكس مجال خبرة المدير وأسلوبه."
+    },
+    {
+     "type": "table",
+     "title": "خصائص المعيار",
+     "head": [
+      "الخاصية",
+      "معناها",
+      "ماذا يحدث لو غابت"
+     ],
+     "rows": [
+      [
+       "محدد مسبقًا",
+       "مكتوب قبل بدء الفترة",
+       "اختيار المعيار بعد النتيجة يفسد الحكم"
+      ],
+      [
+       "قابل للقياس",
+       "أسعار متاحة بانتظام",
+       "أرقام تقديرية لا تُقارن"
+      ],
+      [
+       "غير غامض",
+       "قواعد تركيب واضحة",
+       "لا يمكن تكرار النتيجة"
+      ],
+      [
+       "قابل للاستثمار",
+       "يمكن شراؤه أو الوصول لعوائده",
+       "مقارنة بشيء غير متاح"
+      ],
+      [
+       "مناسب للأسلوب",
+       "يعكس سوق المدير",
+       "ظلم المدير أو تضليل العميل"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ويُستخدم المؤشر أيضًا كأساس للمنتجات المتداولة (صناديق مؤشرات وعقود)، وكبديل للسوق عند تقدير العائد المتوقع في نماذج التقييم، وكمقياس لاتجاه السوق في التقارير."
+    },
+    {
+     "type": "note",
+     "t": "المعيار ليس «أفضل مؤشر»، بل المؤشر الذي يقيس ما يفعله المدير فعلًا. مدير أسهم صغيرة يُقاس بمؤشر أسهم صغيرة، لا بمؤشر السوق الكبير."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A good benchmark is specified in advance, measurable from available prices, unambiguous in its rules, investable or accessible, and consistent with the manager's style and area of expertise."
+    },
+    {
+     "type": "table",
+     "title": "Benchmark properties",
+     "head": [
+      "Property",
+      "What it means",
+      "What breaks without it"
+     ],
+     "rows": [
+      [
+       "Specified in advance",
+       "Written before the period starts",
+       "Choosing it after the result corrupts the judgement"
+      ],
+      [
+       "Measurable",
+       "Prices available regularly",
+       "Estimated numbers cannot be compared"
+      ],
+      [
+       "Unambiguous",
+       "Clear construction rules",
+       "The result cannot be replicated"
+      ],
+      [
+       "Investable",
+       "Buyable, or its returns accessible",
+       "Comparing with something unavailable"
+      ],
+      [
+       "Style consistent",
+       "Reflects the manager's market",
+       "The manager is judged unfairly or the client misled"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "An index also underpins traded products such as index funds and futures, stands in for the market when estimating the expected return in valuation models, and measures market direction in reporting."
+    },
+    {
+     "type": "note",
+     "t": "The benchmark is not the best index but the one that measures what the manager actually does. A small-cap manager is measured against a small-cap index, not the broad market."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص وقواعد",
+   "h_en": "Summary and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "مؤشر سعري = مجموع الأسعار ÷ المقسوم",
+       "سعري"
+      ],
+      [
+       "مؤشر عائد كلي = (السعر + التوزيع) ÷ سعر البداية",
+       "كلي"
+      ],
+      [
+       "عائد مؤشر مرجح = Σ (الوزن × عائد الورقة)",
+       "مرجح"
+      ],
+      [
+       "الوزن بالقيمة السوقية = قيمة الورقة ÷ إجمالي القيم",
+       "وزن"
+      ],
+      [
+       "المقسوم الجديد = المجموع بعد الحدث ÷ مستوى المؤشر قبله",
+       "تعديل"
+      ],
+      [
+       "عائد متساوٍ = متوسط عوائد الأوراق",
+       "متساوٍ"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "طابق نوع المؤشر مع نوع العائد المقارن",
+       "قاعدة"
+      ],
+      [
+       "التجزئة وتوزيع الأسهم تُعدّل المقسوم لا المستوى",
+       "قاعدة"
+      ],
+      [
+       "السعري يتحيز للغالي، والمتساوي للصغير، والقيمة السوقية للكبير",
+       "قاعدة"
+      ],
+      [
+       "المعيار يُحدَّد قبل القياس",
+       "قاعدة"
+      ],
+      [
+       "المعيار يجب أن يكون قابلًا للاستثمار",
+       "قاعدة"
+      ],
+      [
+       "المعيار يعكس أسلوب المدير لا السوق كله",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست معادلات وست قواعد تغطي وحدة المؤشرات. والأسئلة كلها تدور على الترجيح وتعديل المقسوم وخصائص المعيار."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Price index = sum of prices / divisor",
+       "Price"
+      ],
+      [
+       "Total return index = (price + distribution) / starting price",
+       "Total"
+      ],
+      [
+       "Weighted index return = sum of (weight x security return)",
+       "Weighted"
+      ],
+      [
+       "Market-cap weight = security value / total value",
+       "Weight"
+      ],
+      [
+       "New divisor = post-event sum / index level before it",
+       "Adjustment"
+      ],
+      [
+       "Equal-weighted return = average of the security returns",
+       "Equal"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Match the index type to the return being compared",
+       "Rule"
+      ],
+      [
+       "Splits and stock dividends move the divisor, not the level",
+       "Rule"
+      ],
+      [
+       "Price weights the expensive, equal weights the small, cap weights the large",
+       "Rule"
+      ],
+      [
+       "A benchmark is specified before measurement",
+       "Rule"
+      ],
+      [
+       "A benchmark must be investable",
+       "Rule"
+      ],
+      [
+       "A benchmark reflects the manager's style, not the whole market",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six formulas and six rules cover the index module, and the questions turn on weighting, the divisor and benchmark properties."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "قياس أداء المؤشرات والعوائد الموزونة",
+  "sub": "الجزء الأول · القسم ب — مؤشر السعر ومؤشر العائد الكلي، وطرق الترجيح الخمس، وحساب المؤشر وتعديل المقسوم، وخصائص المعيار الجيد (وفق وحدة Benchmarking Returns and Index Construction في منهج المستوى الأول).",
+  "tree": [
+   {
+    "t": "أنواع المؤشرات",
+    "kids": [
+     "سعري",
+     "عائد كلي"
+    ]
+   },
+   {
+    "t": "الترجيح",
+    "kids": [
+     "سعري",
+     "متساوٍ",
+     "قيمة سوقية",
+     "أسهم حرة",
+     "أساسي"
+    ]
+   },
+   {
+    "t": "الحساب",
+    "kids": [
+     "المقسوم",
+     "التجزئة",
+     "إدخال ورقة"
+    ]
+   },
+   {
+    "t": "المعيار",
+    "kids": [
+     "الخصائص",
+     "الأسلوب",
+     "الاستثمار"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "مؤشر سعري بثلاث أوراق أسعارها ٤٠ و٦٠ و١٠٠ والمقسوم ٣. مستوى المؤشر:",
+    "opts": [
+     "٦٠",
+     "٦٦٫٦٧",
+     "٧٠",
+     "٢٠٠"
+    ],
+    "a": 1,
+    "why": "٢٠٠ ÷ ٣ = ٦٦٫٦٧."
+   },
+   {
+    "q": "وفي المثال السابق، تجزئة الورقة الأخيرة ٢ مقابل ١. المقسوم الجديد:",
+    "opts": [
+     "٣",
+     "٢٫٢٥",
+     "١٫٥",
+     "٢"
+    ],
+    "a": 1,
+    "why": "المجموع بعد التجزئة ١٥٠، والمقسوم ١٥٠ ÷ ٦٦٫٦٧ = ٢٫٢٥."
+   },
+   {
+    "q": "ثلاث أوراق بأوزان ٢٥٪ و٢٥٪ و٥٠٪ وعوائد ١٠٪ و١٠٪ و−٥٪. عائد المؤشر المرجح بالقيمة السوقية:",
+    "opts": [
+     "٥٪",
+     "٢٫٥٪",
+     "٧٫٥٪",
+     "٠٪"
+    ],
+    "a": 1,
+    "why": "(٠٫٢٥ × ١٠) + (٠٫٢٥ × ١٠) + (٠٫٥ × −٥) = ٢٫٥٪."
+   },
+   {
+    "q": "نفس العوائد بترجيح متساوٍ:",
+    "opts": [
+     "٢٫٥٪",
+     "٥٪",
+     "٦٫٦٧٪",
+     "٣٫٣٣٪"
+    ],
+    "a": 1,
+    "why": "(١٠ + ١٠ − ٥) ÷ ٣ = ٥٪."
+   },
+   {
+    "q": "سعر ورقة ٥٠ وأصبح ٥٤ مع توزيع ١٫٥. مؤشر العائد الكلي:",
+    "opts": [
+     "٨٪",
+     "١١٪",
+     "٩٪",
+     "١٤٪"
+    ],
+    "a": 1,
+    "why": "(٥٤ + ١٫٥) ÷ ٥٠ − ١ = ١١٪."
+   },
+   {
+    "q": "أشهر تحيّز في المؤشر السعري:",
+    "opts": [
+     "تحيّز للشركات الصغيرة",
+     "تحيّز للورقة الأعلى سعرًا",
+     "تحيّز للشركات الكبيرة بالقيمة",
+     "لا تحيّز"
+    ],
+    "a": 1,
+    "why": "الوزن مبني على السعر، فتسيطر الورقة الغالية مهما كانت شركتها صغيرة."
+   },
+   {
+    "q": "المؤشر المتساوي الترجيح يحتاج مراجعة متكررة لأنه:",
+    "opts": [
+     "ينحرف عن التساوي مع تغير الأسعار",
+     "يستبعد الأسهم الحرة",
+     "يتجاهل التوزيعات",
+     "لا يمكن حسابه"
+    ],
+    "a": 0,
+    "why": "الأسعار تتحرك فتصبح الأوزان غير متساوية، ولا بد من إعادة التساوي."
+   },
+   {
+    "q": "المؤشر المعدّل بالأسهم الحرة يستبعد:",
+    "opts": [
+     "الأسهم الممتازة",
+     "الحيازات الاستراتيجية غير المتداولة",
+     "الشركات الصغيرة",
+     "التوزيعات"
+    ],
+    "a": 1,
+    "why": "الأسهم الحرة هي المتاح للتداول فقط، فتُستبعد حيازات المؤسسين والحكومات."
+   },
+   {
+    "q": "ليست من خصائص المعيار الجيد:",
+    "opts": [
+     "أن يكون محددًا مسبقًا",
+     "أن يكون قابلًا للقياس",
+     "أن يضمن عائدًا موجبًا",
+     "أن يكون قابلًا للاستثمار"
+    ],
+    "a": 2,
+    "why": "المعيار يقيس ولا يضمن؛ ضمان العائد ليس خاصية معيار."
+   },
+   {
+    "q": "مدير أسهم صغيرة يُقاس الأنسب بـ:",
+    "opts": [
+     "مؤشر السوق الواسع",
+     "مؤشر أسهم صغيرة",
+     "مؤشر سندات",
+     "مؤشر أسهم عالمية"
+    ],
+    "a": 1,
+    "why": "المعيار يعكس مجال خبرة المدير وأسلوبه."
+   }
+  ]
+ },
+ "en": {
+  "title": "Benchmarking returns and index construction",
+  "sub": "Level I · Section B - price and total return indices, the five weighting methods, computing an index and adjusting its divisor, and the properties of a good benchmark (following the Benchmarking Returns and Index Construction module of the Level I curriculum).",
+  "tree": [
+   {
+    "t": "Index types",
+    "kids": [
+     "Price",
+     "Total return"
+    ]
+   },
+   {
+    "t": "Weighting",
+    "kids": [
+     "Price",
+     "Equal",
+     "Market cap",
+     "Float-adjusted",
+     "Fundamental"
+    ]
+   },
+   {
+    "t": "Computation",
+    "kids": [
+     "Divisor",
+     "Splits",
+     "Adding a security"
+    ]
+   },
+   {
+    "t": "As a benchmark",
+    "kids": [
+     "Properties",
+     "Style",
+     "Investability"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A price index of three shares priced 40, 60 and 100 with a divisor of 3. The index level:",
+    "opts": [
+     "60",
+     "66.67",
+     "70",
+     "200"
+    ],
+    "a": 1,
+    "why": "200 / 3 = 66.67."
+   },
+   {
+    "q": "In the same index the last share splits two for one. The new divisor:",
+    "opts": [
+     "3",
+     "2.25",
+     "1.5",
+     "2"
+    ],
+    "a": 1,
+    "why": "The post-split sum is 150, so 150 / 66.67 = 2.25."
+   },
+   {
+    "q": "Three shares weighted 25%, 25% and 50% return 10%, 10% and -5%. The cap-weighted index return:",
+    "opts": [
+     "5%",
+     "2.5%",
+     "7.5%",
+     "0%"
+    ],
+    "a": 1,
+    "why": "(0.25 x 10) + (0.25 x 10) + (0.5 x -5) = 2.5%."
+   },
+   {
+    "q": "The same returns, equal weighted:",
+    "opts": [
+     "2.5%",
+     "5%",
+     "6.67%",
+     "3.33%"
+    ],
+    "a": 1,
+    "why": "(10 + 10 - 5) / 3 = 5%."
+   },
+   {
+    "q": "A share moves from 50 to 54 with a 1.5 distribution. The total return index shows:",
+    "opts": [
+     "8%",
+     "11%",
+     "9%",
+     "14%"
+    ],
+    "a": 1,
+    "why": "(54 + 1.5) / 50 - 1 = 11%."
+   },
+   {
+    "q": "The best-known bias of a price-weighted index:",
+    "opts": [
+     "It favours small companies",
+     "It favours the highest-priced share",
+     "It favours the largest companies by value",
+     "It has no bias"
+    ],
+    "a": 1,
+    "why": "Weights follow price, so an expensive share dominates however small its company."
+   },
+   {
+    "q": "An equal-weighted index needs frequent rebalancing because:",
+    "opts": [
+     "prices pull it away from equal weights",
+     "it excludes free float",
+     "it ignores distributions",
+     "it cannot be computed"
+    ],
+    "a": 0,
+    "why": "As prices move the weights drift from equal and must be reset."
+   },
+   {
+    "q": "A float-adjusted index excludes:",
+    "opts": [
+     "preference shares",
+     "strategic holdings not traded",
+     "small companies",
+     "distributions"
+    ],
+    "a": 1,
+    "why": "Only free-float shares count, so founder and government stakes are removed."
+   },
+   {
+    "q": "Which is not a property of a good benchmark:",
+    "opts": [
+     "specified in advance",
+     "measurable",
+     "guarantees a positive return",
+     "investable"
+    ],
+    "a": 2,
+    "why": "A benchmark measures; it does not guarantee. A guaranteed return is not a benchmark property."
+   },
+   {
+    "q": "A small-cap manager is best measured against:",
+    "opts": [
+     "the broad market index",
+     "a small-cap index",
+     "a bond index",
+     "a global equity index"
+    ],
+    "a": 1,
+    "why": "A benchmark reflects the manager's area of expertise and style."
+   }
+  ]
+ }
+}
