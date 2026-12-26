@@ -1,0 +1,472 @@
+{
+ "sections": [
+  {
+   "h_ar": "من العينة إلى الاستنتاج: التوزيع والخطأ المعياري",
+   "h_en": "From sample to inference: distribution and standard error",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاستدلال الإحصائي يبدأ بسؤال: كيف يختلف متوسط العينة عن متوسط المجتمع؟ والجواب هو الخطأ المعياري: كلما كبرت العينة صغر الخطأ، وكلما زاد التشتت كبر. ومن لا يحسب الخطأ المعياري لا يعرف هل الفرق حقيقي أم صدفة."
+    },
+    {
+     "type": "calc",
+     "title": "الخطأ المعياري وفترة الثقة",
+     "lines": [
+      [
+       "الانحراف المعياري للمجتمع ١٢٪، وحجم العينة ١٠٠",
+       "بيانات"
+      ],
+      [
+       "الخطأ المعياري = ١٢ ÷ √١٠٠ = ١٫٢٪",
+       "حساب"
+      ],
+      [
+       "فترة ثقة ٩٥٪ = المتوسط ± (١٫٩٦ × ١٫٢) = ±٢٫٣٥٪",
+       "فترة"
+      ],
+      [
+       "لو زادت العينة إلى ٤٠٠: الخطأ المعياري ٠٫٦٪ والفترة ±١٫١٨٪",
+       "مقارنة"
+      ],
+      [
+       "الخلاصة: مضاعفة العينة أربع مرات تنصّف عرض الفترة",
+       "نتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "أخطاء الاختبار: النوعان"
+    },
+    {
+     "type": "table",
+     "title": "قرار الاختبار والحقيقة",
+     "head": [
+      "القرار",
+      "الحقيقة: لا فرق",
+      "الحقيقة: يوجد فرق"
+     ],
+     "rows": [
+      [
+       "نرفض الفرضية الصفرية",
+       "خطأ من النوع الأول (α)",
+       "قرار صحيح (قوة الاختبار)"
+      ],
+      [
+       "لا نرفض",
+       "قرار صحيح",
+       "خطأ من النوع الثاني (β)"
+      ],
+      [
+       "ملاحظة",
+       "α يُختار مسبقًا (٥٪ عادة)",
+       "β ينخفض بزيادة العينة أو الأثر"
+      ]
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خفض α يقلل الإنذارات الكاذبة لكنه يرفع β: المقايضة قائمة دائمًا.",
+      "القيمة الاحتمالية (p) ليست حجم الأثر: نتيجة صغيرة جدًا قد تكون معنوية إحصائيًا وغير مهمة اقتصاديًا.",
+      "العينة المتحيزة لا يعالجها حجم أكبر: الانحياز لا يزول بالتكرار.",
+      "الارتباط ليس سببية: يلزم ترتيب زمني وتفسير منطقي واستبعاد عامل ثالث."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: قبل أي رقم، اسأل: ما حجم الأثر؟ وما الخطأ المعياري؟ وهل العينة سليمة؟ الثلاثة معًا تقرر المعنى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Statistical inference starts with one question: how far can a sample mean be from the population mean? The answer is the standard error: it shrinks as the sample grows and widens with dispersion. Without it you cannot tell a real difference from chance."
+    },
+    {
+     "type": "calc",
+     "title": "Standard error and confidence interval",
+     "lines": [
+      [
+       "Population standard deviation 12%, sample size 100",
+       "Data"
+      ],
+      [
+       "Standard error = 12 / root 100 = 1.2%",
+       "Computation"
+      ],
+      [
+       "A 95% interval = mean +/- (1.96 x 1.2) = +/- 2.35%",
+       "Interval"
+      ],
+      [
+       "With a sample of 400: standard error 0.6% and an interval of +/- 1.18%",
+       "Comparison"
+      ],
+      [
+       "Conclusion: quadrupling the sample halves the interval width",
+       "Result"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Test errors: the two types"
+    },
+    {
+     "type": "table",
+     "title": "Decision against reality",
+     "head": [
+      "Decision",
+      "Reality: no difference",
+      "Reality: a difference exists"
+     ],
+     "rows": [
+      [
+       "Reject the null",
+       "Type I error (alpha)",
+       "Correct decision (test power)"
+      ],
+      [
+       "Do not reject",
+       "Correct decision",
+       "Type II error (beta)"
+      ],
+      [
+       "Note",
+       "Alpha is chosen in advance (often 5%)",
+       "Beta falls with a larger sample or effect"
+      ]
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Lowering alpha reduces false alarms but raises beta: the trade-off always exists.",
+      "The p-value is not the size of the effect: a tiny result can be statistically significant and economically trivial.",
+      "A biased sample is not fixed by size: bias does not disappear with repetition.",
+      "Correlation is not causation: it needs temporal order, a mechanism, and the exclusion of a third factor."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: before any number ask for the effect size, the standard error, and whether the sample is sound. Together they decide meaning."
+    }
+   ]
+  },
+  {
+   "h_ar": "الانحدار وتحليل البيانات: ما يفسّره النموذج وما يخفيه",
+   "h_en": "Regression and data analysis: what the model explains and hides",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الانحدار يعطي معادلة تربط متغيرًا تابعًا بمتغيرات مستقلة، ومعامل التحديد يقول كم من التغير يفسّره النموذج. لكن الرقم وحده لا يكفي: يلزم معاملات معنوية، وبواقٍ سليمة، وافتراضات غير منتهكة."
+    },
+    {
+     "type": "table",
+     "title": "ماذا تفحص في أي انحدار",
+     "head": [
+      "الفحص",
+      "السؤال",
+      "علامة الخطر"
+     ],
+     "rows": [
+      [
+       "معنوية المعاملات",
+       "هل المعامل مختلف عن الصفر؟",
+       "قيمة احتمالية مرتفعة"
+      ],
+      [
+       "معامل التحديد",
+       "كم من التغير يفسَّر؟",
+       "R² مرتفع بلا منطق اقتصادي"
+      ],
+      [
+       "الخطية",
+       "هل العلاقة خطية فعلًا؟",
+       "نمط في البواقي"
+      ],
+      [
+       "تجانب التباين",
+       "هل تشتت الخطأ ثابت؟",
+       "تشتت يزيد مع المتغير"
+      ],
+      [
+       "تعدد الخطية",
+       "هل المتغيرات مترابطة؟",
+       "معاملات غير مستقرة بين العينات"
+      ],
+      [
+       "المتغيرات المحذوفة",
+       "هل هناك عامل مؤثر غائب؟",
+       "بواقٍ مترابطة بنمط"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ثلاثة أخطاء شائعة في تحليل البيانات"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الانحياز في الاختيار (Survivorship): تحليل الشركات الموجودة فقط يستثني الفاشلة فيرفع النتائج.",
+      "الانحياز في الأفق الزمني: اختيار فترة تخدم النتيجة، أو تجاهل تغيّر النظام في منتصفها.",
+      "التنقيب في البيانات (Data mining): تجربة عشرين نموذجًا ونشر الأفضل بلا إفصاح، فيصبح النموذج نتيجة صدفة.",
+      "البيانات المفقودة تُعالج بإفصاح وطريقة، لا بحذف الصفوف بلا تفسير.",
+      "كل تحليل يحتاج مصدر البيانات وتاريخها وطريقة تنظيفها، لأن الرقم بلا مصدر لا يُدقق."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: R² مرتفع ونموذج ضعيف",
+     "lines": [
+      [
+       "نموذج يفسّر ٩٤٪ من تغيّر العائد بمتغير واحد",
+       "نتيجة"
+      ],
+      [
+       "الفحص: معامل المتغير غير معنوي، والبواقي مرتبطة بالزمن",
+       "فحص"
+      ],
+      [
+       "التفسير المحتمل: متغير محذوف (اتجاه سوقي) يفسّر الاثنين",
+       "تشخيص"
+      ],
+      [
+       "القرار: لا تُبنَ توصية على نموذج غير متماسك",
+       "حكم"
+      ],
+      [
+       "الإفصاح: القيود والافتراضات",
+       "أمانة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: R² ليس جودة النموذج. الجودة في المعنوية والافتراضات والمنطق الاقتصادي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Regression gives an equation linking a dependent variable to independent ones, and the coefficient of determination says how much of the variation the model explains. The number alone is not enough: significant coefficients, sound residuals and intact assumptions are also required."
+    },
+    {
+     "type": "table",
+     "title": "What to examine in any regression",
+     "head": [
+      "Check",
+      "Question",
+      "Warning sign"
+     ],
+     "rows": [
+      [
+       "Coefficient significance",
+       "Is the coefficient different from zero?",
+       "A high p-value"
+      ],
+      [
+       "R-squared",
+       "How much variation is explained?",
+       "A high R-squared with no economic logic"
+      ],
+      [
+       "Linearity",
+       "Is the relationship actually linear?",
+       "A pattern in the residuals"
+      ],
+      [
+       "Heteroskedasticity",
+       "Is the error variance constant?",
+       "Dispersion rising with a variable"
+      ],
+      [
+       "Multicollinearity",
+       "Are the variables correlated?",
+       "Unstable coefficients across samples"
+      ],
+      [
+       "Omitted variables",
+       "Is an influential factor missing?",
+       "Residuals correlated in a pattern"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Three common data errors"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Survivorship bias: analysing only the companies that exist excludes the failures and inflates results.",
+      "Horizon bias: choosing a period that serves the conclusion, or ignoring a regime change mid-period.",
+      "Data mining: testing twenty models and publishing the best without disclosure, so the model is luck.",
+      "Missing data is handled with disclosure and a method, not by deleting rows without explanation.",
+      "Every analysis needs its data source, date and cleaning method, because an unsourced number cannot be audited."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: high R-squared, weak model",
+     "lines": [
+      [
+       "A model explains 94% of return variation with one variable",
+       "Result"
+      ],
+      [
+       "The check: the coefficient is not significant and the residuals are correlated with time",
+       "Check"
+      ],
+      [
+       "Likely explanation: an omitted variable (a market trend) drives both",
+       "Diagnosis"
+      ],
+      [
+       "Decision: build no recommendation on an incoherent model",
+       "Judgement"
+      ],
+      [
+       "Disclosure: the limitations and assumptions",
+       "Integrity"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: R-squared is not model quality. Quality lives in significance, assumptions and economic logic."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الإحصاء",
+     "lines": [
+      [
+       "الخطأ المعياري للمتوسط = الانحراف المعياري ÷ √حجم العينة",
+       "استدلال"
+      ],
+      [
+       "فترة الثقة ٩٥٪ = المتوسط ± (١٫٩٦ × الخطأ المعياري)",
+       "تقدير"
+      ],
+      [
+       "معامل الاختلاف = الانحراف المعياري ÷ المتوسط",
+       "مقارنة تشتت"
+      ],
+      [
+       "الارتباط = التغاير ÷ (انحراف س × انحراف ص)",
+       "علاقة"
+      ],
+      [
+       "معامل التحديد = مربع معامل الارتباط (في الانحدار البسيط)",
+       "تفسير"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الانحياز لا يزول بزيادة العينة",
+       "قاعدة"
+      ],
+      [
+       "الارتباط ليس سببية",
+       "قاعدة"
+      ],
+      [
+       "المعنوية ليست أهمية اقتصادية",
+       "قاعدة"
+      ],
+      [
+       "كل نموذج يحتاج فحص افتراضات",
+       "قاعدة"
+      ],
+      [
+       "كل تحليل يُفصح عن مصدره وقيوده",
+       "قاعدة"
+      ],
+      [
+       "لا توصية على نموذج غير متماسك",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أرقام تحمي التحليل: الخطأ المعياري، حجم الأثر، ومعامل التحديد مع فحص افتراضاته."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Statistics",
+     "lines": [
+      [
+       "Standard error of the mean = standard deviation / root of sample size",
+       "Inference"
+      ],
+      [
+       "95% confidence interval = mean +/- (1.96 x standard error)",
+       "Estimate"
+      ],
+      [
+       "Coefficient of variation = standard deviation / mean",
+       "Dispersion comparison"
+      ],
+      [
+       "Correlation = covariance / (sd of x times sd of y)",
+       "Relationship"
+      ],
+      [
+       "Coefficient of determination = the square of the correlation (simple regression)",
+       "Interpretation"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Bias does not vanish with sample size",
+       "Rule"
+      ],
+      [
+       "Correlation is not causation",
+       "Rule"
+      ],
+      [
+       "Significance is not economic importance",
+       "Rule"
+      ],
+      [
+       "Every model needs its assumptions tested",
+       "Rule"
+      ],
+      [
+       "Every analysis discloses its source and limits",
+       "Rule"
+      ],
+      [
+       "No recommendation on an incoherent model",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three numbers protect an analysis: the standard error, the effect size, and the coefficient of determination with its assumptions tested."
+    }
+   ]
+  }
+ ]
+}
