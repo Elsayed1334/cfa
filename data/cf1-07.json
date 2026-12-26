@@ -1,0 +1,537 @@
+{
+ "slug": "cf1-07",
+ "crumb_ar": "المستوى الأول · التقارير المالية",
+ "crumb_en": "Level I · Financial reporting and analysis",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق المهني",
+   "In practice"
+  ],
+  [
+   "حالة عملية",
+   "Practice case"
+  ],
+  [
+   "نقاط للحفظ وأخطاء",
+   "Memory and mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ثلاثة بنود تُغيّر صورة الشركة أكثر من غيرها: المخزون، والأصول طويلة الأجل، والضرائب. كل واحد منها يسمح باختيار محاسبي مشروع يؤثر في الربح والتدفق، وكل واحد يظهر أثره في نسب التحليل."
+    },
+    {
+     "type": "p",
+     "t": "الفكرة المشتركة أن التكلفة يجب أن تُقابل الإيراد في الفترة الصحيحة. أي تسريع أو تأجيل لهذا المقابلة يغيّر الربح دون تغيير النقد، وهذا هو ما يفحصه المحلل."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "طريقة تقييم المخزون تغيّر التكلفة المعلنة والربح عند تغير الأسعار.",
+      "الإهلاك توزيع للتكلفة لا تقييم للسوق.",
+      "الضرائب المؤجلة تنشأ من فروق التوقيت بين المحاسبة والضريبة."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Three items change a company's picture more than most: inventory, long-lived assets and taxes. Each allows a legitimate accounting choice that affects profit and cash flow, and each shows up in analytical ratios."
+    },
+    {
+     "type": "p",
+     "t": "The shared idea is that cost must be matched with revenue in the right period. Speeding up or delaying that matching changes profit without changing cash, which is exactly what the analyst tests."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Inventory costing changes reported cost and profit when prices move.",
+      "Depreciation allocates cost; it does not value the asset at market.",
+      "Deferred taxes arise from timing differences between accounting and tax."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "التفاصيل بند بند",
+   "h_en": "Detail by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) المخزون"
+    },
+    {
+     "type": "p",
+     "t": "الوارد أولًا صادر أولًا يعكس تكلفة أحدث في الميزانية، والمتوسط المرجح يوزع التقلب. عند ارتفاع الأسعار، الوارد أولًا صادر أولًا يخفض الربح المعلن ويرفع المخزون، والعكس في المتوسط."
+    },
+    {
+     "type": "h",
+     "t": "٢) الأصول طويلة الأجل"
+    },
+    {
+     "type": "p",
+     "t": "الإهلاك بالقسط الثابت يوزع التكلفة بالتساوي، والمتسارع يحمّل السنوات الأولى أكثر. تغيير العمر الإنتاجي تقدير مشروع، لكن أثره على الربح يجب أن يُفحص."
+    },
+    {
+     "type": "h",
+     "t": "٣) الاضمحلال"
+    },
+    {
+     "type": "p",
+     "t": "يُختبر الأصل عند وجود مؤشرات، ويُعترف بالخسارة إذا تجاوزت القيمة الدفترية المبلغ القابل للاسترداد. الخسارة لا تُعكس عادة إلا في حدود معينة."
+    },
+    {
+     "type": "h",
+     "t": "٤) الضرائب المؤجلة"
+    },
+    {
+     "type": "p",
+     "t": "الفرق بين الربح المحاسبي والضريبي يُنتج أصولًا أو التزامات مؤجلة. الفروق المؤقتة تنعكس مع الزمن، والفروق الدائمة لا تنعكس."
+    },
+    {
+     "type": "h",
+     "t": "٥) الأثر على النسب"
+    },
+    {
+     "type": "p",
+     "t": "اختيار طريقة المخزون يغيّر معدل الدوران والهامش، واختيار الإهلاك يغيّر العائد على الأصول. المقارنة بين شركتين بلا توحيد السياسات مضللة."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: قبل مقارنة شركتين، وحّد السياسات أو اذكر الفرق. الرقم المختلف لا يعني أداءً مختلفًا إذا كان الاختلاف محاسبيًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Inventory"
+    },
+    {
+     "type": "p",
+     "t": "FIFO carries recent cost into the balance sheet while weighted average smooths movements. When prices rise, FIFO lowers reported profit and raises inventory; the reverse holds for weighted average."
+    },
+    {
+     "type": "h",
+     "t": "2) Long-lived assets"
+    },
+    {
+     "type": "p",
+     "t": "Straight-line spreads cost evenly while accelerated methods load early years. Changing useful life is a legitimate estimate but its profit effect must be examined."
+    },
+    {
+     "type": "h",
+     "t": "3) Impairment"
+    },
+    {
+     "type": "p",
+     "t": "An asset is tested on indicators and a loss is recognized where carrying amount exceeds recoverable amount. Reversal is generally limited."
+    },
+    {
+     "type": "h",
+     "t": "4) Deferred taxes"
+    },
+    {
+     "type": "p",
+     "t": "Differences between accounting and taxable profit create deferred assets or liabilities. Temporary differences reverse over time; permanent differences do not."
+    },
+    {
+     "type": "h",
+     "t": "5) Ratio effects"
+    },
+    {
+     "type": "p",
+     "t": "Inventory method changes turnover and margin, and depreciation choice changes return on assets. Comparing two firms without aligning policies misleads."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: before comparing two companies, align policies or state the difference. A different number does not mean different performance when the difference is accounting."
+    }
+   ]
+  },
+  {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عند تحليل شركتين في قطاع واحد، يبدأ المحلل بتوحيد طريقة المخزون والإهلاك قبل مقارنة الهوامش. وإن لم يمكن التوحيد، يشرح أثر الفرق بدلًا من مقارنة الأرقام مباشرة."
+    },
+    {
+     "type": "calc",
+     "title": "أثر طريقة المخزون",
+     "lines": [
+      [
+       "ارتفاع أسعار المدخلات خلال السنة",
+       "نعم"
+      ],
+      [
+       "الوارد أولًا صادر أولًا",
+       "تكلفة مبيعات أقل ← ربح أعلى ومخزون أعلى"
+      ],
+      [
+       "المتوسط المرجح",
+       "تكلفة مبيعات أعلى ← ربح أقل ومخزون أقل"
+      ],
+      [
+       "الأثر التحليلي",
+       "فرق في الهامش ليس فرقًا في الكفاءة"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Comparing two firms in one sector starts by aligning inventory and depreciation methods before comparing margins. Where alignment is impossible, the difference is explained rather than the numbers compared directly."
+    },
+    {
+     "type": "calc",
+     "title": "Inventory method effect",
+     "lines": [
+      [
+       "Input prices rose during the year",
+       "Yes"
+      ],
+      [
+       "FIFO",
+       "Lower cost of sales, so higher profit and higher inventory"
+      ],
+      [
+       "Weighted average",
+       "Higher cost of sales, so lower profit and lower inventory"
+      ],
+      [
+       "Analytical effect",
+       "A margin difference that is not an efficiency difference"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة أطالت العمر الإنتاجي لأصولها من ٨ إلى ١٢ سنة في سنة واحدة، فارتفع الربح ٨٪ دون تغير في المبيعات."
+    },
+    {
+     "type": "calc",
+     "title": "القراءة",
+     "lines": [
+      [
+       "التغير",
+       "تقدير عمر إنتاجي أطول"
+      ],
+      [
+       "الأثر",
+       "إهلاك سنوي أقل ← ربح أعلى"
+      ],
+      [
+       "التدفق النقدي",
+       "لم يتغير"
+      ],
+      [
+       "الاستنتاج",
+       "تحسن الربح محاسبي لا تشغيلي"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الخطأ الشائع: اعتبار الزيادة في الربح تحسنًا في الأداء. المؤشر الحقيقي هنا أن التدفق التشغيلي والاستثماري لم يتغيرا، وأن التعديل يجب أن يُستبعد عند تقييم الاتجاه."
+    },
+    {
+     "type": "p",
+     "t": "الإجراء السليم: فحص مبرر التقدير الجديد، وإعادة حساب الربح على الأساس القديم للمقارنة، والإفصاح عن الأثر في التحليل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company extends asset useful lives from 8 to 12 years in one year, raising profit 8% with no change in sales."
+    },
+    {
+     "type": "calc",
+     "title": "Reading",
+     "lines": [
+      [
+       "Change",
+       "A longer useful-life estimate"
+      ],
+      [
+       "Effect",
+       "Lower annual depreciation, so higher profit"
+      ],
+      [
+       "Cash flow",
+       "Unchanged"
+      ],
+      [
+       "Conclusion",
+       "The profit improvement is accounting, not operational"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Common error: reading the profit rise as performance improvement. The operating and investing cash flows are unchanged, and the adjustment must be stripped out when judging the trend."
+    },
+    {
+     "type": "p",
+     "t": "The right step: examine the justification for the new estimate, recompute profit on the old basis for comparison, and disclose the effect in the analysis."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الوارد أولًا صادر أولًا يرفع الربح عند ارتفاع الأسعار.",
+      "الإهلاك توزيع تكلفة لا تقييم.",
+      "تغيير العمر تقدير مشروع يحتاج فحصًا.",
+      "الفروق الدائمة لا تنعكس في الضرائب المؤجلة.",
+      "المقارنة بلا توحيد سياسات مضللة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أكثر خطأ: حساب النسب من أرقام شركتين مختلفتي السياسات ثم الاستنتاج بأن إحداهما أكفأ."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "FIFO raises profit when prices rise.",
+      "Depreciation allocates cost, it does not value.",
+      "A life change is a legitimate estimate that still needs testing.",
+      "Permanent differences do not reverse in deferred tax.",
+      "Comparison without aligned policies misleads."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Most common error: computing ratios from two firms with different policies and concluding one is more efficient."
+    }
+   ]
+  },
+  {
+   "h_ar": "أسئلة الفصل",
+   "h_en": "Chapter questions",
+   "ar": [],
+   "en": []
+  },
+  {
+   "h_ar": "ملخص وقواعد",
+   "h_en": "Summary and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "وحّد السياسات قبل المقارنة.",
+      "افحص أثر تغيير التقديرات على الربح.",
+      "ميّز الفروق المؤقتة من الدائمة في الضرائب.",
+      "استبعد أثر التغيير المحاسبي عند تقييم الاتجاه."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: المحاسبة توزع التكلفة على الزمن، وأي تغيير في هذا التوزيع يجب أن يُقرأ كتغيير محاسبي حتى يثبت العكس."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Align policies before comparing.",
+      "Test the profit effect of estimate changes.",
+      "Separate temporary from permanent tax differences.",
+      "Strip out accounting changes when judging trends."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: accounting allocates cost over time, and any change in that allocation is read as accounting until proven otherwise."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المخزون والأصول الثابتة والضرائب",
+  "sub": "طرق تقييم المخزون، الإهلاك والاضمحلال، والضرائب المؤجلة.",
+  "tree": [
+   {
+    "t": "المخزون",
+    "kids": [
+     "الوارد أولًا صادر أولًا",
+     "المتوسط المرجح",
+     "أثر الأسعار"
+    ]
+   },
+   {
+    "t": "الأصول",
+    "kids": [
+     "إهلاك",
+     "اضمحلال",
+     "عمر إنتاجي"
+    ]
+   },
+   {
+    "t": "الضرائب",
+    "kids": [
+     "فروق مؤقتة",
+     "فروق دائمة",
+     "أصل أو التزام مؤجل"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "في بيئة أسعار صاعدة، أي طريقة مخزون تعطي ربحًا أعلى؟",
+    "opts": [
+     "الوارد أولًا صادر أولًا",
+     "المتوسط المرجح",
+     "متساويتان",
+     "لا يمكن التحديد"
+    ],
+    "a": 0,
+    "why": "الوارد أولًا صادر أولًا يحمّل تكلفة أقدم على المبيعات، فتنخفض التكلفة ويرتفع الربح المعلن."
+   },
+   {
+    "q": "تغيير العمر الإنتاجي للأصول من ٨ إلى ١٢ سنة دون تغير في التشغيل يعني:",
+    "opts": [
+     "تحسنًا تشغيليًا",
+     "أثرًا محاسبيًا يرفع الربح دون تغير في النقد",
+     "خطأً محاسبيًا",
+     "انخفاضًا في الأصول"
+    ],
+    "a": 1,
+    "why": "إهلاك أقل يرفع الربح، لكن التدفق النقدي لا يتغير، فهو أثر محاسبي لا تشغيلي."
+   },
+   {
+    "q": "الفرق الدائم بين الربح المحاسبي والضريبي:",
+    "opts": [
+     "ينشئ أصلًا مؤجلًا",
+     "لا ينعكس مع الزمن ولا ينشئ ضرائب مؤجلة",
+     "ينشئ التزامًا مؤجلًا",
+     "يُعالج كخطأ"
+    ],
+    "a": 1,
+    "why": "الفروق الدائمة لا تنعكس، فلا تُنشئ أصولًا أو التزامات ضريبية مؤجلة."
+   },
+   {
+    "q": "لمقارنة هامش شركتين تستخدمان طريقتين مختلفتين للمخزون:",
+    "opts": [
+     "قارن الأرقام مباشرة",
+     "وحّد الطريقة أو اشرح أثر الفرق",
+     "استخدم المتوسط",
+     "تجاهل الفرق"
+    ],
+    "a": 1,
+    "why": "الاختلاف المحاسبي يغيّر الهامش، فلا بد من توحيد السياسات أو تفسير أثر الفرق."
+   }
+  ]
+ },
+ "en": {
+  "title": "Inventory, long-lived assets and taxes",
+  "sub": "Inventory costing, depreciation and impairment, and deferred taxes.",
+  "tree": [
+   {
+    "t": "Inventory",
+    "kids": [
+     "FIFO",
+     "Weighted average",
+     "Price effects"
+    ]
+   },
+   {
+    "t": "Assets",
+    "kids": [
+     "Depreciation",
+     "Impairment",
+     "Useful life"
+    ]
+   },
+   {
+    "t": "Taxes",
+    "kids": [
+     "Temporary differences",
+     "Permanent differences",
+     "Deferred asset or liability"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "With rising prices, which inventory method gives higher profit?",
+    "opts": [
+     "FIFO",
+     "Weighted average",
+     "Identical",
+     "Cannot be determined"
+    ],
+    "a": 0,
+    "why": "FIFO charges older cost to sales, lowering cost of sales and raising reported profit."
+   },
+   {
+    "q": "Extending asset lives from 8 to 12 years with no operational change means:",
+    "opts": [
+     "An operational improvement",
+     "An accounting effect raising profit with no cash change",
+     "An accounting error",
+     "A fall in assets"
+    ],
+    "a": 1,
+    "why": "Lower depreciation raises profit while cash flow is unchanged, so the effect is accounting rather than operational."
+   },
+   {
+    "q": "A permanent difference between accounting and taxable profit:",
+    "opts": [
+     "Creates a deferred asset",
+     "Does not reverse and creates no deferred tax",
+     "Creates a deferred liability",
+     "Is treated as an error"
+    ],
+    "a": 1,
+    "why": "Permanent differences never reverse, so they create no deferred tax asset or liability."
+   },
+   {
+    "q": "Comparing margins of two firms using different inventory methods:",
+    "opts": [
+     "Compare the numbers directly",
+     "Align the method or explain the difference",
+     "Use the average",
+     "Ignore the difference"
+    ],
+    "a": 1,
+    "why": "The accounting difference changes the margin, so policies must be aligned or the effect explained."
+   }
+  ]
+ }
+}
