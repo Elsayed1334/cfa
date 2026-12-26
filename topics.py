@@ -119,6 +119,8 @@ PARTS = [
      ('cf1-62','رأس المال الخاص: ملكية ودين','Investments in private capital: equity and debt'),
      ('cf1-63','العقار والبنية التحتية والموارد الطبيعية','Real estate, infrastructure and natural resources'),
      ('cf1-64','صناديق التحوط والأصول الرقمية','Hedge funds; introduction to digital assets'),
+     ('cf1-60','الاستثمارات البديلة: صناديق التحوط والملكية الخاصة','Alternative investments: hedge funds and private capital'),
+     ('cf1-61','العقار والبنية التحتية والسلع','Real estate, infrastructure and commodities')
    ]},
    {'k':'J','ar':'بناء المحفظة','en':'Portfolio construction','pct':'8–12','topics':[
      ('cf1-65','عائد ومخاطر المحفظة (١) و(٢)','Portfolio risk and return, parts I and II'),

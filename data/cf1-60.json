@@ -1,0 +1,553 @@
+{
+ "slug": "cf1-60",
+ "crumb_ar": "المستوى الأول · البدائل",
+ "crumb_en": "Level I · Alternatives",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "صناديق التحوط",
+   "Hedge funds"
+  ],
+  [
+   "الملكية الخاصة",
+   "Private capital"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاستثمارات البديلة ليست سهمًا ولا سندًا: صناديق تحوط، وملكية خاصة، وعقارات، وبنية تحتية، وسلع. وهدفها تنويع المحفظة وتنويع مصادر العائد."
+    },
+    {
+     "type": "p",
+     "t": "وخصائصها: سيولة أقل، ورسوم أعلى، وشفافية أقل، وأفق زمني أطول. وهي مناسبة لمن يستطيع تحمل قفل رأس المال."
+    },
+    {
+     "type": "note",
+     "t": "السيولة المحدودة ليست عيبًا صغيرًا: هي سبب رئيسي لارتفاع العائد المطلوب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Alternatives cover hedge funds, private capital, real estate, infrastructure and commodities, adding diversification at the cost of liquidity."
+    },
+    {
+     "type": "note",
+     "t": "Illiquidity is the main reason for the higher required return."
+    }
+   ]
+  },
+  {
+   "h_ar": "صناديق التحوط",
+   "h_en": "Hedge funds",
+   "ar": [
+    {
+     "type": "p",
+     "t": "صناديق تحوط تستخدم استراتيجيات متعددة: طويلة/قصيرة، وأحداث، ومراجحة، وماكرو. وتُقاس بألفا مقابل بيتا، وتُقارن بمؤشرات غير تقليدية."
+    },
+    {
+     "type": "table",
+     "title": "الاستراتيجية",
+     "head": "",
+     "rows": [
+      [
+       "الاستراتيجية",
+       "الفكرة",
+       "المخاطرة"
+      ],
+      [
+       "طويلة/قصيرة",
+       "شراء وبيع متوازٍ",
+       "سوقية أقل"
+      ],
+      [
+       "أحداث",
+       "شركات تحت التحول",
+       "حدثي"
+      ],
+      [
+       "مراجحة",
+       "فروق سعرية",
+       "تنفيذ"
+      ],
+      [
+       "ماكرو",
+       "اتجاهات كلية",
+       "اتجاه"
+      ],
+      [
+       "نسبية",
+       "فرق بين أوراق",
+       "نموذج"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "صناديق التحوط قد تكون أقل ارتباطًا بالسوق، ولهذا تُضاف للتنويع لا للعائد وحده."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Hedge funds run long/short, event-driven, arbitrage and macro strategies, judged on alpha rather than beta."
+    },
+    {
+     "type": "table",
+     "title": "Strategy",
+     "head": "",
+     "rows": [
+      [
+       "Strategy",
+       "Idea",
+       "Risk"
+      ],
+      [
+       "Long/short",
+       "Buy and sell against each other",
+       "Less market"
+      ],
+      [
+       "Event driven",
+       "Firms in transition",
+       "Event"
+      ],
+      [
+       "Arbitrage",
+       "Price gaps",
+       "Execution"
+      ],
+      [
+       "Macro",
+       "Broad trends",
+       "Directional"
+      ],
+      [
+       "Relative value",
+       "Spread between securities",
+       "Model"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Lower correlation supports diversification."
+    }
+   ]
+  },
+  {
+   "h_ar": "الملكية الخاصة",
+   "h_en": "Private capital",
+   "ar": [
+    {
+     "type": "table",
+     "title": "النوع",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "المرحلة",
+       "الأفق"
+      ],
+      [
+       "مخاطر (VC)",
+       "مبكرة",
+       "طويل جدًا"
+      ],
+      [
+       "نمو",
+       "توسع",
+       "متوسط طويل"
+      ],
+      [
+       "شراء بالرفع (LBO)",
+       "ناضجة",
+       "متوسط"
+      ],
+      [
+       "دين خاص",
+       "تمويل",
+       "متوسط"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الشراء بالرفع يعتمد على الدين: العائد يتحسن بالرفع وتزداد المخاطرة معه."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Type",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "Stage",
+       "Horizon"
+      ],
+      [
+       "Venture capital",
+       "Early",
+       "Very long"
+      ],
+      [
+       "Growth",
+       "Expansion",
+       "Medium to long"
+      ],
+      [
+       "Leveraged buyout",
+       "Mature",
+       "Medium"
+      ],
+      [
+       "Private debt",
+       "Financing",
+       "Medium"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "LBO returns are levered in both directions."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "البدائل بلا مخاطرة",
+       "مخاطرة وسيولة أقل"
+      ],
+      [
+       "الرسوم منخفضة",
+       "أعلى عادة"
+      ],
+      [
+       "البدائل بديل للسندات",
+       "مخاطرة أعلى"
+      ],
+      [
+       "السيولة متاحة دائمًا",
+       "مقيدة"
+      ],
+      [
+       "الألفا = العائد",
+       "الألفا بعد المخاطرة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Alternatives are risk-free",
+       "Lower liquidity and distinct risk"
+      ],
+      [
+       "Fees are low",
+       "Usually higher"
+      ],
+      [
+       "Alternatives substitute for bonds",
+       "Risk is higher"
+      ],
+      [
+       "Liquidity is always available",
+       "It is restricted"
+      ],
+      [
+       "Alpha is just return",
+       "It is risk-adjusted excess"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الاستثمارات البديلة: صناديق التحوط والملكية الخاصة",
+  "sub": "المستوى الأول · البدائل — خصائص البدائل (سيولة ورسوم وشفافية)، واستراتيجيات صناديق التحوط، ومراحل الملكية الخاصة.",
+  "tree": [
+   {
+    "t": "أنواع",
+    "kids": [
+     "صناديق تحوط",
+     "ملكية خاصة",
+     "عقارات"
+    ]
+   },
+   {
+    "t": "خصائص",
+    "kids": [
+     "سيولة",
+     "رسوم",
+     "شفافية"
+    ]
+   },
+   {
+    "t": "استراتيجيات",
+    "kids": [
+     "طويلة/قصيرة",
+     "أحداث",
+     "ماكرو"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أبرز عيوب البدائل:",
+    "opts": [
+     "قلة السيولة",
+     "ارتفاع الشفافية",
+     "انخفاض الرسوم",
+     "قصر الأفق"
+    ],
+    "a": 0,
+    "why": "سيولة."
+   },
+   {
+    "q": "صناديق التحوط تُقاس أساسًا بـ:",
+    "opts": [
+     "ألفا",
+     "بيتا",
+     "حجم الأصول",
+     "عدد المستثمرين"
+    ],
+    "a": 0,
+    "why": "ألفا."
+   },
+   {
+    "q": "شراء بالرفع (LBO) يستهدف عادة:",
+    "opts": [
+     "شركات ناضجة",
+     "شركات ناشئة",
+     "حكومات",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "ناضجة."
+   },
+   {
+    "q": "البدائل تُضاف للمحفظة لـ:",
+    "opts": [
+     "التنويع",
+     "تقليل الرسوم",
+     "زيادة السيولة",
+     "ضمان العائد"
+    ],
+    "a": 0,
+    "why": "تنويع."
+   },
+   {
+    "q": "مخاطر (VC) تستهدف:",
+    "opts": [
+     "المرحلة المبكرة",
+     "الناضجة",
+     "الدين",
+     "العقارات"
+    ],
+    "a": 0,
+    "why": "مبكرة."
+   },
+   {
+    "q": "ارتباط البدائل بالسوق عادة:",
+    "opts": [
+     "أقل",
+     "أعلى",
+     "مساوٍ",
+     "سالبة دائمًا"
+    ],
+    "a": 0,
+    "why": "تنويع."
+   },
+   {
+    "q": "الرسوم في البدائل:",
+    "opts": [
+     "أعلى من التقليدية",
+     "أقل",
+     "مساوية",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "رسوم."
+   },
+   {
+    "q": "استراتيجية الأحداث تعتمد على:",
+    "opts": [
+     "تحولات الشركات",
+     "اتجاه السوق",
+     "الفائدة",
+     "التضخم"
+    ],
+    "a": 0,
+    "why": "أحداث."
+   }
+  ]
+ },
+ "en": {
+  "title": "Alternative investments: hedge funds and private capital",
+  "sub": "Level I, alternatives - the features (liquidity, fees, transparency), hedge fund strategies, and private capital stages.",
+  "tree": [
+   {
+    "t": "Types",
+    "kids": [
+     "Hedge funds",
+     "Private capital",
+     "Real estate"
+    ]
+   },
+   {
+    "t": "Features",
+    "kids": [
+     "Liquidity",
+     "Fees",
+     "Transparency"
+    ]
+   },
+   {
+    "t": "Strategies",
+    "kids": [
+     "Long/short",
+     "Event",
+     "Macro"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The main drawback of alternatives is:",
+    "opts": [
+     "limited liquidity",
+     "high transparency",
+     "low fees",
+     "a short horizon"
+    ],
+    "a": 0,
+    "why": "Liquidity."
+   },
+   {
+    "q": "Hedge funds are judged mainly on:",
+    "opts": [
+     "alpha",
+     "beta",
+     "assets under management",
+     "investor count"
+    ],
+    "a": 0,
+    "why": "Alpha."
+   },
+   {
+    "q": "An LBO targets:",
+    "opts": [
+     "mature companies",
+     "startups",
+     "governments",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Mature."
+   },
+   {
+    "q": "Alternatives are added to a portfolio for:",
+    "opts": [
+     "diversification",
+     "lower fees",
+     "more liquidity",
+     "guaranteed return"
+    ],
+    "a": 0,
+    "why": "Diversification."
+   },
+   {
+    "q": "Venture capital targets:",
+    "opts": [
+     "early stage",
+     "mature firms",
+     "debt",
+     "real estate"
+    ],
+    "a": 0,
+    "why": "Early."
+   },
+   {
+    "q": "Correlation with the market is usually:",
+    "opts": [
+     "lower",
+     "higher",
+     "equal",
+     "always negative"
+    ],
+    "a": 0,
+    "why": "Diversification."
+   },
+   {
+    "q": "Fees in alternatives are:",
+    "opts": [
+     "higher than traditional",
+     "lower",
+     "the same",
+     "zero"
+    ],
+    "a": 0,
+    "why": "Fees."
+   },
+   {
+    "q": "Event-driven strategies rely on:",
+    "opts": [
+     "corporate change",
+     "market direction",
+     "rates",
+     "inflation"
+    ],
+    "a": 0,
+    "why": "Events."
+   }
+  ]
+ }
+}

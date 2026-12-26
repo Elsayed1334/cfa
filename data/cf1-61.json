@@ -1,0 +1,523 @@
+{
+ "slug": "cf1-61",
+ "crumb_ar": "المستوى الأول · البدائل",
+ "crumb_en": "Level I · Alternatives",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "العقار",
+   "Real estate"
+  ],
+  [
+   "السلع والبنية التحتية",
+   "Commodities and infrastructure"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العقار والبنية التحتية أصول حقيقية تُدرّ دخلًا (إيجار أو رسوم) وقيمة رأسمالية. والسلع أصول بلا تدفق نقدي، وقيمتها من العرض والطلب والتخزين."
+    },
+    {
+     "type": "p",
+     "t": "والفرق الجوهري: العقار والبنية التحتية يولدان دخلًا، والسلعة لا تولّد دخلًا بل تكلفة حمل."
+    },
+    {
+     "type": "note",
+     "t": "السلعة ليست استثمارًا مدرًا للدخل: عائدها من السعر وحده."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Real estate and infrastructure are real assets with income; commodities have no cash flow and depend on supply, demand and storage."
+    },
+    {
+     "type": "note",
+     "t": "Commodities produce no income."
+    }
+   ]
+  },
+  {
+   "h_ar": "العقار",
+   "h_en": "Real estate",
+   "ar": [
+    {
+     "type": "p",
+     "t": "يُقاس العائد بعائد الإيجار (الإيجار ÷ السعر) وبمضاعف الإيجار. ويُموّل عادة بالدين، ولهذا الرفع يضاعف العائد والمخاطرة."
+    },
+    {
+     "type": "calc",
+     "title": "العقار",
+     "lines": [
+      [
+       "عائد الإيجار = الإيجار السنوي ÷ قيمة العقار",
+       "مقياس"
+      ],
+      [
+       "مثال: إيجار ٤٠٠٠٠ وقيمة ٨٠٠٠٠٠ ⇒ ٥٪",
+       "مثال"
+      ],
+      [
+       "العائد الكلي = دخل + تغير القيمة",
+       "تعريف"
+      ],
+      [
+       "الرفع يضاعف العائد على حقوق الملكية",
+       "أثر"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المثال محسوب: ٤٠٠٠٠ ÷ ٨٠٠٠٠٠ = ٥٪."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Real estate is measured by the income yield and the rent multiple, and is usually levered."
+    },
+    {
+     "type": "calc",
+     "title": "Real estate",
+     "lines": [
+      [
+       "Income yield = annual rent / property value",
+       "Measure"
+      ],
+      [
+       "Example: rent 40,000 on a value of 800,000 gives 5%",
+       "Example"
+      ],
+      [
+       "Total return = income + capital change",
+       "Definition"
+      ],
+      [
+       "Leverage magnifies the equity return",
+       "Effect"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "40,000/800,000 = 5%."
+    }
+   ]
+  },
+  {
+   "h_ar": "السلع والبنية التحتية",
+   "h_en": "Commodities and infrastructure",
+   "ar": [
+    {
+     "type": "table",
+     "title": "الأصل",
+     "head": "",
+     "rows": [
+      [
+       "الأصل",
+       "العائد",
+       "المخاطرة"
+      ],
+      [
+       "سلعة",
+       "سعري فقط",
+       "تقلب مرتفع"
+      ],
+      [
+       "بنية تحتية",
+       "رسوم منظّمة",
+       "تشغيلية"
+      ],
+      [
+       "عقار",
+       "إيجار ونمو",
+       "سوقية وسيولة"
+      ],
+      [
+       "غابة/أرض زراعية",
+       "إنتاج ونمو",
+       "طبيعية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "البنية التحتية تُوصف بأنها شبه سندية لأن تدفقاتها منظّمة وعقودها طويلة."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Asset",
+     "head": "",
+     "rows": [
+      [
+       "Asset",
+       "Return",
+       "Risk"
+      ],
+      [
+       "Commodity",
+       "Price only",
+       "High volatility"
+      ],
+      [
+       "Infrastructure",
+       "Regulated fees",
+       "Operational"
+      ],
+      [
+       "Real estate",
+       "Rent and growth",
+       "Market and liquidity"
+      ],
+      [
+       "Timber/farmland",
+       "Production and growth",
+       "Natural"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Infrastructure is quasi-bond-like due to regulated, contracted cash flows."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "السلعة تدر دخلًا",
+       "لا دخل"
+      ],
+      [
+       "الرفع يقلل المخاطرة",
+       "يضاعفها"
+      ],
+      [
+       "البنية التحتية بلا مخاطرة",
+       "مخاطرة تشغيلية"
+      ],
+      [
+       "العقار سائل",
+       "قليل السيولة"
+      ],
+      [
+       "عائد الإيجار = العائد الكلي",
+       "الأول جزء"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Commodities pay income",
+       "They do not"
+      ],
+      [
+       "Leverage lowers risk",
+       "It magnifies it"
+      ],
+      [
+       "Infrastructure is risk-free",
+       "Operational risk exists"
+      ],
+      [
+       "Real estate is liquid",
+       "It is illiquid"
+      ],
+      [
+       "Income yield is total return",
+       "It is one part"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "العقار والبنية التحتية والسلع",
+  "sub": "المستوى الأول · البدائل — عائد الإيجار والرفع في العقار، والطابع شبه السندي للبنية التحتية، والسلع كأصول بلا دخل.",
+  "tree": [
+   {
+    "t": "أصول",
+    "kids": [
+     "عقار",
+     "بنية تحتية",
+     "سلع"
+    ]
+   },
+   {
+    "t": "عائد",
+    "kids": [
+     "إيجار",
+     "سعري",
+     "رسوم"
+    ]
+   },
+   {
+    "t": "مخاطر",
+    "kids": [
+     "سيولة",
+     "رفع",
+     "تشغيل"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "السلعة عائدها:",
+    "opts": [
+     "سعري فقط",
+     "إيجار",
+     "فوائد",
+     "توزيعات"
+    ],
+    "a": 0,
+    "why": "لا دخل."
+   },
+   {
+    "q": "إيجار ٤٠٠٠٠ وقيمة ٨٠٠٠٠٠ ⇒ العائد:",
+    "opts": [
+     "٥٪",
+     "٨٪",
+     "٤٪",
+     "٢٠٪"
+    ],
+    "a": 0,
+    "why": "٤٠٠٠٠÷٨٠٠٠٠٠."
+   },
+   {
+    "q": "الرفع في العقار:",
+    "opts": [
+     "يضاعف العائد والمخاطرة",
+     "يقلل المخاطرة",
+     "لا أثر",
+     "يلغي العائد"
+    ],
+    "a": 0,
+    "why": "رفع."
+   },
+   {
+    "q": "البنية التحتية توصف بـ:",
+    "opts": [
+     "شبه سندية",
+     "شبه سلعة",
+     "بلا مخاطرة",
+     "بلا دخل"
+    ],
+    "a": 0,
+    "why": "تدفقات منظّمة."
+   },
+   {
+    "q": "العائد الكلي للعقار =",
+    "opts": [
+     "دخل + تغير القيمة",
+     "الإيجار فقط",
+     "تغير القيمة فقط",
+     "السعر"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "السلعة تتأثر بـ:",
+    "opts": [
+     "العرض والطلب والتخزين",
+     "الإيجار",
+     "التوزيعات",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "العقار من حيث السيولة:",
+    "opts": [
+     "قليل السيولة",
+     "سائل جدًا",
+     "نقدي",
+     "بلا سوق"
+    ],
+    "a": 0,
+    "why": "سيولة."
+   },
+   {
+    "q": "عائد الإيجار يمثل:",
+    "opts": [
+     "جزءًا من العائد الكلي",
+     "العائد الكلي",
+     "المخاطرة",
+     "السعر"
+    ],
+    "a": 0,
+    "why": "جزء."
+   }
+  ]
+ },
+ "en": {
+  "title": "Real estate, infrastructure and commodities",
+  "sub": "Level I, alternatives - income yield and leverage in real estate, the quasi-bond nature of infrastructure, and commodities as assets with no income.",
+  "tree": [
+   {
+    "t": "Assets",
+    "kids": [
+     "Real estate",
+     "Infrastructure",
+     "Commodities"
+    ]
+   },
+   {
+    "t": "Return",
+    "kids": [
+     "Rent",
+     "Price",
+     "Fees"
+    ]
+   },
+   {
+    "t": "Risk",
+    "kids": [
+     "Liquidity",
+     "Leverage",
+     "Operational"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Commodity return is:",
+    "opts": [
+     "price only",
+     "rent",
+     "interest",
+     "dividends"
+    ],
+    "a": 0,
+    "why": "No income."
+   },
+   {
+    "q": "Rent 40,000 on a value of 800,000 gives:",
+    "opts": [
+     "5%",
+     "8%",
+     "4%",
+     "20%"
+    ],
+    "a": 0,
+    "why": "40,000/800,000."
+   },
+   {
+    "q": "Leverage in real estate:",
+    "opts": [
+     "magnifies return and risk",
+     "reduces risk",
+     "has no effect",
+     "removes return"
+    ],
+    "a": 0,
+    "why": "Leverage."
+   },
+   {
+    "q": "Infrastructure is described as:",
+    "opts": [
+     "quasi-bond-like",
+     "commodity-like",
+     "risk-free",
+     "income-free"
+    ],
+    "a": 0,
+    "why": "Contracted flows."
+   },
+   {
+    "q": "Total real estate return equals:",
+    "opts": [
+     "income plus capital change",
+     "rent only",
+     "capital change only",
+     "the price"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Commodities are driven by:",
+    "opts": [
+     "supply, demand and storage",
+     "rent",
+     "dividends",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Real estate liquidity is:",
+    "opts": [
+     "low",
+     "very high",
+     "cash-like",
+     "nonexistent"
+    ],
+    "a": 0,
+    "why": "Liquidity."
+   },
+   {
+    "q": "The income yield is:",
+    "opts": [
+     "part of total return",
+     "the total return",
+     "the risk",
+     "the price"
+    ],
+    "a": 0,
+    "why": "Part."
+   }
+  ]
+ }
+}
