@@ -1,0 +1,559 @@
+{
+ "slug": "cf1-44",
+ "crumb_ar": "المستوى الأول · التمويل المؤسسي",
+ "crumb_en": "Level I · Corporate finance",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "نظريات الهيكل",
+   "Theories of structure"
+  ],
+  [
+   "تكلفة رأس المال",
+   "Cost of capital"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "هيكل رأس المال هو مزيج الدين وحقوق الملكية. والسؤال: هل هناك مزيج يقلل تكلفة التمويل ويزيد القيمة؟ والإجابة تعتمد على الضرائب وتكاليف الضائقة والوكالة."
+    },
+    {
+     "type": "p",
+     "t": "والحد العملي: الدين مفيد حتى تبدأ تكلفة الضائقة المالية في تجاوز منفعة الدرع الضريبي."
+    },
+    {
+     "type": "note",
+     "t": "الدرع الضريبي يرفع، والضائقة تخفض، والأمثل نقطة التوازن."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Capital structure is the debt-equity mix; the question is whether an optimal mix lowers cost and raises value, given taxes, distress and agency costs."
+    },
+    {
+     "type": "note",
+     "t": "Tax shield up, distress down, the optimum in between."
+    }
+   ]
+  },
+  {
+   "h_ar": "نظريات الهيكل",
+   "h_en": "Theories of structure",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نظرية موديجلياني-ميلر بلا ضرائب: الهيكل لا يغيّر القيمة في سوق كامل. وبالضرائب: الدين يرفع القيمة بمقدار الدرع الضريبي. ونظرية المقايضة توازن بين الدرع والضائقة. ونظرية الترتيب تفضّل التمويل الداخلي ثم الدين ثم الأسهم."
+    },
+    {
+     "type": "table",
+     "title": "النظرية",
+     "head": "",
+     "rows": [
+      [
+       "النظرية",
+       "الفكرة",
+       "النتيجة"
+      ],
+      [
+       "MM بلا ضرائب",
+       "سوق كامل",
+       "لا أثر"
+      ],
+      [
+       "MM بضرائب",
+       "درع ضريبي",
+       "الدين يرفع القيمة"
+      ],
+      [
+       "المقايضة",
+       "درع مقابل ضائقة",
+       "هيكل أمثل"
+      ],
+      [
+       "الترتيب",
+       "معلومات غير متماثلة",
+       "داخلي ثم دين ثم أسهم"
+      ],
+      [
+       "الوكالة",
+       "تعارض مساهم/دائن",
+       "قيود ورقابة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "نظرية الترتيب تفسر لماذا تفضّل الشركات التمويل الداخلي: لا إشارة سلبية ولا تكلفة إصدار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "MM without taxes: structure does not change value in perfect markets; with taxes debt raises value by the tax shield; trade-off balances shield against distress; pecking order prefers internal funds then debt then equity."
+    },
+    {
+     "type": "table",
+     "title": "Theory",
+     "head": "",
+     "rows": [
+      [
+       "Theory",
+       "Idea",
+       "Result"
+      ],
+      [
+       "MM no tax",
+       "Perfect market",
+       "No effect"
+      ],
+      [
+       "MM with tax",
+       "Tax shield",
+       "Debt raises value"
+      ],
+      [
+       "Trade-off",
+       "Shield versus distress",
+       "An optimum"
+      ],
+      [
+       "Pecking order",
+       "Asymmetric information",
+       "Internal, debt, equity"
+      ],
+      [
+       "Agency",
+       "Shareholder-creditor conflict",
+       "Covenants"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The pecking order explains the preference for internal funds."
+    }
+   ]
+  },
+  {
+   "h_ar": "تكلفة رأس المال",
+   "h_en": "Cost of capital",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تكلفة الدين بعد الضريبة = الفائدة × (١ − الضريبة). وتكلفة حقوق الملكية تُقدَّر بنموذج تسعير الأصول أو نموذج النمو. والتكلفة المرجحة تجمعها بأوزان القيمة السوقية."
+    },
+    {
+     "type": "table",
+     "title": "المكوّن",
+     "head": "",
+     "rows": [
+      [
+       "المكوّن",
+       "المعادلة",
+       "ملاحظة"
+      ],
+      [
+       "تكلفة الدين",
+       "الفائدة × (١ − ضريبة)",
+       "بعد الضريبة"
+      ],
+      [
+       "تكلفة الملكية",
+       "Rf + β × علاوة",
+       "أو نموذج نمو"
+      ],
+      [
+       "الأوزان",
+       "قيمة سوقية",
+       "لا دفترية"
+      ],
+      [
+       "WACC",
+       "مرجحة",
+       "الحد الأدنى للعائد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الأوزان بالقيمة السوقية: الدفترية تشوه النتيجة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "After-tax cost of debt equals interest times (1 - tax); equity cost comes from CAPM or a growth model; WACC combines them at market weights."
+    },
+    {
+     "type": "table",
+     "title": "Component",
+     "head": "",
+     "rows": [
+      [
+       "Component",
+       "Formula",
+       "Note"
+      ],
+      [
+       "Cost of debt",
+       "Interest x (1 - tax)",
+       "After tax"
+      ],
+      [
+       "Cost of equity",
+       "Rf + beta x premium",
+       "Or a growth model"
+      ],
+      [
+       "Weights",
+       "Market value",
+       "Not book"
+      ],
+      [
+       "WACC",
+       "Weighted",
+       "The hurdle rate"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Use market weights."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "الدين أرخص دائمًا",
+       "حتى تظهر الضائقة"
+      ],
+      [
+       "MM وصف للواقع",
+       "مرجع نظري"
+      ],
+      [
+       "الأوزان دفترية",
+       "سوقية"
+      ],
+      [
+       "تكلفة الدين قبل الضريبة",
+       "بعد الضريبة"
+      ],
+      [
+       "الهيكل لا يهم أبدًا",
+       "يهم بالضرائب والتكاليف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Debt is always cheaper",
+       "Until distress appears"
+      ],
+      [
+       "MM describes reality",
+       "A theoretical benchmark"
+      ],
+      [
+       "Book weights",
+       "Market weights"
+      ],
+      [
+       "Pre-tax cost of debt",
+       "After tax"
+      ],
+      [
+       "Structure never matters",
+       "It does with taxes and costs"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "هيكل رأس المال",
+  "sub": "المستوى الأول · التمويل المؤسسي — نظريات الهيكل (MM والمقايضة والترتيب والوكالة)، وتكلفة الدين وحقوق الملكية والتكلفة المرجحة بأوزان سوقية.",
+  "tree": [
+   {
+    "t": "نظريات",
+    "kids": [
+     "MM",
+     "مقايضة",
+     "ترتيب"
+    ]
+   },
+   {
+    "t": "تكلفة",
+    "kids": [
+     "دين",
+     "ملكية",
+     "WACC"
+    ]
+   },
+   {
+    "t": "توازن",
+    "kids": [
+     "درع",
+     "ضائقة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "MM بلا ضرائب ترى أن الهيكل:",
+    "opts": [
+     "لا يؤثر على القيمة",
+     "يرفع القيمة",
+     "يخفضها",
+     "يحدد التوزيعات"
+    ],
+    "a": 0,
+    "why": "سوق كامل."
+   },
+   {
+    "q": "تكلفة الدين في WACC:",
+    "opts": [
+     "بعد الضريبة",
+     "قبل الضريبة",
+     "بلا تعديل",
+     "بالقيمة الدفترية"
+    ],
+    "a": 0,
+    "why": "ضريبة."
+   },
+   {
+    "q": "نظرية الترتيب تفضّل:",
+    "opts": [
+     "التمويل الداخلي ثم الدين ثم الأسهم",
+     "الأسهم أولًا",
+     "الدين أولًا",
+     "التوزيعات"
+    ],
+    "a": 0,
+    "why": "ترتيب."
+   },
+   {
+    "q": "الهيكل الأمثل في المقايضة:",
+    "opts": [
+     "توازن الدرع والضائقة",
+     "أقصى دين",
+     "لا دين",
+     "تساوي الدين بالملكية"
+    ],
+    "a": 0,
+    "why": "مقايضة."
+   },
+   {
+    "q": "الأوزان في WACC:",
+    "opts": [
+     "قيمة سوقية",
+     "دفترية",
+     "اسمية",
+     "عدد أسهم"
+    ],
+    "a": 0,
+    "why": "سوقية."
+   },
+   {
+    "q": "تكلفة حقوق الملكية تُقدَّر بـ:",
+    "opts": [
+     "نموذج تسعير الأصول أو النمو",
+     "الفائدة البنكية",
+     "معدل التضخم",
+     "الضريبة"
+    ],
+    "a": 0,
+    "why": "تقدير."
+   },
+   {
+    "q": "الدين مفيد حتى:",
+    "opts": [
+     "تتجاوز تكلفة الضائقة منفعة الدرع",
+     "نهاية العام",
+     "تزيد الأرباح",
+     "تنخفض الفائدة"
+    ],
+    "a": 0,
+    "why": "توازن."
+   },
+   {
+    "q": "نظرية الوكالة تركز على تعارض:",
+    "opts": [
+     "المساهم والدائن",
+     "المساهم والعميل",
+     "الدائن والضريبة",
+     "المراجع والإدارة"
+    ],
+    "a": 0,
+    "why": "تعارض."
+   }
+  ]
+ },
+ "en": {
+  "title": "Capital structure",
+  "sub": "Level I, corporate finance - structure theories (MM, trade-off, pecking order, agency), and the cost of debt, equity and the weighted average at market weights.",
+  "tree": [
+   {
+    "t": "Theories",
+    "kids": [
+     "MM",
+     "Trade-off",
+     "Pecking order"
+    ]
+   },
+   {
+    "t": "Cost",
+    "kids": [
+     "Debt",
+     "Equity",
+     "WACC"
+    ]
+   },
+   {
+    "t": "Balance",
+    "kids": [
+     "Shield",
+     "Distress"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "MM without taxes holds that structure:",
+    "opts": [
+     "does not affect value",
+     "raises value",
+     "lowers value",
+     "sets dividends"
+    ],
+    "a": 0,
+    "why": "Perfect market."
+   },
+   {
+    "q": "The cost of debt in WACC is:",
+    "opts": [
+     "after tax",
+     "before tax",
+     "unadjusted",
+     "at book value"
+    ],
+    "a": 0,
+    "why": "Tax."
+   },
+   {
+    "q": "The pecking order prefers:",
+    "opts": [
+     "internal funds, then debt, then equity",
+     "equity first",
+     "debt first",
+     "dividends"
+    ],
+    "a": 0,
+    "why": "Order."
+   },
+   {
+    "q": "The optimum in trade-off theory:",
+    "opts": [
+     "balances shield and distress",
+     "maximum debt",
+     "no debt",
+     "debt equals equity"
+    ],
+    "a": 0,
+    "why": "Trade-off."
+   },
+   {
+    "q": "WACC weights are:",
+    "opts": [
+     "market values",
+     "book values",
+     "par values",
+     "share count"
+    ],
+    "a": 0,
+    "why": "Market."
+   },
+   {
+    "q": "The cost of equity is estimated by:",
+    "opts": [
+     "CAPM or a growth model",
+     "the bank rate",
+     "inflation",
+     "tax"
+    ],
+    "a": 0,
+    "why": "Estimation."
+   },
+   {
+    "q": "Debt helps until:",
+    "opts": [
+     "distress cost exceeds the shield benefit",
+     "year end",
+     "profit rises",
+     "rates fall"
+    ],
+    "a": 0,
+    "why": "Balance."
+   },
+   {
+    "q": "Agency theory focuses on the conflict between:",
+    "opts": [
+     "shareholders and creditors",
+     "shareholders and customers",
+     "creditors and tax",
+     "auditor and management"
+    ],
+    "a": 0,
+    "why": "Conflict."
+   }
+  ]
+ }
+}

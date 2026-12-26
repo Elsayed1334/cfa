@@ -1,0 +1,587 @@
+{
+ "slug": "cf1-45",
+ "crumb_ar": "المستوى الأول · التمويل المؤسسي",
+ "crumb_en": "Level I · Corporate finance",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "أنواع النماذج",
+   "Model types"
+  ],
+  [
+   "التقييم والمخاطر",
+   "Valuation and risk"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نموذج الأعمال هو كيف تحصل الشركة على الإيراد وتخلق القيمة وتحميها: من العميل؟ وما القيمة المقدمة؟ وكيف تُحصَّل؟ وما التكلفة؟ ولماذا يصعب تقليدها؟"
+    },
+    {
+     "type": "p",
+     "t": "والمحلل يقرأ النموذج قبل الأرقام: رقم جيد في نموذج ضعيف قد يكون مؤقتًا."
+    },
+    {
+     "type": "note",
+     "t": "أربعة أسئلة: من العميل، ما القيمة، كيف تُحصَّل، لماذا لا تُقلَّد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A business model is how a firm generates revenue, creates and protects value: customer, value proposition, monetisation, cost structure and defensibility."
+    },
+    {
+     "type": "note",
+     "t": "Customer, value, monetisation, defensibility."
+    }
+   ]
+  },
+  {
+   "h_ar": "أنواع النماذج",
+   "h_en": "Model types",
+   "ar": [
+    {
+     "type": "p",
+     "t": "النماذج الشائعة: بيع المنتج، والاشتراك، والترخيص، والعمولة (سوق وسيط)، والخدمة المُدارة، والبيع المباشر مقابل القنوات. ولكل نموذج نمط تدفق نقدي ومخاطر مختلفة."
+    },
+    {
+     "type": "table",
+     "title": "النموذج",
+     "head": "",
+     "rows": [
+      [
+       "النموذج",
+       "مصدر الإيراد",
+       "ملاحظة"
+      ],
+      [
+       "بيع منتج",
+       "مرة عند البيع",
+       "دورة نقد قصيرة"
+      ],
+      [
+       "اشتراك",
+       "متكرر",
+       "إيراد متوقع"
+      ],
+      [
+       "ترخيص",
+       "رسوم استخدام",
+       "هامش مرتفع"
+      ],
+      [
+       "عمولة سوق",
+       "نسبة من المعاملة",
+       "يعتمد على الحجم"
+      ],
+      [
+       "خدمة مُدارة",
+       "عقد طويل",
+       "استقرار"
+      ],
+      [
+       "فرنشايز",
+       "رسوم وشروط",
+       "شبكة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الاشتراك يرفع قابلية التنبؤ لكنه يحتاج تكلفة استحواذ عميل منخفضة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Common models: product sale, subscription, licensing, marketplace commission, managed service and franchising, each with its own cash flow and risk pattern."
+    },
+    {
+     "type": "table",
+     "title": "Model",
+     "head": "",
+     "rows": [
+      [
+       "Model",
+       "Revenue source",
+       "Note"
+      ],
+      [
+       "Product",
+       "On sale",
+       "Short cash cycle"
+      ],
+      [
+       "Subscription",
+       "Recurring",
+       "Predictable"
+      ],
+      [
+       "Licensing",
+       "Usage fee",
+       "High margin"
+      ],
+      [
+       "Marketplace",
+       "Share of transaction",
+       "Volume driven"
+      ],
+      [
+       "Managed service",
+       "Long contract",
+       "Stable"
+      ],
+      [
+       "Franchise",
+       "Fees and terms",
+       "Network"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Subscriptions raise predictability but need low acquisition cost."
+    }
+   ]
+  },
+  {
+   "h_ar": "التقييم والمخاطر",
+   "h_en": "Valuation and risk",
+   "ar": [
+    {
+     "type": "p",
+     "t": "كل نموذج يُقاس بمقاييسه: هامش إجمالي، وتكلفة استحواذ العميل، وقيمة عمر العميل، ومعدل التسرّب (لنماذج الاشتراك)، ودوران المخزون (للبيع)."
+    },
+    {
+     "type": "table",
+     "title": "المقياس",
+     "head": "",
+     "rows": [
+      [
+       "المقياس",
+       "المعادلة",
+       "النموذج"
+      ],
+      [
+       "هامش إجمالي",
+       "ربح إجمالي ÷ إيراد",
+       "الكل"
+      ],
+      [
+       "تكلفة استحواذ",
+       "تسويق ÷ عملاء جدد",
+       "اشتراك"
+      ],
+      [
+       "عمر العميل",
+       "١ ÷ معدل التسرّب",
+       "اشتراك"
+      ],
+      [
+       "قيمة العمر",
+       "هامش × عمر",
+       "اشتراك"
+      ],
+      [
+       "دوران مخزون",
+       "تكلفة مبيعات ÷ مخزون",
+       "بيع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قيمة عمر العميل مقارنة بتكلفة استحواذه هي مقياس جدوى نموذج الاشتراك."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Each model is measured by its own metrics: gross margin, customer acquisition cost, customer lifetime value, churn and inventory turnover."
+    },
+    {
+     "type": "table",
+     "title": "Metric",
+     "head": "",
+     "rows": [
+      [
+       "Metric",
+       "Formula",
+       "Model"
+      ],
+      [
+       "Gross margin",
+       "Gross profit / revenue",
+       "All"
+      ],
+      [
+       "Acquisition cost",
+       "Marketing / new customers",
+       "Subscription"
+      ],
+      [
+       "Customer life",
+       "1 / churn rate",
+       "Subscription"
+      ],
+      [
+       "Lifetime value",
+       "Margin x life",
+       "Subscription"
+      ],
+      [
+       "Inventory turnover",
+       "Cost of sales / inventory",
+       "Product"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Lifetime value against acquisition cost tests a subscription model."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "النموذج تفصيل وصفي",
+       "يحدد المخاطر والتقييم"
+      ],
+      [
+       "كل النماذج تُقاس بنفس النسب",
+       "لكل نموذج مقاييسه"
+      ],
+      [
+       "الاشتراك أفضل دائمًا",
+       "بحسب تكلفة الاستحواذ"
+      ],
+      [
+       "النمو وحده نجاح",
+       "بحسب جدوى النموذج"
+      ],
+      [
+       "الإيراد المتكرر مضمون",
+       "تسرّب"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "A model is a description",
+       "It drives risk and valuation"
+      ],
+      [
+       "One ratio set for all",
+       "Each model has metrics"
+      ],
+      [
+       "Subscription is always better",
+       "Depends on acquisition cost"
+      ],
+      [
+       "Growth equals success",
+       "Depends on model economics"
+      ],
+      [
+       "Recurring revenue is assured",
+       "Churn exists"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "نماذج الأعمال",
+  "sub": "المستوى الأول · التمويل المؤسسي — مكونات نموذج الأعمال وأنواعه، ومقاييس تقييم كل نموذج من الهامش وتكلفة الاستحواذ وعمر العميل وقيمة العمر والتسرّب.",
+  "tree": [
+   {
+    "t": "نموذج",
+    "kids": [
+     "عميل",
+     "قيمة",
+     "تحصيل",
+     "حماية"
+    ]
+   },
+   {
+    "t": "أنواع",
+    "kids": [
+     "بيع",
+     "اشتراك",
+     "ترخيص",
+     "عمولة"
+    ]
+   },
+   {
+    "t": "مقاييس",
+    "kids": [
+     "هامش",
+     "استحواذ",
+     "عمر",
+     "تسرّب"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "نموذج الأعمال يحدد أساسًا:",
+    "opts": [
+     "كيف يُخلق الإيراد وتُحمى القيمة",
+     "عدد الفروع",
+     "اسم المنتج",
+     "الضرائب"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "الإيراد المتكرر يحتاج متابعة:",
+    "opts": [
+     "معدل التسرّب",
+     "عدد الموظفين",
+     "سعر السهم",
+     "الضرائب"
+    ],
+    "a": 0,
+    "why": "تسرّب."
+   },
+   {
+    "q": "قيمة عمر العميل تُقارن بـ:",
+    "opts": [
+     "تكلفة الاستحواذ",
+     "الهامش الإجمالي",
+     "الإيراد",
+     "المخزون"
+    ],
+    "a": 0,
+    "why": "جدوى."
+   },
+   {
+    "q": "نموذج العمولة يعتمد على:",
+    "opts": [
+     "حجم المعاملات",
+     "مخزون كبير",
+     "أصول ثقيلة",
+     "عقود طويلة"
+    ],
+    "a": 0,
+    "why": "حجم."
+   },
+   {
+    "q": "عمر العميل =",
+    "opts": [
+     "١ ÷ معدل التسرّب",
+     "معدل التسرّب",
+     "الإيراد ÷ العملاء",
+     "الهامش × الإيراد"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "النموذج الضعيف مع رقم جيد:",
+    "opts": [
+     "قد يكون مؤقتًا",
+     "نجاح دائم",
+     "لا علاقة",
+     "ممنوع"
+    ],
+    "a": 0,
+    "why": "استدامة."
+   },
+   {
+    "q": "الترخيص عادة:",
+    "opts": [
+     "هامش مرتفع",
+     "هامش منخفض",
+     "بلا إيراد",
+     "أصول ثقيلة"
+    ],
+    "a": 0,
+    "why": "هامش."
+   },
+   {
+    "q": "كل نموذج يُقاس:",
+    "opts": [
+     "بمقاييسه المناسبة",
+     "بنفس النسب",
+     "بعدد الفروع",
+     "بسعر السهم"
+    ],
+    "a": 0,
+    "why": "مقاييس."
+   }
+  ]
+ },
+ "en": {
+  "title": "Business models",
+  "sub": "Level I, corporate finance - the components and types of business models, and the metrics used to assess each model: margin, acquisition cost, customer life, lifetime value and churn.",
+  "tree": [
+   {
+    "t": "Model",
+    "kids": [
+     "Customer",
+     "Value",
+     "Monetisation",
+     "Defensibility"
+    ]
+   },
+   {
+    "t": "Types",
+    "kids": [
+     "Sale",
+     "Subscription",
+     "Licence",
+     "Commission"
+    ]
+   },
+   {
+    "t": "Metrics",
+    "kids": [
+     "Margin",
+     "Acquisition",
+     "Life",
+     "Churn"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A business model defines:",
+    "opts": [
+     "how revenue is created and value protected",
+     "branch count",
+     "product name",
+     "taxes"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Recurring revenue requires tracking:",
+    "opts": [
+     "the churn rate",
+     "headcount",
+     "share price",
+     "tax"
+    ],
+    "a": 0,
+    "why": "Churn."
+   },
+   {
+    "q": "Customer lifetime value is compared with:",
+    "opts": [
+     "acquisition cost",
+     "gross margin",
+     "revenue",
+     "inventory"
+    ],
+    "a": 0,
+    "why": "Economics."
+   },
+   {
+    "q": "A commission model depends on:",
+    "opts": [
+     "transaction volume",
+     "large inventory",
+     "heavy assets",
+     "long contracts"
+    ],
+    "a": 0,
+    "why": "Volume."
+   },
+   {
+    "q": "Customer life =",
+    "opts": [
+     "1 / churn rate",
+     "the churn rate",
+     "revenue / customers",
+     "margin x revenue"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "A weak model with good numbers:",
+    "opts": [
+     "may be temporary",
+     "is lasting success",
+     "is unrelated",
+     "is banned"
+    ],
+    "a": 0,
+    "why": "Sustainability."
+   },
+   {
+    "q": "Licensing usually has:",
+    "opts": [
+     "a high margin",
+     "a low margin",
+     "no revenue",
+     "heavy assets"
+    ],
+    "a": 0,
+    "why": "Margin."
+   },
+   {
+    "q": "Each model is measured:",
+    "opts": [
+     "by its own metrics",
+     "by the same ratios",
+     "by branch count",
+     "by share price"
+    ],
+    "a": 0,
+    "why": "Metrics."
+   }
+  ]
+ }
+}
