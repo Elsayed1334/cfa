@@ -1,0 +1,701 @@
+{
+ "slug": "cf1-32",
+ "crumb_ar": "المستوى الأول · الاقتصاد",
+ "crumb_en": "Level I · Economics",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الفاعلون والأدوات",
+   "Actors and tools"
+  ],
+  [
+   "قنوات الانتقال",
+   "Transmission channels"
+  ],
+  [
+   "التعامل مع المخاطر الجيوسياسية",
+   "Managing geopolitical risk"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الجيوسياسة في التحليل المالي ليست حديثًا سياسيًا، بل تحليل لطريقة تأثير الجغرافيا والسلطة على التدفقات الاقتصادية: التجارة، ورأس المال، والطاقة، والعملة."
+    },
+    {
+     "type": "p",
+     "t": "والمطلوب من المحلل: تحديد الفاعل، والأداة، والقناة التي ينتقل بها الأثر إلى المحفظة، ثم سيناريوهات لا توقعات."
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أسئلة: من الفاعل؟ بأي أداة؟ وأي قناة تصل بها للمحفظة؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Geopolitics for analysts is not political commentary but analysis of how geography and power affect trade, capital, energy and currency flows."
+    },
+    {
+     "type": "note",
+     "t": "Actor, tool, channel."
+    }
+   ]
+  },
+  {
+   "h_ar": "الفاعلون والأدوات",
+   "h_en": "Actors and tools",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الفاعلون: دول، وتحالفات، وكيانات دون دولة، وشركات كبرى في قطاعات حساسة. والأدوات: أمن قومي، واقتصادية (تعريفات، حظر تصدير، ضوابط استثمار)، ومالية (عقوبات، تجميد أصول، استبعاد من أنظمة الدفع)، ودبلوماسية، وعسكرية."
+    },
+    {
+     "type": "table",
+     "title": "الأداة",
+     "head": "",
+     "rows": [
+      [
+       "الأداة",
+       "المثال",
+       "القناة الاقتصادية"
+      ],
+      [
+       "تعريفة",
+       "ضريبة استيراد",
+       "تكلفة وتجارة"
+      ],
+      [
+       "حظر تصدير",
+       "سلعة حساسة",
+       "عرض وسعر"
+      ],
+      [
+       "ضوابط استثمار",
+       "قطاع حساس",
+       "رأس المال"
+      ],
+      [
+       "عقوبات",
+       "أفراد وكيانات",
+       "تحويلات وأصول"
+      ],
+      [
+       "استبعاد من الدفع",
+       "نظام مالي",
+       "سيولة وتسوية"
+      ],
+      [
+       "قيود تأشيرات",
+       "أفراد",
+       "كفاءات"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "العقوبات المالية أسرع أثرًا من العسكرية على المحفظة، لأنها تعمل على التسوية والتحويل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Actors are states, alliances, non-state entities and large firms in sensitive sectors; tools are security, economic, financial, diplomatic and military."
+    },
+    {
+     "type": "table",
+     "title": "Tool",
+     "head": "",
+     "rows": [
+      [
+       "Tool",
+       "Example",
+       "Economic channel"
+      ],
+      [
+       "Tariff",
+       "Import tax",
+       "Cost and trade"
+      ],
+      [
+       "Export ban",
+       "Sensitive good",
+       "Supply and price"
+      ],
+      [
+       "Investment screening",
+       "Sensitive sector",
+       "Capital"
+      ],
+      [
+       "Sanctions",
+       "Persons and entities",
+       "Transfers and assets"
+      ],
+      [
+       "Payment exclusion",
+       "Financial system",
+       "Liquidity and settlement"
+      ],
+      [
+       "Visa curbs",
+       "People",
+       "Skills"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Financial sanctions hit portfolios fastest."
+    }
+   ]
+  },
+  {
+   "h_ar": "قنوات الانتقال",
+   "h_en": "Transmission channels",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأثر ينتقل عبر: التجارة (سلاسل التوريد والتكلفة)، والطاقة والسلع، ورأس المال (تدفقات وقيود)، والعملة (سعر الصرف والاحتياطي)، والثقة (علاوة المخاطرة)."
+    },
+    {
+     "type": "table",
+     "title": "القناة",
+     "head": "",
+     "rows": [
+      [
+       "القناة",
+       "كيف تنتقل",
+       "من يتأثر"
+      ],
+      [
+       "التجارة",
+       "تعريفة أو قيد",
+       "المُصدِّر والمستورد"
+      ],
+      [
+       "الطاقة",
+       "عرض وسعر",
+       "النقل والصناعة"
+      ],
+      [
+       "رأس المال",
+       "قيود استثمار",
+       "الأسواق الناشئة"
+      ],
+      [
+       "العملة",
+       "ضغط على سعر الصرف",
+       "المستورد والمدين بالأجنبي"
+      ],
+      [
+       "الثقة",
+       "علاوة مخاطرة أعلى",
+       "كل الأصول"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "علاوة المخاطرة قناة حقيقية: نفس التدفقات بقيمة أقل بسبب ارتفاع الخصم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Effects transmit through trade, energy and commodities, capital flows, currency and confidence."
+    },
+    {
+     "type": "table",
+     "title": "Channel",
+     "head": "",
+     "rows": [
+      [
+       "Channel",
+       "How it transmits",
+       "Affected"
+      ],
+      [
+       "Trade",
+       "Tariff or restriction",
+       "Exporter and importer"
+      ],
+      [
+       "Energy",
+       "Supply and price",
+       "Transport and industry"
+      ],
+      [
+       "Capital",
+       "Investment restrictions",
+       "Emerging markets"
+      ],
+      [
+       "Currency",
+       "Exchange rate pressure",
+       "Importers and FX debtors"
+      ],
+      [
+       "Confidence",
+       "A higher risk premium",
+       "All assets"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The risk premium is a real channel."
+    }
+   ]
+  },
+  {
+   "h_ar": "التعامل مع المخاطر الجيوسياسية",
+   "h_en": "Managing geopolitical risk",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأداة العملية: تحليل سيناريو بثلاث حالات (تصعيد، استمرار، تهدئة) مع تقدير الأثر على التدفقات والخصم لكل سيناريو واحتمال تقديري، ثم اختبار حساسية المحفظة."
+    },
+    {
+     "type": "table",
+     "title": "الخطوة",
+     "head": "",
+     "rows": [
+      [
+       "الخطوة",
+       "المضمون",
+       "ملاحظة"
+      ],
+      [
+       "تحديد التعرض",
+       "أين تتركّز الإيرادات والتوريد",
+       "تركيز"
+      ],
+      [
+       "سيناريوهات",
+       "ثلاث حالات",
+       "احتمالات"
+      ],
+      [
+       "الأثر",
+       "تدفقات وخصم",
+       "رقم لا وصف"
+      ],
+      [
+       "التحوط",
+       "تنويع أو أدوات",
+       "تكلفة"
+      ],
+      [
+       "المتابعة",
+       "مؤشرات إنذار",
+       "تحديث"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "لا تُبنى القرارات على تنبؤ واحد: السيناريو يتعامل مع عدم اليقين بدلًا من إنكاره."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The practical tool is a three-scenario analysis (escalation, continuation, de-escalation) with estimated effect on cash flows and discount rate, then a portfolio sensitivity test."
+    },
+    {
+     "type": "table",
+     "title": "Step",
+     "head": "",
+     "rows": [
+      [
+       "Step",
+       "Content",
+       "Note"
+      ],
+      [
+       "Map exposure",
+       "Revenue and supply concentration",
+       "Concentration"
+      ],
+      [
+       "Scenarios",
+       "Three cases",
+       "Probabilities"
+      ],
+      [
+       "Effect",
+       "Flows and discount",
+       "Numbers, not words"
+      ],
+      [
+       "Hedge",
+       "Diversify or instruments",
+       "Cost"
+      ],
+      [
+       "Monitor",
+       "Early indicators",
+       "Update"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Scenarios handle uncertainty rather than deny it."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "الجيوسياسة رأي سياسي",
+       "تحليل قنوات أثر"
+      ],
+      [
+       "الأثر واحد لكل الشركات",
+       "بحسب التعرض"
+      ],
+      [
+       "التنبؤ كافٍ",
+       "السيناريو أنسب"
+      ],
+      [
+       "العقوبات بلا أثر مالي",
+       "أثرها سريع على التسوية"
+      ],
+      [
+       "العملة لا تهم",
+       "قناة أساسية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Geopolitics is political opinion",
+       "Channel analysis"
+      ],
+      [
+       "The effect is uniform",
+       "Depends on exposure"
+      ],
+      [
+       "Forecasting suffices",
+       "Scenarios fit better"
+      ],
+      [
+       "Sanctions have no financial effect",
+       "Fast on settlement"
+      ],
+      [
+       "Currency does not matter",
+       "A core channel"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "مقدمة في الجيوسياسة",
+  "sub": "المستوى الأول · الاقتصاد — الفاعلون والأدوات الجيوسياسية، وقنوات انتقال الأثر إلى الأسواق والمحافظ، وأسلوب إدارة المخاطر الجيوسياسية بالسيناريوهات.",
+  "tree": [
+   {
+    "t": "فاعلون",
+    "kids": [
+     "دول",
+     "تحالفات",
+     "كيانات"
+    ]
+   },
+   {
+    "t": "أدوات",
+    "kids": [
+     "تجارية",
+     "مالية",
+     "أمنية"
+    ]
+   },
+   {
+    "t": "قنوات",
+    "kids": [
+     "تجارة",
+     "طاقة",
+     "عملة",
+     "ثقة"
+    ]
+   },
+   {
+    "t": "إدارة",
+    "kids": [
+     "تعرض",
+     "سيناريو",
+     "تحوط"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الجيوسياسة في التحليل المالي تُدرس عبر:",
+    "opts": [
+     "قنوات الأثر الاقتصادي",
+     "الرأي السياسي",
+     "التنبؤ بالحروب",
+     "استطلاعات الرأي"
+    ],
+    "a": 0,
+    "why": "قنوات."
+   },
+   {
+    "q": "العقوبات المالية تؤثر أساسًا على:",
+    "opts": [
+     "التحويلات والتسوية",
+     "الأسعار فقط",
+     "التجارة السلعية فقط",
+     "العمالة"
+    ],
+    "a": 0,
+    "why": "تسوية."
+   },
+   {
+    "q": "أثر التعريفة ينتقل عبر:",
+    "opts": [
+     "التجارة والتكلفة",
+     "الثقة فقط",
+     "العملة فقط",
+     "لا ينتقل"
+    ],
+    "a": 0,
+    "why": "تجارة."
+   },
+   {
+    "q": "أفضل أداة لعدم اليقين الجيوسياسي:",
+    "opts": [
+     "تحليل سيناريو",
+     "تنبؤ واحد",
+     "تجاهل",
+     "مؤشر واحد"
+    ],
+    "a": 0,
+    "why": "سيناريو."
+   },
+   {
+    "q": "علاوة المخاطرة قناة أثر لأنها:",
+    "opts": [
+     "ترفع معدل الخصم",
+     "تخفض الضرائب",
+     "تزيد الإيراد",
+     "تلغي التدفقات"
+    ],
+    "a": 0,
+    "why": "خصم."
+   },
+   {
+    "q": "حظر تصدير سلعة حساسة يؤثر على:",
+    "opts": [
+     "العرض والسعر",
+     "الطلب فقط",
+     "العملة فقط",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "عرض."
+   },
+   {
+    "q": "تحليل التعرض يبدأ بـ:",
+    "opts": [
+     "تركيز الإيرادات والتوريد",
+     "سعر السهم",
+     "عدد الموظفين",
+     "الإعلانات"
+    ],
+    "a": 0,
+    "why": "تركيز."
+   },
+   {
+    "q": "قناة العملة تؤثر بقوة على:",
+    "opts": [
+     "المدين بعملة أجنبية",
+     "المصدر المحلي",
+     "الشركة بلا ديون",
+     "القطاع الحكومي فقط"
+    ],
+    "a": 0,
+    "why": "دين أجنبي."
+   }
+  ]
+ },
+ "en": {
+  "title": "Introduction to geopolitics",
+  "sub": "Level I, economics - geopolitical actors and tools, the channels through which effects reach markets and portfolios, and managing geopolitical risk with scenarios.",
+  "tree": [
+   {
+    "t": "Actors",
+    "kids": [
+     "States",
+     "Alliances",
+     "Entities"
+    ]
+   },
+   {
+    "t": "Tools",
+    "kids": [
+     "Trade",
+     "Financial",
+     "Security"
+    ]
+   },
+   {
+    "t": "Channels",
+    "kids": [
+     "Trade",
+     "Energy",
+     "Currency",
+     "Confidence"
+    ]
+   },
+   {
+    "t": "Manage",
+    "kids": [
+     "Exposure",
+     "Scenarios",
+     "Hedge"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Geopolitics is analysed through:",
+    "opts": [
+     "economic transmission channels",
+     "political opinion",
+     "war forecasts",
+     "polls"
+    ],
+    "a": 0,
+    "why": "Channels."
+   },
+   {
+    "q": "Financial sanctions mainly affect:",
+    "opts": [
+     "transfers and settlement",
+     "prices only",
+     "goods trade only",
+     "labour"
+    ],
+    "a": 0,
+    "why": "Settlement."
+   },
+   {
+    "q": "A tariff transmits through:",
+    "opts": [
+     "trade and cost",
+     "confidence only",
+     "currency only",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Trade."
+   },
+   {
+    "q": "The best tool for geopolitical uncertainty:",
+    "opts": [
+     "scenario analysis",
+     "one forecast",
+     "ignoring it",
+     "one indicator"
+    ],
+    "a": 0,
+    "why": "Scenarios."
+   },
+   {
+    "q": "The risk premium is a channel because it:",
+    "opts": [
+     "raises the discount rate",
+     "cuts taxes",
+     "raises revenue",
+     "removes flows"
+    ],
+    "a": 0,
+    "why": "Discount."
+   },
+   {
+    "q": "An export ban on a sensitive good affects:",
+    "opts": [
+     "supply and price",
+     "demand only",
+     "currency only",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Supply."
+   },
+   {
+    "q": "Exposure mapping starts with:",
+    "opts": [
+     "revenue and supply concentration",
+     "share price",
+     "headcount",
+     "advertising"
+    ],
+    "a": 0,
+    "why": "Concentration."
+   },
+   {
+    "q": "The currency channel hits hardest:",
+    "opts": [
+     "a borrower in foreign currency",
+     "a local seller",
+     "a debt-free firm",
+     "government only"
+    ],
+    "a": 0,
+    "why": "FX debt."
+   }
+  ]
+ }
+}

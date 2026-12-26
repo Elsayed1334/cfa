@@ -1,0 +1,705 @@
+{
+ "slug": "cf1-33",
+ "crumb_ar": "المستوى الأول · تحليل القوائم",
+ "crumb_en": "Level I · Financial analysis",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المصادر ومحتواها",
+   "Sources and content"
+  ],
+  [
+   "خطوات التحليل",
+   "Steps of analysis"
+  ],
+  [
+   "المعايير والمراجع",
+   "Standards and the auditor"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تحليل القوائم المالية عملية منظمة تبدأ من الهدف: من المحلل؟ وما قراره؟ ثم جمع البيانات، ثم المعالجة، ثم الاستنتاج. والخطأ الأول هو البدء بالأرقام قبل تحديد السؤال."
+    },
+    {
+     "type": "p",
+     "t": "والمصادر: القوائم السنوية والنصف سنوية، والإيضاحات، وتقرير الإدارة، وتقرير المراجع، ومصادر خارجية للمقارنة."
+    },
+    {
+     "type": "note",
+     "t": "الترتيب: هدف ← بيانات ← معالجة ← استنتاج. ومصدر واحد لا يكفي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Financial statement analysis is a structured process: objectives, data, processing, conclusion. Starting with numbers before the question is the first error."
+    },
+    {
+     "type": "note",
+     "t": "Objective, data, processing, conclusion."
+    }
+   ]
+  },
+  {
+   "h_ar": "المصادر ومحتواها",
+   "h_en": "Sources and content",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القوائم الأساسية: الميزانية، وقائمة الدخل، وقائمة التدفقات النقدية، وقائمة التغير في حقوق الملكية، والإيضاحات التي تحمل السياسات والتفاصيل."
+    },
+    {
+     "type": "table",
+     "title": "المصدر",
+     "head": "",
+     "rows": [
+      [
+       "المصدر",
+       "ما يقدمه",
+       "ملاحظة"
+      ],
+      [
+       "الميزانية",
+       "المركز في تاريخ",
+       "لقطة"
+      ],
+      [
+       "قائمة الدخل",
+       "الأداء خلال فترة",
+       "استحقاق"
+      ],
+      [
+       "التدفقات النقدية",
+       "النقد الفعلي",
+       "مضاد للتجميل"
+      ],
+      [
+       "حقوق الملكية",
+       "التغيرات",
+       "معاملات المالكين"
+      ],
+      [
+       "الإيضاحات",
+       "السياسات والتفاصيل",
+       "لا تُهمل"
+      ],
+      [
+       "تقرير الإدارة",
+       "السياق والخطط",
+       "تحقق"
+      ],
+      [
+       "تقرير المراجع",
+       "الرأي وحدوده",
+       "لا يضمن"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الإيضاحات جزء من القوائم لا ملحق اختياري: أكثر المعلومات الحاسمة فيها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Core statements are the balance sheet, income statement, cash flow statement, statement of changes in equity and the notes carrying policies and detail."
+    },
+    {
+     "type": "table",
+     "title": "Source",
+     "head": "",
+     "rows": [
+      [
+       "Source",
+       "Provides",
+       "Note"
+      ],
+      [
+       "Balance sheet",
+       "Position at a date",
+       "A snapshot"
+      ],
+      [
+       "Income statement",
+       "Performance over a period",
+       "Accrual"
+      ],
+      [
+       "Cash flow",
+       "Actual cash",
+       "An antidote"
+      ],
+      [
+       "Equity",
+       "Changes",
+       "Owner transactions"
+      ],
+      [
+       "Notes",
+       "Policies and detail",
+       "Essential"
+      ],
+      [
+       "Management report",
+       "Context and plans",
+       "Verify"
+      ],
+      [
+       "Audit report",
+       "Opinion and limits",
+       "Not a guarantee"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The notes are part of the statements."
+    }
+   ]
+  },
+  {
+   "h_ar": "خطوات التحليل",
+   "h_en": "Steps of analysis",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الخطوات: تحديد الهدف والسياق، جمع البيانات والتحقق منها، معالجة (نسب واتجاهات ومقارنات)، تحليل، استنتاج وتوصية، ومتابعة."
+    },
+    {
+     "type": "table",
+     "title": "الخطوة",
+     "head": "",
+     "rows": [
+      [
+       "الخطوة",
+       "المضمون",
+       "ملاحظة"
+      ],
+      [
+       "الهدف",
+       "قرار المستخدم",
+       "يحدد العمق"
+      ],
+      [
+       "البيانات",
+       "قوائم وإيضاحات",
+       "تحقق"
+      ],
+      [
+       "المعالجة",
+       "نسب واتجاهات",
+       "مقارنة"
+      ],
+      [
+       "التحليل",
+       "سبب النتيجة",
+       "لا وصف"
+      ],
+      [
+       "الاستنتاج",
+       "توصية",
+       "مبررة"
+      ],
+      [
+       "المتابعة",
+       "تحديث",
+       "دوري"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الفرق بين التحليل والوصف: الوصف يقول «النسبة ٢»، والتحليل يقول «لماذا وماذا يعني»."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Steps: set the objective and context, gather and verify data, process with ratios and trends, analyse, conclude with a recommendation, and follow up."
+    },
+    {
+     "type": "table",
+     "title": "Step",
+     "head": "",
+     "rows": [
+      [
+       "Step",
+       "Content",
+       "Note"
+      ],
+      [
+       "Objective",
+       "The user decision",
+       "Sets depth"
+      ],
+      [
+       "Data",
+       "Statements and notes",
+       "Verify"
+      ],
+      [
+       "Processing",
+       "Ratios and trends",
+       "Compare"
+      ],
+      [
+       "Analysis",
+       "Why the result",
+       "Not description"
+      ],
+      [
+       "Conclusion",
+       "A recommendation",
+       "Reasoned"
+      ],
+      [
+       "Follow-up",
+       "Update",
+       "Periodic"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Analysis explains; description reports."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعايير والمراجع",
+   "h_en": "Standards and the auditor",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تختلف القوائم بحسب المعايير المطبقة (محلية أو دولية)، وبحسب مهنة المراجع ورأيه. وعلى المحلل تعديل المقارنة عند اختلاف المعايير أو السياسات."
+    },
+    {
+     "type": "table",
+     "title": "العنصر",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "السؤال",
+       "ملاحظة"
+      ],
+      [
+       "المعايير",
+       "أي إطار؟",
+       "يؤثر على القياس"
+      ],
+      [
+       "رأي المراجع",
+       "غير معدل أم معدل؟",
+       "مؤشر مخاطر"
+      ],
+      [
+       "الاستمرارية",
+       "شك جوهري؟",
+       "إفصاح"
+      ],
+      [
+       "الإفصاح",
+       "كافٍ؟",
+       "ثقة"
+      ],
+      [
+       "المقارنة",
+       "مثل بمثل؟",
+       "تعديل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "رأي معدل ليس تفصيلًا: هو إشارة إلى مشكلة تحتاج قراءة الإيضاحات."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Statements differ by the standards applied and by the auditor opinion; adjust comparability when standards or policies differ."
+    },
+    {
+     "type": "table",
+     "title": "Element",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "Question",
+       "Note"
+      ],
+      [
+       "Standards",
+       "Which framework",
+       "Affects measurement"
+      ],
+      [
+       "Opinion",
+       "Clean or modified",
+       "A risk signal"
+      ],
+      [
+       "Going concern",
+       "Material doubt",
+       "Disclosure"
+      ],
+      [
+       "Disclosure",
+       "Adequate",
+       "Trust"
+      ],
+      [
+       "Comparability",
+       "Like for like",
+       "Adjust"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A modified opinion points to a problem."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "البدء بالأرقام قبل الهدف",
+       "الهدف أولًا"
+      ],
+      [
+       "الإيضاحات ملحق",
+       "جزء من القوائم"
+      ],
+      [
+       "الوصف تحليل",
+       "التحليل يفسر"
+      ],
+      [
+       "رأي المراجع ضمان",
+       "تأكد معقول"
+      ],
+      [
+       "مقارنة قوائم بمعايير مختلفة مباشرة",
+       "تعديل أولًا"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Numbers before objective",
+       "Objective first"
+      ],
+      [
+       "Notes are an appendix",
+       "Part of the statements"
+      ],
+      [
+       "Description is analysis",
+       "Analysis explains"
+      ],
+      [
+       "The audit opinion is a guarantee",
+       "Reasonable assurance"
+      ],
+      [
+       "Comparing different standards directly",
+       "Adjust first"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "مقدمة في تحليل القوائم المالية",
+  "sub": "المستوى الأول · تحليل القوائم — مصادر البيانات ومحتوى كل قائمة، وخطوات التحليل من الهدف إلى الاستنتاج، وأثر المعايير ورأي المراجع على المقارنة.",
+  "tree": [
+   {
+    "t": "مصادر",
+    "kids": [
+     "قوائم",
+     "إيضاحات",
+     "تقرير إدارة",
+     "رأي مراجع"
+    ]
+   },
+   {
+    "t": "خطوات",
+    "kids": [
+     "هدف",
+     "بيانات",
+     "معالجة",
+     "استنتاج"
+    ]
+   },
+   {
+    "t": "مقارنة",
+    "kids": [
+     "معايير",
+     "سياسات"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الخطوة الأولى في تحليل القوائم:",
+    "opts": [
+     "تحديد الهدف",
+     "حساب النسب",
+     "قراءة الإيضاحات",
+     "مقارنة القطاع"
+    ],
+    "a": 0,
+    "why": "هدف أولًا."
+   },
+   {
+    "q": "الإيضاحات:",
+    "opts": [
+     "جزء من القوائم",
+     "ملحق اختياري",
+     "خاصة بالمراجع",
+     "غير ملزمة"
+    ],
+    "a": 0,
+    "why": "جزء."
+   },
+   {
+    "q": "التدفقات النقدية تُستخدم لأنها:",
+    "opts": [
+     "مضاد لتجميل القوائم",
+     "أسهل حسابًا",
+     "أقصر",
+     "إلزامية فقط"
+    ],
+    "a": 0,
+    "why": "نقد فعلي."
+   },
+   {
+    "q": "رأي المراجع المعدل:",
+    "opts": [
+     "إشارة إلى مشكلة تحتاج قراءة",
+     "ضمان",
+     "تفصيل شكلي",
+     "خاص بالإدارة"
+    ],
+    "a": 0,
+    "why": "إشارة."
+   },
+   {
+    "q": "التحليل يختلف عن الوصف بأنه:",
+    "opts": [
+     "يفسر السبب والمعنى",
+     "يذكر الرقم",
+     "يسرد البنود",
+     "ينسخ القوائم"
+    ],
+    "a": 0,
+    "why": "تفسير."
+   },
+   {
+    "q": "مقارنة قوائم بمعايير مختلفة:",
+    "opts": [
+     "تحتاج تعديلًا أولًا",
+     "مباشرة",
+     "ممنوعة",
+     "لا تفرق"
+    ],
+    "a": 0,
+    "why": "تعديل."
+   },
+   {
+    "q": "تقرير الإدارة:",
+    "opts": [
+     "سياق يحتاج تحققًا",
+     "مصدر نهائي",
+     "غير مهم",
+     "بديل للقوائم"
+    ],
+    "a": 0,
+    "why": "تحقق."
+   },
+   {
+    "q": "قائمة التغير في حقوق الملكية تعرض:",
+    "opts": [
+     "معاملات المالكين والتغيرات",
+     "النقد",
+     "الإيراد",
+     "المخزون"
+    ],
+    "a": 0,
+    "why": "حقوق ملكية."
+   }
+  ]
+ },
+ "en": {
+  "title": "Introduction to financial statement analysis",
+  "sub": "Level I, financial analysis - data sources and the content of each statement, the analysis steps from objective to conclusion, and the effect of standards and the audit opinion on comparability.",
+  "tree": [
+   {
+    "t": "Sources",
+    "kids": [
+     "Statements",
+     "Notes",
+     "Management",
+     "Audit"
+    ]
+   },
+   {
+    "t": "Steps",
+    "kids": [
+     "Objective",
+     "Data",
+     "Processing",
+     "Conclusion"
+    ]
+   },
+   {
+    "t": "Comparison",
+    "kids": [
+     "Standards",
+     "Policies"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The first step in statement analysis:",
+    "opts": [
+     "setting the objective",
+     "computing ratios",
+     "reading notes",
+     "sector comparison"
+    ],
+    "a": 0,
+    "why": "Objective first."
+   },
+   {
+    "q": "The notes are:",
+    "opts": [
+     "part of the statements",
+     "an optional appendix",
+     "for the auditor",
+     "not binding"
+    ],
+    "a": 0,
+    "why": "Part."
+   },
+   {
+    "q": "Cash flows are used because they:",
+    "opts": [
+     "counter window dressing",
+     "are easier",
+     "are shorter",
+     "are mandatory only"
+    ],
+    "a": 0,
+    "why": "Actual cash."
+   },
+   {
+    "q": "A modified audit opinion:",
+    "opts": [
+     "signals a problem to read",
+     "is a guarantee",
+     "is a formality",
+     "is for management"
+    ],
+    "a": 0,
+    "why": "A signal."
+   },
+   {
+    "q": "Analysis differs from description by:",
+    "opts": [
+     "explaining cause and meaning",
+     "stating the number",
+     "listing items",
+     "copying statements"
+    ],
+    "a": 0,
+    "why": "Explanation."
+   },
+   {
+    "q": "Comparing statements under different standards:",
+    "opts": [
+     "needs adjustment first",
+     "is direct",
+     "is banned",
+     "makes no difference"
+    ],
+    "a": 0,
+    "why": "Adjust."
+   },
+   {
+    "q": "The management report:",
+    "opts": [
+     "gives context needing verification",
+     "is final",
+     "is irrelevant",
+     "replaces statements"
+    ],
+    "a": 0,
+    "why": "Verify."
+   },
+   {
+    "q": "The statement of changes in equity shows:",
+    "opts": [
+     "owner transactions and changes",
+     "cash",
+     "revenue",
+     "inventory"
+    ],
+    "a": 0,
+    "why": "Equity."
+   }
+  ]
+ }
+}

@@ -40,7 +40,8 @@ PARTS = [
      ('cf1-32','مقدمة في الجيوسياسة','Introduction to geopolitics'),
      ('cf1-04','التجارة الدولية والاقتصاد الكلي','International trade; microeconomics and macroeconomics'),
      ('cf1-30','الدورات الاقتصادية','Understanding business cycles'),
-     ('cf1-31','السياسة المالية (المالية العامة)','Fiscal policy')
+     ('cf1-31','السياسة المالية (المالية العامة)','Fiscal policy'),
+     ('cf1-32','مقدمة في الجيوسياسة','Introduction to geopolitics')
    ]},
    {'k':'D','ar':'تحليل القوائم المالية','en':'Financial statement analysis','pct':'11–14','topics':[
      ('cf1-33','مقدمة في تحليل القوائم المالية','Introduction to financial statement analysis'),
@@ -52,6 +53,7 @@ PARTS = [
      ('cf1-37','الالتزامات طويلة الأجل وحقوق الملكية','Topics in long-term liabilities and equity'),
      ('cf1-38','أساليب التحليل المالي','Financial analysis techniques'),
      ('cf1-39','مقدمة في نمذجة القوائم المالية','Introduction to financial statement modeling'),
+     ('cf1-33','مقدمة في تحليل القوائم المالية','Introduction to financial statement analysis')
    ]},
    {'k':'E','ar':'التمويل المؤسسي','en':'Corporate finance','pct':'6–9','topics':[
      ('cf1-08','أشكال الكيانات وخصائص المُصدِر والملكية','Organizational forms, corporate issuer features and ownership'),
