@@ -1,0 +1,553 @@
+{
+ "slug": "cf1-05",
+ "crumb_ar": "المستوى الأول · الاقتصاد",
+ "crumb_en": "Level I · Economics",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق المهني",
+   "In practice"
+  ],
+  [
+   "حالة عملية",
+   "Practice case"
+  ],
+  [
+   "نقاط للحفظ وأخطاء",
+   "Memory and mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السياسة النقدية والمالية أداتان لتحريك الاقتصاد. النقدية تعمل على تكلفة النقود والسيولة، والمالية تعمل على الإنفاق والضرائب. لكل منهما سرعة أثر مختلفة، ولكل منهما حدود."
+    },
+    {
+     "type": "p",
+     "t": "سعر الصرف هو سعر عملة بعملة أخرى، ويتحدد بالعرض والطلب وبالفروق في أسعار الفائدة والتضخم. تغيره يغيّر تنافسية الصادرات وقيمة الاستثمارات الأجنبية في المحفظة."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "النقدية التوسعية تخفض الفائدة وتزيد السيولة، والانكماشية العكس.",
+      "المالية التوسعية تزيد الإنفاق أو تخفض الضرائب وتوسع العجز.",
+      "عملة أضعف تدعم الصادرات وترفع تكلفة الواردات والتضخم."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Monetary and fiscal policy are the two levers on an economy. Monetary policy works through the cost of money and liquidity; fiscal policy works through spending and taxes. Each has a different speed of effect and its own limits."
+    },
+    {
+     "type": "p",
+     "t": "An exchange rate is the price of one currency in another, set by supply and demand and by interest-rate and inflation differentials. Moves in it change export competitiveness and the value of foreign holdings in a portfolio."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Expansionary monetary policy lowers rates and adds liquidity; contractionary does the reverse.",
+      "Expansionary fiscal policy raises spending or cuts taxes and widens the deficit.",
+      "A weaker currency helps exports and raises import costs and inflation."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "التفاصيل بند بند",
+   "h_en": "Detail by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) أدوات السياسة النقدية"
+    },
+    {
+     "type": "p",
+     "t": "سعر الفائدة الأساسي، عمليات السوق المفتوحة، واحتياطي البنوك. الهدف عادة استقرار الأسعار مع مراعاة النشاط والتوظيف، ويُدار عبر قاعدة أو تقدير."
+    },
+    {
+     "type": "h",
+     "t": "٢) قنوات الانتقال"
+    },
+    {
+     "type": "p",
+     "t": "تخفيض الفائدة يخفض تكلفة الاقتراض فيرفع الاستثمار والاستهلاك، ويخفض سعر الصرف أحيانًا فيدعم الصادرات. الأثر يتأخر شهورًا ويختلف بحسب حالة القطاع المصرفي."
+    },
+    {
+     "type": "h",
+     "t": "٣) السياسة المالية"
+    },
+    {
+     "type": "p",
+     "t": "الإنفاق الحكومي والضرائب. التوسع يرفع الطلب الكلي وقد يرفع الفائدة فيزاحم الاستثمار الخاص، والتشديد يخفض الطلب وقد يبطئ النمو."
+    },
+    {
+     "type": "h",
+     "t": "٤) التضخم وأنواعه"
+    },
+    {
+     "type": "p",
+     "t": "تضخم الطلب ينتج عن طلب أقوى من الطاقة الإنتاجية، وتضخم التكلفة عن ارتفاع المدخلات أو الأجور، وتضخم نقدي عن نمو العرض النقدي. التمييز مهم لأن الاستجابة تختلف."
+    },
+    {
+     "type": "h",
+     "t": "٥) أسعار الصرف"
+    },
+    {
+     "type": "p",
+     "t": "النظام العائم يترك السعر للسوق، والمثبت يربطه بعملة أو سلة. في العائم، ارتفاع الفائدة المحلية يجذب رؤوس الأموال فيقوّي العملة عادة، وارتفاع التضخم يضعفها."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: اربط أي قرار استثماري بمسار الفائدة والتضخم والعملة. سهم في شركة مصدّرة يتأثر بالعملة أكثر من شركة تخدم السوق المحلي."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Monetary tools"
+    },
+    {
+     "type": "p",
+     "t": "The policy rate, open-market operations and bank reserves. The goal is usually price stability with attention to activity and employment, managed by rule or by judgment."
+    },
+    {
+     "type": "h",
+     "t": "2) Transmission channels"
+    },
+    {
+     "type": "p",
+     "t": "Lower rates reduce borrowing costs, lifting investment and consumption, and may weaken the currency to support exports. The effect lags by months and varies with the health of the banking system."
+    },
+    {
+     "type": "h",
+     "t": "3) Fiscal policy"
+    },
+    {
+     "type": "p",
+     "t": "Government spending and taxes. Expansion raises aggregate demand and may lift interest rates, crowding out private investment; tightening lowers demand and may slow growth."
+    },
+    {
+     "type": "h",
+     "t": "4) Types of inflation"
+    },
+    {
+     "type": "p",
+     "t": "Demand-pull inflation comes from demand beyond capacity, cost-push from input or wage rises, and monetary inflation from money growth. The distinction matters because the response differs."
+    },
+    {
+     "type": "h",
+     "t": "5) Exchange rates"
+    },
+    {
+     "type": "p",
+     "t": "A floating regime leaves the rate to the market; a pegged one ties it to a currency or basket. Under floating, higher domestic rates usually attract capital and strengthen the currency, while higher inflation weakens it."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: tie any investment decision to the path of rates, inflation and the currency. An exporter's equity is more currency-sensitive than a domestically focused firm."
+    }
+   ]
+  },
+  {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في تحليل شركة مصدّرة، يُختبر أثر تغير العملة على الإيراد والهامش. انخفاض العملة ١٠٪ يرفع قيمة الإيراد الأجنبي بالعملة المحلية، لكنه يرفع أيضًا تكلفة المدخلات المستوردة، فالأثر الصافي يعتمد على هيكل التكلفة."
+    },
+    {
+     "type": "calc",
+     "title": "أثر العملة",
+     "lines": [
+      [
+       "إيراد أجنبي ١٠٠ مليون",
+       "بعملة أجنبية"
+      ],
+      [
+       "سعر الصرف قبل: ٣.٧٥",
+       "الإيراد المحلي ٣٧٥ مليون"
+      ],
+      [
+       "سعر الصرف بعد: ٣.٩٠ (+٤٪)",
+       "الإيراد المحلي ٣٩٠ مليون"
+      ],
+      [
+       "تكلفة مستوردة ٤٠٪ من التكلفة",
+       "ترتفع بنفس النسبة، فيتقلص صافي الأثر"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Analysing an exporter means testing currency effects on revenue and margin. A 10% weaker currency raises the local-currency value of foreign revenue but also raises the cost of imported inputs, so the net effect depends on the cost structure."
+    },
+    {
+     "type": "calc",
+     "title": "Currency effect",
+     "lines": [
+      [
+       "Foreign revenue 100 million",
+       "in foreign currency"
+      ],
+      [
+       "Rate before: 3.75",
+       "Local revenue 375 million"
+      ],
+      [
+       "Rate after: 3.90 (+4%)",
+       "Local revenue 390 million"
+      ],
+      [
+       "Imported inputs 40% of cost",
+       "Rise by the same percentage, shrinking the net benefit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "اقتصاد يعاني تضخمًا مرتفعًا ونموًا ضعيفًا، والبنك المركزي يرفع الفائدة بينما الحكومة تزيد الإنفاق."
+    },
+    {
+     "type": "calc",
+     "title": "القراءة",
+     "lines": [
+      [
+       "السياسة النقدية",
+       "تشديد لمكافحة التضخم"
+      ],
+      [
+       "السياسة المالية",
+       "توسع يدعم النمو"
+      ],
+      [
+       "الاتجاهان متعارضان",
+       "ضغط صاعد على الفائدة وقد ترتفع العملة"
+      ],
+      [
+       "الأثر على المحفظة",
+       "سندات طويلة الأجل أكثر عرضة، وشركات الاستهلاك تتأثر بالضغط المزدوج"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الخطأ الشائع: قراءة كل سياسة بمعزل عن الأخرى. عندما تتعارض النقدية والمالية، تكون النتيجة الصافية على الفائدة والعملة أهم من أي سياسة منفردة."
+    },
+    {
+     "type": "p",
+     "t": "الخطأ الثاني: افتراض أن رفع الفائدة يخفض التضخم فورًا. الأثر يتأخر، وقد يرتفع التضخم مؤقتًا بسبب تكلفة التمويل في بعض القطاعات."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An economy has high inflation and weak growth; the central bank raises rates while the government increases spending."
+    },
+    {
+     "type": "calc",
+     "title": "Reading",
+     "lines": [
+      [
+       "Monetary policy",
+       "Tightening to fight inflation"
+      ],
+      [
+       "Fiscal policy",
+       "Expansion supporting growth"
+      ],
+      [
+       "The two conflict",
+       "Upward pressure on rates and possibly on the currency"
+      ],
+      [
+       "Portfolio effect",
+       "Long bonds most exposed; consumer firms hit by the double squeeze"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Common error one: reading each policy in isolation. When monetary and fiscal policy conflict, the net effect on rates and the currency matters more than either alone."
+    },
+    {
+     "type": "p",
+     "t": "Common error two: assuming a rate rise lowers inflation immediately. The effect lags, and inflation may rise temporarily through financing costs in some sectors."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "النقدية تعمل على الفائدة والسيولة.",
+      "المالية تعمل على الإنفاق والضرائب.",
+      "الأثر يظهر بتأخر لا فورًا.",
+      "عملة أضعف تدعم المصدّر وتضر المستورد.",
+      "التضخم أنواع، ولكل نوع استجابة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أكثر خطأ: الخلط بين رفع الفائدة وأثره على العملة. في الظروف العادية الرفع يقوّي العملة، لكنه قد يضعفها إذا كان الرفع استجابة لأزمة ثقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Monetary policy works on rates and liquidity.",
+      "Fiscal policy works on spending and taxes.",
+      "Effects appear with a lag, not immediately.",
+      "A weaker currency helps exporters and hurts importers.",
+      "Inflation has types, each with a different response."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Most common error: assuming a rate rise always strengthens the currency. Normally it does, but it can weaken it when the rise signals a confidence crisis."
+    }
+   ]
+  },
+  {
+   "h_ar": "أسئلة الفصل",
+   "h_en": "Chapter questions",
+   "ar": [],
+   "en": []
+  },
+  {
+   "h_ar": "ملخص وقواعد",
+   "h_en": "Summary and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "ميّز نوع التضخم قبل توقع الاستجابة.",
+      "راقب تعارض السياسات.",
+      "قِس حساسية الشركة للعملة عبر هيكل تكلفتها.",
+      "اعتبر التأخير الزمني في كل توقع."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: السياسات تغيّر الأسعار النسبية، والقرار الاستثماري يتبع الأثر الصافي لا الأداة المنفردة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Identify the type of inflation before forecasting the response.",
+      "Watch for policy conflict.",
+      "Measure a firm's currency sensitivity through its cost structure.",
+      "Build the lag into every forecast."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: policy changes relative prices, and investment decisions follow the net effect rather than a single instrument."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "السياسة النقدية والمالية وأسعار الصرف",
+  "sub": "أدوات السياسة، قنوات الانتقال، أنواع التضخم، وأنظمة سعر الصرف.",
+  "tree": [
+   {
+    "t": "السياسة النقدية",
+    "kids": [
+     "سعر الفائدة",
+     "السيولة",
+     "قنوات الانتقال"
+    ]
+   },
+   {
+    "t": "السياسة المالية",
+    "kids": [
+     "الإنفاق",
+     "الضرائب",
+     "العجز"
+    ]
+   },
+   {
+    "t": "التضخم",
+    "kids": [
+     "طلب",
+     "تكلفة",
+     "نقدي"
+    ]
+   },
+   {
+    "t": "العملة",
+    "kids": [
+     "عائم",
+     "مثبت",
+     "أثر على التصدير"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "بنك مركزي يرفع الفائدة لمكافحة التضخم. الأثر المتوقع أولًا:",
+    "opts": [
+     "زيادة الاستثمار فورًا",
+     "ارتفاع تكلفة الاقتراض وضغط على الاستهلاك والاستثمار",
+     "انخفاض التضخم فورًا",
+     "لا أثر"
+    ],
+    "a": 1,
+    "why": "الرفع يرفع تكلفة الاقتراض فيضغط على الاستهلاك والاستثمار، وأثره على التضخم يتأخر."
+   },
+   {
+    "q": "شركة تصدّر كل إنتاجها وتستورد ٥٠٪ من مدخلاتها. انخفاض العملة المحلية ١٠٪:",
+    "opts": [
+     "يرفع ربحيتها بنفس النسبة",
+     "أثره الصافي يعتمد على نسبة المدخلات المستوردة",
+     "لا أثر",
+     "يخفض إيرادها"
+    ],
+    "a": 1,
+    "why": "الإيراد الأجنبي يرتفع بالقيمة المحلية، لكن نصف التكلفة يرتفع أيضًا، فالأثر الصافي يعتمد على هيكل التكلفة."
+   },
+   {
+    "q": "تضخم ناتج عن ارتفاع الأجور والمدخلات يسمى:",
+    "opts": [
+     "تضخم طلب",
+     "تضخم تكلفة",
+     "تضخم نقدي",
+     "انكماش"
+    ],
+    "a": 1,
+    "why": "ارتفاع المدخلات والأجور يرفع التكلفة فينتقل إلى الأسعار، وهو تضخم تكلفة."
+   },
+   {
+    "q": "عندما تتوسع المالية وتتشدد النقدية في نفس الوقت:",
+    "opts": [
+     "الأثر واحد",
+     "ضغط صاعد على الفائدة وقد تتقوى العملة",
+     "ينخفض التضخم حتمًا",
+     "لا أثر على السندات"
+    ],
+    "a": 1,
+    "why": "التوسع المالي يرفع الطلب والتشديد النقدي يرفع الفائدة، فينتج ضغط صاعد على الفائدة مع احتمال تقوية العملة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Monetary and fiscal policy and exchange rates",
+  "sub": "Policy tools, transmission channels, types of inflation and exchange-rate regimes.",
+  "tree": [
+   {
+    "t": "Monetary policy",
+    "kids": [
+     "Policy rate",
+     "Liquidity",
+     "Transmission channels"
+    ]
+   },
+   {
+    "t": "Fiscal policy",
+    "kids": [
+     "Spending",
+     "Taxes",
+     "Deficit"
+    ]
+   },
+   {
+    "t": "Inflation",
+    "kids": [
+     "Demand-pull",
+     "Cost-push",
+     "Monetary"
+    ]
+   },
+   {
+    "t": "Currency",
+    "kids": [
+     "Floating",
+     "Pegged",
+     "Export effect"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A central bank raises rates to fight inflation. The first expected effect is:",
+    "opts": [
+     "Investment rises immediately",
+     "Higher borrowing costs pressing on consumption and investment",
+     "Inflation falls immediately",
+     "No effect"
+    ],
+    "a": 1,
+    "why": "Higher rates raise borrowing costs and press on consumption and investment, while the inflation effect lags."
+   },
+   {
+    "q": "An exporter with 50% imported inputs sees the local currency fall 10%:",
+    "opts": [
+     "Profitability rises by the same 10%",
+     "The net effect depends on the imported-input share",
+     "No effect",
+     "Revenue falls"
+    ],
+    "a": 1,
+    "why": "Foreign revenue rises in local terms but half the cost rises too, so the net effect depends on cost structure."
+   },
+   {
+    "q": "Inflation driven by wages and input costs is called:",
+    "opts": [
+     "Demand-pull",
+     "Cost-push",
+     "Monetary",
+     "Deflation"
+    ],
+    "a": 1,
+    "why": "Rising inputs and wages push costs into prices, which is cost-push inflation."
+   },
+   {
+    "q": "With fiscal expansion and monetary tightening at the same time:",
+    "opts": [
+     "The effect is identical",
+     "Upward pressure on rates and possibly a stronger currency",
+     "Inflation necessarily falls",
+     "No effect on bonds"
+    ],
+    "a": 1,
+    "why": "Fiscal expansion raises demand while tightening raises rates, producing upward rate pressure and possibly a stronger currency."
+   }
+  ]
+ }
+}
