@@ -1,0 +1,593 @@
+{
+ "slug": "cf1-01",
+ "crumb_ar": "المستوى الأول · الأخلاقيات والمعايير المهنية",
+ "crumb_en": "Level I · Ethics and professional standards",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق المهني",
+   "In practice"
+  ],
+  [
+   "حالة عملية",
+   "Practice case"
+  ],
+  [
+   "نقاط للحفظ وأخطاء",
+   "Memory and mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأخلاقيات في العمل الاستثماري ليست قائمة تمنيات، بل إطار يحمي الطرف الأضعف في العلاقة: العميل الذي يعتمد على حكم غيره في أمواله. القاعدة العملية التي تُبنى عليها كل المادة هي أن تتصرف بما يحفظ سمعة المهنة وثقة السوق، لا بما يجعل التعامل يمر فقط."
+    },
+    {
+     "type": "p",
+     "t": "الامتحان يسأل عن القرار الصحيح في موقف، لا عن حفظ نص. ولذلك تبدأ كل مسألة بتحديد: من العميل؟ ما المعلومة التي وصلت إلي؟ هل يوجد تعارض؟ هل أخذت موافقة مناسبة؟ ثم يُختار السلوك الذي يحقق هذه العناصر معًا."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المعيار الأدنى هو النظام والقواعد؛ المعيار المهني أعلى: ما يحفظ الثقة.",
+      "المصلحة الأساسية للعميل تسبق مصلحة صاحب العمل عند التعارض في حدود النظام.",
+      "الإفصاح الكامل والموافقة المكتوبة يحلّان كثيرًا من حالات التعارض، لكن لا يحلّان التعارض الذي يُفسد الحكم الجوهري."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Ethics in investment work is not a wish list; it is the framework that protects the weaker side of the relationship: the client who relies on someone else's judgment about their money. The working rule behind the whole subject is to act so that the profession's reputation and market confidence are preserved, not merely so that a transaction can proceed."
+    },
+    {
+     "type": "p",
+     "t": "The exam asks for the right decision in a situation, not a recital of text. Every question starts by fixing: who is the client, what information reached me, is there a conflict, and did I obtain appropriate consent? The answer is the behaviour that satisfies all of these at once."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "The floor is the law and the rules; the professional standard is higher: what preserves trust.",
+      "The client's interest comes before the employer's when they conflict, within the limits of the law.",
+      "Full disclosure and written consent resolve many conflicts, but they cannot cure a conflict that destroys judgment."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "التفاصيل بند بند",
+   "h_en": "Detail by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) من هو العميل"
+    },
+    {
+     "type": "p",
+     "t": "العميل هو من تُقدَّم له الخدمة الاستثمارية فعليًا، وقد يكون صندوقًا أو مستثمرًا مؤسسيًا أو فردًا. عند إدارة محفظة صندوق، المستفيد النهائي هو حملة الوثائق أو المشتركين، وليس مدير الاستثمار الذي وقع العقد."
+    },
+    {
+     "type": "h",
+     "t": "٢) المصلحة الأساسية للعميل"
+    },
+    {
+     "type": "p",
+     "t": "الواجب يشمل الإخلاص والحرص والعناية: تنفيذ ما يتفق مع أهداف العميل وقيوده، والامتناع عن وضع مصلحة أخرى في المقدمة. ولا يعني ذلك تنفيذ كل ما يطلبه العميل؛ بل تقديم ما يخدم مصلحته مع الإفصاح عن المخاطر."
+    },
+    {
+     "type": "h",
+     "t": "٣) الاستقلال والموضوعية"
+    },
+    {
+     "type": "p",
+     "t": "الاستقلال يعني ألا تكون العلاقة المالية أو الشخصية قادرة على إفساد الحكم. والموضوعية تعني أن الحكم مبني على التحليل لا على المنفعة. قد يكون المحلل مستقلًا شكليًا لكنه غير موضوعي لأنه يريد نتيجة معينة."
+    },
+    {
+     "type": "h",
+     "t": "٤) الخطأ المهني والتصحيح"
+    },
+    {
+     "type": "p",
+     "t": "من يكتشف خطأً في تحليله أو توصيته عليه تصحيحه وإبلاغ المتأثرين به، لا السكوت عنه خوفًا على السمعة. تصحيح الخطأ سلوك مهني معياري، والسكوت مخالفة مستقلة عن الخطأ نفسه."
+    },
+    {
+     "type": "h",
+     "t": "٥) استخدام معلومات الآخرين"
+    },
+    {
+     "type": "p",
+     "t": "الاعتماد على عمل الغير مسموح عند وجود سبب معقول للثقة، لكن المسؤولية عن الحكم النهائي تبقى عليك. ومن يعرف أن مصدره غير موثوق ثم يستخدمه، يخالف واجب العناية."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار في الامتحان: إذا كان السلوك يخالف النظام أو القواعد، فهو مرفوض مباشرة. وإذا كان مسموحًا لكنه يضع مصلحة أخرى قبل العميل، فهو مرفوض مهنيًا. وإذا كان مسموحًا ويحفظ مصلحة العميل مع إفصاح وموافقة مناسبين، فهو المقبول."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Who the client is"
+    },
+    {
+     "type": "p",
+     "t": "The client is the party the investment service is actually provided to, which may be a fund, an institutional investor or an individual. When managing a fund portfolio the ultimate beneficiaries are the unitholders or members, not the investment manager who signed the contract."
+    },
+    {
+     "type": "h",
+     "t": "2) The client's primary interest"
+    },
+    {
+     "type": "p",
+     "t": "The duty covers loyalty, prudence and care: acting consistently with the client's objectives and constraints and refusing to put another interest first. It does not mean doing whatever the client asks; it means serving the client's interest while disclosing risk."
+    },
+    {
+     "type": "h",
+     "t": "3) Independence and objectivity"
+    },
+    {
+     "type": "p",
+     "t": "Independence means no financial or personal relationship is able to corrupt judgment. Objectivity means judgment rests on analysis rather than advantage. An analyst can be formally independent yet not objective because they want a particular answer."
+    },
+    {
+     "type": "h",
+     "t": "4) Professional error and correction"
+    },
+    {
+     "type": "p",
+     "t": "Anyone who discovers an error in their analysis or recommendation must correct it and inform those affected rather than stay silent to protect reputation. Correction is the professional response; silence is a separate violation."
+    },
+    {
+     "type": "h",
+     "t": "5) Relying on the work of others"
+    },
+    {
+     "type": "p",
+     "t": "Relying on others' work is permitted where there is reasonable grounds for confidence, but responsibility for the final judgment stays with you. Using a source known to be unreliable breaches the duty of care."
+    },
+    {
+     "type": "note",
+     "t": "Exam decision rule: if the conduct breaks the law or the rules it is rejected outright. If it is permitted but puts another interest ahead of the client it is rejected professionally. If it is permitted, serves the client and carries appropriate disclosure and consent, it is the accepted answer."
+    }
+   ]
+  },
+  {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في يوم عمل محلل، تظهر الأخلاقيات في قرارات صغيرة متكررة: هل أذكر في التقرير أن الشركة التي أقيّمها عميل لبنكنا الاستثماري؟ هل أقبل رحلة مدفوعة لحضور مؤتمر؟ هل أعدّل توصية بعد ضغط من مدير التداول؟"
+    },
+    {
+     "type": "table",
+     "title": "مواقف متكررة والقرار المهني",
+     "head": [
+      "الموقف",
+      "الخطر",
+      "القرار"
+     ],
+     "rows": [
+      [
+       "رحلة مدفوعة من شركة تُقيّمها",
+       "تعارض مصلحة يهدد الموضوعية",
+       "الرفض، أو قبول في حدود سياسة صارمة مع إفصاح مسبق"
+      ],
+      [
+       "ضغط من مدير لتغيير توصية",
+       "تأثير على الاستقلال",
+       "الاحتفاظ بالرأي المدعوم بالتحليل والتصعيد عند استمرار الضغط"
+      ],
+      [
+       "خطأ في نموذج نُشر بالفعل",
+       "معلومة مضللة في السوق",
+       "التصحيح الفوري وإبلاغ العملاء المتأثرين"
+      ],
+      [
+       "معلومة جوهرية غير معلنة",
+       "استخدام معلومات داخلية",
+       "الامتناع عن التعامل والإبلاغ وفق السياسة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "لاحظ أن كل قرار هنا لا يحتاج معرفة قانونية عميقة؛ يحتاج وضوحًا في تحديد المصلحة التي تخدمها، والشفافية فيما يحدث."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In an analyst's working day ethics appears in small repeated decisions: do I disclose in the report that the company I am valuing is a client of our investment bank? Do I accept a paid trip to a conference? Do I soften a recommendation after pressure from the trading desk?"
+    },
+    {
+     "type": "table",
+     "title": "Recurring situations and the professional answer",
+     "head": [
+      "Situation",
+      "Risk",
+      "Decision"
+     ],
+     "rows": [
+      [
+       "Paid travel from a company you cover",
+       "A conflict threatening objectivity",
+       "Decline, or accept only within a strict policy with prior disclosure"
+      ],
+      [
+       "Pressure from a manager to change a rating",
+       "Interference with independence",
+       "Keep the analysis-supported view and escalate if pressure continues"
+      ],
+      [
+       "An error in a published model",
+       "Misleading information in the market",
+       "Correct immediately and inform affected clients"
+      ],
+      [
+       "Unannounced material information",
+       "Use of inside information",
+       "Do not trade and report under policy"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "None of these decisions needs deep legal knowledge; they need clarity about whose interest is being served and transparency about what is happening."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "محللة تغطي قطاع التجزئة. بنكها الاستثماري يعمل على طرح أسهم لشركة في القطاع نفسه. مدير قسم الطرح طلب منها تأجيل نشر تقرير سلبي عن الشركة حتى انتهاء الطرح، ووعدها بأن التأجيل «لن يضر أحدًا»."
+    },
+    {
+     "type": "calc",
+     "title": "تحليل الموقف",
+     "lines": [
+      [
+       "وجود تعارض مصلحة",
+       "نعم: مصلحة البنك في نجاح الطرح"
+      ],
+      [
+       "أثر التأجيل على المستثمرين",
+       "إخفاء معلومة جوهرية عنهم"
+      ],
+      [
+       "هل الإفصاح يحل المشكلة",
+       "لا، لأن الأثر على السوق قائم"
+      ],
+      [
+       "القرار المهني",
+       "رفض التأجيل ونشر التقرير في موعده"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الخطأ الشائع في هذا الموقف هو الظن بأن الصمت «خيار محايد». الصمت هنا قرار يحابي طرفًا على حساب آخر، وهو مخالف للواجب تجاه المستثمرين ولحفظ نزاهة السوق."
+    },
+    {
+     "type": "p",
+     "t": "الإجراء السليم: توثيق الطلب، رفض التأجيل، إبلاغ المسؤول عن الامتثال، والاستمرار في نشر التحليل بموضوعية. وإن استمر الضغط يُصعّد إلى المستوى الأعلى، لأن القرار لم يبقَ مهنيًا بل أصبح ضغطًا إداريًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An analyst covers consumer retail. Her investment bank is working on an equity offering for a company in that sector. The head of the offering desk asks her to delay publishing a negative report until the deal closes and assures her the delay 'harms nobody'."
+    },
+    {
+     "type": "calc",
+     "title": "Reading the situation",
+     "lines": [
+      [
+       "Is there a conflict",
+       "Yes: the bank's interest in a successful offering"
+      ],
+      [
+       "Effect of delay on investors",
+       "Material information withheld from them"
+      ],
+      [
+       "Does disclosure cure it",
+       "No, the market effect remains"
+      ],
+      [
+       "Professional decision",
+       "Refuse the delay and publish on schedule"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The common mistake is treating silence as a neutral option. Here silence favours one party at another's expense and breaches the duty to investors and to market integrity."
+    },
+    {
+     "type": "p",
+     "t": "The right steps: document the request, refuse the delay, inform compliance and continue publishing the analysis objectively. If pressure continues, escalate, because the issue is no longer analytical but managerial interference."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "العميل هو المستفيد النهائي، وليس بالضرورة من يدفع الفاتورة.",
+      "الإفصاح والموافقة لا يصلحان تعارضًا يفسد الحكم الجوهري.",
+      "تصحيح الخطأ واجب مستقل عن واجب الدقة.",
+      "الاعتماد على عمل الغير لا ينقل المسؤولية.",
+      "السلوك المسموح نظامًا قد يكون مرفوضًا مهنيًا."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أكثر خطأ في الامتحان: اختيار «الإفصاح» كحل سحري لكل تعارض. الإفصاح يحل التعارض القابل للإدارة، ولا يحل التعارض الذي يمنع تقديم رأي موضوعي."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The client is the ultimate beneficiary, not necessarily the one paying the invoice.",
+      "Disclosure and consent cannot cure a conflict that destroys judgment.",
+      "Correcting an error is a duty separate from the duty of accuracy.",
+      "Relying on others' work does not transfer responsibility.",
+      "Conduct permitted by the rules may still be professionally unacceptable."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The most common exam error is treating disclosure as a universal cure. Disclosure resolves manageable conflicts; it does not resolve a conflict that prevents an objective opinion."
+    }
+   ]
+  },
+  {
+   "h_ar": "أسئلة الفصل",
+   "h_en": "Chapter questions",
+   "ar": [],
+   "en": []
+  },
+  {
+   "h_ar": "ملخص وقواعد",
+   "h_en": "Summary and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "حدد العميل قبل أي قرار.",
+      "افحص وجود تعارض مصلحة في كل خطوة.",
+      "أفصح عن كل ما يؤثر في الحكم.",
+      "صحح الخطأ فور اكتشافه.",
+      "لا تستخدم معلومة غير معلنة أو مصدرًا غير موثوق.",
+      "احفظ سمعة المهنة قبل مصلحة لحظية."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: القرار المهني هو الذي يمكن الدفاع عنه علنًا أمام العميل والسوق والجهة الرقابية في الوقت نفسه."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Identify the client before deciding anything.",
+      "Test for conflicts at every step.",
+      "Disclose whatever affects judgment.",
+      "Correct errors as soon as they are found.",
+      "Never use unannounced information or an unreliable source.",
+      "Protect the profession's reputation over an immediate gain."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: the professional decision is the one you can defend publicly to the client, the market and the regulator at the same time."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الأخلاقيات والمعايير المهنية",
+  "sub": "من هو العميل، وما معنى المصلحة الأساسية، وكيف تُدار التعارضات والخطأ المهني.",
+  "tree": [
+   {
+    "t": "الأخلاقيات",
+    "kids": [
+     {
+      "t": "من العميل",
+      "kids": [
+       "المستفيد النهائي",
+       "المستثمر المؤسسي",
+       "العميل المباشر"
+      ]
+     },
+     {
+      "t": "الواجبات",
+      "kids": [
+       "الإخلاص",
+       "الحرص والعناية",
+       "الاستقلال والموضوعية"
+      ]
+     },
+     {
+      "t": "التعارضات",
+      "kids": [
+       "مصلحة صاحب العمل",
+       "مصلحة شخصية",
+       "الإفصاح والموافقة"
+      ]
+     },
+     {
+      "t": "السلوك المهني",
+      "kids": [
+       "تصحيح الخطأ",
+       "الاعتماد على الغير",
+       "حفظ السمعة"
+      ]
+     }
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "محللة تكتشف خطأً في نموذج نُشر قبل أسبوع ويستخدمه عملاء. الأنسب:",
+    "opts": [
+     "الانتظار حتى التحديث الدوري",
+     "تصحيح النموذج وإبلاغ العملاء المتأثرين",
+     "حذف النموذج دون إبلاغ",
+     "إبلاغ المدير فقط دون العملاء"
+    ],
+    "a": 1,
+    "why": "التصحيح والإبلاغ واجبان مستقلان عن الخطأ نفسه؛ الانتظار أو الحذف الصامت يتركان معلومة مضللة في السوق."
+   },
+   {
+    "q": "مدير يطلب من محلل تغيير توصية لأنها تضر علاقة بالعميل. الأنسب:",
+    "opts": [
+     "تغيير التوصية جزئيًا",
+     "رفض التغيير والاحتفاظ بالتحليل والتصعيد",
+     "تأجيل النشر",
+     "إضافة إفصاح فقط"
+    ],
+    "a": 1,
+    "why": "الضغط الإداري لا يغيّر الحكم؛ الإفصاح أو التأجيل لا يحلان المسألة لأن التوصية أصبحت متأثرة بمصلحة أخرى."
+   },
+   {
+    "q": "أي مما يلي يمثل تعارضًا لا يحله الإفصاح؟",
+    "opts": [
+     "ملكية صغيرة في شركة تُقيّمها",
+     "رحلة مدفوعة لحضور مؤتمر",
+     "علاقة إشراف مباشرة على الشركة التي تراجعها",
+     "مكافأة على جودة التحليل"
+    ],
+    "a": 2,
+    "why": "الإشراف المباشر يفسد القدرة على الحكم المستقل، ولا يمكن «الإفصاح» عنه كحل؛ بينما الملكية الصغيرة والرحلة يمكن إدارتهما بضمانات."
+   },
+   {
+    "q": "اعتماد المحلل على تقديرات خبير خارجي دون تحقق:",
+    "opts": [
+     "مقبول دائمًا",
+     "مقبول إذا كان الخبير مشهورًا",
+     "مخالف إذا لم توجد أسباب معقولة للثقة",
+     "مقبول إذا وافق العميل"
+    ],
+    "a": 2,
+    "why": "المسؤولية عن الحكم النهائي تبقى على المحلل؛ الاعتماد مسموح فقط عند وجود أسباب معقولة للثقة في المصدر."
+   }
+  ]
+ },
+ "en": {
+  "title": "Ethics and professional standards",
+  "sub": "Who the client is, what the client's primary interest means, and how conflicts and professional error are handled.",
+  "tree": [
+   {
+    "t": "Ethics",
+    "kids": [
+     {
+      "t": "Who is the client",
+      "kids": [
+       "Ultimate beneficiary",
+       "Institutional investor",
+       "Direct client"
+      ]
+     },
+     {
+      "t": "Duties",
+      "kids": [
+       "Loyalty",
+       "Prudence and care",
+       "Independence and objectivity"
+      ]
+     },
+     {
+      "t": "Conflicts",
+      "kids": [
+       "Employer interest",
+       "Personal interest",
+       "Disclosure and consent"
+      ]
+     },
+     {
+      "t": "Professional conduct",
+      "kids": [
+       "Correcting errors",
+       "Relying on others",
+       "Protecting reputation"
+      ]
+     }
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "An analyst finds an error in a model published a week ago that clients are using. Best action:",
+    "opts": [
+     "Wait for the next scheduled update",
+     "Correct the model and inform affected clients",
+     "Delete the model without notice",
+     "Tell the manager only"
+    ],
+    "a": 1,
+    "why": "Correction and notification are duties separate from the error itself; waiting or silently deleting leaves misleading information in the market."
+   },
+   {
+    "q": "A manager asks an analyst to change a rating because it damages a client relationship. Best action:",
+    "opts": [
+     "Partially change the rating",
+     "Refuse, keep the analysis and escalate",
+     "Delay publication",
+     "Add a disclosure only"
+    ],
+    "a": 1,
+    "why": "Managerial pressure does not change the judgment; disclosure or delay do not cure it because the rating is now influenced by another interest."
+   },
+   {
+    "q": "Which conflict cannot be cured by disclosure?",
+    "opts": [
+     "A small holding in a company you cover",
+     "Paid travel to a conference",
+     "A direct supervisory relationship over the entity you review",
+     "A bonus for analysis quality"
+    ],
+    "a": 2,
+    "why": "Direct supervision destroys the capacity for independent judgment, so disclosure is no remedy, while small holdings and travel can be managed with safeguards."
+   },
+   {
+    "q": "An analyst relies on an outside expert's estimates without verification:",
+    "opts": [
+     "Always acceptable",
+     "Acceptable if the expert is well known",
+     "A breach when there are no reasonable grounds for confidence",
+     "Acceptable if the client agrees"
+    ],
+    "a": 2,
+    "why": "Responsibility for the final judgment stays with the analyst; reliance is permitted only where there are reasonable grounds to trust the source."
+   }
+  ]
+ }
+}

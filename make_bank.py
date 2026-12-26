@@ -12,7 +12,7 @@ def part_of(slug):
 
 def from_topics():
     items = []
-    for f in sorted(glob.glob(os.path.join(DATA, 'c[123]-*.json'))):
+    for f in sorted(glob.glob(os.path.join(DATA, '*.json'))):
         d = json.load(open(f, encoding='utf-8'))
         slug = d['slug']
         ar, en = d['ar'], d['en']
