@@ -1,0 +1,531 @@
+{
+ "slug": "cf1-50",
+ "crumb_ar": "المستوى الأول · الأسهم",
+ "crumb_en": "Level I · Equity",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المعادلة والبيتا",
+   "Formula and beta"
+  ],
+  [
+   "النموذج السوقي والنماذج متعددة العوامل",
+   "Market model and multifactor models"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "لتقييم سهم بخصم التدفقات تحتاج معدل خصم يعكس مخاطرته. ونموذج تسعير الأصول الرأسمالية CAPM يعطي هذا المعدل: عائد بلا مخاطرة + علاوة مقابل المخاطرة المنتظمة."
+    },
+    {
+     "type": "p",
+     "t": "والفكرة الأساسية: المستثمر لا يُكافئ على المخاطرة التي يمكن تنويعها، بل على المخاطرة السوقية فقط (بيتا)."
+    },
+    {
+     "type": "note",
+     "t": "ما يُكافأ هو المخاطرة المنتظمة؛ المخاطرة غير المنتظمة تُلغى بالتنويع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Discounting equity cash flows needs a rate reflecting risk. CAPM builds it from a risk-free rate plus a premium for systematic risk (beta)."
+    },
+    {
+     "type": "note",
+     "t": "Only systematic risk is rewarded."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلة والبيتا",
+   "h_en": "Formula and beta",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "CAPM",
+     "lines": [
+      [
+       "E(R) = Rf + β × (Rm − Rf)",
+       "نموذج"
+      ],
+      [
+       "β = تغطية السهم ÷ تغطية السوق",
+       "تعريف"
+      ],
+      [
+       "β > ١ ⇒ أكثر تقلبًا من السوق",
+       "تفسير"
+      ],
+      [
+       "مثال: Rf ٤٪، علاوة ٦٪، β ١٫٥ ⇒ ٤ + ٩ = ١٣٪",
+       "مثال"
+      ],
+      [
+       "علاوة المخاطرة = Rm − Rf",
+       "مكوّن"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مثال محسوب: ١٫٥ × ٦ = ٩، زائد ٤ = ١٣٪."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "CAPM",
+     "lines": [
+      [
+       "E(R) = Rf + beta x (Rm - Rf)",
+       "Model"
+      ],
+      [
+       "Beta = covariance with the market / market variance",
+       "Definition"
+      ],
+      [
+       "Beta above 1 is more volatile than the market",
+       "Interpretation"
+      ],
+      [
+       "Example: Rf 4%, premium 6%, beta 1.5 gives 4 + 9 = 13%",
+       "Example"
+      ],
+      [
+       "Risk premium = Rm - Rf",
+       "Component"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The example is 13%."
+    }
+   ]
+  },
+  {
+   "h_ar": "النموذج السوقي والنماذج متعددة العوامل",
+   "h_en": "Market model and multifactor models",
+   "ar": [
+    {
+     "type": "p",
+     "t": "النموذج السوقي يعبّر عن عائد السهم بدلالة عائد السوق: العائد = ألفا + بيتا × عائد السوق + خطأ. والفرق بينه وبين CAPM أن CAPM نظرية توازن، والنموذج السوقي وصف إحصائي."
+    },
+    {
+     "type": "p",
+     "t": "والنماذج متعددة العوامل تضيف عوامل غير السوق: الحجم، والقيمة، والزخم، والجودة. وتُستخدم لتفسير العائد وتقدير العائد المتوقع بدقة أعلى."
+    },
+    {
+     "type": "table",
+     "title": "النموذج",
+     "head": "",
+     "rows": [
+      [
+       "النموذج",
+       "العوامل",
+       "الاستخدام"
+      ],
+      [
+       "CAPM",
+       "السوق",
+       "معدل خصم"
+      ],
+      [
+       "السوقي",
+       "السوق",
+       "وصف إحصائي"
+      ],
+      [
+       "متعدد العوامل",
+       "سوق + حجم + قيمة + زخم",
+       "تفسير وتقدير"
+      ],
+      [
+       "الخصم",
+       "تدفقات ومعدل",
+       "قيمة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "عوامل الحجم والقيمة والزخم عوامل مخاطرة إضافية في النماذج متعددة العوامل، وليست تشوهات."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The market model regresses the stock return on the market return; multifactor models add size, value, momentum and quality factors."
+    },
+    {
+     "type": "table",
+     "title": "Model",
+     "head": "",
+     "rows": [
+      [
+       "Model",
+       "Factors",
+       "Use"
+      ],
+      [
+       "CAPM",
+       "Market",
+       "Discount rate"
+      ],
+      [
+       "Market model",
+       "Market",
+       "Statistical description"
+      ],
+      [
+       "Multifactor",
+       "Market + size + value + momentum",
+       "Explain and estimate"
+      ],
+      [
+       "Discounting",
+       "Cash flows and rate",
+       "Value"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Size, value and momentum are risk factors, not anomalies, in multifactor models."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "المخاطرة الكلية تُكافأ",
+       "المنتظمة فقط"
+      ],
+      [
+       "β يقيس كل مخاطرة",
+       "المخاطرة السوقية"
+      ],
+      [
+       "CAPM دقيق دائمًا",
+       "نموذج تقديري"
+      ],
+      [
+       "Rf = عائد السهم",
+       "عائد بلا مخاطرة"
+      ],
+      [
+       "العلاوة = Rm",
+       "Rm − Rf"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "All risk is rewarded",
+       "Systematic only"
+      ],
+      [
+       "Beta measures all risk",
+       "Market risk"
+      ],
+      [
+       "CAPM is exact",
+       "An estimate"
+      ],
+      [
+       "Rf is the stock return",
+       "The risk-free rate"
+      ],
+      [
+       "The premium is Rm",
+       "Rm - Rf"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تكلفة رأس المال والنموذج السوقي والنماذج متعددة العوامل",
+  "sub": "المستوى الأول · الأسهم — CAPM وعلاوة المخاطرة والبيتا، والنموذج السوقي، والنماذج متعددة العوامل (الحجم والقيمة والزخم).",
+  "tree": [
+   {
+    "t": "CAPM",
+    "kids": [
+     "Rf",
+     "β",
+     "علاوة"
+    ]
+   },
+   {
+    "t": "نماذج",
+    "kids": [
+     "سوقي",
+     "متعدد العوامل"
+    ]
+   },
+   {
+    "t": "تطبيق",
+    "kids": [
+     "معدل خصم",
+     "تقييم"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "CAPM: E(R) =",
+    "opts": [
+     "Rf + β(Rm − Rf)",
+     "Rf + Rm",
+     "β × Rf",
+     "Rm − β"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "Rf ٤٪ وعلاوة ٦٪ وβ ١٫٥ ⇒",
+    "opts": [
+     "١٣٪",
+     "١٠٪",
+     "٦٪",
+     "١٥٪"
+    ],
+    "a": 0,
+    "why": "٤+٩."
+   },
+   {
+    "q": "β يقيس:",
+    "opts": [
+     "المخاطرة المنتظمة",
+     "المخاطرة الكلية",
+     "السيولة",
+     "النمو"
+    ],
+    "a": 0,
+    "why": "منتظمة."
+   },
+   {
+    "q": "المخاطرة غير المنتظمة:",
+    "opts": [
+     "تُلغى بالتنويع",
+     "تُكافأ",
+     "لا تُقاس",
+     "تساوي بيتا"
+    ],
+    "a": 0,
+    "why": "تنويع."
+   },
+   {
+    "q": "علاوة المخاطرة =",
+    "opts": [
+     "Rm − Rf",
+     "Rm",
+     "Rf",
+     "β"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "النموذج السوقي:",
+    "opts": [
+     "وصف إحصائي للعائد",
+     "نظرية توازن",
+     "تقييم مطلق",
+     "لا علاقة له بـCAPM"
+    ],
+    "a": 0,
+    "why": "وصف."
+   },
+   {
+    "q": "النماذج متعددة العوامل تضيف:",
+    "opts": [
+     "الحجم والقيمة والزخم",
+     "السوق فقط",
+     "β فقط",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "عوامل."
+   },
+   {
+    "q": "β = ١ يعني:",
+    "opts": [
+     "تقلبًا مماثلًا للسوق",
+     "لا مخاطرة",
+     "ضعف السوق",
+     "عائدًا ثابتًا"
+    ],
+    "a": 0,
+    "why": "تفسير."
+   }
+  ]
+ },
+ "en": {
+  "title": "Cost of capital, the market model and multifactor models",
+  "sub": "Level I, equity - CAPM, the risk premium and beta, the market model, and multifactor models (size, value, momentum).",
+  "tree": [
+   {
+    "t": "CAPM",
+    "kids": [
+     "Rf",
+     "Beta",
+     "Premium"
+    ]
+   },
+   {
+    "t": "Models",
+    "kids": [
+     "Market model",
+     "Multifactor"
+    ]
+   },
+   {
+    "t": "Use",
+    "kids": [
+     "Discount rate",
+     "Valuation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "CAPM: E(R) =",
+    "opts": [
+     "Rf + beta(Rm - Rf)",
+     "Rf + Rm",
+     "beta x Rf",
+     "Rm - beta"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Rf 4%, premium 6%, beta 1.5 gives:",
+    "opts": [
+     "13%",
+     "10%",
+     "6%",
+     "15%"
+    ],
+    "a": 0,
+    "why": "4+9."
+   },
+   {
+    "q": "Beta measures:",
+    "opts": [
+     "systematic risk",
+     "total risk",
+     "liquidity",
+     "growth"
+    ],
+    "a": 0,
+    "why": "Systematic."
+   },
+   {
+    "q": "Unsystematic risk is:",
+    "opts": [
+     "diversified away",
+     "rewarded",
+     "unmeasured",
+     "equal to beta"
+    ],
+    "a": 0,
+    "why": "Diversification."
+   },
+   {
+    "q": "The risk premium is:",
+    "opts": [
+     "Rm - Rf",
+     "Rm",
+     "Rf",
+     "beta"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "The market model is:",
+    "opts": [
+     "a statistical description",
+     "an equilibrium theory",
+     "absolute valuation",
+     "unrelated to CAPM"
+    ],
+    "a": 0,
+    "why": "Description."
+   },
+   {
+    "q": "Multifactor models add:",
+    "opts": [
+     "size, value and momentum",
+     "the market only",
+     "beta only",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Factors."
+   },
+   {
+    "q": "A beta of 1 means:",
+    "opts": [
+     "volatility matching the market",
+     "no risk",
+     "twice the market",
+     "a constant return"
+    ],
+    "a": 0,
+    "why": "Interpretation."
+   }
+  ]
+ }
+}

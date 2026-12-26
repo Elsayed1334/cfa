@@ -86,7 +86,8 @@ PARTS = [
      ('cf1-46','مصادر عوائد الأسهم والتقييم المبدئي','Sources of equity returns; introduction to equity valuation'),
      ('cf1-47','التقييم بالخصم والنماذج الرشيدة','Discounted cash flow and growth models'),
      ('cf1-48','التقييم النسبي','Relative value equity valuation approaches'),
-     ('cf1-49','تحليل الصناعة والمنافسة وتحليل الشركة','Industry and competitive analysis; company analysis')
+     ('cf1-49','تحليل الصناعة والمنافسة وتحليل الشركة','Industry and competitive analysis; company analysis'),
+     ('cf1-50','تكلفة رأس المال والنموذج السوقي والنماذج متعددة العوامل','Cost of capital, the market model and multifactor models')
    ]},
    {'k':'G','ar':'الدخل الثابت','en':'Fixed income','pct':'11–14','topics':[
      ('cf1-10','خصائص أدوات الدخل الثابت وأنواعها وإصدارها','Fixed-income instrument features, cash flows, issuance and trading'),
