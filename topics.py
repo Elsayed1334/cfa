@@ -108,6 +108,8 @@ PARTS = [
      ('cf1-58','فوائد المشتقات ومخاطرها واستخداماتها','Derivative benefits, risks and uses'),
      ('cf1-11','المراجحة والتسعير: الآجل والمقايضة والخيارات','Arbitrage, replication and cost of carry; pricing forwards, futures, swaps and options'),
      ('cf1-59','تكافؤ الشراء والبيع والنموذج الشجري','Put–call parity; the one-period binomial model'),
+     ('cf1-56','أسواق المشتقات وأدواتها','Derivative markets and instruments'),
+     ('cf1-57','تسعير العقود الآجلة والمستقبلية','Pricing and valuation of forwards and futures')
    ]},
    {'k':'I','ar':'البدائل','en':'Alternative investments','pct':'6–9','topics':[
      ('cf1-60','خصائص البدائل وأساليبها وهياكلها','Alternative investment features, methods and structures'),

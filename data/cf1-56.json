@@ -1,0 +1,545 @@
+{
+ "slug": "cf1-56",
+ "crumb_ar": "المستوى الأول · المشتقات",
+ "crumb_en": "Level I · Derivatives",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأنواع الأربعة",
+   "The four types"
+  ],
+  [
+   "البورصة مقابل خارج البورصة",
+   "Exchange versus OTC"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المشتق عقد قيمته مشتقة من أصل آخر: سهم، أو سعر صرف، أو سلعة، أو سعر فائدة، أو مؤشر. ولا قيمة مستقلة له بذاته."
+    },
+    {
+     "type": "p",
+     "t": "والوظائف: التحوط من مخاطرة قائمة، أو المضاربة على اتجاه، أو المراجحة بين سعرين متعارضين."
+    },
+    {
+     "type": "note",
+     "t": "المشتق صفر مجموع في جوهره: ما يكسبه طرف يخسره الطرف الآخر قبل التكاليف."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A derivative is a contract whose value derives from an underlying asset, rate or index; it has no independent value."
+    },
+    {
+     "type": "note",
+     "t": "A derivative is zero-sum before costs."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأنواع الأربعة",
+   "h_en": "The four types",
+   "ar": [
+    {
+     "type": "table",
+     "title": "النوع",
+     "head": "",
+     "rows": [
+      [
+       "الأداة",
+       "الالتزام",
+       "التداول"
+      ],
+      [
+       "عقد آجل (forward)",
+       "التزام مؤكد",
+       "خارج بورصة"
+      ],
+      [
+       "عقد مستقبلي (future)",
+       "التزام مؤكد",
+       "بورصة وتصفية يومية"
+      ],
+      [
+       "خيار (option)",
+       "حق لا التزام للمشتري",
+       "بورصة أو خارجها"
+      ],
+      [
+       "مبادلة (swap)",
+       "تبادل تدفقات",
+       "خارج بورصة غالبًا"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الخيار وحده يمنح حقًا لا التزامًا، ولهذا يدفع مشتريه علاوة."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Type",
+     "head": "",
+     "rows": [
+      [
+       "Instrument",
+       "Obligation",
+       "Trading"
+      ],
+      [
+       "Forward",
+       "Firm obligation",
+       "Over the counter"
+      ],
+      [
+       "Future",
+       "Firm obligation",
+       "Exchange, daily settlement"
+      ],
+      [
+       "Option",
+       "A right, not an obligation",
+       "Exchange or OTC"
+      ],
+      [
+       "Swap",
+       "Exchange of cash flows",
+       "Mostly OTC"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Only the option grants a right, hence the premium."
+    }
+   ]
+  },
+  {
+   "h_ar": "البورصة مقابل خارج البورصة",
+   "h_en": "Exchange versus OTC",
+   "ar": [
+    {
+     "type": "table",
+     "title": "المقارنة",
+     "head": "",
+     "rows": [
+      [
+       "الوجه",
+       "بورصة",
+       "خارج البورصة"
+      ],
+      [
+       "المخاطرة الائتمانية",
+       "غرفة المقاصة",
+       "الطرف المقابل"
+      ],
+      [
+       "التوحيد",
+       "عقود موحدة",
+       "مخصصة"
+      ],
+      [
+       "الشفافية",
+       "أسعار معلنة",
+       "محدودة"
+      ],
+      [
+       "الهامش",
+       "يومي",
+       "بحسب الاتفاق"
+      ],
+      [
+       "السيولة",
+       "أعلى عادة",
+       "أقل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مخاطرة الطرف المقابل هي الفرق الجوهري: في البورصة تنتقل إلى غرفة المقاصة."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Compare",
+     "head": "",
+     "rows": [
+      [
+       "Aspect",
+       "Exchange",
+       "OTC"
+      ],
+      [
+       "Credit risk",
+       "Clearinghouse",
+       "Counterparty"
+      ],
+      [
+       "Standardisation",
+       "Standard contracts",
+       "Customised"
+      ],
+      [
+       "Transparency",
+       "Published prices",
+       "Limited"
+      ],
+      [
+       "Margin",
+       "Daily",
+       "As agreed"
+      ],
+      [
+       "Liquidity",
+       "Usually higher",
+       "Lower"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Counterparty risk is the key difference."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "المشتق أصل مستقل",
+       "قيمته مشتقة"
+      ],
+      [
+       "الخيار التزام",
+       "حق"
+      ],
+      [
+       "العقد الآجل في بورصة",
+       "خارجها عادة"
+      ],
+      [
+       "المشتقات تخلق مخاطرة من عدم",
+       "تنقلها"
+      ],
+      [
+       "صفر مجموع = بلا فائدة",
+       "للتحوط قيمة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "A derivative is a standalone asset",
+       "Its value derives"
+      ],
+      [
+       "An option is an obligation",
+       "A right"
+      ],
+      [
+       "Forwards trade on exchanges",
+       "Usually OTC"
+      ],
+      [
+       "Derivatives create risk from nothing",
+       "They transfer it"
+      ],
+      [
+       "Zero-sum means useless",
+       "Hedging has value"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "أسواق المشتقات وأدواتها",
+  "sub": "المستوى الأول · المشتقات — العقد الآجل والمستقبلي والخيار والمبادلة، والفرق بين البورصة وخارج البورصة، ووظائف التحوط والمضاربة والمراجحة.",
+  "tree": [
+   {
+    "t": "أنواع",
+    "kids": [
+     "آجل",
+     "مستقبلي",
+     "خيار",
+     "مبادلة"
+    ]
+   },
+   {
+    "t": "أسواق",
+    "kids": [
+     "بورصة",
+     "خارج البورصة"
+    ]
+   },
+   {
+    "t": "وظائف",
+    "kids": [
+     "تحوط",
+     "مضاربة",
+     "مراجحة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الخيار يمنح:",
+    "opts": [
+     "حقًا لا التزامًا",
+     "التزامًا",
+     "ملكية الأصل",
+     "قرضًا"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "في البورصة تنتقل مخاطرة الطرف المقابل إلى:",
+    "opts": [
+     "غرفة المقاصة",
+     "الوسيط",
+     "المُصدر",
+     "لا أحد"
+    ],
+    "a": 0,
+    "why": "مقاصة."
+   },
+   {
+    "q": "العقد الآجل يُتداول عادة:",
+    "opts": [
+     "خارج البورصة",
+     "في البورصة",
+     "في البنك المركزي",
+     "لا يُتداول"
+    ],
+    "a": 0,
+    "why": "OTC."
+   },
+   {
+    "q": "المشتق قيمته:",
+    "opts": [
+     "مشتقة من أصل",
+     "مستقلة",
+     "ثابتة",
+     "صفر دائمًا"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "المشتق قبل التكاليف:",
+    "opts": [
+     "صفر مجموع",
+     "مربح للطرفين",
+     "خاسر للطرفين",
+     "بلا قيمة"
+    ],
+    "a": 0,
+    "why": "جوهر."
+   },
+   {
+    "q": "المبادلة تعني:",
+    "opts": [
+     "تبادل تدفقات",
+     "بيع أصل",
+     "شراء سهم",
+     "إقراض"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "الهامش اليومي سمة:",
+    "opts": [
+     "العقود المستقبلية",
+     "الخيارات فقط",
+     "الآجلة فقط",
+     "المبادلات"
+    ],
+    "a": 0,
+    "why": "تصفية."
+   },
+   {
+    "q": "أحد استخدامات المشتقات:",
+    "opts": [
+     "التحوط",
+     "إلغاء المخاطرة كلها",
+     "ضمان الربح",
+     "تجنب الضرائب"
+    ],
+    "a": 0,
+    "why": "تحوط."
+   }
+  ]
+ },
+ "en": {
+  "title": "Derivative markets and instruments",
+  "sub": "Level I, derivatives - forwards, futures, options and swaps, exchange versus OTC trading, and hedging, speculation and arbitrage.",
+  "tree": [
+   {
+    "t": "Types",
+    "kids": [
+     "Forward",
+     "Future",
+     "Option",
+     "Swap"
+    ]
+   },
+   {
+    "t": "Markets",
+    "kids": [
+     "Exchange",
+     "OTC"
+    ]
+   },
+   {
+    "t": "Uses",
+    "kids": [
+     "Hedge",
+     "Speculate",
+     "Arbitrage"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "An option grants:",
+    "opts": [
+     "a right, not an obligation",
+     "an obligation",
+     "ownership",
+     "a loan"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "On an exchange, counterparty risk passes to:",
+    "opts": [
+     "the clearinghouse",
+     "the broker",
+     "the issuer",
+     "nobody"
+    ],
+    "a": 0,
+    "why": "Clearing."
+   },
+   {
+    "q": "Forwards usually trade:",
+    "opts": [
+     "over the counter",
+     "on an exchange",
+     "at the central bank",
+     "never"
+    ],
+    "a": 0,
+    "why": "OTC."
+   },
+   {
+    "q": "A derivative value is:",
+    "opts": [
+     "derived from an underlying",
+     "independent",
+     "fixed",
+     "always zero"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Before costs a derivative is:",
+    "opts": [
+     "zero-sum",
+     "profitable for both",
+     "a loss for both",
+     "worthless"
+    ],
+    "a": 0,
+    "why": "Nature."
+   },
+   {
+    "q": "A swap is:",
+    "opts": [
+     "an exchange of cash flows",
+     "a sale of an asset",
+     "a share purchase",
+     "a loan"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Daily margin is a feature of:",
+    "opts": [
+     "futures",
+     "options only",
+     "forwards only",
+     "swaps"
+    ],
+    "a": 0,
+    "why": "Settlement."
+   },
+   {
+    "q": "One use of derivatives is:",
+    "opts": [
+     "hedging",
+     "eliminating all risk",
+     "guaranteeing profit",
+     "tax avoidance"
+    ],
+    "a": 0,
+    "why": "Hedging."
+   }
+  ]
+ }
+}

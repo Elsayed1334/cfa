@@ -1,0 +1,529 @@
+{
+ "slug": "cf1-57",
+ "crumb_ar": "المستوى الأول · المشتقات",
+ "crumb_en": "Level I · Derivatives",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المعادلة والقيمة",
+   "Formula and value"
+  ],
+  [
+   "الأساس والتقارب",
+   "Basis and convergence"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "سعر العقد الآجل ليس توقعًا للسعر المستقبلي، بل سعر يوازن بين شراء الأصل الآن وشرائه لاحقًا. وأساسه: تكلفة الحمل."
+    },
+    {
+     "type": "p",
+     "t": "تكلفة الحمل = تكلفة التمويل + التخزين − العائد (توزيعات أو فائدة). وبهذا يتحدد السعر الآجل."
+    },
+    {
+     "type": "note",
+     "t": "سعر الآجل = السعر الفوري + تكلفة الحمل. لا توقع ولا تنبؤ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A forward price is not a forecast; it balances buying now versus later, driven by the cost of carry."
+    },
+    {
+     "type": "note",
+     "t": "Forward price = spot + cost of carry."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلة والقيمة",
+   "h_en": "Formula and value",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الآجل والقيمة",
+     "lines": [
+      [
+       "السعر الآجل = السعر الفوري × (١ + ر)^T (بلا دخل)",
+       "تسعير"
+      ],
+      [
+       "مع دخل: السعر الآجل = (السعر الفوري − قيمة الدخل الحالية) × (١ + ر)^T",
+       "تسعير"
+      ],
+      [
+       "قيمة العقد عند البداية = صفر",
+       "بداية"
+      ],
+      [
+       "مثال: فوري ١٠٠ و ر ٥٪ لسنة ⇒ آجل ١٠٥",
+       "مثال"
+      ],
+      [
+       "قيمة العقد لاحقًا = (السعر الفوري − السعر الآجل المتفق) ÷ (١+ر)^المتبقي",
+       "تقييم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المثال محسوب: ١٠٠ × ١٫٠٥ = ١٠٥."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Forward and value",
+     "lines": [
+      [
+       "Forward price = spot x (1 + r)^T with no income",
+       "Pricing"
+      ],
+      [
+       "With income: (spot - present value of income) x (1 + r)^T",
+       "Pricing"
+      ],
+      [
+       "Value at inception is zero",
+       "Inception"
+      ],
+      [
+       "Example: spot 100 with 5% for one year gives 105",
+       "Example"
+      ],
+      [
+       "Later value = (spot - agreed forward) / (1 + r)^remaining",
+       "Valuation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "100 x 1.05 = 105."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأساس والتقارب",
+   "h_en": "Basis and convergence",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأساس = السعر الفوري − السعر الآجل. ومع اقتراب الاستحقاق يتقلص الأساس حتى يصبح صفرًا عند التسليم (التقارب)."
+    },
+    {
+     "type": "table",
+     "title": "الحالة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "العلاقة",
+       "الأثر"
+      ],
+      [
+       "سوق طبيعي (contango)",
+       "آجل > فوري",
+       "تكلفة حمل موجبة"
+      ],
+      [
+       "سوق معكوس (backwardation)",
+       "آجل < فوري",
+       "عائد حمل مرتفع"
+      ],
+      [
+       "عند الاستحقاق",
+       "آجل = فوري",
+       "تقارب"
+      ],
+      [
+       "الأساس",
+       "فوري − آجل",
+       "يتقلص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الانعكاس (backwardation) يظهر عندما يكون عائد الأصل أو ندرته أعلى من تكلفة التمويل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Basis is spot minus forward, and it shrinks to zero at delivery (convergence)."
+    },
+    {
+     "type": "table",
+     "title": "Case",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Relation",
+       "Effect"
+      ],
+      [
+       "Contango",
+       "Forward above spot",
+       "Positive carry"
+      ],
+      [
+       "Backwardation",
+       "Forward below spot",
+       "High carry return"
+      ],
+      [
+       "At maturity",
+       "Forward equals spot",
+       "Convergence"
+      ],
+      [
+       "Basis",
+       "Spot minus forward",
+       "Shrinks"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Backwardation reflects a high asset yield or scarcity."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "سعر الآجل توقع",
+       "سعر توازن"
+      ],
+      [
+       "القيمة عند البداية موجبة",
+       "صفر"
+      ],
+      [
+       "الأساس ثابت",
+       "يتقلص"
+      ],
+      [
+       "contango يعني خسارة",
+       "تكلفة حمل"
+      ],
+      [
+       "الآجل = المستقبلي دائمًا",
+       "يختلفان بالتصفية والهامش"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "The forward price is a forecast",
+       "It is an equilibrium price"
+      ],
+      [
+       "Value at inception is positive",
+       "It is zero"
+      ],
+      [
+       "Basis is constant",
+       "It shrinks"
+      ],
+      [
+       "Contango means a loss",
+       "It is carry cost"
+      ],
+      [
+       "Forwards equal futures always",
+       "Settlement and margin differ"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تسعير العقود الآجلة والمستقبلية",
+  "sub": "المستوى الأول · المشتقات — تكلفة الحمل، والسعر الآجل، وقيمة العقد، والأساس والتقارب وcontango وbackwardation.",
+  "tree": [
+   {
+    "t": "تسعير",
+    "kids": [
+     "تكلفة حمل",
+     "فائدة",
+     "دخل"
+    ]
+   },
+   {
+    "t": "قيمة",
+    "kids": [
+     "عند البداية",
+     "لاحقًا"
+    ]
+   },
+   {
+    "t": "أساس",
+    "kids": [
+     "تقارب",
+     "contango",
+     "backwardation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "فوري ١٠٠ و ر ٥٪ لسنة ⇒ الآجل:",
+    "opts": [
+     "١٠٥",
+     "٩٥",
+     "١٠٠",
+     "١١٠"
+    ],
+    "a": 0,
+    "why": "١٠٠×١٫٠٥."
+   },
+   {
+    "q": "قيمة العقد عند البداية:",
+    "opts": [
+     "صفر",
+     "موجبة",
+     "سالبة",
+     "تساوي العلاوة"
+    ],
+    "a": 0,
+    "why": "توازن."
+   },
+   {
+    "q": "الأساس =",
+    "opts": [
+     "فوري − آجل",
+     "آجل − فوري",
+     "فوري + آجل",
+     "صفر دائمًا"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "عند الاستحقاق:",
+    "opts": [
+     "الآجل = الفوري",
+     "الآجل > الفوري",
+     "الآجل < الفوري",
+     "لا علاقة"
+    ],
+    "a": 0,
+    "why": "تقارب."
+   },
+   {
+    "q": "contango يعني:",
+    "opts": [
+     "آجل أعلى من فوري",
+     "آجل أقل",
+     "تساويًا",
+     "لا سوق"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "سعر الآجل:",
+    "opts": [
+     "سعر توازن لا توقع",
+     "توقع للسعر",
+     "سعر ثابت",
+     "سعر رسمي"
+    ],
+    "a": 0,
+    "why": "طبيعة."
+   },
+   {
+    "q": "تكلفة الحمل تشمل:",
+    "opts": [
+     "تمويلًا وتخزينًا ناقص العائد",
+     "العائد فقط",
+     "السعر الفوري",
+     "العمولة فقط"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "backwardation يظهر عند:",
+    "opts": [
+     "عائد أصل أعلى من تكلفة التمويل",
+     "فائدة صفرية",
+     "تخزين مرتفع",
+     "لا يظهر"
+    ],
+    "a": 0,
+    "why": "تفسير."
+   }
+  ]
+ },
+ "en": {
+  "title": "Pricing and valuation of forwards and futures",
+  "sub": "Level I, derivatives - cost of carry, the forward price, contract value, basis and convergence, contango and backwardation.",
+  "tree": [
+   {
+    "t": "Pricing",
+    "kids": [
+     "Cost of carry",
+     "Interest",
+     "Income"
+    ]
+   },
+   {
+    "t": "Value",
+    "kids": [
+     "At inception",
+     "Later"
+    ]
+   },
+   {
+    "t": "Basis",
+    "kids": [
+     "Convergence",
+     "Contango",
+     "Backwardation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Spot 100 with 5% for one year gives a forward price of:",
+    "opts": [
+     "105",
+     "95",
+     "100",
+     "110"
+    ],
+    "a": 0,
+    "why": "100x1.05."
+   },
+   {
+    "q": "The value at inception is:",
+    "opts": [
+     "zero",
+     "positive",
+     "negative",
+     "the premium"
+    ],
+    "a": 0,
+    "why": "Equilibrium."
+   },
+   {
+    "q": "Basis equals:",
+    "opts": [
+     "spot minus forward",
+     "forward minus spot",
+     "spot plus forward",
+     "always zero"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "At maturity:",
+    "opts": [
+     "forward equals spot",
+     "forward exceeds spot",
+     "forward is below spot",
+     "no relation"
+    ],
+    "a": 0,
+    "why": "Convergence."
+   },
+   {
+    "q": "Contango means:",
+    "opts": [
+     "forward above spot",
+     "forward below spot",
+     "equality",
+     "no market"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "The forward price is:",
+    "opts": [
+     "an equilibrium price, not a forecast",
+     "a forecast",
+     "fixed",
+     "official"
+    ],
+    "a": 0,
+    "why": "Nature."
+   },
+   {
+    "q": "Cost of carry includes:",
+    "opts": [
+     "financing and storage less income",
+     "income only",
+     "the spot price",
+     "commission only"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Backwardation appears when:",
+    "opts": [
+     "asset yield exceeds financing cost",
+     "rates are zero",
+     "storage is high",
+     "never"
+    ],
+    "a": 0,
+    "why": "Interpretation."
+   }
+  ]
+ }
+}
