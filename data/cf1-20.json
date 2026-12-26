@@ -1,0 +1,601 @@
+{
+ "slug": "cf1-20",
+ "crumb_ar": "المستوى الأول · الأخلاقيات",
+ "crumb_en": "Level I · Ethics",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "حالات على المعايير",
+   "Cases across the standards"
+  ],
+  [
+   "قواعد الحل السريع",
+   "Fast solving rules"
+  ],
+  [
+   "أخطاء شائعة في التطبيق",
+   "Common application errors"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "هذا الموضوع ليس معيارًا جديدًا، بل تدريب على التطبيق: تُعرض حالة، فتُحدد المعيار المنطبق، ثم الجزء، ثم القرار الصحيح."
+    },
+    {
+     "type": "p",
+     "t": "والطريقة التي تحل معظم أسئلة المستوى الأول: من المتأثر؟ ما المعلومة؟ هل أُفصح؟ هل الضغط يغيّر الرأي؟"
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أسئلة تكفي: من المتأثر، وما المعلومة، وهل أُفصح عنها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "This is application practice rather than a new standard: read a case, name the standard and part, then choose the right action."
+    },
+    {
+     "type": "note",
+     "t": "Who is affected, what is the information, was it disclosed."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالات على المعايير",
+   "h_en": "Cases across the standards",
+   "ar": [
+    {
+     "type": "table",
+     "title": "الحالة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "المعيار والجزء",
+       "القرار"
+      ],
+      [
+       "محلل يشتري سهمًا قبل نشر توصيته",
+       "VI أولوية المعاملات",
+       "مخالفة"
+      ],
+      [
+       "هدية سفر من مُصدِر",
+       "I الاستقلالية",
+       "رفض"
+      ],
+      [
+       "عرض أفضل سنة أداء",
+       "III عرض الأداء",
+       "تضليل"
+      ],
+      [
+       "مدير يطلب تغيير نتيجة التقييم",
+       "V استقلال الرأي",
+       "مقاومة وتوثيق"
+      ],
+      [
+       "نسخ نموذج زميل بلا إسناد",
+       "I الاستلال",
+       "مخالفة"
+      ],
+      [
+       "الإبلاغ عن مخالفة داخلية",
+       "IV الإبلاغ",
+       "تدرج داخلي"
+      ],
+      [
+       "الإشارة باعتماد المعهد",
+       "VII الإشارة",
+       "مخالفة"
+      ],
+      [
+       "أتعاب إحالة غير مفصح عنها",
+       "VI الإحالة",
+       "مخالفة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "لاحظ أن الحالة الواحدة قد تلمس أكثر من معيار؛ والمطلوب في الاختيار من متعدد هو الأدق لا الأشمل."
+    },
+    {
+     "type": "note",
+     "t": "اختر الأدق: «إفصاح» ليس صحيحًا دائمًا إذا كان المطلوب «رفض»."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Case",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Standard and part",
+       "Decision"
+      ],
+      [
+       "An analyst buys before publishing a recommendation",
+       "VI priority",
+       "A breach"
+      ],
+      [
+       "A travel gift from an issuer",
+       "I independence",
+       "Refuse"
+      ],
+      [
+       "Showing only the best year",
+       "III performance",
+       "Misleading"
+      ],
+      [
+       "A manager asks to change a rating",
+       "V independence",
+       "Resist and document"
+      ],
+      [
+       "Copying a colleague model uncredited",
+       "I plagiarism",
+       "A breach"
+      ],
+      [
+       "Reporting an internal breach",
+       "IV reporting",
+       "Escalate internally"
+      ],
+      [
+       "Implying institute endorsement",
+       "VII reference",
+       "A breach"
+      ],
+      [
+       "Undisclosed referral fees",
+       "VI referral",
+       "A breach"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Choose the most precise answer."
+    }
+   ]
+  },
+  {
+   "h_ar": "قواعد الحل السريع",
+   "h_en": "Fast solving rules",
+   "ar": [
+    {
+     "type": "table",
+     "title": "السؤال",
+     "head": "",
+     "rows": [
+      [
+       "إذا كان السؤال عن...",
+       "فكر في..."
+      ],
+      [
+       "هدية أو ضغط",
+       "I الاستقلالية والموضوعية"
+      ],
+      [
+       "معلومة عن عميل",
+       "III السرية"
+      ],
+      [
+       "توصية لعميل غير مناسب",
+       "III الملاءمة"
+      ],
+      [
+       "أداء مُبالغ",
+       "III عرض الأداء"
+      ],
+      [
+       "عمل مستقل",
+       "IV الولاء"
+      ],
+      [
+       "أساس التوصية",
+       "V الأساس المعقول"
+      ],
+      [
+       "ملكية شخصية",
+       "VI التعارض"
+      ],
+      [
+       "اسم الشهادة",
+       "VII الإشارة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذا الجدول يختصر نصف وقت الحل في أسئلة الأخلاقيات."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Question about",
+     "head": "",
+     "rows": [
+      [
+       "If the question is about",
+       "Think of"
+      ],
+      [
+       "A gift or pressure",
+       "I independence"
+      ],
+      [
+       "Client information",
+       "III confidentiality"
+      ],
+      [
+       "Unsuitable advice",
+       "III suitability"
+      ],
+      [
+       "Exaggerated performance",
+       "III presentation"
+      ],
+      [
+       "Independent work",
+       "IV loyalty"
+      ],
+      [
+       "Basis of a recommendation",
+       "V reasonable basis"
+      ],
+      [
+       "Personal holdings",
+       "VI conflicts"
+      ],
+      [
+       "Designation use",
+       "VII reference"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "This table halves solving time."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة في التطبيق",
+   "h_en": "Common application errors",
+   "ar": [
+    {
+     "type": "table",
+     "title": "الخطأ",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "التصحيح"
+      ],
+      [
+       "اختيار المعيار الأشمل بدل الأدق",
+       "الأدق"
+      ],
+      [
+       "«الإفصاح» حل لكل تعارض",
+       "ليس حين يمنع النظام الفعل"
+      ],
+      [
+       "اعتبار النية كافية",
+       "السلوك والمظهر"
+      ],
+      [
+       "إغفال أثر المعلومة",
+       "أثر على القرار"
+      ],
+      [
+       "تجاهل صاحب العمل",
+       "IV حاضر دائمًا"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أكثر خطأ: اختيار الإجابة الصحيحة عمومًا والخاطئة في هذه الحالة."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Error",
+     "head": "",
+     "rows": [
+      [
+       "Error",
+       "Correction"
+      ],
+      [
+       "Choosing the broadest standard",
+       "The most precise"
+      ],
+      [
+       "Disclosure fixes every conflict",
+       "Not where the act is barred"
+      ],
+      [
+       "Intent is enough",
+       "Conduct and appearance"
+      ],
+      [
+       "Ignoring information effect",
+       "Effect on the decision"
+      ],
+      [
+       "Ignoring the employer",
+       "IV always present"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The most common error is the generally right but case-wrong answer."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تطبيق المدونة والمعايير: المستوى الأول",
+  "sub": "المستوى الأول · الأخلاقيات — تدريب على التطبيق: حالات موزعة على المعايير السبعة، وقواعد الحل السريع، وأخطاء التطبيق الشائعة.",
+  "tree": [
+   {
+    "t": "طريقة",
+    "kids": [
+     "من المتأثر",
+     "المعلومة",
+     "الإفصاح"
+    ]
+   },
+   {
+    "t": "حالات",
+    "kids": [
+     "استقلالية",
+     "سرية",
+     "أداء",
+     "تعارض"
+    ]
+   },
+   {
+    "t": "قواعد",
+    "kids": [
+     "الأدق",
+     "المظهر"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "شراء سهم قبل نشر توصية به:",
+    "opts": [
+     "مخالفة للمعيار السادس",
+     "مسموح",
+     "مسموح بحذر",
+     "لا علاقة"
+    ],
+    "a": 0,
+    "why": "أولوية المعاملات."
+   },
+   {
+    "q": "هدية سفر من مُصدِر:",
+    "opts": [
+     "ترفض لتعارضها مع الاستقلالية",
+     "تقبل",
+     "تقبل مع إفصاح فقط",
+     "لا تهم"
+    ],
+    "a": 0,
+    "why": "استقلالية."
+   },
+   {
+    "q": "عرض سنة واحدة ممتازة:",
+    "opts": [
+     "تضليل في عرض الأداء",
+     "مسموح",
+     "تسويق",
+     "مطلوب"
+    ],
+    "a": 0,
+    "why": "كمال العرض."
+   },
+   {
+    "q": "طلب تغيير نتيجة التقييم بلا سبب:",
+    "opts": [
+     "يقاوم ويوثق",
+     "ينفذ",
+     "يؤجل",
+     "يفصح للعميل فقط"
+    ],
+    "a": 0,
+    "why": "استقلال الرأي."
+   },
+   {
+    "q": "نسخ نموذج زميل بلا إسناد:",
+    "opts": [
+     "استلال",
+     "مسموح داخليًا",
+     "توفير وقت",
+     "لا علاقة"
+    ],
+    "a": 0,
+    "why": "استلال."
+   },
+   {
+    "q": "اختيار المعيار في سؤال متعدد:",
+    "opts": [
+     "الأدق لا الأشمل",
+     "الأشمل",
+     "الأول في القائمة",
+     "الأخير"
+    ],
+    "a": 0,
+    "why": "دقة."
+   },
+   {
+    "q": "الإفصاح يحل التعارض:",
+    "opts": [
+     "إلا حين يمنع النظام الفعل نفسه",
+     "دائمًا",
+     "أبدًا",
+     "في البنوك فقط"
+    ],
+    "a": 0,
+    "why": "حدود."
+   },
+   {
+    "q": "مصلحة صاحب العمل عند التعارض مع العميل:",
+    "opts": [
+     "العميل أولًا",
+     "صاحب العمل أولًا",
+     "الأتعاب تحدد",
+     "الحجم يحدد"
+    ],
+    "a": 0,
+    "why": "ولاء."
+   }
+  ]
+ },
+ "en": {
+  "title": "Application of the Code and Standards: Level I",
+  "sub": "Level I, ethics - application practice: cases across the seven standards, fast solving rules, and common application errors.",
+  "tree": [
+   {
+    "t": "Method",
+    "kids": [
+     "Affected party",
+     "Information",
+     "Disclosure"
+    ]
+   },
+   {
+    "t": "Cases",
+    "kids": [
+     "Independence",
+     "Confidentiality",
+     "Performance",
+     "Conflicts"
+    ]
+   },
+   {
+    "t": "Rules",
+    "kids": [
+     "Most precise",
+     "Appearance"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Buying a stock before publishing a recommendation:",
+    "opts": [
+     "breaches Standard VI",
+     "is allowed",
+     "is allowed carefully",
+     "unrelated"
+    ],
+    "a": 0,
+    "why": "Priority."
+   },
+   {
+    "q": "A travel gift from an issuer:",
+    "opts": [
+     "is refused for independence",
+     "is accepted",
+     "accepted with disclosure only",
+     "irrelevant"
+    ],
+    "a": 0,
+    "why": "Independence."
+   },
+   {
+    "q": "Showing one excellent year:",
+    "opts": [
+     "misrepresents performance",
+     "is allowed",
+     "is marketing",
+     "is required"
+    ],
+    "a": 0,
+    "why": "Completeness."
+   },
+   {
+    "q": "An unjustified request to change a rating:",
+    "opts": [
+     "resist and document",
+     "comply",
+     "defer",
+     "disclose to the client only"
+    ],
+    "a": 0,
+    "why": "Independence."
+   },
+   {
+    "q": "Copying a colleague model uncredited:",
+    "opts": [
+     "plagiarism",
+     "fine internally",
+     "time saving",
+     "unrelated"
+    ],
+    "a": 0,
+    "why": "Plagiarism."
+   },
+   {
+    "q": "Choosing the standard in a multiple choice:",
+    "opts": [
+     "the most precise",
+     "the broadest",
+     "the first listed",
+     "the last"
+    ],
+    "a": 0,
+    "why": "Precision."
+   },
+   {
+    "q": "Disclosure resolves a conflict:",
+    "opts": [
+     "except where the act itself is barred",
+     "always",
+     "never",
+     "only in banks"
+    ],
+    "a": 0,
+    "why": "Limits."
+   },
+   {
+    "q": "Employer versus client interest:",
+    "opts": [
+     "client first",
+     "employer first",
+     "fees decide",
+     "size decides"
+    ],
+    "a": 0,
+    "why": "Loyalty."
+   }
+  ]
+ }
+}
