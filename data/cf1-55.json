@@ -1,0 +1,513 @@
+{
+ "slug": "cf1-55",
+ "crumb_ar": "المستوى الأول · الدخل الثابت",
+ "crumb_en": "Level I · Fixed income",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "النظريات الثلاث",
+   "The three theories"
+  ],
+  [
+   "الفروق والسبريد",
+   "Spreads"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "منحنى العائد يرسم العائد على الاستحقاقات المختلفة لنفس المُصدر. وشكله يقول شيئًا عن توقعات السوق: صاعد، أو مقلوب، أو مسطح."
+    },
+    {
+     "type": "p",
+     "t": "والمنحنى المقلوب (عائد قصير أعلى من طويل) ارتبط تاريخيًا بتباطؤ اقتصادي، لكنه مؤشر لا نبوءة."
+    },
+    {
+     "type": "note",
+     "t": "المنحنى يعبّر عن توقعات الفائدة والتضخم، لا عن نوايا البنك المركزي وحده."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The yield curve plots yield against maturity for one issuer; its shape is upward, inverted or flat."
+    },
+    {
+     "type": "note",
+     "t": "An inverted curve has historically preceded slowdowns but is not a prophecy."
+    }
+   ]
+  },
+  {
+   "h_ar": "النظريات الثلاث",
+   "h_en": "The three theories",
+   "ar": [
+    {
+     "type": "table",
+     "title": "النظرية",
+     "head": "",
+     "rows": [
+      [
+       "النظرية",
+       "التفسير",
+       "الشكل المتوقع"
+      ],
+      [
+       "التوقعات الصرفة",
+       "المنحنى يعكس توقع الفائدة المستقبلية",
+       "أي شكل"
+      ],
+      [
+       "تفضيل السيولة",
+       "المستثمر يطلب علاوة للأجل الأطول",
+       "صاعد عادة"
+      ],
+      [
+       "تجزئة السوق",
+       "كل استحقاق سوقه وعرضه وطلبه",
+       "أي شكل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "النظريات ليست بدائل تامة: كل منها يفسر جزءًا من الشكل."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Theory",
+     "head": "",
+     "rows": [
+      [
+       "Theory",
+       "Explanation",
+       "Expected shape"
+      ],
+      [
+       "Pure expectations",
+       "The curve reflects expected future rates",
+       "Any shape"
+      ],
+      [
+       "Liquidity preference",
+       "Investors demand a premium for longer terms",
+       "Usually upward"
+      ],
+      [
+       "Market segmentation",
+       "Each maturity has its own supply and demand",
+       "Any shape"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Each theory explains part of the shape."
+    }
+   ]
+  },
+  {
+   "h_ar": "الفروق والسبريد",
+   "h_en": "Spreads",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "السبريد",
+     "lines": [
+      [
+       "سبريد العائد = عائد السند − عائد مرجعي (حكومي)",
+       "تعريف"
+      ],
+      [
+       "عائد ٨٪ ومرجع ٥٪ ⇒ سبريد ٣٪ = ٣٠٠ نقطة أساس",
+       "مثال"
+      ],
+      [
+       "سبريد أوسع ⇒ مخاطرة ائتمانية أو سيولة أعلى",
+       "تفسير"
+      ],
+      [
+       "سبريد المدة الصفرية يُقاس على منحنى الخزانة",
+       "تطبيق"
+      ],
+      [
+       "اتساع السبريد في الأزمات يسبق تعثرًا",
+       "إشارة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "النقطة الأساس = ٠٫٠١٪؛ ٣٪ تساوي ٣٠٠ نقطة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Spreads",
+     "lines": [
+      [
+       "Spread = bond yield - benchmark yield",
+       "Definition"
+      ],
+      [
+       "A yield of 8% against a 5% benchmark is a 300 basis point spread",
+       "Example"
+      ],
+      [
+       "A wider spread means more credit or liquidity risk",
+       "Interpretation"
+      ],
+      [
+       "Zero-volatility spread is measured off the Treasury curve",
+       "Application"
+      ],
+      [
+       "Spreads widen before defaults in stress",
+       "Signal"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "One basis point is 0.01%."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "المنحنى المقلوب يعني ركودًا مؤكدًا",
+       "إشارة لا نبوءة"
+      ],
+      [
+       "كل المنحنيات صاعدة",
+       "ثلاثة أشكال"
+      ],
+      [
+       "السبريد = العائد",
+       "فرق عن مرجع"
+      ],
+      [
+       "نقطة الأساس ١٪",
+       "٠٫٠١٪"
+      ],
+      [
+       "نظرية واحدة تفسر كل شيء",
+       "ثلاث نظريات"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "An inverted curve means recession for sure",
+       "A signal, not a prophecy"
+      ],
+      [
+       "All curves slope up",
+       "Three shapes"
+      ],
+      [
+       "The spread is the yield",
+       "A difference from a benchmark"
+      ],
+      [
+       "A basis point is 1%",
+       "0.01%"
+      ],
+      [
+       "One theory explains all",
+       "Three theories"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "هيكل الفائدة ومنحنى العائد والسبريد",
+  "sub": "المستوى الأول · الدخل الثابت — أشكال منحنى العائد، والنظريات الثلاث (التوقعات وتفضيل السيولة وتجزئة السوق)، وسبريد العائد والنقاط الأساسية.",
+  "tree": [
+   {
+    "t": "أشكال",
+    "kids": [
+     "صاعد",
+     "مقلوب",
+     "مسطح"
+    ]
+   },
+   {
+    "t": "نظريات",
+    "kids": [
+     "توقعات",
+     "سيولة",
+     "تجزئة"
+    ]
+   },
+   {
+    "t": "سبريد",
+    "kids": [
+     "نقاط أساس",
+     "ائتمان",
+     "سيولة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "المنحنى المقلوب يعني:",
+    "opts": [
+     "عائد قصير أعلى من طويل",
+     "عائد طويل أعلى",
+     "عائدين متساويين",
+     "لا عائد"
+    ],
+    "a": 0,
+    "why": "شكل."
+   },
+   {
+    "q": "عائد ٨٪ ومرجع ٥٪ ⇒ السبريد:",
+    "opts": [
+     "٣٠٠ نقطة أساس",
+     "٨ نقاط",
+     "٥ نقاط",
+     "١٣٪"
+    ],
+    "a": 0,
+    "why": "٣٪."
+   },
+   {
+    "q": "النقطة الأساس تساوي:",
+    "opts": [
+     "٠٫٠١٪",
+     "١٪",
+     "٠٫١٪",
+     "١٠٪"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "تفضيل السيولة يفسر:",
+    "opts": [
+     "صعود المنحنى عادة",
+     "انقلابه دائمًا",
+     "استواءه",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "علاوة أجل."
+   },
+   {
+    "q": "سبريد أوسع يعني:",
+    "opts": [
+     "مخاطرة أعلى",
+     "أمانًا أعلى",
+     "لا علاقة",
+     "سيولة أعلى"
+    ],
+    "a": 0,
+    "why": "تفسير."
+   },
+   {
+    "q": "نظرية تجزئة السوق ترى:",
+    "opts": [
+     "لكل استحقاق سوقه",
+     "المنحنى يعكس التوقعات فقط",
+     "لا علاوة أجل",
+     "المنحنى ثابت"
+    ],
+    "a": 0,
+    "why": "تجزئة."
+   },
+   {
+    "q": "المنحنى المقلوب تاريخيًا:",
+    "opts": [
+     "يسبق تباطؤًا",
+     "يسبق ازدهارًا",
+     "لا معنى له",
+     "يعني تعثرًا مؤكدًا"
+    ],
+    "a": 0,
+    "why": "إشارة."
+   },
+   {
+    "q": "المنحنى يُرسم لـ:",
+    "opts": [
+     "نفس المُصدر باستحقاقات مختلفة",
+     "مُصدرين مختلفين",
+     "سند واحد",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   }
+  ]
+ },
+ "en": {
+  "title": "Yield curve and spreads",
+  "sub": "Level I, fixed income - yield curve shapes, the three theories (expectations, liquidity preference, segmentation), and yield spreads and basis points.",
+  "tree": [
+   {
+    "t": "Shapes",
+    "kids": [
+     "Upward",
+     "Inverted",
+     "Flat"
+    ]
+   },
+   {
+    "t": "Theories",
+    "kids": [
+     "Expectations",
+     "Liquidity",
+     "Segmentation"
+    ]
+   },
+   {
+    "t": "Spreads",
+    "kids": [
+     "Basis points",
+     "Credit",
+     "Liquidity"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "An inverted curve means:",
+    "opts": [
+     "short yields above long yields",
+     "long above short",
+     "equal yields",
+     "no yield"
+    ],
+    "a": 0,
+    "why": "Shape."
+   },
+   {
+    "q": "A yield of 8% against a 5% benchmark is a spread of:",
+    "opts": [
+     "300 basis points",
+     "8 points",
+     "5 points",
+     "13%"
+    ],
+    "a": 0,
+    "why": "3%."
+   },
+   {
+    "q": "A basis point equals:",
+    "opts": [
+     "0.01%",
+     "1%",
+     "0.1%",
+     "10%"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Liquidity preference explains:",
+    "opts": [
+     "the usual upward slope",
+     "permanent inversion",
+     "flatness",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Term premium."
+   },
+   {
+    "q": "A wider spread means:",
+    "opts": [
+     "higher risk",
+     "more safety",
+     "no relation",
+     "more liquidity"
+    ],
+    "a": 0,
+    "why": "Interpretation."
+   },
+   {
+    "q": "Market segmentation holds that:",
+    "opts": [
+     "each maturity has its own market",
+     "the curve reflects expectations only",
+     "there is no term premium",
+     "the curve is fixed"
+    ],
+    "a": 0,
+    "why": "Segmentation."
+   },
+   {
+    "q": "Historically an inverted curve:",
+    "opts": [
+     "precedes slowdowns",
+     "precedes booms",
+     "means nothing",
+     "means certain default"
+    ],
+    "a": 0,
+    "why": "Signal."
+   },
+   {
+    "q": "The curve is plotted for:",
+    "opts": [
+     "one issuer across maturities",
+     "different issuers",
+     "one bond",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Definition."
+   }
+  ]
+ }
+}

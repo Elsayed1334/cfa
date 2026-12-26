@@ -99,7 +99,8 @@ PARTS = [
      ('cf1-51','خصائص السندات وأنواع المُصدرين','Fixed-income features'),
      ('cf1-52','تقييم السندات والعائد حتى الاستحقاق','Bond valuation and yields'),
      ('cf1-53','المدة ومخاطرة أسعار الفائدة','Duration and interest-rate risk'),
-     ('cf1-54','تحليل الائتمان والتصنيفات','Credit analysis and ratings')
+     ('cf1-54','تحليل الائتمان والتصنيفات','Credit analysis and ratings'),
+     ('cf1-55','هيكل الفائدة ومنحنى العائد والسبريد','Yield curve and spreads')
    ]},
    {'k':'H','ar':'المشتقات وإدارة المخاطر','en':'Derivatives and risk management','pct':'6–9','topics':[
      ('cf1-56','أدوات المشتقات وأسواقها','Derivative instrument and market features'),
