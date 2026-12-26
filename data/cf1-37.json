@@ -1,0 +1,656 @@
+{
+ "slug": "cf1-37",
+ "crumb_ar": "المستوى الأول · تحليل القوائم",
+ "crumb_en": "Level I · Financial analysis",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "السندات والإيجارات",
+   "Bonds and leases"
+  ],
+  [
+   "حقوق الملكية والمكافآت",
+   "Equity and compensation"
+  ],
+  [
+   "التحليل والمقارنة",
+   "Analysis and comparison"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الالتزامات طويلة الأجل وحقوق الملكية هما كيف تُموَّل الأصول. وتحليلها يجيب: ما تكلفة التمويل؟ وما شروطه؟ وهل هناك التزامات خارج الميزانية؟"
+    },
+    {
+     "type": "p",
+     "t": "والمحور العملي: السندات والإيجارات والمعاشات والالتزامات المحتملة، ثم الأسهم الممتازة وخيارات الموظفين."
+    },
+    {
+     "type": "note",
+     "t": "اسأل عن الالتزام خارج الميزانية قبل أن تحكم على المديونية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Long-term liabilities and equity show how assets are financed: cost, terms and off-balance-sheet obligations."
+    },
+    {
+     "type": "note",
+     "t": "Check off-balance-sheet obligations first."
+    }
+   ]
+  },
+  {
+   "h_ar": "السندات والإيجارات",
+   "h_en": "Bonds and leases",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السند يُقاس بالتكلفة المطفأة: القيمة الدفترية تتحرك نحو القيمة الاسمية مع كل فترة. والإيجار يُعترف به أصل حق استخدام والتزام، فيرفع المديونية الظاهرة."
+    },
+    {
+     "type": "table",
+     "title": "البند",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "الأثر التحليلي",
+       "ملاحظة"
+      ],
+      [
+       "سند بخصم",
+       "مديونية أقل من الاسمية",
+       "تُطفأ",
+       ""
+      ],
+      [
+       "سند بعلاوة",
+       "أعلى",
+       "تُطفأ"
+      ],
+      [
+       "إيجار تمويلي",
+       "أصل والتزام",
+       "يرفع المديونية"
+      ],
+      [
+       "إيجار تشغيلي قصير",
+       "معفى أحيانًا",
+       "قارن السياسة"
+      ],
+      [
+       "ضمانات",
+       "التزام محتمل",
+       "إفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "من يقارن مديونية شركتين بلا مقارنة سياسة الإيجار يقارن رقمين غير متماثلين."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A bond is measured at amortised cost, moving toward face; a lease is recognised as a right of use asset and a liability, raising apparent leverage."
+    },
+    {
+     "type": "table",
+     "title": "Item",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Analytical effect",
+       "Note"
+      ],
+      [
+       "Discount bond",
+       "Carrying below face",
+       "Amortised"
+      ],
+      [
+       "Premium bond",
+       "Above face",
+       "Amortised"
+      ],
+      [
+       "Finance lease",
+       "Asset and liability",
+       "Raises leverage"
+      ],
+      [
+       "Short operating lease",
+       "Sometimes exempt",
+       "Compare policy"
+      ],
+      [
+       "Guarantees",
+       "Contingent",
+       "Disclosed"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Compare lease policies before comparing leverage."
+    }
+   ]
+  },
+  {
+   "h_ar": "حقوق الملكية والمكافآت",
+   "h_en": "Equity and compensation",
+   "ar": [
+    {
+     "type": "p",
+     "t": "حقوق الملكية تشمل رأس المال وعلاوة الإصدار والاحتياطيات والأرباح المحتجزة والأسهم الممتازة. وخيارات الموظفين تُقاس بالقيمة العادلة عند المنح وتُعترف على فترة الاستحقاق."
+    },
+    {
+     "type": "table",
+     "title": "البند",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "المعالجة",
+       "ملاحظة"
+      ],
+      [
+       "أسهم خزينة",
+       "تُطرح من حقوق الملكية",
+       "لا توزيعات"
+      ],
+      [
+       "أسهم ممتازة",
+       "دين اقتصادي أحيانًا",
+       "تُحلل كوسيط"
+      ],
+      [
+       "خيارات موظفين",
+       "قيمة عادلة على الاستحقاق",
+       "تخفيف محتمل"
+      ],
+      [
+       "توزيعات",
+       "من الأرباح المحتجزة",
+       "استدامة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "السهم الممتاز يُحلل كدين اقتصاديًا إذا كان توزيعه ثابتًا وله أولوية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Equity includes capital, share premium, reserves, retained earnings and preferred shares; employee options are measured at grant date fair value over vesting."
+    },
+    {
+     "type": "table",
+     "title": "Item",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Treatment",
+       "Note"
+      ],
+      [
+       "Treasury shares",
+       "Deducted from equity",
+       "No dividends"
+      ],
+      [
+       "Preferred",
+       "Sometimes economic debt",
+       "Analyse as hybrid"
+      ],
+      [
+       "Employee options",
+       "Fair value over vesting",
+       "Potential dilution"
+      ],
+      [
+       "Dividends",
+       "From retained earnings",
+       "Sustainability"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Preferred can be economic debt."
+    }
+   ]
+  },
+  {
+   "h_ar": "التحليل والمقارنة",
+   "h_en": "Analysis and comparison",
+   "ar": [
+    {
+     "type": "p",
+     "t": "يُحلل التمويل بـ: تكلفة الدين بعد الضريبة، ومتوسط الأجل، وغطاء الفائدة، وصافي الدين إلى حقوق الملكية. وتُضاف الالتزامات خارج الميزانية عند الحاجة للمقارنة."
+    },
+    {
+     "type": "table",
+     "title": "المؤشر",
+     "head": "",
+     "rows": [
+      [
+       "المؤشر",
+       "المعادلة",
+       "ما يقيسه"
+      ],
+      [
+       "صافي الدين/الملكية",
+       "(دين − نقد) ÷ حقوق ملكية",
+       "رفع مالي"
+      ],
+      [
+       "غطاء الفائدة",
+       "ربح تشغيلي ÷ فوائد",
+       "خدمة الدين"
+      ],
+      [
+       "تكلفة الدين بعد الضريبة",
+       "الفائدة × (١ − ضريبة)",
+       "تكلفة فعلية"
+      ],
+      [
+       "متوسط الأجل",
+       "وزن زمني للاستحقاقات",
+       "مخاطر تجديد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الدين الرخيص قصير الأجل قد يكون أخطر من دين أعلى تكلفة وأطول أجلًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Financing is analysed by after-tax cost, maturity, interest cover and net debt to equity, adding off-balance-sheet items where needed."
+    },
+    {
+     "type": "table",
+     "title": "Ratio",
+     "head": "",
+     "rows": [
+      [
+       "Ratio",
+       "Formula",
+       "Measures"
+      ],
+      [
+       "Net debt/equity",
+       "(debt - cash) / equity",
+       "Leverage"
+      ],
+      [
+       "Interest cover",
+       "Operating profit / interest",
+       "Debt service"
+      ],
+      [
+       "After-tax cost",
+       "Interest x (1 - tax)",
+       "Effective cost"
+      ],
+      [
+       "Average maturity",
+       "Weighted maturities",
+       "Refinancing risk"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Cheap short debt can be riskier than dear long debt."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "الإيجار التشغيلي بلا أثر",
+       "يرفع المديونية عند الاعتراف"
+      ],
+      [
+       "السهم الممتاز ملكية خالصة",
+       "وسيط يُحلل كدين أحيانًا"
+      ],
+      [
+       "الدين الرخيص أفضل",
+       "راجع الأجل"
+      ],
+      [
+       "الالتزام المحتمل غير مهم",
+       "يُفصح ويُقيّم"
+      ],
+      [
+       "أسهم الخزينة أصل",
+       "تُطرح من الملكية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Operating leases have no effect",
+       "Recognised leases raise leverage"
+      ],
+      [
+       "Preferred is pure equity",
+       "A hybrid, sometimes debt"
+      ],
+      [
+       "Cheaper debt is better",
+       "Check maturity"
+      ],
+      [
+       "Contingent liabilities do not matter",
+       "Disclosed and assessed"
+      ],
+      [
+       "Treasury shares are an asset",
+       "Deducted from equity"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الالتزامات طويلة الأجل وحقوق الملكية",
+  "sub": "المستوى الأول · تحليل القوائم — قياس السندات والإيجارات وأثرها على المديونية، ومكونات حقوق الملكية والأسهم الممتازة وخيارات الموظفين، ومؤشرات تكلفة الدين وأجله وغطائه.",
+  "tree": [
+   {
+    "t": "دين",
+    "kids": [
+     "سندات",
+     "إيجار",
+     "ضمانات"
+    ]
+   },
+   {
+    "t": "ملكية",
+    "kids": [
+     "أسهم",
+     "خزينة",
+     "ممتازة",
+     "خيارات"
+    ]
+   },
+   {
+    "t": "تحليل",
+    "kids": [
+     "تكلفة",
+     "أجل",
+     "غطاء"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "السند بخصم يُقاس:",
+    "opts": [
+     "بالتكلفة المطفأة نحو الاسمية",
+     "بالقيمة الاسمية",
+     "بالقيمة العادلة دائمًا",
+     "بلا قياس"
+    ],
+    "a": 0,
+    "why": "إطفاء."
+   },
+   {
+    "q": "الاعتراف بالإيجار:",
+    "opts": [
+     "يرفع المديونية الظاهرة",
+     "لا أثر",
+     "يخفضها",
+     "يلغي الأصول"
+    ],
+    "a": 0,
+    "why": "أصل والتزام."
+   },
+   {
+    "q": "أسهم الخزينة:",
+    "opts": [
+     "تُطرح من حقوق الملكية",
+     "أصل",
+     "توزيعات",
+     "التزام"
+    ],
+    "a": 0,
+    "why": "طرح."
+   },
+   {
+    "q": "السهم الممتاز:",
+    "opts": [
+     "قد يُحلل كدين اقتصادي",
+     "ملكية خالصة",
+     "التزام قانوني",
+     "لا قيمة"
+    ],
+    "a": 0,
+    "why": "وسيط."
+   },
+   {
+    "q": "غطاء الفائدة =",
+    "opts": [
+     "ربح تشغيلي ÷ فوائد",
+     "دين ÷ ملكية",
+     "نقد ÷ دين",
+     "ربح ÷ إيراد"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "دين قصير رخيص:",
+    "opts": [
+     "قد يكون أخطر من طويل أعلى تكلفة",
+     "أفضل دائمًا",
+     "لا مخاطرة",
+     "ممنوع"
+    ],
+    "a": 0,
+    "why": "تجديد."
+   },
+   {
+    "q": "خيارات الموظفين تُعترف:",
+    "opts": [
+     "على فترة الاستحقاق بالقيمة العادلة",
+     "عند البيع",
+     "بلا قياس",
+     "عند الإلغاء فقط"
+    ],
+    "a": 0,
+    "why": "استحقاق."
+   },
+   {
+    "q": "الالتزامات المحتملة:",
+    "opts": [
+     "تُفصح ويُقيّم أثرها",
+     "تُهمل",
+     "تُعترف دائمًا",
+     "سرية"
+    ],
+    "a": 0,
+    "why": "إفصاح."
+   }
+  ]
+ },
+ "en": {
+  "title": "Topics in long-term liabilities and equity",
+  "sub": "Level I, financial analysis - measuring bonds and leases and their effect on leverage, the components of equity with preferred shares and employee options, and cost, maturity and coverage indicators.",
+  "tree": [
+   {
+    "t": "Debt",
+    "kids": [
+     "Bonds",
+     "Leases",
+     "Guarantees"
+    ]
+   },
+   {
+    "t": "Equity",
+    "kids": [
+     "Shares",
+     "Treasury",
+     "Preferred",
+     "Options"
+    ]
+   },
+   {
+    "t": "Analysis",
+    "kids": [
+     "Cost",
+     "Maturity",
+     "Cover"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A discount bond is measured:",
+    "opts": [
+     "at amortised cost toward face",
+     "at face",
+     "always at fair value",
+     "without measurement"
+    ],
+    "a": 0,
+    "why": "Amortisation."
+   },
+   {
+    "q": "Lease recognition:",
+    "opts": [
+     "raises apparent leverage",
+     "has no effect",
+     "lowers it",
+     "removes assets"
+    ],
+    "a": 0,
+    "why": "Asset and liability."
+   },
+   {
+    "q": "Treasury shares:",
+    "opts": [
+     "are deducted from equity",
+     "are an asset",
+     "receive dividends",
+     "are a liability"
+    ],
+    "a": 0,
+    "why": "Deduction."
+   },
+   {
+    "q": "Preferred shares:",
+    "opts": [
+     "may be analysed as economic debt",
+     "are pure equity",
+     "a legal liability",
+     "worthless"
+    ],
+    "a": 0,
+    "why": "Hybrid."
+   },
+   {
+    "q": "Interest cover =",
+    "opts": [
+     "operating profit / interest",
+     "debt / equity",
+     "cash / debt",
+     "profit / revenue"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Cheap short-term debt:",
+    "opts": [
+     "may be riskier than dear long debt",
+     "is always better",
+     "carries no risk",
+     "is banned"
+    ],
+    "a": 0,
+    "why": "Refinancing."
+   },
+   {
+    "q": "Employee options are recognised:",
+    "opts": [
+     "over vesting at fair value",
+     "on sale",
+     "without measurement",
+     "only on cancellation"
+    ],
+    "a": 0,
+    "why": "Vesting."
+   },
+   {
+    "q": "Contingent liabilities:",
+    "opts": [
+     "are disclosed and assessed",
+     "are ignored",
+     "always recognised",
+     "are secret"
+    ],
+    "a": 0,
+    "why": "Disclosure."
+   }
+  ]
+ }
+}

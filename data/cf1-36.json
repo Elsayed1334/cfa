@@ -1,0 +1,661 @@
+{
+ "slug": "cf1-36",
+ "crumb_ar": "المستوى الأول · تحليل القوائم",
+ "crumb_en": "Level I · Financial analysis",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأبواب الثلاثة",
+   "The three sections"
+  ],
+  [
+   "الطرق والتصنيفات",
+   "Methods and classifications"
+  ],
+  [
+   "مؤشرات التدفق النقدي",
+   "Cash flow ratios"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قائمة التدفقات النقدية تترجم الربح إلى نقد فعلي في ثلاثة أبواب: التشغيل، والاستثمار، والتمويل. وهي أقوى مضاد لتجميل القوائم لأن النقد أصعب في التلاعب من الربح."
+    },
+    {
+     "type": "p",
+     "t": "والمفتاح التحليلي: التشغيل يجب أن يكون موجبًا ومستدامًا. الربح بلا نقد تشغيلي مؤشر إنذار."
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أبواب: تشغيل (+) واستثمار (−) وتمويل (±). والتحليل يبدأ من التشغيل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The cash flow statement translates profit into cash across operating, investing and financing activities, and is the strongest antidote to window dressing."
+    },
+    {
+     "type": "note",
+     "t": "Operating, investing, financing."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأبواب الثلاثة",
+   "h_en": "The three sections",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التشغيل: النقد من النشاط الأساسي. الاستثمار: شراء وبيع الأصول والاستثمارات. التمويل: الاقتراض والسداد وإصدار الأسهم والتوزيعات."
+    },
+    {
+     "type": "table",
+     "title": "الباب",
+     "head": "",
+     "rows": [
+      [
+       "الباب",
+       "يشمل",
+       "ملاحظة"
+      ],
+      [
+       "تشغيل",
+       "تحصيلات ومدفوعات النشاط",
+       "يجب أن يكون موجبًا"
+      ],
+      [
+       "استثمار",
+       "أصول وشركات",
+       "سالب في النمو"
+      ],
+      [
+       "تمويل",
+       "قروض وتوزيعات وأسهم",
+       "يعكس سياسة التمويل"
+      ],
+      [
+       "صافي التغير",
+       "مجموع الأبواب",
+       "يُطابق النقد"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتدفق التشغيلي السالب في شركة نامية قد يكون مقبولًا مؤقتًا، لكنه في شركة ناضجة إشارة إلى مشكلة في رأس المال العامل أو في جودة الأرباح."
+    },
+    {
+     "type": "note",
+     "t": "التدفق التشغيلي السالب ليس جريمة دائمًا: سياق النمو يفسره."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Operating is cash from the core business, investing is asset and investment purchases and sales, financing is borrowing, repayment, issuance and dividends."
+    },
+    {
+     "type": "table",
+     "title": "Section",
+     "head": "",
+     "rows": [
+      [
+       "Section",
+       "Includes",
+       "Note"
+      ],
+      [
+       "Operating",
+       "Collections and payments",
+       "Should be positive"
+      ],
+      [
+       "Investing",
+       "Assets and businesses",
+       "Negative in growth"
+      ],
+      [
+       "Financing",
+       "Debt, dividends, equity",
+       "Financing policy"
+      ],
+      [
+       "Net change",
+       "The sum",
+       "Ties to cash"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Negative operating cash is not always a fault."
+    }
+   ]
+  },
+  {
+   "h_ar": "الطرق والتصنيفات",
+   "h_en": "Methods and classifications",
+   "ar": [
+    {
+     "type": "p",
+     "t": "طريقتان للعرض: المباشرة (التحصيلات والمدفوعات) وغير المباشرة (تبدأ من صافي الربح وتعدله بالبنود غير النقدية وتغيرات رأس المال العامل). والتصنيف قد يختلف بين المعايير: الفوائد والتوزيعات."
+    },
+    {
+     "type": "table",
+     "title": "البند",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "تصنيف شائع",
+       "ملاحظة"
+      ],
+      [
+       "فوائد مدفوعة",
+       "تشغيل أو تمويل",
+       "بحسب المعيار"
+      ],
+      [
+       "فوائد مقبوضة",
+       "تشغيل أو استثمار",
+       "بحسب المعيار"
+      ],
+      [
+       "توزيعات مدفوعة",
+       "تمويل",
+       "الأشهر"
+      ],
+      [
+       "ضريبة",
+       "تشغيل",
+       "إلا إذا ارتبطت ببند استثماري"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الفرق في تصنيف الفوائد يغيّر التدفق التشغيلي: قارن الشركات بنفس التصنيف."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Two presentation methods: direct and indirect; classification of interest and dividends may differ between standards."
+    },
+    {
+     "type": "table",
+     "title": "Item",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Common classification",
+       "Note"
+      ],
+      [
+       "Interest paid",
+       "Operating or financing",
+       "Per standard"
+      ],
+      [
+       "Interest received",
+       "Operating or investing",
+       "Per standard"
+      ],
+      [
+       "Dividends paid",
+       "Financing",
+       "Most common"
+      ],
+      [
+       "Tax",
+       "Operating",
+       "Unless tied to investing"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Interest classification changes operating cash flow."
+    }
+   ]
+  },
+  {
+   "h_ar": "مؤشرات التدفق النقدي",
+   "h_en": "Cash flow ratios",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المؤشرات: التدفق التشغيلي إلى صافي الربح (جودة الأرباح)، والتدفق الحر (تشغيلي − إنفاق رأسمالي)، والتدفق التشغيلي إلى الالتزامات، وإلى التوزيعات."
+    },
+    {
+     "type": "table",
+     "title": "المؤشر",
+     "head": "",
+     "rows": [
+      [
+       "المؤشر",
+       "المعادلة",
+       "ما يقيسه"
+      ],
+      [
+       "جودة الأرباح",
+       "تشغيلي ÷ صافي الربح",
+       "قرب الربح من النقد"
+      ],
+      [
+       "التدفق الحر",
+       "تشغيلي − إنفاق رأسمالي",
+       "متاح للموزعين والدائنين"
+      ],
+      [
+       "تغطية الالتزامات",
+       "تشغيلي ÷ الالتزامات",
+       "قدرة السداد"
+      ],
+      [
+       "تغطية التوزيعات",
+       "تشغيلي ÷ التوزيعات",
+       "استدامة التوزيع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مؤشر جودة الأرباح أقل من ١ باستمرار يعني أرباحًا على ورق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Ratios: operating cash to net income, free cash flow, operating cash to liabilities and to dividends."
+    },
+    {
+     "type": "table",
+     "title": "Ratio",
+     "head": "",
+     "rows": [
+      [
+       "Ratio",
+       "Formula",
+       "Measures"
+      ],
+      [
+       "Earnings quality",
+       "Operating / net income",
+       "Cash backing"
+      ],
+      [
+       "Free cash flow",
+       "Operating less capex",
+       "Available to claimholders"
+      ],
+      [
+       "Debt coverage",
+       "Operating / liabilities",
+       "Repayment"
+      ],
+      [
+       "Dividend cover",
+       "Operating / dividends",
+       "Sustainability"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A persistently sub-1 earnings quality ratio means paper profits."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "التدفق التشغيلي = الربح",
+       "مختلفان"
+      ],
+      [
+       "تصنيف الفوائد موحد",
+       "يختلف بالمعيار"
+      ],
+      [
+       "التدفق السالب دائمًا سيئ",
+       "بحسب السياق"
+      ],
+      [
+       "التدفق الحر = التشغيلي",
+       "يُخصم الإنفاق الرأسمالي"
+      ],
+      [
+       "التوزيعات من التدفق الحر دائمًا",
+       "راجع الاستدامة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Operating cash equals profit",
+       "They differ"
+      ],
+      [
+       "Interest classification is uniform",
+       "Varies by standard"
+      ],
+      [
+       "Negative cash is always bad",
+       "Context matters"
+      ],
+      [
+       "Free cash equals operating",
+       "Capex is deducted"
+      ],
+      [
+       "Dividends always come from free cash",
+       "Check sustainability"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تحليل قائمة التدفقات النقدية",
+  "sub": "المستوى الأول · تحليل القوائم — الأبواب الثلاثة، والطريقتان المباشرة وغير المباشرة، وأثر تصنيف الفوائد والتوزيعات، ومؤشرات جودة الأرباح والتدفق الحر والتغطية.",
+  "tree": [
+   {
+    "t": "أبواب",
+    "kids": [
+     "تشغيل",
+     "استثمار",
+     "تمويل"
+    ]
+   },
+   {
+    "t": "طرق",
+    "kids": [
+     "مباشرة",
+     "غير مباشرة"
+    ]
+   },
+   {
+    "t": "تصنيف",
+    "kids": [
+     "فوائد",
+     "توزيعات",
+     "ضريبة"
+    ]
+   },
+   {
+    "t": "مؤشرات",
+    "kids": [
+     "جودة أرباح",
+     "تدفق حر",
+     "تغطية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "التدفق الحر =",
+    "opts": [
+     "التشغيلي − الإنفاق الرأسمالي",
+     "التشغيلي + الاستثماري",
+     "صافي الربح",
+     "التشغيلي − التوزيعات"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "جودة الأرباح تُقاس بـ:",
+    "opts": [
+     "التشغيلي ÷ صافي الربح",
+     "الربح ÷ الإيراد",
+     "النقد ÷ الالتزامات",
+     "الإيراد ÷ الأصول"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "توزيعات مدفوعة تُصنف عادة:",
+    "opts": [
+     "تمويل",
+     "تشغيل",
+     "استثمار",
+     "لا تُصنف"
+    ],
+    "a": 0,
+    "why": "تمويل."
+   },
+   {
+    "q": "تصنيف الفوائد المدفوعة:",
+    "opts": [
+     "قد يكون تشغيلًا أو تمويلًا بحسب المعيار",
+     "تشغيل دائمًا",
+     "استثمار دائمًا",
+     "لا يُعرض"
+    ],
+    "a": 0,
+    "why": "اختلاف."
+   },
+   {
+    "q": "الطريقة غير المباشرة تبدأ من:",
+    "opts": [
+     "صافي الربح",
+     "النقد",
+     "الإيراد",
+     "التوزيعات"
+    ],
+    "a": 0,
+    "why": "ربح."
+   },
+   {
+    "q": "تدفق تشغيلي سالب في شركة ناضجة:",
+    "opts": [
+     "إشارة مشكلة",
+     "دليل نمو",
+     "لا معنى",
+     "ممنوع"
+    ],
+    "a": 0,
+    "why": "إنذار."
+   },
+   {
+    "q": "تغطية الالتزامات =",
+    "opts": [
+     "التشغيلي ÷ الالتزامات",
+     "الربح ÷ الفوائد",
+     "النقد ÷ الإيراد",
+     "الأصول ÷ الالتزامات"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "قائمة التدفقات تُستخدم لأنها:",
+    "opts": [
+     "مضاد لتجميل القوائم",
+     "أقصر من القوائم",
+     "إلزامية فقط",
+     "تُعد بالتكلفة"
+    ],
+    "a": 0,
+    "why": "نقد."
+   }
+  ]
+ },
+ "en": {
+  "title": "Analyzing statements of cash flows",
+  "sub": "Level I, financial analysis - the three sections, direct and indirect methods, the effect of interest and dividend classification, and earnings quality, free cash flow and coverage ratios.",
+  "tree": [
+   {
+    "t": "Sections",
+    "kids": [
+     "Operating",
+     "Investing",
+     "Financing"
+    ]
+   },
+   {
+    "t": "Methods",
+    "kids": [
+     "Direct",
+     "Indirect"
+    ]
+   },
+   {
+    "t": "Classification",
+    "kids": [
+     "Interest",
+     "Dividends",
+     "Tax"
+    ]
+   },
+   {
+    "t": "Ratios",
+    "kids": [
+     "Quality",
+     "Free cash",
+     "Coverage"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Free cash flow =",
+    "opts": [
+     "operating less capex",
+     "operating plus investing",
+     "net income",
+     "operating less dividends"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Earnings quality is measured by:",
+    "opts": [
+     "operating cash / net income",
+     "profit / revenue",
+     "cash / liabilities",
+     "revenue / assets"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Dividends paid are usually:",
+    "opts": [
+     "financing",
+     "operating",
+     "investing",
+     "unclassified"
+    ],
+    "a": 0,
+    "why": "Financing."
+   },
+   {
+    "q": "Interest paid classification:",
+    "opts": [
+     "may be operating or financing per standard",
+     "always operating",
+     "always investing",
+     "not shown"
+    ],
+    "a": 0,
+    "why": "Varies."
+   },
+   {
+    "q": "The indirect method starts from:",
+    "opts": [
+     "net income",
+     "cash",
+     "revenue",
+     "dividends"
+    ],
+    "a": 0,
+    "why": "Profit."
+   },
+   {
+    "q": "Negative operating cash in a mature firm:",
+    "opts": [
+     "signals a problem",
+     "proves growth",
+     "means nothing",
+     "is banned"
+    ],
+    "a": 0,
+    "why": "Warning."
+   },
+   {
+    "q": "Debt coverage =",
+    "opts": [
+     "operating cash / liabilities",
+     "profit / interest",
+     "cash / revenue",
+     "assets / liabilities"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "The cash flow statement is used because it:",
+    "opts": [
+     "counters window dressing",
+     "is shorter",
+     "is mandatory only",
+     "uses cost"
+    ],
+    "a": 0,
+    "why": "Cash."
+   }
+  ]
+ }
+}
