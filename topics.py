@@ -54,4 +54,35 @@ PARTS = [
    {'k':'E','ar':'التكامل والقرار','en':'Integration and decision','pct':'—','topics':[
      ('cf3-08','حالات متكاملة: من التحليل إلى التوصية','Integrated cases: from analysis to recommendation')]},
   ]},
+ {'n':4,'ar':'FMVA: النمذجة المالية والتقييم','en':'FMVA: financial modeling and valuation','sections':[
+   {'k':'A','ar':'إكسيل والنمذجة','en':'Excel and modeling','pct':'—','topics':[
+     ('cf4-01','إكسيل للمحلل: المراجع والدوال والتحكم','Excel for analysts: references, functions and control'),
+     ('cf4-02','أفضل ممارسات النمذجة: البنية والتنسيق والألوان','Modeling best practice: structure, formatting and colour code'),
+     ('cf4-03','الجدول الزمني وربط الأوراق','The timeline and linking the workbook'),
+     ('cf4-04','الجداول المحورية والتصفية والتحقق','Pivot tables, filtering and validation')]},
+   {'k':'B','ar':'المحاسبة وتحليل القوائم','en':'Accounting and statement analysis','pct':'—','topics':[
+     ('cf4-05','قائمة الدخل: من الإيراد إلى صافي الدخل','The income statement: revenue to net income'),
+     ('cf4-06','الميزانية: رأس المال العامل والأصول والالتزامات','The balance sheet: working capital, assets and liabilities'),
+     ('cf4-07','قائمة التدفقات النقدية: التشغيل والاستثمار والتمويل','The cash flow statement: operating, investing and financing'),
+     ('cf4-08','تحليل النسب والهوامش والعائد','Ratio, margin and return analysis'),
+     ('cf4-09','تعديلات الجودة: البنود غير المتكررة والتقديرات','Quality adjustments: non-recurring items and estimates')]},
+   {'k':'C','ar':'النموذج ثلاثي القوائم','en':'The three-statement model','pct':'—','topics':[
+     ('cf4-10','صفحة الافتراضات والمحركات','The assumptions and drivers page'),
+     ('cf4-11','توقع الإيرادات والتكاليف','Forecasting revenue and costs'),
+     ('cf4-12','رأس المال العامل والأصول الثابتة والإهلاك','Working capital, capital assets and depreciation'),
+     ('cf4-13','الدين والفائدة وحلقة القوائم','Debt, interest and the circularity')]},
+   {'k':'D','ar':'التوقعات والسيناريوهات','en':'Forecasting and scenarios','pct':'—','topics':[
+     ('cf4-14','بناء الميزانية السنوية وربطها بالخطة','Annual budgeting tied to the plan'),
+     ('cf4-15','تحليل الانحرافات والتوقعات المرنة','Variance analysis and rolling forecasts'),
+     ('cf4-16','مفتاح السيناريو وتحليل الحساسية','Scenario switch and sensitivity analysis')]},
+   {'k':'E','ar':'التقييم','en':'Valuation','pct':'—','topics':[
+     ('cf4-17','التدفق النقدي الحر وتكلفة رأس المال','Free cash flow and the cost of capital'),
+     ('cf4-18','القيمة النهائية ومعاملات الخصم','Terminal value and discounting'),
+     ('cf4-19','المضاعفات السوقية واختيار الأقران','Market multiples and peer selection'),
+     ('cf4-20','معاملات الاندماج وتقييم الشركات الخاصة','Transaction multiples and private company valuation')]},
+   {'k':'F','ar':'العرض والقرار','en':'Presentation and decision','pct':'—','topics':[
+     ('cf4-21','لوحات المعلومات والمخططات المالية','Financial dashboards and charts'),
+     ('cf4-22','تقديم النتائج لأصحاب المصلحة','Presenting results to stakeholders'),
+     ('cf4-23','حالة متكاملة: من البيانات إلى قرار','Integrated case: from data to decision')]},
+  ]},
 ]

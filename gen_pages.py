@@ -27,6 +27,7 @@ def gen_index():
     body.append('<div class="chips"><a class="chip" href="part1.html"><span class="ar">ابدأ الجزء الأول</span><span class="en">Start Part 1</span></a>'
                 '<a class="chip" href="part2.html"><span class="ar">ابدأ الجزء الثاني</span><span class="en">Start Part 2</span></a>'
                 '<a class="chip" href="part3.html"><span class="ar">ابدأ الجزء الثالث</span><span class="en">Start Part 3</span></a>'
+                '<a class="chip" href="part4.html"><span class="ar">قسم FMVA — النمذجة المالية والتقييم</span><span class="en">FMVA section — financial modeling and valuation</span></a>'
                 '<a class="chip" href="plan.html"><span class="ar">خطة مذاكرة ١٠ أسابيع</span><span class="en">10-week study plan</span></a>'
                 '<a class="chip" href="exams.html"><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></a><a class="chip" href="register.html"><span class="ar">الرسوم والتسجيل</span><span class="en">Fees and registration</span></a><a class="chip" href="formulas.html"><span class="ar">الصيغ والمعادلات</span><span class="en">Formula sheet</span></a><a class="chip" href="glossary.html"><span class="ar">قاموس المصطلحات</span><span class="en">Glossary</span></a><a class="chip" href="cards.html"><span class="ar">بطاقات واختبار سريع</span><span class="en">Flashcards</span></a><a class="chip" href="faq.html"><span class="ar">الأسئلة الشائعة</span><span class="en">FAQ</span></a><a class="chip" href="mock.html"><span class="ar">محاكي بالوقت</span><span class="en">Timed mock</span></a></div>')
     body.append('<section class="sec"><h2><span class="ar">الأجزاء الثلاثة</span><span class="en">The three parts</span></h2><div class="grid">')
@@ -152,7 +153,7 @@ def gen_misc():
     open(os.path.join(ROOT, 'assets', 'logo.svg'), 'w', encoding='utf-8').write(logo)
     open(os.path.join(ROOT, 'CNAME'), 'w').write('cfa.itqan-ifrs.com\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' % SITE)
-    urls = ['/', '/part1.html', '/part2.html', '/part3.html', '/plan.html', '/exams.html', '/register.html', '/formulas.html', '/mock.html', '/progress.html', '/glossary.html', '/cards.html', '/faq.html']
+    urls = ['/', '/part1.html', '/part2.html', '/part3.html', '/part4.html', '/plan.html', '/exams.html', '/register.html', '/formulas.html', '/mock.html', '/progress.html', '/glossary.html', '/cards.html', '/faq.html']
     for p in PARTS:
         for s in p['sections']:
             for t in s['topics']:
