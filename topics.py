@@ -96,6 +96,8 @@ PARTS = [
      ('cf1-53','مخاطر سعر الفائدة والمدة والتحدب','Interest rate risk and return; duration; convexity'),
      ('cf1-54','مخاطر الائتمان وتحليل المُصدِرين','Credit risk; credit analysis for government and corporate issuers'),
      ('cf1-55','التوريق وأوراق الأصول والعقار','Securitization; ABS and MBS features and markets'),
+     ('cf1-51','خصائص السندات وأنواع المُصدرين','Fixed-income features'),
+     ('cf1-52','تقييم السندات والعائد حتى الاستحقاق','Bond valuation and yields')
    ]},
    {'k':'H','ar':'المشتقات وإدارة المخاطر','en':'Derivatives and risk management','pct':'6–9','topics':[
      ('cf1-56','أدوات المشتقات وأسواقها','Derivative instrument and market features'),

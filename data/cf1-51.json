@@ -1,0 +1,665 @@
+{
+ "slug": "cf1-51",
+ "crumb_ar": "المستوى الأول · الدخل الثابت",
+ "crumb_en": "Level I · Fixed income",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "أنواع المُصدرين والضمان",
+   "Issuers and security"
+  ],
+  [
+   "خصائص السند",
+   "Bond features"
+  ],
+  [
+   "المخاطر",
+   "Risks"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السند قرض مقسم إلى وحدات: المُصدر يقترض، وحامل السند يُقرض مقابل فائدة دورية (كوبون) واسترداد أصل المبلغ عند الاستحقاق."
+    },
+    {
+     "type": "p",
+     "t": "ومخاطرة السند ليست واحدة: مخاطرة عدم السداد، ومخاطرة تغير أسعار الفائدة، ومخاطرة السيولة، ومخاطرة السداد المبكر."
+    },
+    {
+     "type": "note",
+     "t": "الفائدة الثابتة لا تعني سعرًا ثابتًا: سعر السند يتحرك عكس أسعار الفائدة السوقية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A bond is a loan divided into units: the issuer borrows, the holder lends for coupons and principal at maturity."
+    },
+    {
+     "type": "note",
+     "t": "A fixed coupon does not mean a fixed price."
+    }
+   ]
+  },
+  {
+   "h_ar": "أنواع المُصدرين والضمان",
+   "h_en": "Issuers and security",
+   "ar": [
+    {
+     "type": "p",
+     "t": "سندات حكومية (مخاطرة سيادية)، وسندات شركات (مخاطرة ائتمانية أعلى)، وسندات بلديات. والسند المضمون برهن أصل أقل مخاطرة من غير المضمون، ولهذا عائده أقل."
+    },
+    {
+     "type": "table",
+     "title": "النوع",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "المُصدر",
+       "المخاطرة"
+      ],
+      [
+       "حكومي",
+       "الدولة",
+       "سيادية"
+      ],
+      [
+       "شركات",
+       "شركة",
+       "ائتمانية"
+      ],
+      [
+       "مضمون",
+       "بضمان أصل",
+       "أقل"
+      ],
+      [
+       "غير مضمون",
+       "بلا ضمان",
+       "أعلى"
+      ],
+      [
+       "مرؤوس",
+       "أقل أولوية",
+       "أعلى"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الترتيب في السداد يحدد العائد: المرؤوس يسبق المساهمين ويتأخر عن الدائنين العاديين."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Government, corporate and municipal issuers carry different risk; secured bonds rank ahead of unsecured, and subordinated debt ranks last."
+    },
+    {
+     "type": "table",
+     "title": "Type",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "Issuer",
+       "Risk"
+      ],
+      [
+       "Government",
+       "State",
+       "Sovereign"
+      ],
+      [
+       "Corporate",
+       "Company",
+       "Credit"
+      ],
+      [
+       "Secured",
+       "Asset pledge",
+       "Lower"
+      ],
+      [
+       "Unsecured",
+       "No pledge",
+       "Higher"
+      ],
+      [
+       "Subordinated",
+       "Lower priority",
+       "Higher"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Priority in the waterfall drives yield."
+    }
+   ]
+  },
+  {
+   "h_ar": "خصائص السند",
+   "h_en": "Bond features",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاستحقاق، ومعدل الكوبون، والتضمين (provisions): الاستدعاء (call) يخدم المُصدر، والبيع (put) يخدم الحامل، والتحويل إلى أسهم يخدم الحامل عند ارتفاع السهم."
+    },
+    {
+     "type": "table",
+     "title": "الخاصية",
+     "head": "",
+     "rows": [
+      [
+       "الخاصية",
+       "لمن",
+       "الأثر على العائد"
+      ],
+      [
+       "استدعاء",
+       "المُصدر",
+       "عائد أعلى"
+      ],
+      [
+       "بيع",
+       "الحامل",
+       "عائد أقل"
+      ],
+      [
+       "تحويل",
+       "الحامل",
+       "كوبون أقل"
+      ],
+      [
+       "تراكمي",
+       "الحامل",
+       "تعويض"
+      ],
+      [
+       "عائم",
+       "الحامل",
+       "كوبون متغير"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "كل خاصية تخدم طرفًا تُسعَّر لصالحه: من يملك الخيار يدفع ثمنه في العائد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Maturity, coupon and provisions: a call serves the issuer, a put and conversion serve the holder; each is priced to its beneficiary."
+    },
+    {
+     "type": "table",
+     "title": "Feature",
+     "head": "",
+     "rows": [
+      [
+       "Feature",
+       "Benefits",
+       "Yield effect"
+      ],
+      [
+       "Call",
+       "Issuer",
+       "Higher yield"
+      ],
+      [
+       "Put",
+       "Holder",
+       "Lower yield"
+      ],
+      [
+       "Convertible",
+       "Holder",
+       "Lower coupon"
+      ],
+      [
+       "Cumulative",
+       "Holder",
+       "Compensation"
+      ],
+      [
+       "Floating",
+       "Holder",
+       "Variable coupon"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Whoever holds the option pays for it in yield."
+    }
+   ]
+  },
+  {
+   "h_ar": "المخاطر",
+   "h_en": "Risks",
+   "ar": [
+    {
+     "type": "table",
+     "title": "المخاطرة",
+     "head": "",
+     "rows": [
+      [
+       "المخاطرة",
+       "المصدر",
+       "الأثر"
+      ],
+      [
+       "عدم السداد",
+       "المُصدر",
+       "خسارة أصل وفائدة"
+      ],
+      [
+       "سعر الفائدة",
+       "السوق",
+       "سعر السند"
+      ],
+      [
+       "سيولة",
+       "السوق",
+       "صعوبة البيع"
+      ],
+      [
+       "سداد مبكر",
+       "المُصدر",
+       "إعادة استثمار بسعر أقل"
+      ],
+      [
+       "تضخم",
+       "الاقتصاد",
+       "قيمة حقيقية أقل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مخاطرة إعادة الاستثمار تظهر عند الاستدعاء أو السداد المبكر، لا عند الاستحقاق."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Risk",
+     "head": "",
+     "rows": [
+      [
+       "Risk",
+       "Source",
+       "Effect"
+      ],
+      [
+       "Default",
+       "Issuer",
+       "Lost principal and coupon"
+      ],
+      [
+       "Interest rate",
+       "Market",
+       "Bond price"
+      ],
+      [
+       "Liquidity",
+       "Market",
+       "Hard to sell"
+      ],
+      [
+       "Prepayment",
+       "Issuer",
+       "Reinvestment at a lower rate"
+      ],
+      [
+       "Inflation",
+       "Economy",
+       "Lower real value"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Reinvestment risk arises on calls and prepayment, not at maturity."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "الكوبون الثابت يعني سعرًا ثابتًا",
+       "السعر يتحرك عكسيًا"
+      ],
+      [
+       "الاستدعاء يخدم الحامل",
+       "يخدم المُصدر"
+      ],
+      [
+       "المضمون عائده أعلى",
+       "أقل"
+      ],
+      [
+       "المرؤوس أولوية أعلى",
+       "أقل"
+      ],
+      [
+       "كل المخاطر واحدة",
+       "خمس مخاطر على الأقل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Fixed coupon means fixed price",
+       "Prices move inversely"
+      ],
+      [
+       "A call serves the holder",
+       "It serves the issuer"
+      ],
+      [
+       "Secured yields more",
+       "Less"
+      ],
+      [
+       "Subordinated ranks first",
+       "It ranks last"
+      ],
+      [
+       "There is one risk",
+       "At least five"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "خصائص السندات وأنواع المُصدرين",
+  "sub": "المستوى الأول · الدخل الثابت — أنواع المُصدرين والضمان، وخصائص السند (استدعاء وبيع وتحويل)، والمخاطر الخمس الأساسية.",
+  "tree": [
+   {
+    "t": "مُصدرون",
+    "kids": [
+     "حكومي",
+     "شركات",
+     "بلديات"
+    ]
+   },
+   {
+    "t": "خصائص",
+    "kids": [
+     "استدعاء",
+     "بيع",
+     "تحويل"
+    ]
+   },
+   {
+    "t": "مخاطر",
+    "kids": [
+     "سداد",
+     "فائدة",
+     "سيولة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "شرط الاستدعاء يخدم:",
+    "opts": [
+     "المُصدر",
+     "الحامل",
+     "الوسيط",
+     "الدولة"
+    ],
+    "a": 0,
+    "why": "خيار المُصدر."
+   },
+   {
+    "q": "السند المضمون عائده:",
+    "opts": [
+     "أقل من غير المضمون",
+     "أعلى",
+     "مساوٍ",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "ضمان."
+   },
+   {
+    "q": "سعر السند يتحرك:",
+    "opts": [
+     "عكس أسعار الفائدة",
+     "معها",
+     "لا يتحرك",
+     "عكس التضخم فقط"
+    ],
+    "a": 0,
+    "why": "علاقة عكسية."
+   },
+   {
+    "q": "مخاطرة إعادة الاستثمار تظهر عند:",
+    "opts": [
+     "السداد المبكر",
+     "الاستحقاق فقط",
+     "الشراء فقط",
+     "لا تظهر"
+    ],
+    "a": 0,
+    "why": "مبكر."
+   },
+   {
+    "q": "السند المرؤوس:",
+    "opts": [
+     "أقل أولوية في السداد",
+     "أعلى أولوية",
+     "مضمون دائمًا",
+     "بلا مخاطرة"
+    ],
+    "a": 0,
+    "why": "ترتيب."
+   },
+   {
+    "q": "التحويل إلى أسهم يخدم:",
+    "opts": [
+     "الحامل",
+     "المُصدر",
+     "البنك",
+     "لا أحد"
+    ],
+    "a": 0,
+    "why": "خيار الحامل."
+   },
+   {
+    "q": "مخاطرة السيولة تعني:",
+    "opts": [
+     "صعوبة البيع بسعر عادل",
+     "عدم السداد",
+     "تغير الكوبون",
+     "التضخم"
+    ],
+    "a": 0,
+    "why": "سيولة."
+   },
+   {
+    "q": "من يملك الخيار:",
+    "opts": [
+     "يدفع ثمنه في العائد",
+     "لا يدفع",
+     "يُعوَّض دائمًا",
+     "لا علاقة"
+    ],
+    "a": 0,
+    "why": "تسعير."
+   }
+  ]
+ },
+ "en": {
+  "title": "Fixed-income features",
+  "sub": "Level I, fixed income - issuers and security, bond features (call, put, convertible), and the five core risks.",
+  "tree": [
+   {
+    "t": "Issuers",
+    "kids": [
+     "Government",
+     "Corporate",
+     "Municipal"
+    ]
+   },
+   {
+    "t": "Features",
+    "kids": [
+     "Call",
+     "Put",
+     "Convertible"
+    ]
+   },
+   {
+    "t": "Risks",
+    "kids": [
+     "Default",
+     "Rate",
+     "Liquidity"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A call provision benefits:",
+    "opts": [
+     "the issuer",
+     "the holder",
+     "the dealer",
+     "the state"
+    ],
+    "a": 0,
+    "why": "Issuer option."
+   },
+   {
+    "q": "A secured bond yields:",
+    "opts": [
+     "less than an unsecured one",
+     "more",
+     "the same",
+     "zero"
+    ],
+    "a": 0,
+    "why": "Security."
+   },
+   {
+    "q": "Bond prices move:",
+    "opts": [
+     "inversely with rates",
+     "with rates",
+     "not at all",
+     "inversely with inflation only"
+    ],
+    "a": 0,
+    "why": "Inverse."
+   },
+   {
+    "q": "Reinvestment risk arises on:",
+    "opts": [
+     "prepayment",
+     "maturity only",
+     "purchase only",
+     "never"
+    ],
+    "a": 0,
+    "why": "Prepayment."
+   },
+   {
+    "q": "Subordinated debt ranks:",
+    "opts": [
+     "last in the waterfall",
+     "first",
+     "always secured",
+     "risk-free"
+    ],
+    "a": 0,
+    "why": "Priority."
+   },
+   {
+    "q": "Conversion benefits:",
+    "opts": [
+     "the holder",
+     "the issuer",
+     "the bank",
+     "nobody"
+    ],
+    "a": 0,
+    "why": "Holder option."
+   },
+   {
+    "q": "Liquidity risk means:",
+    "opts": [
+     "hard to sell at a fair price",
+     "default",
+     "a changing coupon",
+     "inflation"
+    ],
+    "a": 0,
+    "why": "Liquidity."
+   },
+   {
+    "q": "Whoever holds the option:",
+    "opts": [
+     "pays for it in yield",
+     "pays nothing",
+     "is always compensated",
+     "is unaffected"
+    ],
+    "a": 0,
+    "why": "Pricing."
+   }
+  ]
+ }
+}

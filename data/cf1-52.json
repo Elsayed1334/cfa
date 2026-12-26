@@ -1,0 +1,553 @@
+{
+ "slug": "cf1-52",
+ "crumb_ar": "المستوى الأول · الدخل الثابت",
+ "crumb_en": "Level I · Fixed income",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "العائد حتى الاستحقاق والعائد الحالي",
+   "YTM and current yield"
+  ],
+  [
+   "السعر والاستحقاق والحساسية",
+   "Price, maturity and sensitivity"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قيمة السند = القيمة الحالية لكل الكوبونات + القيمة الحالية لأصل المبلغ، مخصومة بمعدل يعكس مخاطرته."
+    },
+    {
+     "type": "p",
+     "t": "والعلاقة الأساسية: عندما يرتفع معدل الخصم يهبط سعر السند، وعندما يهبط يرتفع سعره."
+    },
+    {
+     "type": "note",
+     "t": "لا يوجد سند «آمن» من تغير السعر: حتى السند الحكومي يتغير سعره مع الفائدة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Bond value is the present value of coupons plus principal, discounted at a risk-reflecting rate."
+    },
+    {
+     "type": "note",
+     "t": "No bond is price-safe; even government bonds move with rates."
+    }
+   ]
+  },
+  {
+   "h_ar": "العائد حتى الاستحقاق والعائد الحالي",
+   "h_en": "YTM and current yield",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "السعر = Σ كوبون ÷ (١+ر)^ن + الأصل ÷ (١+ر)^ن",
+       "تقييم"
+      ],
+      [
+       "العائد الحالي = الكوبون السنوي ÷ السعر",
+       "مقياس بسيط"
+      ],
+      [
+       "YTM = معدل الخصم الذي يساوي السعر بالتدفقات",
+       "تعريف"
+      ],
+      [
+       "سعر ١٠٠٠ وكوبون ٦٠ ⇒ عائد حالي ٦٪",
+       "مثال"
+      ],
+      [
+       "سعر ٩٠٠ وكوبون ٦٠ ⇒ عائد حالي ٦٫٦٧٪",
+       "مثال"
+      ],
+      [
+       "سعر فوق الأصل ⇒ YTM أقل من الكوبون",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الأمثلة محسوبة: ٦٠÷١٠٠٠ = ٦٪، و٦٠÷٩٠٠ = ٦٫٦٧٪."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Price = sum of coupon/(1+r)^n + principal/(1+r)^n",
+       "Valuation"
+      ],
+      [
+       "Current yield = annual coupon / price",
+       "Simple measure"
+      ],
+      [
+       "YTM is the discount rate equating price to cash flows",
+       "Definition"
+      ],
+      [
+       "Price 1000 with a 60 coupon gives 6%",
+       "Example"
+      ],
+      [
+       "Price 900 with a 60 coupon gives 6.67%",
+       "Example"
+      ],
+      [
+       "A premium price means YTM below the coupon",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "60/1000 = 6% and 60/900 = 6.67%."
+    }
+   ]
+  },
+  {
+   "h_ar": "السعر والاستحقاق والحساسية",
+   "h_en": "Price, maturity and sensitivity",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السند المبيع بأعلى من قيمته الاسمية (علاوة) عائده حتى الاستحقاق أقل من كوبونه، والمبيع بأقل (خصم) عائده أعلى من كوبونه."
+    },
+    {
+     "type": "p",
+     "t": "والحساسية لتغير الفائدة تزيد مع طول الاستحقاق ومع انخفاض الكوبون. والسند بلا استحقاق (perpetual) أكثر حساسية."
+    },
+    {
+     "type": "table",
+     "title": "الحالة",
+     "head": "",
+     "rows": [
+      [
+       "السعر",
+       "YTM مقابل الكوبون",
+       "الوصف"
+      ],
+      [
+       "علاوة",
+       "أقل",
+       "سعر > الأصل"
+      ],
+      [
+       "خصم",
+       "أعلى",
+       "سعر < الأصل"
+      ],
+      [
+       "بالقيمة",
+       "مساوٍ",
+       "سعر = الأصل"
+      ],
+      [
+       "استحقاق أطول",
+       "حساسية أعلى",
+       "مخاطرة سعرية"
+      ],
+      [
+       "كوبون أقل",
+       "حساسية أعلى",
+       "مخاطرة سعرية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المدة (duration) هي المقياس الأدق للحساسية، لا الاستحقاق وحده."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A premium bond yields below its coupon and a discount bond above it; sensitivity rises with maturity and falls with coupon size."
+    },
+    {
+     "type": "table",
+     "title": "Case",
+     "head": "",
+     "rows": [
+      [
+       "Price",
+       "YTM vs coupon",
+       "Description"
+      ],
+      [
+       "Premium",
+       "Below",
+       "Price above par"
+      ],
+      [
+       "Discount",
+       "Above",
+       "Price below par"
+      ],
+      [
+       "Par",
+       "Equal",
+       "Price equals par"
+      ],
+      [
+       "Longer maturity",
+       "Higher sensitivity",
+       "Price risk"
+      ],
+      [
+       "Lower coupon",
+       "Higher sensitivity",
+       "Price risk"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Duration measures sensitivity better than maturity alone."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "العائد الحالي = YTM",
+       "ليس هو"
+      ],
+      [
+       "العلاوة تعني عائدًا أعلى",
+       "أقل"
+      ],
+      [
+       "الاستحقاق وحده يقيس الحساسية",
+       "المدة"
+      ],
+      [
+       "الفائدة الثابتة تحمي السعر",
+       "لا تحمي"
+      ],
+      [
+       "السند الحكومي بلا مخاطرة سعرية",
+       "له مخاطرة سعرية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Current yield is YTM",
+       "It is not"
+      ],
+      [
+       "A premium means a higher yield",
+       "Lower"
+      ],
+      [
+       "Maturity alone measures sensitivity",
+       "Duration does"
+      ],
+      [
+       "A fixed coupon protects price",
+       "It does not"
+      ],
+      [
+       "Government bonds carry no price risk",
+       "They do"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تقييم السندات والعائد حتى الاستحقاق",
+  "sub": "المستوى الأول · الدخل الثابت — القيمة الحالية للتدفقات، والعائد الحالي مقابل YTM، وعلاقة السعر بالكوبون والاستحقاق والحساسية.",
+  "tree": [
+   {
+    "t": "تقييم",
+    "kids": [
+     "قيمة حالية",
+     "خصم",
+     "كوبونات"
+    ]
+   },
+   {
+    "t": "عوائد",
+    "kids": [
+     "YTM",
+     "عائد حالي",
+     "علاوة/خصم"
+    ]
+   },
+   {
+    "t": "حساسية",
+    "kids": [
+     "استحقاق",
+     "كوبون",
+     "مدة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "السعر =",
+    "opts": [
+     "قيمة حالية للكوبونات والأصل",
+     "مجموع الكوبونات",
+     "الأصل فقط",
+     "الكوبون × السنوات"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "سعر ٩٠٠ وكوبون ٦٠ ⇒ العائد الحالي:",
+    "opts": [
+     "٦٫٦٧٪",
+     "٦٪",
+     "٩٪",
+     "٥٪"
+    ],
+    "a": 0,
+    "why": "٦٠÷٩٠٠."
+   },
+   {
+    "q": "سند بعلاوة: YTM",
+    "opts": [
+     "أقل من الكوبون",
+     "أعلى",
+     "مساوٍ",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "قاعدة."
+   },
+   {
+    "q": "الحساسية تزيد مع:",
+    "opts": [
+     "طول الاستحقاق",
+     "قصر الاستحقاق",
+     "ارتفاع الكوبون",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "مدة."
+   },
+   {
+    "q": "ارتفاع معدل الخصم يؤدي إلى:",
+    "opts": [
+     "هبوط السعر",
+     "ارتفاع السعر",
+     "لا تغيير",
+     "ارتفاع الكوبون"
+    ],
+    "a": 0,
+    "why": "عكسي."
+   },
+   {
+    "q": "YTM هو:",
+    "opts": [
+     "معدل يساوي السعر بالتدفقات",
+     "الكوبون ÷ السعر",
+     "الكوبون",
+     "الأصل"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "السند بخصم: YTM",
+    "opts": [
+     "أعلى من الكوبون",
+     "أقل",
+     "مساوٍ",
+     "غير محدد"
+    ],
+    "a": 0,
+    "why": "قاعدة."
+   },
+   {
+    "q": "المقياس الأدق للحساسية:",
+    "opts": [
+     "المدة",
+     "الاستحقاق",
+     "الكوبون",
+     "التصنيف"
+    ],
+    "a": 0,
+    "why": "مدة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Bond valuation and yields",
+  "sub": "Level I, fixed income - present value of cash flows, current yield versus YTM, and price sensitivity to coupon and maturity.",
+  "tree": [
+   {
+    "t": "Valuation",
+    "kids": [
+     "Present value",
+     "Discounting",
+     "Coupons"
+    ]
+   },
+   {
+    "t": "Yields",
+    "kids": [
+     "YTM",
+     "Current yield",
+     "Premium/discount"
+    ]
+   },
+   {
+    "t": "Sensitivity",
+    "kids": [
+     "Maturity",
+     "Coupon",
+     "Duration"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Price equals:",
+    "opts": [
+     "the present value of coupons and principal",
+     "the sum of coupons",
+     "principal only",
+     "coupon x years"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Price 900 with a 60 coupon gives a current yield of:",
+    "opts": [
+     "6.67%",
+     "6%",
+     "9%",
+     "5%"
+    ],
+    "a": 0,
+    "why": "60/900."
+   },
+   {
+    "q": "For a premium bond, YTM is:",
+    "opts": [
+     "below the coupon",
+     "above",
+     "equal",
+     "zero"
+    ],
+    "a": 0,
+    "why": "Rule."
+   },
+   {
+    "q": "Sensitivity rises with:",
+    "opts": [
+     "longer maturity",
+     "shorter maturity",
+     "a higher coupon",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Duration."
+   },
+   {
+    "q": "A higher discount rate leads to:",
+    "opts": [
+     "a lower price",
+     "a higher price",
+     "no change",
+     "a higher coupon"
+    ],
+    "a": 0,
+    "why": "Inverse."
+   },
+   {
+    "q": "YTM is:",
+    "opts": [
+     "the rate equating price to cash flows",
+     "coupon / price",
+     "the coupon",
+     "the principal"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "For a discount bond, YTM is:",
+    "opts": [
+     "above the coupon",
+     "below",
+     "equal",
+     "undefined"
+    ],
+    "a": 0,
+    "why": "Rule."
+   },
+   {
+    "q": "The better sensitivity measure is:",
+    "opts": [
+     "duration",
+     "maturity",
+     "coupon",
+     "rating"
+    ],
+    "a": 0,
+    "why": "Duration."
+   }
+  ]
+ }
+}
