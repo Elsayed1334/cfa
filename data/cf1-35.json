@@ -1,0 +1,691 @@
+{
+ "slug": "cf1-35",
+ "crumb_ar": "المستوى الأول · تحليل القوائم",
+ "crumb_en": "Level I · Financial analysis",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأصول والالتزامات وحقوق الملكية",
+   "Assets, liabilities and equity"
+  ],
+  [
+   "قياس البنود وحدودها",
+   "Measurement and limits"
+  ],
+  [
+   "السيولة والهيكل",
+   "Liquidity and structure"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الميزانية لقطة للمركز في تاريخ: ما تملكه (أصول)، وما عليك (التزامات)، وما يتبقى للمالكين (حقوق ملكية). وتحليلها يجيب: هل الهيكل سليم؟ وهل الأصول سائلة؟"
+    },
+    {
+     "type": "p",
+     "t": "والمفتاح التصنيفي: متداول وغير متداول، وقصير وطويل الأجل. والتصنيف الخاطئ يغيّر نسب السيولة كلها."
+    },
+    {
+     "type": "note",
+     "t": "قبل النسب: تأكد من تصنيف كل بند (متداول/غير متداول)."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The balance sheet is a snapshot of assets, liabilities and equity; analysis asks whether the structure is sound and the assets liquid."
+    },
+    {
+     "type": "note",
+     "t": "Classification drives liquidity ratios."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأصول والالتزامات وحقوق الملكية",
+   "h_en": "Assets, liabilities and equity",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأصول: نقد، وذمم، ومخزون، وأصول ثابتة، وغير ملموسة. والالتزامات: قصيرة (دائنة، قروض قصيرة) وطويلة. وحقوق الملكية: رأس المال والاحتياطيات والأرباح المحتجزة."
+    },
+    {
+     "type": "table",
+     "title": "المجموعة",
+     "head": "",
+     "rows": [
+      [
+       "المجموعة",
+       "أمثلة",
+       "ملاحظة"
+      ],
+      [
+       "أصول متداولة",
+       "نقد، ذمم، مخزون",
+       "سيولة"
+      ],
+      [
+       "أصول غير متداولة",
+       "ثابتة، غير ملموسة",
+       "طاقة إنتاجية"
+      ],
+      [
+       "التزامات قصيرة",
+       "دائنة، قروض قصيرة",
+       "ضغط قريب"
+      ],
+      [
+       "التزامات طويلة",
+       "قروض وسندات",
+       "تكلفة تمويل"
+      ],
+      [
+       "حقوق ملكية",
+       "رأس مال واحتياطيات",
+       "متبقٍ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والمعادلة: الأصول = الالتزامات + حقوق الملكية. وأي خلل فيها يعني خطأً في التصنيف أو في القيد."
+    },
+    {
+     "type": "note",
+     "t": "معادلة الميزانية ليست شعارًا: هي اختبار سلامة القوائم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Assets include cash, receivables, inventory, fixed and intangible; liabilities short and long; equity is capital, reserves and retained earnings."
+    },
+    {
+     "type": "table",
+     "title": "Group",
+     "head": "",
+     "rows": [
+      [
+       "Group",
+       "Examples",
+       "Note"
+      ],
+      [
+       "Current assets",
+       "Cash, receivables, inventory",
+       "Liquidity"
+      ],
+      [
+       "Non-current",
+       "Fixed, intangible",
+       "Capacity"
+      ],
+      [
+       "Current liabilities",
+       "Payables, short loans",
+       "Near pressure"
+      ],
+      [
+       "Long-term",
+       "Loans and bonds",
+       "Financing cost"
+      ],
+      [
+       "Equity",
+       "Capital and reserves",
+       "The residual"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Assets equal liabilities plus equity."
+    }
+   ]
+  },
+  {
+   "h_ar": "قياس البنود وحدودها",
+   "h_en": "Measurement and limits",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القياس يختلف: تكلفة تاريخية للأصول الثابتة، والأقل من التكلفة وصافي القيمة المتحققة للمخزون، والقيمة العادلة للأدوات المالية. والتحليل يحتاج معرفة أثر كل أساس."
+    },
+    {
+     "type": "table",
+     "title": "البند",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "أساس القياس",
+       "أثر تحليلي"
+      ],
+      [
+       "أصول ثابتة",
+       "تكلفة − إهلاك",
+       "قيمة دفترية قد تكون قديمة"
+      ],
+      [
+       "مخزون",
+       "الأقل من التكلفة والصافي",
+       "مخصصات"
+      ],
+      [
+       "ذمم",
+       "صافي بعد مخصص",
+       "جودة التحصيل"
+      ],
+      [
+       "أدوات مالية",
+       "قيمة عادلة",
+       "تقلب"
+      ],
+      [
+       "شهرة",
+       "اختبار اضمحلال",
+       "مخاطر خفض"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أصل ثابت قديم التكلفة يجعل العائد على الأصول مرتفعًا بشكل مضلل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Measurement differs by item: historical cost for fixed assets, lower of cost and net realisable value for inventory, fair value for financial instruments."
+    },
+    {
+     "type": "table",
+     "title": "Item",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Basis",
+       "Analytical effect"
+      ],
+      [
+       "Fixed assets",
+       "Cost less depreciation",
+       "May be outdated"
+      ],
+      [
+       "Inventory",
+       "Lower of cost and NRV",
+       "Provisions"
+      ],
+      [
+       "Receivables",
+       "Net of allowance",
+       "Collection quality"
+      ],
+      [
+       "Financial",
+       "Fair value",
+       "Volatility"
+      ],
+      [
+       "Goodwill",
+       "Impairment test",
+       "Write-down risk"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "An old-cost asset overstates return on assets."
+    }
+   ]
+  },
+  {
+   "h_ar": "السيولة والهيكل",
+   "h_en": "Liquidity and structure",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نسب الهيكل: التداول، والسريعة، والنقدية، والمديونية، وغطاء الفائدة. وتُقرأ مع جودة الأصول: ذمم بطيئة التحصيل ومخزون راكد يخفضان السيولة الحقيقية."
+    },
+    {
+     "type": "table",
+     "title": "النسبة",
+     "head": "",
+     "rows": [
+      [
+       "النسبة",
+       "المعادلة",
+       "ما تقيسه"
+      ],
+      [
+       "التداول",
+       "متداول ÷ التزامات قصيرة",
+       "سيولة عامة"
+      ],
+      [
+       "السريعة",
+       "(متداول − مخزون) ÷ التزامات قصيرة",
+       "بلا مخزون"
+      ],
+      [
+       "النقدية",
+       "نقد ÷ التزامات قصيرة",
+       "أشد سيولة"
+      ],
+      [
+       "المديونية",
+       "التزامات ÷ أصول",
+       "رفع مالي"
+      ],
+      [
+       "غطاء الفائدة",
+       "ربح تشغيلي ÷ فوائد",
+       "قدرة السداد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سيولة عالية مع دوران مخزون بطيء = سيولة على ورق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Structure ratios: current, quick, cash, leverage and interest cover, read together with asset quality."
+    },
+    {
+     "type": "table",
+     "title": "Ratio",
+     "head": "",
+     "rows": [
+      [
+       "Ratio",
+       "Formula",
+       "Measures"
+      ],
+      [
+       "Current",
+       "Current assets / current liabilities",
+       "General liquidity"
+      ],
+      [
+       "Quick",
+       "(current - inventory) / current liabilities",
+       "Without inventory"
+      ],
+      [
+       "Cash",
+       "Cash / current liabilities",
+       "Strictest"
+      ],
+      [
+       "Leverage",
+       "Liabilities / assets",
+       "Financial leverage"
+      ],
+      [
+       "Interest cover",
+       "Operating profit / interest",
+       "Debt service"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "High liquidity with slow inventory is paper liquidity."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "الأصول = حقوق الملكية",
+       "الأصول = التزامات + حقوق ملكية"
+      ],
+      [
+       "تكلفة تاريخية = قيمة",
+       "قد تكون مضللة"
+      ],
+      [
+       "سيولة عالية = قوة",
+       "راجع جودة الأصول"
+      ],
+      [
+       "الشهرة أصل صلب",
+       "قابلة للاضمحلال"
+      ],
+      [
+       "كل ذمة تُحصل",
+       "راجع المخصص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Assets equal equity",
+       "Assets equal liabilities plus equity"
+      ],
+      [
+       "Historical cost equals value",
+       "May mislead"
+      ],
+      [
+       "High liquidity equals strength",
+       "Check asset quality"
+      ],
+      [
+       "Goodwill is solid",
+       "It can be impaired"
+      ],
+      [
+       "Every receivable collects",
+       "Check the allowance"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تحليل الميزانية",
+  "sub": "المستوى الأول · تحليل القوائم — مجموعات الأصول والالتزامات وحقوق الملكية، وأسس القياس وحدودها، ونسب السيولة والهيكل وقراءتها بجودة الأصول.",
+  "tree": [
+   {
+    "t": "أصول",
+    "kids": [
+     "متداولة",
+     "ثابتة",
+     "غير ملموسة"
+    ]
+   },
+   {
+    "t": "التزامات",
+    "kids": [
+     "قصيرة",
+     "طويلة"
+    ]
+   },
+   {
+    "t": "قياس",
+    "kids": [
+     "تكلفة",
+     "قيمة عادلة",
+     "مخصصات"
+    ]
+   },
+   {
+    "t": "نسب",
+    "kids": [
+     "تداول",
+     "سريعة",
+     "مديونية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "معادلة الميزانية:",
+    "opts": [
+     "الأصول = الالتزامات + حقوق الملكية",
+     "الأصول = حقوق الملكية",
+     "الأصول = الالتزامات",
+     "الالتزامات = حقوق الملكية"
+    ],
+    "a": 0,
+    "why": "معادلة."
+   },
+   {
+    "q": "المخزون يُقاس:",
+    "opts": [
+     "الأقل من التكلفة وصافي القيمة المتحققة",
+     "التكلفة دائمًا",
+     "القيمة العادلة",
+     "القيمة الاسمية"
+    ],
+    "a": 0,
+    "why": "قياس."
+   },
+   {
+    "q": "النسبة السريعة تستبعد:",
+    "opts": [
+     "المخزون",
+     "النقد",
+     "الذمم",
+     "الأصول الثابتة"
+    ],
+    "a": 0,
+    "why": "مخزون."
+   },
+   {
+    "q": "أصل ثابت قديم التكلفة:",
+    "opts": [
+     "يضخم العائد على الأصول",
+     "يخفضه",
+     "لا أثر",
+     "يمنع الحساب"
+    ],
+    "a": 0,
+    "why": "تشويه."
+   },
+   {
+    "q": "الشهرة:",
+    "opts": [
+     "تُختبر للاضمحلال",
+     "لا تُمس",
+     "تُهلك دائمًا",
+     "أصل نقدي"
+    ],
+    "a": 0,
+    "why": "اضمحلال."
+   },
+   {
+    "q": "غطاء الفائدة =",
+    "opts": [
+     "ربح تشغيلي ÷ فوائد",
+     "ربح ÷ إيراد",
+     "أصول ÷ التزامات",
+     "نقد ÷ التزامات"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "سيولة عالية مع مخزون بطيء:",
+    "opts": [
+     "سيولة على ورق",
+     "قوة حقيقية",
+     "ربحية عالية",
+     "مديونية منخفضة"
+    ],
+    "a": 0,
+    "why": "جودة أصول."
+   },
+   {
+    "q": "المديونية =",
+    "opts": [
+     "الالتزامات ÷ الأصول",
+     "الأصول ÷ الالتزامات",
+     "الربح ÷ الأصول",
+     "النقد ÷ الالتزامات"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   }
+  ]
+ },
+ "en": {
+  "title": "Analyzing balance sheets",
+  "sub": "Level I, financial analysis - asset, liability and equity groups, measurement bases and their limits, and liquidity and structure ratios read with asset quality.",
+  "tree": [
+   {
+    "t": "Assets",
+    "kids": [
+     "Current",
+     "Fixed",
+     "Intangible"
+    ]
+   },
+   {
+    "t": "Liabilities",
+    "kids": [
+     "Short",
+     "Long"
+    ]
+   },
+   {
+    "t": "Measurement",
+    "kids": [
+     "Cost",
+     "Fair value",
+     "Allowances"
+    ]
+   },
+   {
+    "t": "Ratios",
+    "kids": [
+     "Current",
+     "Quick",
+     "Leverage"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The balance sheet equation:",
+    "opts": [
+     "assets = liabilities + equity",
+     "assets = equity",
+     "assets = liabilities",
+     "liabilities = equity"
+    ],
+    "a": 0,
+    "why": "Equation."
+   },
+   {
+    "q": "Inventory is measured at:",
+    "opts": [
+     "lower of cost and net realisable value",
+     "cost always",
+     "fair value",
+     "nominal value"
+    ],
+    "a": 0,
+    "why": "Measurement."
+   },
+   {
+    "q": "The quick ratio excludes:",
+    "opts": [
+     "inventory",
+     "cash",
+     "receivables",
+     "fixed assets"
+    ],
+    "a": 0,
+    "why": "Inventory."
+   },
+   {
+    "q": "An old-cost fixed asset:",
+    "opts": [
+     "overstates return on assets",
+     "understates it",
+     "has no effect",
+     "prevents computation"
+    ],
+    "a": 0,
+    "why": "Distortion."
+   },
+   {
+    "q": "Goodwill is:",
+    "opts": [
+     "tested for impairment",
+     "untouched",
+     "always amortised",
+     "a cash asset"
+    ],
+    "a": 0,
+    "why": "Impairment."
+   },
+   {
+    "q": "Interest cover =",
+    "opts": [
+     "operating profit / interest",
+     "profit / revenue",
+     "assets / liabilities",
+     "cash / liabilities"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "High liquidity with slow inventory is:",
+    "opts": [
+     "paper liquidity",
+     "real strength",
+     "high profit",
+     "low debt"
+    ],
+    "a": 0,
+    "why": "Asset quality."
+   },
+   {
+    "q": "Leverage =",
+    "opts": [
+     "liabilities / assets",
+     "assets / liabilities",
+     "profit / assets",
+     "cash / liabilities"
+    ],
+    "a": 0,
+    "why": "Definition."
+   }
+  ]
+ }
+}

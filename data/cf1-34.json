@@ -1,0 +1,679 @@
+{
+ "slug": "cf1-34",
+ "crumb_ar": "المستوى الأول · تحليل القوائم",
+ "crumb_en": "Level I · Financial analysis",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "بنود القائمة وترتيبها",
+   "Lines and their order"
+  ],
+  [
+   "الاعتراف والإيراد والبنود الخاصة",
+   "Recognition, revenue and special items"
+  ],
+  [
+   "الربحية والمقارنة",
+   "Profitability and comparison"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قائمة الدخل تحكي كيف تحول الإيراد إلى ربح. والتحليل يبدأ من بنودها لا من رقمها الأخير: الإيراد، وتكلفة المبيعات، والمصروفات التشغيلية، وغير المتكررة، والضريبة."
+    },
+    {
+     "type": "p",
+     "t": "وأهم سؤال: أي بند متكرر وأي بند استثنائي؟ لأن المقارنة تحتاج ربحًا «متكررًا» لا رقمًا مشوهًا بحدث واحد."
+    },
+    {
+     "type": "note",
+     "t": "افصل المتكرر عن غير المتكرر قبل أي نسبة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The income statement shows how revenue becomes profit; analysis starts from its lines, separating recurring from non-recurring items."
+    },
+    {
+     "type": "note",
+     "t": "Separate recurring from one-off first."
+    }
+   ]
+  },
+  {
+   "h_ar": "بنود القائمة وترتيبها",
+   "h_en": "Lines and their order",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الترتيب: إيراد، تكلفة مبيعات، ربح إجمالي، مصروفات تشغيلية، ربح تشغيلي، فوائد، ربح قبل الضريبة، ضريبة، صافي الربح. والربح الإجمالي يقيس كفاءة الإنتاج، والتشغيلي يقيس كفاءة النشاط."
+    },
+    {
+     "type": "table",
+     "title": "البند",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "ما يقيسه",
+       "ملاحظة"
+      ],
+      [
+       "الربح الإجمالي",
+       "الإيراد − تكلفة المبيعات",
+       "كفاءة الإنتاج"
+      ],
+      [
+       "الربح التشغيلي",
+       "بعد المصروفات التشغيلية",
+       "كفاءة النشاط"
+      ],
+      [
+       "الفوائد",
+       "تكلفة التمويل",
+       "هيكل رأس المال"
+      ],
+      [
+       "غير المتكرر",
+       "حدث استثنائي",
+       "يُستبعد"
+      ],
+      [
+       "الضريبة",
+       "بحسب النص",
+       "معدل فعلي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الفرق بين الربح الإجمالي والتشغيلي يفصل بين مشكلة تكلفة الإنتاج ومشكلة المصروفات العامة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Order: revenue, cost of sales, gross profit, operating expenses, operating profit, interest, pre-tax profit, tax, net income."
+    },
+    {
+     "type": "table",
+     "title": "Line",
+     "head": "",
+     "rows": [
+      [
+       "Line",
+       "Measures",
+       "Note"
+      ],
+      [
+       "Gross profit",
+       "Revenue less cost of sales",
+       "Production efficiency"
+      ],
+      [
+       "Operating profit",
+       "After operating expenses",
+       "Business efficiency"
+      ],
+      [
+       "Interest",
+       "Financing cost",
+       "Capital structure"
+      ],
+      [
+       "Non-recurring",
+       "A one-off",
+       "Exclude"
+      ],
+      [
+       "Tax",
+       "Per the text",
+       "Effective rate"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Gross versus operating profit separates production from overhead problems."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاعتراف والإيراد والبنود الخاصة",
+   "h_en": "Recognition, revenue and special items",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإيراد يُعترف عند نقل السيطرة، وقد يكون على مدى فترة أو عند نقطة. والبنود الخاصة: إيقاف نشاط، وتسويات قضائية، وإعادة هيكلة، وتغيرات تقديرات، وتأثير تغير السياسات."
+    },
+    {
+     "type": "table",
+     "title": "البند",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "المعالجة التحليلية",
+       "ملاحظة"
+      ],
+      [
+       "إيقاف نشاط",
+       "يُعرض منفصلًا",
+       "غير متكرر"
+      ],
+      [
+       "إعادة هيكلة",
+       "يُستبعد من المتكرر",
+       "بشرط"
+      ],
+      [
+       "تغير تقدير",
+       "يُفسر أثره",
+       "لا يُستبعد تلقائيًا"
+      ],
+      [
+       "تغير سياسة",
+       "يُعاد العرض",
+       "مقارنة"
+      ],
+      [
+       "تسوية قضائية",
+       "حدث غير متكرر",
+       "إفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ليس كل بند غير متكرر يُستبعد: تغير التقدير يعكس واقعًا اقتصاديًا قد يتكرر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Revenue is recognised when control transfers; special items include discontinued operations, litigation, restructuring, estimate changes and policy changes."
+    },
+    {
+     "type": "table",
+     "title": "Item",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Analytical treatment",
+       "Note"
+      ],
+      [
+       "Discontinued",
+       "Show separately",
+       "Non-recurring"
+      ],
+      [
+       "Restructuring",
+       "Exclude from recurring",
+       "On conditions"
+      ],
+      [
+       "Estimate change",
+       "Explain the effect",
+       "Not automatically excluded"
+      ],
+      [
+       "Policy change",
+       "Restate",
+       "Comparison"
+      ],
+      [
+       "Litigation",
+       "A one-off",
+       "Disclose"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Not every non-recurring item is excluded."
+    }
+   ]
+  },
+  {
+   "h_ar": "الربحية والمقارنة",
+   "h_en": "Profitability and comparison",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نسب القائمة: هامش إجمالي، وهامش تشغيلي، وهامش صافي، وعائد على الأصول وحقوق الملكية. وتُقرأ مع المقارنة بالقطاع وبالفترة السابقة."
+    },
+    {
+     "type": "table",
+     "title": "النسبة",
+     "head": "",
+     "rows": [
+      [
+       "النسبة",
+       "المعادلة",
+       "ما تقيسه"
+      ],
+      [
+       "هامش إجمالي",
+       "ربح إجمالي ÷ إيراد",
+       "كفاءة الإنتاج"
+      ],
+      [
+       "هامش تشغيلي",
+       "ربح تشغيلي ÷ إيراد",
+       "كفاءة النشاط"
+      ],
+      [
+       "هامش صافي",
+       "صافي الربح ÷ إيراد",
+       "الربحية النهائية"
+      ],
+      [
+       "عائد على الأصول",
+       "ربح ÷ أصول",
+       "كفاءة الأصول"
+      ],
+      [
+       "عائد على الملكية",
+       "ربح ÷ حقوق ملكية",
+       "عائد المالكين"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هامش صافي مرتفع مع عائد أصول منخفض يعني أصولًا ثقيلة لا تعمل بكفاءة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Ratio set: gross, operating and net margins, return on assets and on equity, read against the sector and prior period."
+    },
+    {
+     "type": "table",
+     "title": "Ratio",
+     "head": "",
+     "rows": [
+      [
+       "Ratio",
+       "Formula",
+       "Measures"
+      ],
+      [
+       "Gross margin",
+       "Gross profit / revenue",
+       "Production efficiency"
+      ],
+      [
+       "Operating margin",
+       "Operating profit / revenue",
+       "Business efficiency"
+      ],
+      [
+       "Net margin",
+       "Net profit / revenue",
+       "Final profitability"
+      ],
+      [
+       "Return on assets",
+       "Profit / assets",
+       "Asset efficiency"
+      ],
+      [
+       "Return on equity",
+       "Profit / equity",
+       "Owner return"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A high net margin with a low asset return means heavy, underused assets."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "صافي الربح يكفي",
+       "افصل المتكرر"
+      ],
+      [
+       "كل غير متكرر يُستبعد",
+       "ليس تغير التقدير"
+      ],
+      [
+       "هامش مرتفع = كفاءة",
+       "راجع دوران الأصول"
+      ],
+      [
+       "تغير السياسة بلا إعادة عرض",
+       "إعادة العرض"
+      ],
+      [
+       "الإيراد عند الفاتورة",
+       "عند نقل السيطرة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Net income suffices",
+       "Separate recurring"
+      ],
+      [
+       "All non-recurring items are excluded",
+       "Not estimate changes"
+      ],
+      [
+       "High margin means efficiency",
+       "Check asset turnover"
+      ],
+      [
+       "Policy change without restatement",
+       "Restate"
+      ],
+      [
+       "Revenue at invoice",
+       "On control transfer"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تحليل قائمة الدخل",
+  "sub": "المستوى الأول · تحليل القوائم — بنود القائمة وترتيبها، والاعتراف بالإيراد، والبنود غير المتكررة ومعالجتها التحليلية، ونسب الربحية وقراءتها بالمقارنة.",
+  "tree": [
+   {
+    "t": "بنود",
+    "kids": [
+     "إيراد",
+     "تكلفة",
+     "تشغيلية",
+     "فوائد",
+     "ضريبة"
+    ]
+   },
+   {
+    "t": "خاصة",
+    "kids": [
+     "إيقاف",
+     "هيكلة",
+     "تقدير"
+    ]
+   },
+   {
+    "t": "نسب",
+    "kids": [
+     "إجمالي",
+     "تشغيلي",
+     "صافي",
+     "عائد"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الربح الإجمالي =",
+    "opts": [
+     "الإيراد − تكلفة المبيعات",
+     "الإيراد − المصروفات التشغيلية",
+     "صافي الربح + الضريبة",
+     "الربح التشغيلي − الفوائد"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "الإيراد يُعترف:",
+    "opts": [
+     "عند نقل السيطرة",
+     "عند الفاتورة",
+     "عند التحصيل",
+     "عند التوقيع"
+    ],
+    "a": 0,
+    "why": "سيطرة."
+   },
+   {
+    "q": "تغير التقدير المحاسبي:",
+    "opts": [
+     "يُفسر أثره ولا يُستبعد تلقائيًا",
+     "يُستبعد دائمًا",
+     "يُهمل",
+     "يُعد خطأً"
+    ],
+    "a": 0,
+    "why": "تقدير."
+   },
+   {
+    "q": "الربح التشغيلي يقيس:",
+    "opts": [
+     "كفاءة النشاط",
+     "كفاءة الإنتاج",
+     "هيكل التمويل",
+     "الضريبة"
+    ],
+    "a": 0,
+    "why": "نشاط."
+   },
+   {
+    "q": "هامش صافي مرتفع مع عائد أصول منخفض يعني:",
+    "opts": [
+     "أصولًا ثقيلة غير مستغلة",
+     "كفاءة عالية",
+     "مديونية منخفضة",
+     "لا معنى"
+    ],
+    "a": 0,
+    "why": "دوران."
+   },
+   {
+    "q": "إيقاف نشاط يُعرض:",
+    "opts": [
+     "منفصلًا",
+     "داخل الإيراد",
+     "داخل الفوائد",
+     "في حقوق الملكية"
+    ],
+    "a": 0,
+    "why": "منفصل."
+   },
+   {
+    "q": "عائد على حقوق الملكية =",
+    "opts": [
+     "الربح ÷ حقوق الملكية",
+     "الربح ÷ الأصول",
+     "الإيراد ÷ الأصول",
+     "الربح ÷ الإيراد"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "تغير السياسة المحاسبية:",
+    "opts": [
+     "يُعاد به العرض للمقارنة",
+     "يُهمل",
+     "يُعامل كإيراد",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "إعادة عرض."
+   }
+  ]
+ },
+ "en": {
+  "title": "Analyzing income statements",
+  "sub": "Level I, financial analysis - the lines and their order, revenue recognition, non-recurring items and their analytical treatment, and profitability ratios read in comparison.",
+  "tree": [
+   {
+    "t": "Lines",
+    "kids": [
+     "Revenue",
+     "Cost",
+     "Operating",
+     "Interest",
+     "Tax"
+    ]
+   },
+   {
+    "t": "Special",
+    "kids": [
+     "Discontinued",
+     "Restructuring",
+     "Estimate"
+    ]
+   },
+   {
+    "t": "Ratios",
+    "kids": [
+     "Gross",
+     "Operating",
+     "Net",
+     "Return"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Gross profit =",
+    "opts": [
+     "revenue less cost of sales",
+     "revenue less operating expenses",
+     "net profit plus tax",
+     "operating profit less interest"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Revenue is recognised:",
+    "opts": [
+     "on transfer of control",
+     "at invoice",
+     "on collection",
+     "on signing"
+    ],
+    "a": 0,
+    "why": "Control."
+   },
+   {
+    "q": "An estimate change:",
+    "opts": [
+     "is explained, not automatically excluded",
+     "is always excluded",
+     "is ignored",
+     "is an error"
+    ],
+    "a": 0,
+    "why": "Estimate."
+   },
+   {
+    "q": "Operating profit measures:",
+    "opts": [
+     "business efficiency",
+     "production efficiency",
+     "financing structure",
+     "tax"
+    ],
+    "a": 0,
+    "why": "Business."
+   },
+   {
+    "q": "High net margin with low asset return means:",
+    "opts": [
+     "heavy, underused assets",
+     "high efficiency",
+     "low debt",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Turnover."
+   },
+   {
+    "q": "A discontinued operation is shown:",
+    "opts": [
+     "separately",
+     "within revenue",
+     "within interest",
+     "in equity"
+    ],
+    "a": 0,
+    "why": "Separate."
+   },
+   {
+    "q": "Return on equity =",
+    "opts": [
+     "profit / equity",
+     "profit / assets",
+     "revenue / assets",
+     "profit / revenue"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "A policy change:",
+    "opts": [
+     "is restated for comparison",
+     "is ignored",
+     "is income",
+     "has no effect"
+    ],
+    "a": 0,
+    "why": "Restate."
+   }
+  ]
+ }
+}

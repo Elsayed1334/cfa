@@ -53,7 +53,9 @@ PARTS = [
      ('cf1-37','الالتزامات طويلة الأجل وحقوق الملكية','Topics in long-term liabilities and equity'),
      ('cf1-38','أساليب التحليل المالي','Financial analysis techniques'),
      ('cf1-39','مقدمة في نمذجة القوائم المالية','Introduction to financial statement modeling'),
-     ('cf1-33','مقدمة في تحليل القوائم المالية','Introduction to financial statement analysis')
+     ('cf1-33','مقدمة في تحليل القوائم المالية','Introduction to financial statement analysis'),
+     ('cf1-34','تحليل قائمة الدخل','Analyzing income statements'),
+     ('cf1-35','تحليل الميزانية','Analyzing balance sheets')
    ]},
    {'k':'E','ar':'التمويل المؤسسي','en':'Corporate finance','pct':'6–9','topics':[
      ('cf1-08','أشكال الكيانات وخصائص المُصدِر والملكية','Organizational forms, corporate issuer features and ownership'),
