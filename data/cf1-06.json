@@ -1,0 +1,553 @@
+{
+ "slug": "cf1-06",
+ "crumb_ar": "المستوى الأول · التقارير المالية",
+ "crumb_en": "Level I · Financial reporting and analysis",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق المهني",
+   "In practice"
+  ],
+  [
+   "حالة عملية",
+   "Practice case"
+  ],
+  [
+   "نقاط للحفظ وأخطاء",
+   "Memory and mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القوائم المالية هي المادة الخام لأي تحليل. لكن قراءتها لا تعني قبولها: المحلل يسأل دائمًا عن السياسات المستخدمة، وجودة الأرباح، وهل الرقم المعروض يعكس الواقع الاقتصادي أم اختيارًا محاسبيًا."
+    },
+    {
+     "type": "p",
+     "t": "جودة الأرباح تعني أن الربح متكرر ومدعوم بتدفق نقدي. الربح الذي يأتي من بنود غير متكررة أو من تقديرات متفائلة أو من تسريع الاعتراف بالإيراد ربح منخفض الجودة، حتى لو كان رقمه كبيرًا."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "القوائم الثلاث مترابطة: الربح يظهر في حقوق الملكية وفي التدفق النقدي.",
+      "السياسة المحاسبية تسمح باختيار مشروع، لكنها لا تسمح بتحريف الجوهر.",
+      "التدفق التشغيلي مقابل صافي الدخل يكشف كثيرًا من مشكلات الجودة."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Financial statements are the raw material of analysis. Reading them is not the same as accepting them: the analyst always asks which policies were applied, what the quality of earnings is, and whether the number reflects economics or an accounting choice."
+    },
+    {
+     "type": "p",
+     "t": "Earnings quality means profit is recurring and backed by cash flow. Profit from non-recurring items, optimistic estimates or pulled-forward revenue is low quality even when the number is large."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "The three statements interlock: profit appears in equity and in cash flow.",
+      "Accounting policy allows legitimate choice but never misrepresentation of substance.",
+      "Operating cash flow against net income reveals much of the quality story."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "التفاصيل بند بند",
+   "h_en": "Detail by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) ترابط القوائم"
+    },
+    {
+     "type": "p",
+     "t": "صافي الدخل ينتقل إلى الأرباح المحتجزة، ويظهر كبداية في قائمة التدفقات. أي خلل في الترابط علامة على خطأ أو على بند لم يُفهم."
+    },
+    {
+     "type": "h",
+     "t": "٢) جودة الأرباح"
+    },
+    {
+     "type": "p",
+     "t": "تُقاس بثلاثة أسئلة: هل الربح متكرر؟ هل يتحول إلى نقد؟ هل يعتمد على تقديرات متحفظة أم متفائلة؟ انخفاض التدفق التشغيلي عن صافي الدخل عبر سنوات مؤشر خطر."
+    },
+    {
+     "type": "h",
+     "t": "٣) السياسات المحاسبية"
+    },
+    {
+     "type": "p",
+     "t": "الاعتراف بالإيراد، تقييم المخزون، الإهلاك، والمخصصات. تغيير سياسة ليس مخالفة بذاته، لكنه يستدعي فحص الدافع والأثر."
+    },
+    {
+     "type": "h",
+     "t": "٤) البنود غير المتكررة"
+    },
+    {
+     "type": "p",
+     "t": "إعادة هيكلة، بيع أصل، تسوية قضائية. تُستبعد من الأرباح «المستدامة» لأنها لا تتكرر، ويجب ألا تُستخدم لتجميل النتيجة المتكررة."
+    },
+    {
+     "type": "h",
+     "t": "٥) مؤشرات الخطر"
+    },
+    {
+     "type": "p",
+     "t": "نمو الإيراد مع نمو أبطأ في التحصيل، ارتفاع المخزون عن نمو المبيعات، تغير مفاجئ في التقديرات، وكثرة الأطراف ذات العلاقة."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: لا تبنِ توقعًا على رقم قبل أن تعرف كيف تكوّن. كل بند كبير يستحق سؤالًا: من أين جاء، وهل سيتكرر، وهل يتحول إلى نقد؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Statement articulation"
+    },
+    {
+     "type": "p",
+     "t": "Net income flows to retained earnings and opens the cash flow statement. A break in that linkage signals an error or an item not yet understood."
+    },
+    {
+     "type": "h",
+     "t": "2) Earnings quality"
+    },
+    {
+     "type": "p",
+     "t": "Judged by three questions: is profit recurring, does it convert to cash, and does it rest on conservative or optimistic estimates? Operating cash flow persistently below net income is a warning."
+    },
+    {
+     "type": "h",
+     "t": "3) Accounting policies"
+    },
+    {
+     "type": "p",
+     "t": "Revenue recognition, inventory valuation, depreciation and provisions. A policy change is not wrong in itself but calls for examining motive and effect."
+    },
+    {
+     "type": "h",
+     "t": "4) Non-recurring items"
+    },
+    {
+     "type": "p",
+     "t": "Restructuring, asset sales, litigation settlements. They are excluded from sustainable earnings and must not be used to flatter the recurring result."
+    },
+    {
+     "type": "h",
+     "t": "5) Warning signs"
+    },
+    {
+     "type": "p",
+     "t": "Revenue growing faster than collections, inventory outpacing sales, sudden changes in estimates, and heavy related-party activity."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: never forecast from a number before knowing how it was built. Every large line deserves the question: where did it come from, will it recur, and does it convert to cash?"
+    }
+   ]
+  },
+  {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عند تحليل شركة قبل التقييم، يبدأ المحلل بمطابقة القوائم، ثم يقارن التدفق التشغيلي بصافي الدخل لثلاث سنوات، ثم يفحص البنود غير المتكررة ويعدّل الأرباح المستدامة."
+    },
+    {
+     "type": "table",
+     "title": "تعديلات شائعة على الربح",
+     "head": [
+      "البند",
+      "المعالجة التحليلية"
+     ],
+     "rows": [
+      [
+       "بيع أصل بربح",
+       "استبعاد الربح من الأرباح المستدامة"
+      ],
+      [
+       "مخصصات متفائلة",
+       "إعادة تقدير الأثر على النتيجة"
+      ],
+      [
+       "تسريع الاعتراف بالإيراد",
+       "تعديل الإيراد والمدينين"
+      ],
+      [
+       "رسوم إعادة هيكلة متكررة",
+       "عدم استبعادها لأنها أصبحت متكررة فعليًا"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Before valuing a company the analyst ties the statements together, compares operating cash flow with net income over three years, then examines non-recurring items and adjusts sustainable earnings."
+    },
+    {
+     "type": "table",
+     "title": "Common profit adjustments",
+     "head": [
+      "Item",
+      "Analytical treatment"
+     ],
+     "rows": [
+      [
+       "Gain on asset sale",
+       "Exclude from sustainable earnings"
+      ],
+      [
+       "Optimistic provisions",
+       "Re-estimate the effect on profit"
+      ],
+      [
+       "Pulled-forward revenue",
+       "Adjust revenue and receivables"
+      ],
+      [
+       "Recurring restructuring charges",
+       "Do not exclude them, as they now recur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة أعلنت نمو إيراد ٢٥٪ وصافي دخل مرتفع، لكن المدينين زادوا ٦٠٪ والمخزون ٥٥٪، والتدفق التشغيلي انخفض ٣٠٪."
+    },
+    {
+     "type": "calc",
+     "title": "القراءة",
+     "lines": [
+      [
+       "نمو الإيراد",
+       "٢٥٪"
+      ],
+      [
+       "نمو المدينين",
+       "٦٠٪ أعلى بكثير"
+      ],
+      [
+       "نمو المخزون",
+       "٥٥٪"
+      ],
+      [
+       "التدفق التشغيلي",
+       "-٣٠٪"
+      ],
+      [
+       "الاستنتاج",
+       "ربح ضعيف الجودة: نمو بلا تحصيل ومخزون متراكم"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الخطأ الشائع: الاكتفاء بمقارنة الإيراد بالربح. المؤشرات الثلاثة معًا تكشف أن النمو لم يتحول إلى نقد، وأن هناك احتمالًا لتسريع الاعتراف أو لضعف في الطلب الحقيقي."
+    },
+    {
+     "type": "p",
+     "t": "الإجراء السليم: فحص سياسة الاعتراف بالإيراد، ومدة التحصيل، وتكوين المخزون، ثم تعديل الأرباح المستدامة قبل أي توقع أو تقييم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company reports 25% revenue growth and strong net income, but receivables rose 60%, inventory 55% and operating cash flow fell 30%."
+    },
+    {
+     "type": "calc",
+     "title": "Reading",
+     "lines": [
+      [
+       "Revenue growth",
+       "25%"
+      ],
+      [
+       "Receivables growth",
+       "60%, far higher"
+      ],
+      [
+       "Inventory growth",
+       "55%"
+      ],
+      [
+       "Operating cash flow",
+       "-30%"
+      ],
+      [
+       "Conclusion",
+       "Low-quality earnings: growth without collection and inventory building up"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Common error: comparing revenue with profit alone. The three indicators together show that growth did not convert to cash and that pulled-forward recognition or weak real demand is likely."
+    },
+    {
+     "type": "p",
+     "t": "The right step: examine the revenue policy, collection period and inventory composition, then adjust sustainable earnings before any forecast or valuation."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "القوائم مترابطة، والانفصال علامة.",
+      "الربح بلا نقد جودة منخفضة.",
+      "البنود غير المتكررة تُستبعد إلا إذا تكررت فعليًا.",
+      "تغيير السياسة يستدعي فحص الدافع.",
+      "نمو المدينين أسرع من الإيراد مؤشر خطر."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أكثر خطأ: استبعاد كل بند يُسمى «استثنائي» بلا فحص. البند الذي يتكرر كل سنة استثنائي بالاسم فقط."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The statements interlock; a break is a signal.",
+      "Profit without cash is low quality.",
+      "Exclude non-recurring items unless they in fact recur.",
+      "A policy change calls for examining motive.",
+      "Receivables outgrowing revenue is a warning."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Most common error: excluding every item labelled 'exceptional' without checking. An item that appears every year is exceptional in name only."
+    }
+   ]
+  },
+  {
+   "h_ar": "أسئلة الفصل",
+   "h_en": "Chapter questions",
+   "ar": [],
+   "en": []
+  },
+  {
+   "h_ar": "ملخص وقواعد",
+   "h_en": "Summary and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "طابق القوائم قبل التحليل.",
+      "قارن الربح بالتدفق التشغيلي.",
+      "افحص السياسات والتقديرات.",
+      "عدّل الأرباح المستدامة قبل التقييم."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: الرقم المحاسبي بداية السؤال لا نهايته؛ قيمته التحليلية تأتي من فهم كيف تكوّن."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Tie the statements before analysing.",
+      "Compare profit with operating cash flow.",
+      "Examine policies and estimates.",
+      "Adjust sustainable earnings before valuation."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: an accounting number is the start of the question, not the end; its analytical value comes from understanding how it was built."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "قراءة القوائم المالية وجودة الأرباح",
+  "sub": "ترابط القوائم، جودة الأرباح، السياسات، والبنود غير المتكررة.",
+  "tree": [
+   {
+    "t": "القوائم",
+    "kids": [
+     "الدخل",
+     "الميزانية",
+     "التدفقات"
+    ]
+   },
+   {
+    "t": "الجودة",
+    "kids": [
+     "التكرار",
+     "التحول إلى نقد",
+     "التقديرات"
+    ]
+   },
+   {
+    "t": "التعديلات",
+    "kids": [
+     "بنود غير متكررة",
+     "تغيير سياسة",
+     "مؤشرات خطر"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "شركة نمت إيراداتها ٢٠٪ والمدينون ٤٥٪ والتدفق التشغيلي انخفض. الاستنتاج الأنسب:",
+    "opts": [
+     "جودة أرباح مرتفعة",
+     "احتمال ضعف التحصيل أو تسريع الاعتراف",
+     "تحسن السيولة",
+     "لا مؤشر"
+    ],
+    "a": 1,
+    "why": "نمو المدينين أسرع من الإيراد مع انخفاض التدفق التشغيلي يشير إلى ربح لا يتحول إلى نقد."
+   },
+   {
+    "q": "ربح من بيع أصل يُعالج تحليليًا بـ:",
+    "opts": [
+     "إضافته للأرباح المستدامة",
+     "استبعاده من الأرباح المستدامة",
+     "توزيعه على سنوات",
+     "تجاهله كليًا"
+    ],
+    "a": 1,
+    "why": "الربح من بيع أصل غير متكرر، فيُستبعد من الأرباح المستدامة مع الإفصاح عنه."
+   },
+   {
+    "q": "رسوم إعادة هيكلة تُسجل كل سنة لمدة خمس سنوات تُعد:",
+    "opts": [
+     "غير متكررة تُستبعد",
+     "متكررة فعليًا ولا تُستبعد",
+     "خطأ محاسبي",
+     "بندًا رأسماليًا"
+    ],
+    "a": 1,
+    "why": "التكرار الفعلي يجعل البند جزءًا من التشغيل العادي، فاستبعاده يبالغ في الأرباح المستدامة."
+   },
+   {
+    "q": "ترابط القوائم يعني أن:",
+    "opts": [
+     "كل قائمة مستقلة",
+     "صافي الدخل ينتقل للأرباح المحتجزة ويظهر في التدفقات",
+     "التدفقات لا علاقة لها بالربح",
+     "الميزانية تُعد أولًا دائمًا"
+    ],
+    "a": 1,
+    "why": "صافي الدخل ينتقل إلى حقوق الملكية ويُستخدم كبداية في قائمة التدفقات، وأي انفصال علامة على مشكلة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Reading financial statements and earnings quality",
+  "sub": "Statement articulation, earnings quality, policies and non-recurring items.",
+  "tree": [
+   {
+    "t": "Statements",
+    "kids": [
+     "Income statement",
+     "Balance sheet",
+     "Cash flow"
+    ]
+   },
+   {
+    "t": "Quality",
+    "kids": [
+     "Recurrence",
+     "Cash conversion",
+     "Estimates"
+    ]
+   },
+   {
+    "t": "Adjustments",
+    "kids": [
+     "Non-recurring items",
+     "Policy change",
+     "Warning signs"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Revenue grew 20%, receivables 45% and operating cash flow fell. Best conclusion:",
+    "opts": [
+     "High earnings quality",
+     "Likely weak collection or pulled-forward revenue",
+     "Improved liquidity",
+     "No signal"
+    ],
+    "a": 1,
+    "why": "Receivables outgrowing revenue while operating cash flow falls indicates profit that is not converting to cash."
+   },
+   {
+    "q": "A gain on asset sale is treated analytically by:",
+    "opts": [
+     "Adding it to sustainable earnings",
+     "Excluding it from sustainable earnings",
+     "Spreading it over years",
+     "Ignoring it entirely"
+    ],
+    "a": 1,
+    "why": "The gain is non-recurring and is excluded from sustainable earnings, with disclosure."
+   },
+   {
+    "q": "Restructuring charges recorded every year for five years are:",
+    "opts": [
+     "Non-recurring and excluded",
+     "In fact recurring and not excluded",
+     "An accounting error",
+     "A capital item"
+    ],
+    "a": 1,
+    "why": "Actual recurrence makes the charge part of normal operations, and excluding it overstates sustainable earnings."
+   },
+   {
+    "q": "Statement articulation means:",
+    "opts": [
+     "Each statement is independent",
+     "Net income flows to retained earnings and appears in cash flow",
+     "Cash flow is unrelated to profit",
+     "The balance sheet is always prepared first"
+    ],
+    "a": 1,
+    "why": "Net income flows into equity and opens the cash flow statement, and any break signals a problem."
+   }
+  ]
+ }
+}
