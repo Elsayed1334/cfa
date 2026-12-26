@@ -1,0 +1,581 @@
+{
+ "slug": "cf1-41",
+ "crumb_ar": "المستوى الأول · التمويل المؤسسي",
+ "crumb_en": "Level I · Corporate finance",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الآليات الداخلية والخارجية",
+   "Internal and external mechanisms"
+  ],
+  [
+   "المخاطر والفوائد",
+   "Risks and benefits"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "حوكمة الشركات هي نظام يوزع السلطة والمساءلة بين المجلس والإدارة والمساهمين وأصحاب المصلحة. وهي في التحليل المؤسسي أداة لتقييم مخاطر سوء الإدارة وهدر القيمة."
+    },
+    {
+     "type": "p",
+     "t": "والمحلل يسأل: هل توجد آليات فعالة؟ وما مخاطر ضعفها على التقييم؟"
+    },
+    {
+     "type": "note",
+     "t": "الحوكمة ليست أخلاقًا فقط: هي عامل خصم في التقييم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Corporate governance distributes power and accountability among board, management, shareholders and stakeholders; for analysts it is a tool to assess value-destroying risk."
+    },
+    {
+     "type": "note",
+     "t": "Governance is a valuation factor."
+    }
+   ]
+  },
+  {
+   "h_ar": "الآليات الداخلية والخارجية",
+   "h_en": "Internal and external mechanisms",
+   "ar": [
+    {
+     "type": "p",
+     "t": "داخلية: مجلس مستقل ولجان (مراجعة، ترشيحات، مكافآت)، ورقابة داخلية، وسياسات تعارض مصالح. خارجية: سوق الرقابة (الاستحواذ)، والمنافسة، والتنظيم والإفصاح، والمحاسبة والمراجعة."
+    },
+    {
+     "type": "table",
+     "title": "الآلية",
+     "head": "",
+     "rows": [
+      [
+       "الآلية",
+       "الوظيفة",
+       "ملاحظة"
+      ],
+      [
+       "مجلس مستقل",
+       "رقابة استراتيجية",
+       "استقلال"
+      ],
+      [
+       "لجنة مراجعة",
+       "الإشراف المالي",
+       "تواصل مع المراجع"
+      ],
+      [
+       "لجنة مكافآت",
+       "تصميم الحوافز",
+       "توافق"
+      ],
+      [
+       "رقابة داخلية",
+       "ضبط",
+       "تشغيل"
+      ],
+      [
+       "سوق الاستحواذ",
+       "ضغط أداء",
+       "خارجي"
+      ],
+      [
+       "الإفصاح",
+       "شفافية",
+       "تنظيم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "كل آلية تكمل الأخرى: مجلس بلا لجنة مراجعة فعالة رقابته ناقصة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Internal mechanisms: independent board and committees, internal control, conflict policies; external: the market for control, competition, regulation and audit."
+    },
+    {
+     "type": "table",
+     "title": "Mechanism",
+     "head": "",
+     "rows": [
+      [
+       "Mechanism",
+       "Function",
+       "Note"
+      ],
+      [
+       "Independent board",
+       "Strategic oversight",
+       "Independence"
+      ],
+      [
+       "Audit committee",
+       "Financial oversight",
+       "Auditor liaison"
+      ],
+      [
+       "Remuneration committee",
+       "Incentive design",
+       "Alignment"
+      ],
+      [
+       "Internal control",
+       "Control",
+       "Operating"
+      ],
+      [
+       "Market for control",
+       "Performance pressure",
+       "External"
+      ],
+      [
+       "Disclosure",
+       "Transparency",
+       "Regulation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Mechanisms complement each other."
+    }
+   ]
+  },
+  {
+   "h_ar": "المخاطر والفوائد",
+   "h_en": "Risks and benefits",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ضعف الحوكمة يخلق مخاطر: هدر قيمة، ومعاملات أطراف ذات علاقة، وتقارير مضللة، ومخالفات. والحوكمة الجيدة تخفض تكلفة رأس المال وتزيد الثقة وتقلل مخاطر الأزمات."
+    },
+    {
+     "type": "table",
+     "title": "المخاطرة",
+     "head": "",
+     "rows": [
+      [
+       "المخاطرة",
+       "الصورة",
+       "الأثر"
+      ],
+      [
+       "هدر القيمة",
+       "مشروعات لصالح الإدارة",
+       "تقييم أقل"
+      ],
+      [
+       "أطراف ذات علاقة",
+       "شروط غير تجارية",
+       "تحويل ثروة"
+      ],
+      [
+       "تقارير مضللة",
+       "تجميل",
+       "ثقة أقل"
+      ],
+      [
+       "مخالفات",
+       "غرامات وسمعة",
+       "تكلفة"
+      ],
+      [
+       "فائدة الحوكمة",
+       "تكلفة تمويل أقل",
+       "قيمة أعلى"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الحوكمة الضعيفة تظهر في خصم تقييم أكبر لا في بند مصروف."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Weak governance creates value destruction, related party dealings, misleading reporting and compliance risk; good governance lowers the cost of capital and raises trust."
+    },
+    {
+     "type": "table",
+     "title": "Risk",
+     "head": "",
+     "rows": [
+      [
+       "Risk",
+       "Form",
+       "Effect"
+      ],
+      [
+       "Value destruction",
+       "Management pet projects",
+       "Lower valuation"
+      ],
+      [
+       "Related parties",
+       "Non-market terms",
+       "Wealth transfer"
+      ],
+      [
+       "Misleading reports",
+       "Window dressing",
+       "Less trust"
+      ],
+      [
+       "Compliance",
+       "Fines and reputation",
+       "Cost"
+      ],
+      [
+       "Benefit",
+       "Lower cost of capital",
+       "Higher value"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Weak governance shows up as a valuation discount."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "الحوكمة أخلاق فقط",
+       "عامل تقييم"
+      ],
+      [
+       "مجلس كافٍ",
+       "مع لجان فعالة"
+      ],
+      [
+       "الآليات الخارجية بديل",
+       "مكملة"
+      ],
+      [
+       "ضعف الحوكمة بلا أثر رقمي",
+       "خصم تقييم"
+      ],
+      [
+       "الإفصاح يكفي",
+       "مع رقابة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Governance is only ethics",
+       "A valuation factor"
+      ],
+      [
+       "A board suffices",
+       "With effective committees"
+      ],
+      [
+       "External mechanisms replace internal",
+       "They complement"
+      ],
+      [
+       "Weak governance has no numeric effect",
+       "A valuation discount"
+      ],
+      [
+       "Disclosure suffices",
+       "With control"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "حوكمة الشركات: التعارضات والآليات والمخاطر",
+  "sub": "المستوى الأول · التمويل المؤسسي — الآليات الداخلية والخارجية للحوكمة، والمخاطر التي يخلقها ضعفها، وأثرها على التقييم وتكلفة رأس المال.",
+  "tree": [
+   {
+    "t": "آليات داخلية",
+    "kids": [
+     "مجلس",
+     "لجان",
+     "رقابة"
+    ]
+   },
+   {
+    "t": "آليات خارجية",
+    "kids": [
+     "استحواذ",
+     "تنظيم",
+     "إفصاح"
+    ]
+   },
+   {
+    "t": "مخاطر",
+    "kids": [
+     "هدر",
+     "أطراف",
+     "تقارير"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الحوكمة في التحليل:",
+    "opts": [
+     "عامل خصم في التقييم",
+     "أخلاق فقط",
+     "شكليات",
+     "بلا أثر"
+    ],
+    "a": 0,
+    "why": "تقييم."
+   },
+   {
+    "q": "من الآليات الخارجية:",
+    "opts": [
+     "سوق الاستحواذ",
+     "لجنة المراجعة",
+     "الرقابة الداخلية",
+     "مجلس الإدارة"
+    ],
+    "a": 0,
+    "why": "خارجي."
+   },
+   {
+    "q": "لجنة المراجعة وظيفتها:",
+    "opts": [
+     "الإشراف المالي والتواصل مع المراجع",
+     "تحديد المكافآت",
+     "الترشيحات",
+     "الإدارة اليومية"
+    ],
+    "a": 0,
+    "why": "مالي."
+   },
+   {
+    "q": "ضعف الحوكمة يظهر في:",
+    "opts": [
+     "خصم تقييم أكبر",
+     "بند مصروف",
+     "إيراد أعلى",
+     "سيولة أعلى"
+    ],
+    "a": 0,
+    "why": "خصم."
+   },
+   {
+    "q": "معاملات الأطراف ذات العلاقة بشروط غير تجارية:",
+    "opts": [
+     "تحويل ثروة",
+     "مؤشر كفاءة",
+     "ممنوعة دائمًا",
+     "بلا أثر"
+    ],
+    "a": 0,
+    "why": "تحويل."
+   },
+   {
+    "q": "الحوكمة الجيدة تخفض:",
+    "opts": [
+     "تكلفة رأس المال",
+     "الإيراد",
+     "الأصول",
+     "السيولة"
+    ],
+    "a": 0,
+    "why": "تكلفة تمويل."
+   },
+   {
+    "q": "مجلس بلا لجان فعالة:",
+    "opts": [
+     "رقابته ناقصة",
+     "كافٍ",
+     "أفضل",
+     "لا فرق"
+    ],
+    "a": 0,
+    "why": "تكامل."
+   },
+   {
+    "q": "الإفصاح وحده:",
+    "opts": [
+     "لا يكفي",
+     "كافٍ",
+     "ممنوع",
+     "بديل عن المجلس"
+    ],
+    "a": 0,
+    "why": "تكامل."
+   }
+  ]
+ },
+ "en": {
+  "title": "Corporate governance: conflicts, mechanisms, risks and benefits",
+  "sub": "Level I, corporate finance - internal and external governance mechanisms, the risks weak governance creates, and its effect on valuation and the cost of capital.",
+  "tree": [
+   {
+    "t": "Internal",
+    "kids": [
+     "Board",
+     "Committees",
+     "Control"
+    ]
+   },
+   {
+    "t": "External",
+    "kids": [
+     "Takeover",
+     "Regulation",
+     "Disclosure"
+    ]
+   },
+   {
+    "t": "Risks",
+    "kids": [
+     "Value",
+     "Related parties",
+     "Reporting"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Governance in analysis is:",
+    "opts": [
+     "a valuation factor",
+     "ethics only",
+     "a formality",
+     "without effect"
+    ],
+    "a": 0,
+    "why": "Valuation."
+   },
+   {
+    "q": "An external mechanism:",
+    "opts": [
+     "the market for corporate control",
+     "the audit committee",
+     "internal control",
+     "the board"
+    ],
+    "a": 0,
+    "why": "External."
+   },
+   {
+    "q": "The audit committee:",
+    "opts": [
+     "oversees financial reporting and the auditor",
+     "sets pay",
+     "nominates",
+     "runs operations"
+    ],
+    "a": 0,
+    "why": "Financial."
+   },
+   {
+    "q": "Weak governance shows up as:",
+    "opts": [
+     "a larger valuation discount",
+     "an expense line",
+     "higher revenue",
+     "more liquidity"
+    ],
+    "a": 0,
+    "why": "Discount."
+   },
+   {
+    "q": "Related party dealings on non-market terms:",
+    "opts": [
+     "transfer wealth",
+     "show efficiency",
+     "are always banned",
+     "have no effect"
+    ],
+    "a": 0,
+    "why": "Transfer."
+   },
+   {
+    "q": "Good governance lowers:",
+    "opts": [
+     "the cost of capital",
+     "revenue",
+     "assets",
+     "liquidity"
+    ],
+    "a": 0,
+    "why": "Cost of capital."
+   },
+   {
+    "q": "A board without effective committees:",
+    "opts": [
+     "has incomplete oversight",
+     "suffices",
+     "is better",
+     "makes no difference"
+    ],
+    "a": 0,
+    "why": "Complementary."
+   },
+   {
+    "q": "Disclosure alone:",
+    "opts": [
+     "is not enough",
+     "suffices",
+     "is banned",
+     "replaces the board"
+    ],
+    "a": 0,
+    "why": "Complementary."
+   }
+  ]
+ }
+}

@@ -1,0 +1,667 @@
+{
+ "slug": "cf1-40",
+ "crumb_ar": "المستوى الأول · التمويل المؤسسي",
+ "crumb_en": "Level I · Corporate finance",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المجموعات وأصحاب المصلحة",
+   "Groups and stakeholders"
+  ],
+  [
+   "تعارض الوكالة",
+   "Agency conflicts"
+  ],
+  [
+   "الحوافز والقياس",
+   "Incentives and measurement"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الشركة شبكة مصالح: مساهمون، ومقرضون، ومديرون، وعاملون، وعملاء، وموردون، ومجتمع وحكومة. وقرار التمويل الجيد يوازن بينها لا يخدم طرفًا على حساب آخر."
+    },
+    {
+     "type": "p",
+     "t": "والمحلل يسأل: من يحمل المخاطرة؟ ومن يتخذ القرار؟ وهل الحوافز متوافقة؟"
+    },
+    {
+     "type": "note",
+     "t": "ثلاثية: مصلحة، مخاطرة، حافز."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The firm is a web of interests: shareholders, lenders, managers, employees, customers, suppliers, society and government."
+    },
+    {
+     "type": "note",
+     "t": "Interest, risk, incentive."
+    }
+   ]
+  },
+  {
+   "h_ar": "المجموعات وأصحاب المصلحة",
+   "h_en": "Groups and stakeholders",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المساهمون يملكون ويحملون مخاطرة متبقية. المقرضون يحملون مخاطرة ائتمان. المديرون يملكون سلطة تنفيذية. العاملون يقدمون عملًا ومهارة. العملاء والموردون علاقات تعاقدية. المجتمع يتحمل أثرًا خارجيًا."
+    },
+    {
+     "type": "table",
+     "title": "الطرف",
+     "head": "",
+     "rows": [
+      [
+       "الطرف",
+       "المصلحة",
+       "المخاطرة"
+      ],
+      [
+       "مساهم",
+       "قيمة وأرباح",
+       "متبقية"
+      ],
+      [
+       "مقرض",
+       "فائدة وسداد",
+       "ائتمان"
+      ],
+      [
+       "مدير",
+       "مكافأة وسلطة",
+       "مهنية"
+      ],
+      [
+       "عامل",
+       "أجر وأمان",
+       "وظيفي"
+      ],
+      [
+       "عميل",
+       "جودة وسعر",
+       "تعاقدي"
+      ],
+      [
+       "مجتمع",
+       "أثر بيئي واجتماعي",
+       "خارجي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المخاطرة المتبقية للمساهم هي التي تجعله آخر من يُسدَّد وأول من يطالب بالنمو."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Shareholders hold the residual risk, lenders credit risk, managers executive power, employees skill, customers and suppliers contractual relations, society external effects."
+    },
+    {
+     "type": "table",
+     "title": "Party",
+     "head": "",
+     "rows": [
+      [
+       "Party",
+       "Interest",
+       "Risk"
+      ],
+      [
+       "Shareholder",
+       "Value and profit",
+       "Residual"
+      ],
+      [
+       "Lender",
+       "Interest and repayment",
+       "Credit"
+      ],
+      [
+       "Manager",
+       "Reward and power",
+       "Professional"
+      ],
+      [
+       "Employee",
+       "Pay and security",
+       "Job"
+      ],
+      [
+       "Customer",
+       "Quality and price",
+       "Contractual"
+      ],
+      [
+       "Society",
+       "Environmental effect",
+       "External"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Residual risk explains the shareholder position."
+    }
+   ]
+  },
+  {
+   "h_ar": "تعارض الوكالة",
+   "h_en": "Agency conflicts",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تعارض الوكالة ينشأ حين يفوض المالك الإدارة، فتختلف المصلحة: نمو حجم مقابل ربحية، أو مكافأة قصيرة الأجل مقابل قيمة طويلة. وأدوات العلاج: حوافز مرتبطة بالأداء، واستقلال المجلس، والإفصاح، والرقابة."
+    },
+    {
+     "type": "table",
+     "title": "التعارض",
+     "head": "",
+     "rows": [
+      [
+       "التعارض",
+       "الصورة",
+       "العلاج"
+      ],
+      [
+       "مساهم/مدير",
+       "توسع بلا ربحية",
+       "حوافز أسهم ومكافآت طويلة"
+      ],
+      [
+       "مساهم/مقرض",
+       "توزيعات تزيد المخاطرة",
+       "تعهدات وقيود"
+      ],
+      [
+       "مساهم أغلبية/أقلية",
+       "استحواذ على المنافع",
+       "معاملة عادلة وحوكمة"
+      ],
+      [
+       "شركة/مجتمع",
+       "تلوث",
+       "تنظيم وإفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "كل تعارض يُعالج بأداة تناسب نوعه: الحوافز للوكالة الإدارية، والتعهدات للدائنين، والحوكمة للأقلية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Agency conflict arises when ownership is separated from management: growth versus profitability, short-term reward versus long-term value; remedies are performance-linked pay, board independence, disclosure and control."
+    },
+    {
+     "type": "table",
+     "title": "Conflict",
+     "head": "",
+     "rows": [
+      [
+       "Conflict",
+       "Form",
+       "Remedy"
+      ],
+      [
+       "Shareholder/manager",
+       "Growth without profit",
+       "Equity incentives"
+      ],
+      [
+       "Shareholder/lender",
+       "Distributions raising risk",
+       "Covenants"
+      ],
+      [
+       "Majority/minority",
+       "Private benefits",
+       "Fair treatment"
+      ],
+      [
+       "Firm/society",
+       "Pollution",
+       "Regulation and disclosure"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Match the remedy to the conflict."
+    }
+   ]
+  },
+  {
+   "h_ar": "الحوافز والقياس",
+   "h_en": "Incentives and measurement",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الحوافز تصمم على مقياس يصعب التلاعب به: قيمة اقتصادية مضافة، أو عائد على رأس المال المعدل، أو أسهم مقيدة بفترة استحقاق، بدلًا من ربح سنوي قصير."
+    },
+    {
+     "type": "table",
+     "title": "المقياس",
+     "head": "",
+     "rows": [
+      [
+       "المقياس",
+       "الميزة",
+       "الخطر"
+      ],
+      [
+       "ربح سنوي",
+       "بسيط",
+       "قصير الأجل"
+      ],
+      [
+       "عائد على رأس المال",
+       "كفاءة",
+       "قد يقلل الاستثمار"
+      ],
+      [
+       "قيمة اقتصادية مضافة",
+       "قيمة حقيقية",
+       "تعقيد"
+      ],
+      [
+       "أسهم مقيدة",
+       "توافق طويل",
+       "تقلب المكافأة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أي مقياس يمكن التلاعب به: التصميم الجيد يجمع مقاييس ويكشف التلاعب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Incentives are designed on measures hard to manipulate: economic value added, adjusted return on capital, restricted stock with vesting."
+    },
+    {
+     "type": "table",
+     "title": "Measure",
+     "head": "",
+     "rows": [
+      [
+       "Measure",
+       "Advantage",
+       "Risk"
+      ],
+      [
+       "Annual profit",
+       "Simple",
+       "Short-term"
+      ],
+      [
+       "Return on capital",
+       "Efficiency",
+       "May cut investment"
+      ],
+      [
+       "Economic value added",
+       "Real value",
+       "Complexity"
+      ],
+      [
+       "Restricted stock",
+       "Long alignment",
+       "Volatility"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Every measure can be gamed; good design combines several."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "كل الأطراف مصلحتها واحدة",
+       "مصالح متعارضة"
+      ],
+      [
+       "المخاطرة على المساهم فقط",
+       "متبقية لا وحيدة"
+      ],
+      [
+       "الحافز السنوي كافٍ",
+       "قصير الأجل"
+      ],
+      [
+       "تعهدات الدائنين شكلية",
+       "أداة علاج"
+      ],
+      [
+       "الإفصاح يكفي وحده",
+       "مع رقابة وحوافز"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "All parties share one interest",
+       "Conflicting interests"
+      ],
+      [
+       "Risk falls only on shareholders",
+       "Residual, not only"
+      ],
+      [
+       "Annual incentives suffice",
+       "Short-term bias"
+      ],
+      [
+       "Covenants are formal",
+       "A remedy"
+      ],
+      [
+       "Disclosure alone suffices",
+       "With control and incentives"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المستثمرون وأصحاب المصلحة",
+  "sub": "المستوى الأول · التمويل المؤسسي — مجموعات أصحاب المصلحة ومخاطر كل طرف، وتعارض الوكالة وأدوات علاجه، وتصميم الحوافز ومقاييس الأداء.",
+  "tree": [
+   {
+    "t": "أطراف",
+    "kids": [
+     "مساهم",
+     "مقرض",
+     "مدير",
+     "عامل",
+     "مجتمع"
+    ]
+   },
+   {
+    "t": "تعارض",
+    "kids": [
+     "وكالة",
+     "أقلية",
+     "مجتمع"
+    ]
+   },
+   {
+    "t": "علاج",
+    "kids": [
+     "حوافز",
+     "تعهدات",
+     "حوكمة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "المخاطرة المتبقية يتحملها:",
+    "opts": [
+     "المساهم",
+     "المقرض",
+     "المدير",
+     "العميل"
+    ],
+    "a": 0,
+    "why": "متبقية."
+   },
+   {
+    "q": "تعارض المساهم مع المدير يُعالج أساسًا بـ:",
+    "opts": [
+     "حوافز مرتبطة بالأداء",
+     "تعهدات",
+     "تنظيم حكومي",
+     "توزيعات أعلى"
+    ],
+    "a": 0,
+    "why": "حوافز."
+   },
+   {
+    "q": "تعارض المساهم مع المقرض يُعالج بـ:",
+    "opts": [
+     "التعهدات والقيود",
+     "حوافز أسهم",
+     "إعلانات",
+     "توظيف"
+    ],
+    "a": 0,
+    "why": "تعهدات."
+   },
+   {
+    "q": "الحافز السنوي:",
+    "opts": [
+     "يشجع قصير الأجل",
+     "طويل الأجل دائمًا",
+     "لا أثر",
+     "محايد"
+    ],
+    "a": 0,
+    "why": "قصير."
+   },
+   {
+    "q": "أصحاب المصلحة يشملون:",
+    "opts": [
+     "العاملين والمجتمع",
+     "المساهمين فقط",
+     "المديرين فقط",
+     "المقرضين فقط"
+    ],
+    "a": 0,
+    "why": "متعدد."
+   },
+   {
+    "q": "القيمة الاقتصادية المضافة تقيس:",
+    "opts": [
+     "قيمة فوق تكلفة رأس المال",
+     "الربح المحاسبي",
+     "الإيراد",
+     "السيولة"
+    ],
+    "a": 0,
+    "why": "قيمة."
+   },
+   {
+    "q": "الأسهم المقيدة تهدف إلى:",
+    "opts": [
+     "توافق طويل الأجل",
+     "زيادة السيولة",
+     "تقليل الضرائب",
+     "تقليل الإفصاح"
+    ],
+    "a": 0,
+    "why": "توافق."
+   },
+   {
+    "q": "الإفصاح وحده:",
+    "opts": [
+     "لا يكفي بلا رقابة وحوافز",
+     "كافٍ",
+     "بلا قيمة",
+     "ممنوع"
+    ],
+    "a": 0,
+    "why": "تكامل."
+   }
+  ]
+ },
+ "en": {
+  "title": "Investors and other stakeholders",
+  "sub": "Level I, corporate finance - stakeholder groups and their risks, agency conflicts and remedies, and incentive and performance measure design.",
+  "tree": [
+   {
+    "t": "Parties",
+    "kids": [
+     "Shareholder",
+     "Lender",
+     "Manager",
+     "Employee",
+     "Society"
+    ]
+   },
+   {
+    "t": "Conflict",
+    "kids": [
+     "Agency",
+     "Minority",
+     "Society"
+    ]
+   },
+   {
+    "t": "Remedy",
+    "kids": [
+     "Incentives",
+     "Covenants",
+     "Governance"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Residual risk is borne by:",
+    "opts": [
+     "the shareholder",
+     "the lender",
+     "the manager",
+     "the customer"
+    ],
+    "a": 0,
+    "why": "Residual."
+   },
+   {
+    "q": "The shareholder-manager conflict is mainly handled by:",
+    "opts": [
+     "performance-linked incentives",
+     "covenants",
+     "government regulation",
+     "higher dividends"
+    ],
+    "a": 0,
+    "why": "Incentives."
+   },
+   {
+    "q": "The shareholder-lender conflict is handled by:",
+    "opts": [
+     "covenants and restrictions",
+     "equity incentives",
+     "advertising",
+     "hiring"
+    ],
+    "a": 0,
+    "why": "Covenants."
+   },
+   {
+    "q": "An annual bonus:",
+    "opts": [
+     "encourages short-termism",
+     "is always long-term",
+     "has no effect",
+     "is neutral"
+    ],
+    "a": 0,
+    "why": "Short-term."
+   },
+   {
+    "q": "Stakeholders include:",
+    "opts": [
+     "employees and society",
+     "shareholders only",
+     "managers only",
+     "lenders only"
+    ],
+    "a": 0,
+    "why": "Multiple."
+   },
+   {
+    "q": "Economic value added measures:",
+    "opts": [
+     "value above the cost of capital",
+     "accounting profit",
+     "revenue",
+     "liquidity"
+    ],
+    "a": 0,
+    "why": "Value."
+   },
+   {
+    "q": "Restricted stock aims at:",
+    "opts": [
+     "long-term alignment",
+     "more liquidity",
+     "lower tax",
+     "less disclosure"
+    ],
+    "a": 0,
+    "why": "Alignment."
+   },
+   {
+    "q": "Disclosure alone:",
+    "opts": [
+     "is not enough without control and incentives",
+     "suffices",
+     "is worthless",
+     "is banned"
+    ],
+    "a": 0,
+    "why": "Complementary."
+   }
+  ]
+ }
+}
