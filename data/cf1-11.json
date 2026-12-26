@@ -1,0 +1,186 @@
+{
+  "slug": "cf1-11",
+  "crumb_ar": "المستوى الأول · أدوات الاستثمار",
+  "crumb_en": "Level I · Investment tools",
+  "chips": [["الفكرة ببساطة", "The idea"], ["المشتقات", "Derivatives"], ["البدائل", "Alternatives"], ["الاستخدام والمخاطر", "Uses and risks"], ["حالة عملية", "Practice case"], ["نقاط للحفظ وأخطاء", "Memory and mistakes"], ["أسئلة", "Questions"], ["ملخص", "Summary"]],
+  "sections": [
+    {
+      "h_ar": "الفكرة ببساطة",
+      "h_en": "The idea",
+      "ar": [
+        {"type": "p", "t": "المشتق أداة قيمتها مستمدة من أصل آخر: سهم أو مؤشر أو سعر صرف أو سلعة أو سعر فائدة. لا تُنشئ قيمة بذاتها، بل تعيد توزيع التعرض للمخاطر بين طرفين. ولذلك تفهم بالمقارنة مع الأصل الأساسي لا بمعزل عنه."},
+        {"type": "p", "t": "والبدائل أصول لا تُتداول كالأسهم والسندات: عقارات، وصناديق ملكية خاصة، وصناديق تحوط، وسلع، وبنية تحتية. خصائصها سيولة أقل، ورسوم أعلى، وتقييم أصعب، ولذلك تُستخدم بجرعات محدودة لا كبديل كامل."},
+        {"type": "ul", "items": ["العقود الآجلة والمستقبلية تُلزم الطرفين، والخيارات تمنح حقًا لطرف واحد.", "قيمة الخيار تتكون من قيمة جوهرية وقيمة زمنية.", "البدائل قد تخفض التقلب في المحفظة لكنها تزيد تعقيد التقييم وتكلفة الخروج."]}
+      ],
+      "en": [
+        {"type": "p", "t": "A derivative is an instrument whose value is derived from another asset: a share, an index, an exchange rate, a commodity or an interest rate. It creates no value on its own but redistributes risk exposure between two parties, and it is understood against the underlying rather than in isolation."},
+        {"type": "p", "t": "Alternatives are assets that do not trade like shares and bonds: property, private equity, hedge funds, commodities and infrastructure. They are less liquid, costlier and harder to value, so they are used in measured amounts rather than as a full substitute."},
+        {"type": "ul", "items": ["Forwards and futures oblige both parties, while options grant a right to one party.", "An option's value consists of intrinsic value and time value.", "Alternatives may reduce portfolio volatility yet add valuation complexity and exit cost."]}
+      ]
+    },
+    {
+      "h_ar": "المشتقات",
+      "h_en": "Derivatives",
+      "ar": [
+        {"type": "h", "t": "١) العقود الآجلة والمستقبلية"},
+        {"type": "p", "t": "العقد الآجل اتفاق خاص بين طرفين على شراء أو بيع أصل بسعر محدد في تاريخ مستقبلي، ويُسوَّى عند الاستحقاق وغالبًا خارج البورصة. العقد المستقبلي صيغة موحدة متداولة في بورصة، تُسوَّى يوميًا، وتتطلب هامشًا، وتُغلق عادة قبل الاستحقاق."},
+        {"type": "h", "t": "٢) الخيارات"},
+        {"type": "ul", "items": ["خيار الشراء يمنح حاملَه حق الشراء بسعر التنفيذ، وخيار البيع يمنح حق البيع.", "المشتري يدفع علاوة ويحمل خطر خسارة العلاوة فقط، والبائع يستلم العلاوة ويحمل التزامًا مفتوحًا.", "القيمة الجوهرية = الفرق الموجب بين السعر الحالي وسعر التنفيذ (أو العكس في خيار البيع).", "القيمة الزمنية = العلاوة ناقص القيمة الجوهرية، وتنخفض مع اقتراب الاستحقاق."]},
+        {"type": "h", "t": "٣) المبادلات"},
+        {"type": "p", "t": "المبادلة اتفاق على تبادل تدفقات نقدية خلال مدة، وأشهرها مبادلة سعر ثابت بسعر متغير، أو تبادل عملتين. تُستخدم لتحويل طبيعة التعرض: من ثابت إلى متغير أو العكس، دون تغيير الأصل نفسه."},
+        {"type": "h", "t": "٤) الاستخدام"},
+        {"type": "p", "t": "التحوط هو الاستخدام الأول: تقليل تعرض قائم لسعر أو عملة أو فائدة. والمضاربة استخدام آخر يزيد التعرض بدل تقليله، والمراجحة محاولة الربح من فرق سعري بين سوقين. الأداة نفسها ليست محافظة أو مضاربة، بل الاستخدام هو ما يحدد ذلك."},
+        {"type": "note", "t": "قاعدة الفهم: المشتقات لا تخلق مخاطرة من العدم، بل تنقلها. من يستخدمها بلا تعرض قائم يتحول من محوّط إلى مضارب، ولو سمّى العملية تحوطًا."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Forwards and futures"},
+        {"type": "p", "t": "A forward is a private agreement between two parties to buy or sell an asset at a set price on a future date, settled at maturity and usually off-exchange. A futures contract is a standardised exchange-traded version, settled daily, requiring margin and normally closed before maturity."},
+        {"type": "h", "t": "2) Options"},
+        {"type": "ul", "items": ["A call grants its holder the right to buy at the strike, and a put grants the right to sell.", "The buyer pays a premium and risks only that premium, while the writer receives it and carries an open obligation.", "Intrinsic value is the positive difference between the current price and the strike (or the reverse for a put).", "Time value is the premium less intrinsic value, and it decays towards expiry."]},
+        {"type": "h", "t": "3) Swaps"},
+        {"type": "p", "t": "A swap is an agreement to exchange cash flows over a period, most commonly a fixed rate against a floating rate, or two currencies. It is used to convert the nature of an exposure from fixed to floating or the reverse without changing the underlying asset."},
+        {"type": "h", "t": "4) Uses"},
+        {"type": "p", "t": "Hedging is the primary use: reducing an existing exposure to a price, currency or rate. Speculation increases exposure rather than reducing it, and arbitrage seeks profit from a price difference between two markets. The instrument is neither conservative nor speculative; the use decides."},
+        {"type": "note", "t": "A rule for understanding: derivatives do not create risk from nothing, they transfer it. Anyone using them without an existing exposure has moved from hedger to speculator, whatever the trade is called."}
+      ]
+    },
+    {
+      "h_ar": "البدائل",
+      "h_en": "Alternatives",
+      "ar": [
+        {"type": "h", "t": "١) أنواعها"},
+        {"type": "ul", "items": ["العقارات المباشرة والصناديق العقارية المتداولة.", "الملكية الخاصة ورأس المال الجريء.", "صناديق التحوط باستراتيجياتها المتعددة.", "السلع والموارد الطبيعية.", "البنية التحتية والأصول طويلة الأجل."]},
+        {"type": "h", "t": "٢) خصائصها"},
+        {"type": "p", "t": "سيولة منخفضة وأفق استثمار طويل ورسوم أعلى وتقييم يعتمد على تقديرات دورية لا على سعر سوق لحظي. بعضها يعطي تنويعًا حقيقيًا لأن سلوكه لا يتحرك مع الأسهم، وبعضها مجرد تعرض إضافي لنفس المخاطر بشكل مختلف."},
+        {"type": "h", "t": "٣) القياس"},
+        {"type": "p", "t": "التقييم الدوري بلا سعر سوق يجعل التقلب الظاهري أقل من الحقيقي، فتبدو الأصول البديلة أكثر استقرارًا مما هي. ومقارنتها بالأسهم تحتاج تعديلًا للمخاطر والسيولة، لا مجرد مقارنة عائد."},
+        {"type": "h", "t": "٤) الدور في المحفظة"},
+        {"type": "p", "t": "تُستخدم لتحسين التنويع وتخفيف تقلب المحفظة على المدى الطويل، بشرط تحمل قيود السيولة وفهم الرسوم. وإضافة أصل بديل برسوم مرتفعة وسيولة ضعيفة قد تخفض العائد الصافي بدل رفعه."},
+        {"type": "note", "t": "سؤال التنويع الحقيقي: هل يتحرك الأصل البديل بشكل مختلف عن الأسهم في الأزمات؟ إن تحرك معها في الوقت نفسه، فهو لا ينوّع بل يضاعف التعرض."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Types"},
+        {"type": "ul", "items": ["Direct property and listed real estate funds.", "Private equity and venture capital.", "Hedge funds with their various strategies.", "Commodities and natural resources.", "Infrastructure and long-dated assets."]},
+        {"type": "h", "t": "2) Characteristics"},
+        {"type": "p", "t": "Low liquidity, long horizons, higher fees, and valuation based on periodic estimates rather than an instantaneous market price. Some provide genuine diversification because their behaviour does not track equities, while others are just another exposure to the same risks in different clothing."},
+        {"type": "h", "t": "3) Measurement"},
+        {"type": "p", "t": "Periodic valuation without a market price makes measured volatility lower than the real one, so alternatives look steadier than they are. Comparing them with equities requires adjusting for risk and liquidity, not just comparing return."},
+        {"type": "h", "t": "4) Role in a portfolio"},
+        {"type": "p", "t": "They improve diversification and dampen portfolio volatility over the long run, provided the investor accepts the liquidity constraints and understands the fees. Adding an alternative with high fees and weak liquidity can reduce net return rather than raise it."},
+        {"type": "note", "t": "The real diversification question: does the alternative behave differently from equities in a crisis? If it moves with them at the same moment, it diversifies nothing and doubles the exposure."}
+      ]
+    },
+    {
+      "h_ar": "الاستخدام والمخاطر",
+      "h_en": "Uses and risks",
+      "ar": [
+        {"type": "h", "t": "١) التحوط"},
+        {"type": "p", "t": "التحوط يقلل تعرضًا قائمًا: مصدّر يخشى هبوط العملة يبيع عقدًا آجلًا، ومستثمر يملك سهمًا يشتري خيار بيع. التحوط الجيد يحدد سعرًا مستقبليًا معروفًا مقابل تنازل عن بعض الارتفاع المحتمل."},
+        {"type": "h", "t": "٢) الرفع المالي"},
+        {"type": "ul", "items": ["الهامش يسمح بتعرض أكبر من رأس المال المدفوع.", "الخسارة تُقاس على التعرض الكامل لا على الهامش، فترتفع نسبة الخسارة إلى رأس المال.", "نداء الهامش قد يُجبر على إغلاق المركز في أسوأ وقت."]},
+        {"type": "h", "t": "٣) مخاطر خاصة بالمشتقات"},
+        {"type": "ul", "items": ["خطر الطرف المقابل في العقود خارج البورصة.", "خطر السيولة عند ضيق السوق أو تغير الشروط.", "خطر التعقيد: أداة لا يفهمها المستخدم لا يستطيع إدارة مخاطرها.", "خطر التسوية والتشغيل في العقود الموحدة والهامش."]},
+        {"type": "h", "t": "٤) الرقابة والحوكمة"},
+        {"type": "p", "t": "استخدام المشتقات يحتاج سياسة مكتوبة: من يقرر، وما الحدود، وكيف تُقاس المراكز، ومن يراقب. غياب السياسة يحول أداة تحوط إلى مصدر خسارة مؤسسي، وهو ما تكرر في حالات كثيرة عبر الأسواق."},
+        {"type": "note", "t": "قاعدة الحجم: قيمة المشتقات في المحفظة تُقاس بالتعرض لا بالهامش المدفوع. مركز بهامش صغير قد يحمل تعرضًا أكبر من حجم المحفظة كلها."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Hedging"},
+        {"type": "p", "t": "Hedging reduces an existing exposure: an exporter fearing currency weakness sells a forward, and a shareholder buys a put. A good hedge fixes a known future price in exchange for giving up some potential upside."},
+        {"type": "h", "t": "2) Leverage"},
+        {"type": "ul", "items": ["Margin allows exposure larger than the capital paid.", "Loss is measured on the full exposure rather than the margin, so the loss relative to capital rises.", "A margin call can force the position closed at the worst moment."]},
+        {"type": "h", "t": "3) Derivative-specific risks"},
+        {"type": "ul", "items": ["Counterparty risk in off-exchange contracts.", "Liquidity risk where the market is thin or terms change.", "Complexity risk: an instrument the user does not understand cannot have its risk managed.", "Settlement and operational risk in standardised contracts and margin."]},
+        {"type": "h", "t": "4) Controls and governance"},
+        {"type": "p", "t": "Using derivatives requires a written policy: who decides, what the limits are, how positions are measured, and who monitors them. Without a policy, a hedging tool becomes a source of institutional loss, as has happened repeatedly across markets."},
+        {"type": "note", "t": "The sizing rule: derivative value in a portfolio is measured by exposure, not by the margin paid. A small-margin position can carry exposure larger than the entire portfolio."}
+      ]
+    },
+    {
+      "h_ar": "حالة عملية",
+      "h_en": "Practice case",
+      "ar": [
+        {"type": "p", "t": "مستثمر يملك ١٠٬٠٠٠ سهم سعرها الحالي ٥٠. يخشى هبوطًا خلال ثلاثة أشهر، ويشتري خيار بيع بسعر تنفيذ ٤٨ بعلاوة ٢ للسهم."},
+        {"type": "ul", "items": ["تكلفة التحوط = ٢ × ١٠٬٠٠٠ = ٢٠٬٠٠٠، وهي أقصى خسارة على الخيار نفسه.", "إذا هبط السهم إلى ٤٠: قيمة الخيار الجوهرية ٨، وصافي الخسارة = (٥٠ − ٤٠) − ٨ + ٢ = صفر تقريبًا من ناحية السعر المحمي.", "إذا ارتفع السهم إلى ٦٠: الخيار ينتهي بلا قيمة وتُخصم العلاوة ٢٠٬٠٠٠ من الربح ١٠٠٬٠٠٠، فيصبح صافي الربح ٨٠٬٠٠٠.", "التحوط حدّد الحد الأدنى للسعر عند ٤٨ مقابل التخلي عن ٢٠٬٠٠٠ من الارتفاع المحتمل."]},
+        {"type": "p", "t": "وعلى الجانب الآخر: مدير اشترى عقودًا مستقبلية بهامش ٥٠٬٠٠٠ لتعرض قيمته ٥٠٠٬٠٠٠. انخفض السوق ٥٪ فخسر ٢٥٬٠٠٠، أي ٥٠٪ من الهامش، مع أن السوق لم ينخفض إلا ٥٪. هذا هو أثر الرفع المالي."},
+        {"type": "note", "t": "لو لم يكن المدير يملك أصلًا يحتاج تحوطًا، فهو مضارب وليس محوّطًا، ولو كان وصف العملية في التقرير «تحوطًا». الاسم لا يغيّر طبيعة التعرض."}
+      ],
+      "en": [
+        {"type": "p", "t": "An investor holds 10,000 shares trading at 50, fears a fall over three months, and buys a put at a strike of 48 for a premium of 2 per share."},
+        {"type": "ul", "items": ["The hedge cost is 2 x 10,000 = 20,000, the maximum loss on the option itself.", "If the share falls to 40, intrinsic value is 8 and the net loss is (50 - 40) - 8 + 2, roughly nil in price terms on the protected position.", "If the share rises to 60, the option expires worthless and the 20,000 premium is deducted from the 100,000 gain, leaving 80,000.", "The hedge fixed a floor near 48 in exchange for giving up 20,000 of potential upside."]},
+        {"type": "p", "t": "On the other side: a manager buys futures with margin of 50,000 for an exposure worth 500,000. The market falls 5% and the loss is 25,000, which is 50% of the margin even though the market fell only 5%. That is leverage at work."},
+        {"type": "note", "t": "If the manager held no asset needing protection, he is a speculator rather than a hedger, even if the report calls the trade a hedge. The name does not change the nature of the exposure."}
+      ]
+    },
+    {
+      "h_ar": "نقاط للحفظ وأخطاء شائعة",
+      "h_en": "Memory and mistakes",
+      "ar": [
+        {"type": "ul", "items": ["الخلط بين العقد الآجل والمستقبلي: الأول خاص ويُسوَّى عند الاستحقاق، والثاني موحد ويُسوَّى يوميًا.", "اعتبار بائع الخيار بلا مخاطرة لأنه استلم العلاوة: التزامه مفتوح.", "قياس حجم مركز مشتق بالهامش بدل التعرض.", "تسمية مركز مضاربة تحوطًا لأنه استُخدم فيه مشتق.", "مقارنة عائد أصل بديل بعائد سهم دون تعديل السيولة والرسوم والتقييم التقديري.", "افتراض أن البدائل تنوّع دائمًا، بينما بعضها يتحرك مع الأسهم في الأزمات.", "إغفال خطر الطرف المقابل في العقود خارج البورصة."]},
+        {"type": "note", "t": "سؤالان يحلان معظم حالات هذا الجزء: هل هناك تعرض قائم يُحمى؟ وما أقصى خسارة ممكنة إن تحرك السوق ضد المركز؟"}
+      ],
+      "en": [
+        {"type": "ul", "items": ["Confusing forwards with futures: the first is private and settled at maturity, the second standardised and settled daily.", "Treating an option writer as risk-free because the premium was received; the obligation is open.", "Measuring a derivative position by margin instead of exposure.", "Calling a speculative position a hedge because a derivative was used.", "Comparing an alternative's return with an equity's without adjusting for liquidity, fees and estimated valuation.", "Assuming alternatives always diversify, when some move with equities in a crisis.", "Ignoring counterparty risk in off-exchange contracts."]},
+        {"type": "note", "t": "Two questions solve most cases here: is there an existing exposure to protect, and what is the maximum loss if the market moves against the position?"}
+      ]
+    },
+    {
+      "h_ar": "ملخص",
+      "h_en": "Summary",
+      "ar": [
+        {"type": "ul", "items": ["المشتق يعيد توزيع المخاطرة ولا يخلقها.", "الآجل والمستقبلي يُلزمان الطرفين، والخيار يمنح حقًا مقابل علاوة.", "القيمة الجوهرية والقيمة الزمنية مكونا علاوة الخيار.", "الرفع المالي يجعل الخسارة تُقاس على التعرض لا على الهامش.", "البدائل تعطي تنويعًا محتملًا مقابل سيولة ورسوم وتقييم تقديري.", "التحوط يحتاج تعرضًا قائمًا وسياسة مكتوبة بحدود واضحة.", "المحتوى هنا من تأليفنا ومبني على المهارات التي يغطيها المنهج، وليس منقولًا من مواد محمية الحقوق."]}
+      ],
+      "en": [
+        {"type": "ul", "items": ["A derivative redistributes risk rather than creating it.", "Forwards and futures oblige both parties, while an option grants a right for a premium.", "Intrinsic value and time value make up an option premium.", "Leverage makes the loss measured on exposure rather than margin.", "Alternatives may diversify, in exchange for liquidity, fees and estimated valuation.", "Hedging requires an existing exposure and a written policy with clear limits.", "This content is our own, built on the skills the curriculum covers, and is not reproduced from copyrighted materials."]}
+      ]
+    }
+  ],
+  "ar": {
+    "title": "المشتقات والبدائل",
+    "sub": "العقود الآجلة والمستقبلية والخيارات والمبادلات، والبدائل كأصول أقل سيولة، والتحوط مقابل المضاربة.",
+    "tree": [
+      {"t": "المشتقات", "kids": [{"t": "آجل", "kids": ["خاص", "تسوية عند الاستحقاق"]}, {"t": "مستقبلي", "kids": ["موحد", "هامش", "تسوية يومية"]}, {"t": "خيارات", "kids": ["شراء", "بيع", "علاوة", "جوهرية وزمنية"]}, {"t": "مبادلات", "kids": ["فائدة", "عملة"]}]},
+      {"t": "البدائل", "kids": [{"t": "عقارات", "kids": ["مباشر", "صناديق"]}, {"t": "ملكية خاصة", "kids": ["رأس مال جريء"]}, {"t": "صناديق تحوط", "kids": ["استراتيجيات"]}, {"t": "سلع", "kids": ["موارد"]}]},
+      {"t": "الاستخدام", "kids": [{"t": "تحوط", "kids": ["تعرض قائم"]}, {"t": "مضاربة", "kids": ["تعرض إضافي"]}, {"t": "مراجحة", "kids": ["فرق سعري"]}]},
+      {"t": "المخاطر", "kids": [{"t": "رفع مالي", "kids": ["هامش", "نداء"]}, {"t": "طرف مقابل", "kids": ["خارج البورصة"]}, {"t": "سيولة وتعقيد", "kids": ["فهم الأداة"]}]}
+    ],
+    "mcq": [
+      {"q": "أي أداة تُلزم الطرفين بالتنفيذ؟", "opts": ["خيار الشراء", "خيار البيع", "العقد المستقبلي", "لا شيء"], "a": 2, "why": "العقود الآجلة والمستقبلية تُلزم الطرفين، أما الخيار فيمنح حقًا لطرف واحد مقابل علاوة."},
+      {"q": "الفرق الرئيسي بين العقد الآجل والعقد المستقبلي:", "opts": ["الأول بلا سعر محدد", "الأول خاص يُسوَّى عند الاستحقاق والثاني موحد يُسوَّى يوميًا", "الثاني لا يحتاج هامشًا", "لا فرق"], "a": 1, "why": "التوحيد والتسوية اليومية والهامش هي ما يميز المستقبلي عن الآجل الخاص."},
+      {"q": "سهم بسعر ٥٠ وخيار شراء بسعر تنفيذ ٤٥ وعلاوة ٧. القيمة الجوهرية:", "opts": ["٢", "٥", "٧", "١٢"], "a": 1, "why": "٥٠ − ٤٥ = ٥ قيمة جوهرية، والباقي ٢ قيمة زمنية تنخفض مع اقتراب الاستحقاق."},
+      {"q": "في السؤال السابق، القيمة الزمنية:", "opts": ["٥", "٢", "٧", "صفر"], "a": 1, "why": "العلاوة ٧ ناقص القيمة الجوهرية ٥ = ٢ قيمة زمنية."},
+      {"q": "بائع الخيار يحمل:", "opts": ["خطر خسارة العلاوة فقط", "التزامًا مفتوحًا بخسارة محتملة أكبر", "لا مخاطرة", "حقًا بلا التزام"], "a": 1, "why": "المشتري يخسر العلاوة فقط، أما البائع فالتزامه مفتوح ويحتاج ضمانًا."},
+      {"q": "مستثمر يملك ١٠٬٠٠٠ سهم ويشتري خيار بيع بسعر تنفيذ ٤٨ وعلاوة ٢. تكلفة التحوط:", "opts": ["١٠٬٠٠٠", "٢٠٬٠٠٠", "٤٨٠٬٠٠٠", "صفر"], "a": 1, "why": "٢ × ١٠٬٠٠٠ = ٢٠٬٠٠٠، وهي أقصى خسارة على الخيار نفسه."},
+      {"q": "الهامش ٥٠٬٠٠٠ لتعرض ٥٠٠٬٠٠٠ وانخفاض السوق ٥٪. الخسارة كنسبة من الهامش:", "opts": ["٥٪", "١٠٪", "٥٠٪", "٥٠٠٪"], "a": 2, "why": "الخسارة ٢٥٬٠٠٠ على هامش ٥٠٬٠٠٠ = ٥٠٪، لأن الخسارة تُقاس على التعرض لا على الهامش."},
+      {"q": "استخدام المشتقات لتقليل تعرض قائم يُسمى:", "opts": ["مضاربة", "تحوط", "مراجحة", "رفع مالي"], "a": 1, "why": "التحوط يقلل تعرضًا قائمًا؛ وغياب التعرض القائم يحوّل العملية إلى مضاربة ولو سُميت تحوطًا."},
+      {"q": "أي خاصية ليست من خصائص البدائل؟", "opts": ["سيولة منخفضة", "رسوم أعلى", "تقييم بسعر سوق لحظي", "أفق استثماري طويل"], "a": 2, "why": "البدائل تُقيَّم دوريًا بتقديرات لا بسعر سوق لحظي، وهذا ما يجعل تقلبها الظاهري أقل من الحقيقي."},
+      {"q": "أصل بديل يتحرك مع الأسهم في الأزمات:", "opts": ["ينوّع المحفظة", "لا ينوّع بل يضاعف التعرض", "يخفض الرسوم", "يزيد السيولة"], "a": 1, "why": "التنويع الحقيقي يحتاج سلوكًا مختلفًا وقت الأزمة، وإلا فهو تعرض إضافي لنفس المخاطرة."},
+      {"q": "المبادلة الأكثر شيوعًا هي تبادل:", "opts": ["أسهم بسندات", "سعر ثابت بسعر متغير", "أصل بسلعة", "علاوة بخيار"], "a": 1, "why": "مبادلة الفائدة تحوّل طبيعة التعرض من ثابت إلى متغير أو العكس دون تغيير الأصل."},
+      {"q": "خطر الطرف المقابل يكون أبرز في:", "opts": ["العقود الموحدة في البورصة", "العقود خارج البورصة", "الأسهم المتداولة", "صناديق المؤشرات"], "a": 1, "why": "العقود الموحدة تُسوَّى عبر البورصة وتُدار بالهامش، بخلاف العقود الخاصة التي تعتمد على الطرف الآخر."}
+    ]
+  },
+  "en": {
+    "title": "Derivatives and alternative investments",
+    "sub": "Forwards, futures, options and swaps, alternatives as less liquid assets, and hedging versus speculation.",
+    "tree": [
+      {"t": "Derivatives", "kids": [{"t": "Forward", "kids": ["Private", "Settled at maturity"]}, {"t": "Futures", "kids": ["Standardised", "Margin", "Daily settlement"]}, {"t": "Options", "kids": ["Call", "Put", "Premium", "Intrinsic and time"]}, {"t": "Swaps", "kids": ["Interest rate", "Currency"]}]},
+      {"t": "Alternatives", "kids": [{"t": "Property", "kids": ["Direct", "Funds"]}, {"t": "Private equity", "kids": ["Venture capital"]}, {"t": "Hedge funds", "kids": ["Strategies"]}, {"t": "Commodities", "kids": ["Resources"]}]},
+      {"t": "Uses", "kids": [{"t": "Hedge", "kids": ["Existing exposure"]}, {"t": "Speculate", "kids": ["Added exposure"]}, {"t": "Arbitrage", "kids": ["Price difference"]}]},
+      {"t": "Risks", "kids": [{"t": "Leverage", "kids": ["Margin", "Margin call"]}, {"t": "Counterparty", "kids": ["Off-exchange"]}, {"t": "Liquidity and complexity", "kids": ["Understanding the instrument"]}]}
+    ],
+    "mcq": [
+      {"q": "Which instrument obliges both parties to perform?", "opts": ["A call option", "A put option", "A futures contract", "None"], "a": 2, "why": "Forwards and futures bind both parties, while an option grants a right to one party for a premium."},
+      {"q": "The key difference between a forward and a future is that:", "opts": ["A forward has no set price", "A forward is private and settled at maturity while a future is standardised and settled daily", "A future needs no margin", "There is no difference"], "a": 1, "why": "Standardisation, daily settlement and margin are what separate futures from private forwards."},
+      {"q": "A share at 50 and a call at a 45 strike priced at 7. Intrinsic value is:", "opts": ["2", "5", "7", "12"], "a": 1, "why": "50 - 45 = 5 of intrinsic value, and the remaining 2 is time value that decays towards expiry."},
+      {"q": "In that example the time value is:", "opts": ["5", "2", "7", "Zero"], "a": 1, "why": "The 7 premium less 5 intrinsic value leaves 2 of time value."},
+      {"q": "An option writer carries:", "opts": ["Risk limited to the premium", "An open obligation with potentially larger loss", "No risk", "A right with no obligation"], "a": 1, "why": "The buyer can lose only the premium, while the writer's obligation is open and requires collateral."},
+      {"q": "An investor holding 10,000 shares buys a put at a 48 strike for a premium of 2. The hedge cost is:", "opts": ["10,000", "20,000", "480,000", "Zero"], "a": 1, "why": "2 x 10,000 = 20,000, the maximum loss on the option itself."},
+      {"q": "Margin of 50,000 on an exposure of 500,000 with the market down 5%. The loss as a share of margin is:", "opts": ["5%", "10%", "50%", "500%"], "a": 2, "why": "A 25,000 loss on 50,000 of margin is 50%, because the loss is measured on exposure rather than margin."},
+      {"q": "Using derivatives to reduce an existing exposure is called:", "opts": ["Speculation", "Hedging", "Arbitrage", "Leverage"], "a": 1, "why": "Hedging reduces an existing exposure; without one, the trade is speculation even when labelled a hedge."},
+      {"q": "Which is not a feature of alternatives?", "opts": ["Low liquidity", "Higher fees", "Valuation at an instantaneous market price", "Long investment horizon"], "a": 2, "why": "Alternatives are valued periodically by estimate rather than at an instantaneous market price, which understates measured volatility."},
+      {"q": "An alternative that moves with equities in a crisis:", "opts": ["Diversifies the portfolio", "Does not diversify and doubles the exposure", "Reduces fees", "Adds liquidity"], "a": 1, "why": "Real diversification needs different behaviour in a crisis, otherwise it is the same risk in another form."},
+      {"q": "The most common swap exchanges:", "opts": ["Shares for bonds", "A fixed rate for a floating rate", "An asset for a commodity", "A premium for an option"], "a": 1, "why": "An interest rate swap converts the nature of an exposure from fixed to floating or the reverse without changing the asset."},
+      {"q": "Counterparty risk is most prominent in:", "opts": ["Standardised exchange contracts", "Off-exchange contracts", "Listed shares", "Index funds"], "a": 1, "why": "Standardised contracts settle through the exchange and are managed by margin, unlike private contracts that depend on the other party."}
+    ]
+  }
+}
