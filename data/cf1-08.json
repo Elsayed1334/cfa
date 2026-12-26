@@ -1,0 +1,565 @@
+{
+ "slug": "cf1-08",
+ "crumb_ar": "المستوى الأول · أدوات الاستثمار",
+ "crumb_en": "Level I · Investment tools",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق المهني",
+   "In practice"
+  ],
+  [
+   "حالة عملية",
+   "Practice case"
+  ],
+  [
+   "نقاط للحفظ وأخطاء",
+   "Memory and mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الشركة المُصدِرة تُدار عبر هيكل حوكمة يوزع السلطة بين المساهمين والمجلس والإدارة. فهم هذا الهيكل يفسر لماذا تتخذ الشركة قرارات معينة، ولماذا قد تتعارض مصلحة الإدارة مع مصلحة المالك."
+    },
+    {
+     "type": "p",
+     "t": "الحوكمة الجيدة ليست ترفًا: تُخفض تكلفة رأس المال لأن المستثمر يقبل عائدًا أقل عندما يثق في أن الإدارة لا تسرق أو تسيء استخدام أمواله. الحوكمة الضعيفة تُترجم إلى خصم تقييم."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المساهمون يملكون، والمجلس يراقب، والإدارة تنفذ.",
+      "تعارض الوكالة ينشأ عند انفصال الملكية عن الإدارة.",
+      "هيكل الملكية (متمركز أو منتشر) يغيّر طبيعة المخاطر."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A corporate issuer is run through a governance structure that allocates power among shareholders, the board and management. Understanding it explains why a company makes certain decisions and why management's interest can conflict with owners'."
+    },
+    {
+     "type": "p",
+     "t": "Good governance is not a luxury: it lowers the cost of capital because investors accept a lower return when they trust management not to steal or misuse their money. Weak governance translates into a valuation discount."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Shareholders own, the board oversees, management executes.",
+      "Agency conflict arises when ownership is separated from control.",
+      "Ownership structure, concentrated or dispersed, changes the nature of risk."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "التفاصيل بند بند",
+   "h_en": "Detail by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) أنواع الشركات"
+    },
+    {
+     "type": "p",
+     "t": "شركة مساهمة عامة، وشركة خاصة، وملكية مشتركة (شراكة أو شركة محدودة المسؤولية)، ومؤسسة حكومية. كل شكل يحدد من يملك ومن يتحمل الخسارة ومن يقرر."
+    },
+    {
+     "type": "h",
+     "t": "٢) حقوق المساهمين"
+    },
+    {
+     "type": "p",
+     "t": "حق التصويت في الجمعية العمومية، والحصول على التوزيعات المعلنة، والحصول على معلومات منتظمة، والحق في رفع دعوى عند الإضرار. الأسهم الممتازة تختلف في الأولوية والتوزيع والتصويت."
+    },
+    {
+     "type": "h",
+     "t": "٣) مجلس الإدارة واللجان"
+    },
+    {
+     "type": "p",
+     "t": "لجنة التدقيق، ولجنة الترشيحات والمكافآت، ولجنة المخاطر. استقلال الأعضاء وقدرتهم على سؤال الإدارة هما جوهر الفاعلية."
+    },
+    {
+     "type": "h",
+     "t": "٤) تعارض الوكالة"
+    },
+    {
+     "type": "p",
+     "t": "الإدارة قد تفضل النمو على الربحية، أو تقلل المخاطر لأنها تخشى فقدان وظائفها، أو تسعى لمكافآت قصيرة الأجل. الأدوات: مكافآت مرتبطة بالأداء طويل الأجل، وإفصاح، ورقابة مجلس فاعل."
+    },
+    {
+     "type": "h",
+     "t": "٥) مخاطر المساهمين"
+    },
+    {
+     "type": "p",
+     "t": "المساهم العادي آخر من يُدفع له، ويحمل مخاطرة أكبر من حاملي الدين. وفي الشركات ذات الملكية المتمركزة، قد تُتخذ قرارات تخدم المسيطر على حساب الأقلية."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: قبل تقييم شركة، افحص الحوكمة. شركة بهيكل ملكية متمركز وضعيف الرقابة تستحق خصمًا حتى لو كانت أرقامها جيدة اليوم."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Business forms"
+    },
+    {
+     "type": "p",
+     "t": "Public corporation, private company, shared ownership such as partnership or limited liability company, and state-owned enterprise. Each form sets who owns, who bears loss and who decides."
+    },
+    {
+     "type": "h",
+     "t": "2) Shareholder rights"
+    },
+    {
+     "type": "p",
+     "t": "Voting at the general meeting, receiving declared dividends, receiving regular information, and the right to sue for harm. Preference shares differ in priority, dividend and voting rights."
+    },
+    {
+     "type": "h",
+     "t": "3) The board and its committees"
+    },
+    {
+     "type": "p",
+     "t": "Audit, nomination and remuneration, and risk committees. The independence of members and their ability to question management are the core of effectiveness."
+    },
+    {
+     "type": "h",
+     "t": "4) Agency conflict"
+    },
+    {
+     "type": "p",
+     "t": "Management may prefer growth to profitability, avoid risk to protect its jobs, or chase short-term bonuses. Tools include long-term performance-linked pay, disclosure and an effective board."
+    },
+    {
+     "type": "h",
+     "t": "5) Shareholder risk"
+    },
+    {
+     "type": "p",
+     "t": "Ordinary shareholders are paid last and carry more risk than debtholders. Where ownership is concentrated, decisions may serve the controlling holder at the expense of minorities."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: examine governance before valuing a company. A firm with concentrated ownership and weak oversight deserves a discount even when today's numbers look good."
+    }
+   ]
+  },
+  {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في تحليل شركة قبل الاستثمار، تُراجع وثائق الحوكمة: استقلال المجلس، تكرار اجتماعات لجنة التدقيق، سياسة مكافآت الإدارة، والمعاملات مع الأطراف ذات العلاقة."
+    },
+    {
+     "type": "table",
+     "title": "مؤشرات حوكمة وأثرها",
+     "head": [
+      "المؤشر",
+      "القراءة"
+     ],
+     "rows": [
+      [
+       "مجلس بأغلبية مستقلة",
+       "رقابة أقوى وخطر أقل على الأقلية"
+      ],
+      [
+       "مكافآت قصيرة الأجل فقط",
+       "حافز على التضحية بالمدى الطويل"
+      ],
+      [
+       "معاملات كبيرة مع الأطراف ذات العلاقة",
+       "خطر تحويل قيمة من الشركة"
+      ],
+      [
+       "إفصاح ضعيف",
+       "خصم تقييم وارتفاع تكلفة رأس المال"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Before investing, governance documents are reviewed: board independence, how often the audit committee meets, executive pay policy and related-party transactions."
+    },
+    {
+     "type": "table",
+     "title": "Governance indicators and their reading",
+     "head": [
+      "Indicator",
+      "Reading"
+     ],
+     "rows": [
+      [
+       "Board with an independent majority",
+       "Stronger oversight and less risk to minorities"
+      ],
+      [
+       "Only short-term incentives",
+       "Incentive to sacrifice the long term"
+      ],
+      [
+       "Large related-party transactions",
+       "Risk of value being diverted"
+      ],
+      [
+       "Weak disclosure",
+       "Valuation discount and higher cost of capital"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة يملك فيها المؤسس ٦٠٪، وللمجلس خمسة أعضاء ثلاثة منهم من الإدارة، وأعلنت شراء شركة يملكها شقيق المؤسس بسعر أعلى من تقييم السوق."
+    },
+    {
+     "type": "calc",
+     "title": "القراءة",
+     "lines": [
+      [
+       "تركيز الملكية",
+       "٦٠٪ للمؤسس"
+      ],
+      [
+       "استقلال المجلس",
+       "عضوان فقط من خمسة"
+      ],
+      [
+       "المعاملة",
+       "شراء من طرف ذي علاقة بعلاوة"
+      ],
+      [
+       "الاستنتاج",
+       "خطر تحويل قيمة وخطر على الأقلية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الخطأ الشائع: الاكتفاء بالإفصاح كضمان. الإفصاح عن المعاملة لا يجعلها عادلة؛ القرار السليم هو فحص السعر والتقييم المستقل ثم تعديل الفرضيات أو الخصم."
+    },
+    {
+     "type": "p",
+     "t": "الخطأ الثاني: افتراض أن نجاح المؤسس التاريخي يبرر غياب الرقابة. الأداء الجيد لا يلغي خطر القرارات غير المراقبة في المستقبل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company is 60% owned by its founder, three of five board members are executives, and it announces the purchase of a company owned by the founder's brother above the market valuation."
+    },
+    {
+     "type": "calc",
+     "title": "Reading",
+     "lines": [
+      [
+       "Ownership concentration",
+       "60% founder"
+      ],
+      [
+       "Board independence",
+       "Only two of five"
+      ],
+      [
+       "The transaction",
+       "A related-party purchase at a premium"
+      ],
+      [
+       "Conclusion",
+       "Value diversion risk and risk to minorities"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Common error one: treating disclosure as protection. Disclosing the transaction does not make it fair; the right step is to test the price and independent valuation, then adjust assumptions or the discount."
+    },
+    {
+     "type": "p",
+     "t": "Common error two: assuming the founder's historic success justifies absent oversight. Past performance does not remove the risk of unchecked future decisions."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "المساهم العادي آخر من يُدفع له.",
+      "الحوكمة الضعيفة ترفع تكلفة رأس المال.",
+      "استقلال المجلس شرط للرقابة.",
+      "الملكية المتمركزة خطر على الأقلية.",
+      "الإفصاح لا يساوي العدالة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أكثر خطأ: الخلط بين الإدارة والحوكمة. الإدارة تنفذ، والحوكمة تراقب وتحدد المساءلة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Ordinary shareholders are paid last.",
+      "Weak governance raises the cost of capital.",
+      "Board independence is a condition for oversight.",
+      "Concentrated ownership threatens minorities.",
+      "Disclosure is not fairness."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Most common error: confusing management with governance. Management executes; governance oversees and sets accountability."
+    }
+   ]
+  },
+  {
+   "h_ar": "أسئلة الفصل",
+   "h_en": "Chapter questions",
+   "ar": [],
+   "en": []
+  },
+  {
+   "h_ar": "ملخص وقواعد",
+   "h_en": "Summary and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "افحص هيكل الملكية والمجلس.",
+      "قِس خطر تعارض الوكالة.",
+      "قيّم المعاملات مع الأطراف ذات العلاقة.",
+      "عدّل التقييم بحسب الحوكمة."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: التقييم يعكس الثقة في من يدير المال؛ وكل ضعف في الحوكمة يظهر خصمًا في السعر أو عائدًا أعلى مطلوبًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Examine ownership and board structure.",
+      "Gauge agency conflict.",
+      "Assess related-party transactions.",
+      "Adjust valuation for governance."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: valuation reflects trust in whoever runs the money, and every governance weakness shows up as a discount or a higher required return."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الشركات المُصدِرة وحوكمتها",
+  "sub": "أشكال الشركات، حقوق المساهمين، المجلس واللجان، وتعارض الوكالة.",
+  "tree": [
+   {
+    "t": "الأشكال",
+    "kids": [
+     "مساهمة عامة",
+     "خاصة",
+     "ملكية مشتركة",
+     "حكومية"
+    ]
+   },
+   {
+    "t": "الحقوق",
+    "kids": [
+     "تصويت",
+     "توزيعات",
+     "معلومات",
+     "دعوى"
+    ]
+   },
+   {
+    "t": "الحوكمة",
+    "kids": [
+     "المجلس",
+     "اللجان",
+     "المكافآت"
+    ]
+   },
+   {
+    "t": "المخاطر",
+    "kids": [
+     "تعارض الوكالة",
+     "تركيز الملكية",
+     "الأطراف ذات العلاقة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "مجلس إدارة من خمسة أعضاء ثلاثة منهم تنفيذيون. الأثر المتوقع:",
+    "opts": [
+     "رقابة أقوى",
+     "ضعف في الرقابة على الإدارة",
+     "لا أثر",
+     "انخفاض المخاطر"
+    ],
+    "a": 1,
+    "why": "أغلبية تنفيذية تحد من قدرة المجلس على مراقبة الإدارة بموضوعية."
+   },
+   {
+    "q": "شركة تشتري أصلًا من طرف ذي علاقة بعلاوة على السوق. الخطر الأساسي:",
+    "opts": [
+     "زيادة الإيراد",
+     "تحويل قيمة من الشركة إلى الطرف الآخر",
+     "انخفاض المخزون",
+     "زيادة التوزيعات"
+    ],
+    "a": 1,
+    "why": "الشراء بعلاوة من طرف ذي علاقة ينقل قيمة من الشركة إلى ذلك الطرف ويضر الأقلية."
+   },
+   {
+    "q": "الحوكمة الضعيفة تؤثر في التقييم بـ:",
+    "opts": [
+     "رفع السعر",
+     "خصم وارتفاع تكلفة رأس المال",
+     "لا أثر",
+     "خفض المخاطرة"
+    ],
+    "a": 1,
+    "why": "المستثمر يطلب عائدًا أعلى عند ضعف الحوكمة، فينخفض السعر الذي يقبله مقابل التدفقات نفسها."
+   },
+   {
+    "q": "أي مما يلي من حقوق المساهم العادي؟",
+    "opts": [
+     "أولوية في السداد عند التصفية",
+     "التصويت في الجمعية العمومية",
+     "ضمان توزيع أرباح ثابت",
+     "إدارة الشركة مباشرة"
+    ],
+    "a": 1,
+    "why": "التصويت حق أساسي للمساهم العادي، أما أولوية السداد والتوزيع الثابت فتخص أسهمًا ممتازة أو ديونًا."
+   }
+  ]
+ },
+ "en": {
+  "title": "Corporate issuers and governance",
+  "sub": "Business forms, shareholder rights, the board and committees, and agency conflict.",
+  "tree": [
+   {
+    "t": "Forms",
+    "kids": [
+     "Public",
+     "Private",
+     "Shared ownership",
+     "State-owned"
+    ]
+   },
+   {
+    "t": "Rights",
+    "kids": [
+     "Voting",
+     "Dividends",
+     "Information",
+     "Legal action"
+    ]
+   },
+   {
+    "t": "Governance",
+    "kids": [
+     "Board",
+     "Committees",
+     "Remuneration"
+    ]
+   },
+   {
+    "t": "Risks",
+    "kids": [
+     "Agency conflict",
+     "Concentrated ownership",
+     "Related parties"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A five-member board includes three executives. The expected effect is:",
+    "opts": [
+     "Stronger oversight",
+     "Weaker oversight of management",
+     "No effect",
+     "Lower risk"
+    ],
+    "a": 1,
+    "why": "An executive majority limits the board's ability to oversee management objectively."
+   },
+   {
+    "q": "A company buys an asset from a related party above market price. The main risk is:",
+    "opts": [
+     "Higher revenue",
+     "Value transferred from the company to that party",
+     "Lower inventory",
+     "Higher dividends"
+    ],
+    "a": 1,
+    "why": "Buying at a premium from a related party moves value out of the company and harms minorities."
+   },
+   {
+    "q": "Weak governance affects valuation by:",
+    "opts": [
+     "Raising the price",
+     "A discount and a higher cost of capital",
+     "No effect",
+     "Lowering risk"
+    ],
+    "a": 1,
+    "why": "Investors demand a higher return under weak governance, lowering the price they pay for the same cash flows."
+   },
+   {
+    "q": "Which is a right of the ordinary shareholder?",
+    "opts": [
+     "Priority in liquidation",
+     "Voting at the general meeting",
+     "A guaranteed dividend",
+     "Direct management of the company"
+    ],
+    "a": 1,
+    "why": "Voting is a core ordinary-share right, while liquidation priority and fixed dividends belong to preference shares or debt."
+   }
+  ]
+ }
+}
