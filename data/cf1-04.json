@@ -1,0 +1,571 @@
+{
+ "slug": "cf1-04",
+ "crumb_ar": "المستوى الأول · الاقتصاد",
+ "crumb_en": "Level I · Economics",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق المهني",
+   "In practice"
+  ],
+  [
+   "حالة عملية",
+   "Practice case"
+  ],
+  [
+   "نقاط للحفظ وأخطاء",
+   "Memory and mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاقتصاد في التحليل الاستثماري ليس مادة أكاديمية، بل أداة لفهم ما يحرك أرباح الشركات وأسعار الفائدة والتضخم. ثلاثة محاور تكفي: كيف تتكون الأسعار في السوق، كيف يتصرف المستهلك والمنتج، وكيف يؤثر ذلك في الطلب الكلي والنشاط."
+    },
+    {
+     "type": "p",
+     "t": "قاعدة أساسية: السعر يتحدد عند التقاء العرض والطلب. أي تغيير في أحد الجانبين يغيّر الكمية والسعر، والمرونة تحدد حجم الاستجابة. من يفهم المرونة يفهم لماذا لا تنتقل الزيادة في التكلفة دائمًا إلى السعر."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الطلب ينخفض مع ارتفاع السعر عادة، والعرض يرتفع معه.",
+      "المرونة تقيس حساسية الكمية للسعر، والمنتج غير المرن يستطيع تمرير التكلفة.",
+      "المنافسة الكاملة تضغط الهوامش، والاحتكار يرفعها."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Economics in investment analysis is not academic theory; it is a tool for understanding what moves corporate profits, interest rates and inflation. Three areas suffice: how prices form in a market, how consumers and producers behave, and how that feeds into aggregate demand and activity."
+    },
+    {
+     "type": "p",
+     "t": "The core rule: price is set where supply meets demand. A shift on either side changes quantity and price, and elasticity determines the size of the response. Whoever understands elasticity understands why a cost increase is not always passed on."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Demand usually falls as price rises and supply rises with it.",
+      "Elasticity measures quantity sensitivity to price; an inelastic product can pass on costs.",
+      "Perfect competition compresses margins while monopoly supports them."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "التفاصيل بند بند",
+   "h_en": "Detail by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) العرض والطلب والتوازن"
+    },
+    {
+     "type": "p",
+     "t": "التوازن هو السعر الذي تتساوى عنده الكمية المطلوبة والمعروضة. إذا كان السعر أعلى تكون هناك فائض يضغط السعر نزولًا، وإذا كان أقل يكون نقص يرفعه."
+    },
+    {
+     "type": "h",
+     "t": "٢) المرونة"
+    },
+    {
+     "type": "p",
+     "t": "الطلب مرن إذا كانت نسبة تغير الكمية أكبر من نسبة تغير السعر، وغير مرن إذا كانت أقل. السلع الضرورية قصيرة الأجل غير مرنة عادة، والسلع الكمالية مرنة."
+    },
+    {
+     "type": "h",
+     "t": "٣) هياكل السوق"
+    },
+    {
+     "type": "p",
+     "t": "من المنافسة الكاملة إلى الاحتكار: كلما قل عدد البائعين وضعفت قابلية الدخول، ارتفعت القدرة على التسعير. تحليل هيكل السوق يفسر استدامة الهوامش."
+    },
+    {
+     "type": "h",
+     "t": "٤) الطلب الكلي والنشاط"
+    },
+    {
+     "type": "p",
+     "t": "الطلب الكلي مجموع الاستهلاك والاستثمار والإنفاق الحكومي وصافي الصادرات. ضعفه يرفع البطالة ويخفض التضخم، وقوته تعكس ذلك."
+    },
+    {
+     "type": "h",
+     "t": "٥) دورة الأعمال"
+    },
+    {
+     "type": "p",
+     "t": "التوسع والذروة والانكماش والقاع. فهم موضع الاقتصاد في الدورة يساعد في تقدير حساسية القطاعات: الاستهلاك الأساسي أكثر ثباتًا من الكمالي."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار للمحلل: ابدأ من هيكل السوق والمرونة قبل تقدير الإيراد. شركة في سوق شديد المنافسة لا تحتفظ بهامش مرتفع طويلًا حتى لو كانت تكلفتها أفضل اليوم."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Supply, demand and equilibrium"
+    },
+    {
+     "type": "p",
+     "t": "Equilibrium is the price at which quantity demanded equals quantity supplied. Above it a surplus pushes price down; below it a shortage pushes price up."
+    },
+    {
+     "type": "h",
+     "t": "2) Elasticity"
+    },
+    {
+     "type": "p",
+     "t": "Demand is elastic when the percentage change in quantity exceeds the price change and inelastic when it is smaller. Necessities are usually inelastic in the short run, luxuries elastic."
+    },
+    {
+     "type": "h",
+     "t": "3) Market structure"
+    },
+    {
+     "type": "p",
+     "t": "From perfect competition to monopoly: fewer sellers and lower entry make pricing power stronger. Market structure explains how long margins can persist."
+    },
+    {
+     "type": "h",
+     "t": "4) Aggregate demand and activity"
+    },
+    {
+     "type": "p",
+     "t": "Aggregate demand is consumption plus investment plus government spending plus net exports. Weakness raises unemployment and lowers inflation; strength does the opposite."
+    },
+    {
+     "type": "h",
+     "t": "5) The business cycle"
+    },
+    {
+     "type": "p",
+     "t": "Expansion, peak, contraction, trough. Where an economy sits in the cycle shapes sector sensitivity: staples are steadier than discretionary goods."
+    },
+    {
+     "type": "note",
+     "t": "Analyst decision rule: start from market structure and elasticity before forecasting revenue. A firm in fierce competition will not hold a high margin for long even with today's cost advantage."
+    }
+   ]
+  },
+  {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قبل توقع إيرادات شركة، يسأل المحلل: هل الطلب على منتجها مرن؟ هل لديها قدرة تسعير؟ ما حصتها السوقية؟ وهل الطلب مرتبط بالدورة الاقتصادية؟ الإجابة تحدد افتراضات النمو والهامش في النموذج."
+    },
+    {
+     "type": "table",
+     "title": "أثر هيكل السوق على الافتراضات",
+     "head": [
+      "الهيكل",
+      "القدرة على التسعير",
+      "أثر التكلفة"
+     ],
+     "rows": [
+      [
+       "منافسة كاملة",
+       "ضعيفة",
+       "تُضغط الهوامش عند ارتفاع التكلفة"
+      ],
+      [
+       "منافسة احتكارية",
+       "متوسطة",
+       "تمرير جزئي للتكلفة"
+      ],
+      [
+       "احتكار القلة",
+       "مرتفعة نسبيًا",
+       "تمرير أغلب التكلفة مع مراقبة المنافسين"
+      ],
+      [
+       "احتكار",
+       "مرتفعة",
+       "تمرير كامل مع خطر تنظيمي"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Before forecasting a company's revenue the analyst asks: is demand for its product elastic, does it have pricing power, what is its market share, and is demand tied to the cycle? The answers set the growth and margin assumptions in the model."
+    },
+    {
+     "type": "table",
+     "title": "Market structure and assumptions",
+     "head": [
+      "Structure",
+      "Pricing power",
+      "Cost effect"
+     ],
+     "rows": [
+      [
+       "Perfect competition",
+       "Weak",
+       "Margins compressed when costs rise"
+      ],
+      [
+       "Monopolistic competition",
+       "Moderate",
+       "Partial pass-through"
+      ],
+      [
+       "Oligopoly",
+       "Relatively high",
+       "Most of the cost passed while watching rivals"
+      ],
+      [
+       "Monopoly",
+       "High",
+       "Full pass-through with regulatory risk"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة تبيع منتجًا ضروريًا، ارتفعت تكلفة مدخلاتها ٢٠٪، وطلبها غير مرن في الأجل القصير. المنافسة في السوق محدودة بثلاث شركات كبرى."
+    },
+    {
+     "type": "calc",
+     "title": "التحليل",
+     "lines": [
+      [
+       "ارتفاع التكلفة",
+       "٢٠٪ على المدخلات"
+      ],
+      [
+       "مرونة الطلب",
+       "منخفضة قصير الأجل"
+      ],
+      [
+       "هيكل السوق",
+       "احتكار قلة بثلاث شركات"
+      ],
+      [
+       "الاستنتاج",
+       "قدرة على تمرير معظم التكلفة مع مراقبة رد فعل المنافسين"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الخطأ الشائع: افتراض تمرير كامل للتكلفة تلقائيًا. التمرير يعتمد على رد فعل المنافسين وعلى استعداد العميل للمقارنة؛ وفي احتكار القلة غالبًا ما يُدار السعر بتوازن حذر."
+    },
+    {
+     "type": "p",
+     "t": "الخطأ الثاني: افتراض أن غير المرونة تعني حرية كاملة في التسعير. غير المرونة قصيرة الأجل، وفي الأجل الطويل يظهر بديل أو ينخفض الاستهلاك، فالقدرة التسعيرية ليست دائمة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company sells a necessity; input costs rose 20% and demand is inelastic in the short run. The market has three large competitors."
+    },
+    {
+     "type": "calc",
+     "title": "Analysis",
+     "lines": [
+      [
+       "Cost increase",
+       "20% on inputs"
+      ],
+      [
+       "Demand elasticity",
+       "Low in the short run"
+      ],
+      [
+       "Market structure",
+       "Oligopoly of three firms"
+      ],
+      [
+       "Conclusion",
+       "Ability to pass on most of the cost while watching competitors' response"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Common error one: assuming full automatic pass-through. It depends on rivals' reaction and customers' willingness to compare; in an oligopoly price is usually managed with cautious balance."
+    },
+    {
+     "type": "p",
+     "t": "Common error two: reading inelasticity as total pricing freedom. Inelasticity is short-run; over time substitutes appear or consumption falls, so pricing power is not permanent."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "التوازن عند تقاطع العرض والطلب.",
+      "غير المرن يمرر التكلفة، والمرن لا يستطيع.",
+      "قابلية الدخول تحدد استدامة الهامش.",
+      "الطلب الكلي = استهلاك + استثمار + إنفاق حكومي + صافي صادرات.",
+      "السلع الأساسية أقل حساسية للدورة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أكثر خطأ: الخلط بين حركة على المنحنى (تغير السعر) وإزاحة المنحنى (تغير الدخل أو التكنولوجيا أو أذواق المستهلكين)."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Equilibrium is where supply and demand cross.",
+      "Inelastic demand passes costs on; elastic demand cannot.",
+      "Entry conditions determine margin durability.",
+      "Aggregate demand = consumption + investment + government spending + net exports.",
+      "Staples are less cycle-sensitive."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Most common error: confusing a movement along the curve (price change) with a shift of the curve (income, technology or taste changes)."
+    }
+   ]
+  },
+  {
+   "h_ar": "أسئلة الفصل",
+   "h_en": "Chapter questions",
+   "ar": [],
+   "en": []
+  },
+  {
+   "h_ar": "ملخص وقواعد",
+   "h_en": "Summary and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "حدد هيكل السوق قبل توقع الهامش.",
+      "قِس المرونة قبل تمرير التكلفة.",
+      "افهم موقع الاقتصاد في الدورة.",
+      "اربط افتراضات النمو بالطلب لا بالتاريخ وحده."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: الإيراد نتيجة لقرار السعر والكمية في سوق معين، وأي توقع لا يبدأ من السوق والمنافسة يبقى تخمينًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Identify market structure before forecasting margin.",
+      "Judge elasticity before passing on costs.",
+      "Know where the economy sits in the cycle.",
+      "Tie growth assumptions to demand rather than history alone."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: revenue follows price and quantity decisions in a specific market, and any forecast that ignores the market and competition is a guess."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الاقتصاد الجزئي والكلي والأسعار",
+  "sub": "العرض والطلب، المرونة، هياكل السوق، الطلب الكلي ودورة الأعمال.",
+  "tree": [
+   {
+    "t": "الأسعار",
+    "kids": [
+     "عرض",
+     "طلب",
+     "توازن"
+    ]
+   },
+   {
+    "t": "المرونة",
+    "kids": [
+     "مرن",
+     "غير مرن",
+     "تمرير التكلفة"
+    ]
+   },
+   {
+    "t": "الهياكل",
+    "kids": [
+     "منافسة كاملة",
+     "احتكار قلة",
+     "احتكار"
+    ]
+   },
+   {
+    "t": "الاقتصاد الكلي",
+    "kids": [
+     "طلب كلي",
+     "دورة أعمال",
+     "بطالة وتضخم"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "ارتفعت تكلفة مدخلات شركة في سوق شديد المنافسة وطلب منتجها مرن. الأرجح:",
+    "opts": [
+     "تمرير كامل للتكلفة",
+     "ضغط على الهامش",
+     "زيادة الحصة السوقية",
+     "لا أثر"
+    ],
+    "a": 1,
+    "why": "المنافسة الشديدة والطلب المرن يمنعان رفع السعر بنفس نسبة التكلفة، فيُضغط الهامش."
+   },
+   {
+    "q": "إزاحة منحنى الطلب إلى اليمين تحدث بسبب:",
+    "opts": [
+     "انخفاض سعر المنتج نفسه",
+     "ارتفاع دخل المستهلكين",
+     "ارتفاع تكلفة الإنتاج",
+     "انخفاض عدد المنتجين"
+    ],
+    "a": 1,
+    "why": "ارتفاع الدخل يزيح الطلب، أما تغير سعر المنتج نفسه فحركة على المنحنى."
+   },
+   {
+    "q": "أي مما يلي يزيد الطلب الكلي؟",
+    "opts": [
+     "انخفاض الاستثمار",
+     "زيادة الإنفاق الحكومي",
+     "انخفاض صافي الصادرات",
+     "انخفاض الاستهلاك"
+    ],
+    "a": 1,
+    "why": "الطلب الكلي = استهلاك + استثمار + إنفاق حكومي + صافي صادرات، فزيادة الإنفاق الحكومي ترفعه."
+   },
+   {
+    "q": "منتج طلبه غير مرن في الأجل القصير يعني:",
+    "opts": [
+     "لا يمكن رفع سعره أبدًا",
+     "تغير الكمية أقل من تغير السعر",
+     "المنتج كمالي",
+     "المنافسة كاملة"
+    ],
+    "a": 1,
+    "why": "عدم المرونة يعني استجابة كمية أقل من نسبة تغير السعر، وهذا لا يعني حرية تسعير دائمة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Microeconomics, macroeconomics and prices",
+  "sub": "Supply and demand, elasticity, market structure, aggregate demand and the business cycle.",
+  "tree": [
+   {
+    "t": "Prices",
+    "kids": [
+     "Supply",
+     "Demand",
+     "Equilibrium"
+    ]
+   },
+   {
+    "t": "Elasticity",
+    "kids": [
+     "Elastic",
+     "Inelastic",
+     "Cost pass-through"
+    ]
+   },
+   {
+    "t": "Structures",
+    "kids": [
+     "Perfect competition",
+     "Oligopoly",
+     "Monopoly"
+    ]
+   },
+   {
+    "t": "Macroeconomics",
+    "kids": [
+     "Aggregate demand",
+     "Business cycle",
+     "Unemployment and inflation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Input costs rise for a firm in fierce competition with elastic demand. Most likely:",
+    "opts": [
+     "Full pass-through",
+     "Margin compression",
+     "Higher market share",
+     "No effect"
+    ],
+    "a": 1,
+    "why": "Fierce competition and elastic demand prevent a price rise matching the cost, so margin is compressed."
+   },
+   {
+    "q": "A rightward shift of the demand curve is caused by:",
+    "opts": [
+     "A fall in the product's own price",
+     "A rise in consumer income",
+     "A rise in production cost",
+     "Fewer producers"
+    ],
+    "a": 1,
+    "why": "Higher income shifts demand, while a change in the product's own price is movement along the curve."
+   },
+   {
+    "q": "Which raises aggregate demand?",
+    "opts": [
+     "Lower investment",
+     "Higher government spending",
+     "Lower net exports",
+     "Lower consumption"
+    ],
+    "a": 1,
+    "why": "Aggregate demand is consumption plus investment plus government spending plus net exports, so higher government spending raises it."
+   },
+   {
+    "q": "Inelastic demand in the short run means:",
+    "opts": [
+     "Price can never be raised",
+     "Quantity changes less than price",
+     "The good is a luxury",
+     "Competition is perfect"
+    ],
+    "a": 1,
+    "why": "Inelasticity means quantity responds less than proportionally to price, and it does not imply lasting pricing freedom."
+   }
+  ]
+ }
+}
