@@ -1,0 +1,555 @@
+{
+ "slug": "cf1-46",
+ "crumb_ar": "المستوى الأول · الأسهم",
+ "crumb_en": "Level I · Equity",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "مصادر العائد والمطلوب",
+   "Return sources and required return"
+  ],
+  [
+   "طرق التقييم",
+   "Valuation approaches"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عائد السهم من مصدرين: توزيعات نقدية ونمو في القيمة. والقيمة نفسها تعكس توقعات التوزيعات المستقبلية ومعدل الخصم الذي يعكس المخاطرة."
+    },
+    {
+     "type": "p",
+     "t": "وطرق التقييم ثلاث: الخصم (تدفقات)، والنسب (مضاعفات السوق)، والأصول (صافي القيمة). ولكل طريقة استخدامها وحدودها."
+    },
+    {
+     "type": "note",
+     "t": "عائد = توزيع + نمو. قيمة = توقعات مخصومة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Equity return comes from dividends and price growth, and value reflects expected dividends discounted at a risk-based rate; three approaches: discounted cash flow, multiples and asset based."
+    },
+    {
+     "type": "note",
+     "t": "Dividend plus growth; expectations discounted."
+    }
+   ]
+  },
+  {
+   "h_ar": "مصادر العائد والمطلوب",
+   "h_en": "Return sources and required return",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العائد المتوقع = عائد التوزيع + نمو رأس المال. والعائد المطلوب = عائد خالٍ من المخاطرة + علاوة مخاطرة. والفرق بين المتوقع والمطلوب يحدد هل السهم مقيَّم بأقل أو أكثر من قيمته."
+    },
+    {
+     "type": "table",
+     "title": "العنصر",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "المعادلة",
+       "ملاحظة"
+      ],
+      [
+       "عائد التوزيع",
+       "التوزيع ÷ السعر",
+       "نقدي"
+      ],
+      [
+       "نمو رأس المال",
+       "(سعر لاحق − حالي) ÷ حالي",
+       "رأسمالي"
+      ],
+      [
+       "العائد المتوقع",
+       "المجموع",
+       "تقدير"
+      ],
+      [
+       "العائد المطلوب",
+       "Rf + علاوة",
+       "مرجع القرار"
+      ],
+      [
+       "القرار",
+       "متوقع > مطلوب ← جاذب",
+       "تقييم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سهم بنمو عالٍ وعائد توزيع منخفض قد يكون جاذبًا إذا كان النمو يعوّض."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Expected return is dividend yield plus capital growth; required return is the risk-free rate plus a premium, and their gap decides attractiveness."
+    },
+    {
+     "type": "table",
+     "title": "Item",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Formula",
+       "Note"
+      ],
+      [
+       "Dividend yield",
+       "Dividend / price",
+       "Cash"
+      ],
+      [
+       "Capital growth",
+       "(later - current) / current",
+       "Capital"
+      ],
+      [
+       "Expected return",
+       "The sum",
+       "Estimate"
+      ],
+      [
+       "Required return",
+       "Rf + premium",
+       "Decision base"
+      ],
+      [
+       "Decision",
+       "Expected above required means attractive",
+       "Valuation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "High growth can offset a low yield."
+    }
+   ]
+  },
+  {
+   "h_ar": "طرق التقييم",
+   "h_en": "Valuation approaches",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الخصم: القيمة الحالية للتوزيعات أو التدفقات الحرة. النسب: P/E وP/BV وP/S مقارنة بالقطاع. الأصول: صافي قيمة الأصول، وتُستخدم للشركات ذات الأصول الثقيلة أو في التصفية."
+    },
+    {
+     "type": "table",
+     "title": "الطريقة",
+     "head": "",
+     "rows": [
+      [
+       "الطريقة",
+       "الأساس",
+       "الاستخدام"
+      ],
+      [
+       "خصم التوزيعات",
+       "توزيعات متوقعة",
+       "شركات ناضجة"
+      ],
+      [
+       "خصم التدفق الحر",
+       "FCFE أو FCFF",
+       "شركات بلا توزيعات"
+      ],
+      [
+       "المضاعفات",
+       "سعر ÷ مقياس",
+       "مقارنة سريعة"
+      ],
+      [
+       "الأصول",
+       "صافي الأصول",
+       "أصول ثقيلة أو تصفية"
+      ],
+      [
+       "مدمجة",
+       "أكثر من طريقة",
+       "نطاق قيمة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مضاعف المقارنة يحتاج قطاعًا مشابهًا ونموًا مشابهًا، وإلا صار رقمًا بلا معنى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Discounted flow methods value expected distributions or free cash flow; multiples compare price to a metric; asset based uses net asset value."
+    },
+    {
+     "type": "table",
+     "title": "Method",
+     "head": "",
+     "rows": [
+      [
+       "Method",
+       "Basis",
+       "Use"
+      ],
+      [
+       "DDM",
+       "Expected dividends",
+       "Mature firms"
+      ],
+      [
+       "FCF",
+       "FCFE or FCFF",
+       "Non payers"
+      ],
+      [
+       "Multiples",
+       "Price to a metric",
+       "Quick comparison"
+      ],
+      [
+       "Asset based",
+       "Net assets",
+       "Heavy assets or liquidation"
+      ],
+      [
+       "Blended",
+       "More than one",
+       "A value range"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A multiple needs a comparable sector and growth."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "العائد = التوزيع",
+       "توزيع + نمو"
+      ],
+      [
+       "المضاعف وحده تقييم",
+       "يحتاج مقارنة"
+      ],
+      [
+       "الأصول تصلح لكل شركة",
+       "للثقيلة والتصفية"
+      ],
+      [
+       "العائد المتوقع = المطلوب",
+       "قد يختلفان"
+      ],
+      [
+       "النمو المرتفع يعني جاذبية",
+       "بحسب المخاطرة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Return equals dividend",
+       "Dividend plus growth"
+      ],
+      [
+       "A multiple is a valuation",
+       "It needs comparison"
+      ],
+      [
+       "Asset based fits all",
+       "Heavy assets or liquidation"
+      ],
+      [
+       "Expected equals required",
+       "They can differ"
+      ],
+      [
+       "High growth means attractive",
+       "Depends on risk"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "مصادر عوائد الأسهم والتقييم المبدئي",
+  "sub": "المستوى الأول · الأسهم — مصادر عائد السهم والعائد المطلوب، ونظرة عامة على طرق التقييم: الخصم والمضاعفات والأصول، واستخدام كل طريقة وحدودها.",
+  "tree": [
+   {
+    "t": "عائد",
+    "kids": [
+     "توزيع",
+     "نمو",
+     "مطلوب"
+    ]
+   },
+   {
+    "t": "تقييم",
+    "kids": [
+     "خصم",
+     "مضاعفات",
+     "أصول"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "عائد السهم من:",
+    "opts": [
+     "توزيع ونمو",
+     "توزيع فقط",
+     "نمو فقط",
+     "فائدة"
+    ],
+    "a": 0,
+    "why": "مصدران."
+   },
+   {
+    "q": "العائد المطلوب =",
+    "opts": [
+     "خالي من المخاطرة + علاوة",
+     "التوزيع ÷ السعر",
+     "النمو",
+     "السعر"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "مضاعف P/E يحتاج:",
+    "opts": [
+     "مقارنة بقطاع مشابه",
+     "لا مقارنة",
+     "الأصول",
+     "الديون"
+    ],
+    "a": 0,
+    "why": "مقارنة."
+   },
+   {
+    "q": "تقييم الأصول يصلح لـ:",
+    "opts": [
+     "الشركات ذات الأصول الثقيلة",
+     "كل الشركات",
+     "شركات الخدمات فقط",
+     "البنوك فقط"
+    ],
+    "a": 0,
+    "why": "أصول."
+   },
+   {
+    "q": "سهم بنمو عالٍ وعائد توزيع منخفض:",
+    "opts": [
+     "قد يكون جاذبًا",
+     "دائمًا ضعيف",
+     "لا يُقيَّم",
+     "ممنوع"
+    ],
+    "a": 0,
+    "why": "نمو."
+   },
+   {
+    "q": "FCFF يُستخدم عندما:",
+    "opts": [
+     "لا توجد توزيعات",
+     "توجد توزيعات",
+     "الأصول ثقيلة",
+     "لا توجد بيانات"
+    ],
+    "a": 0,
+    "why": "تدفق حر."
+   },
+   {
+    "q": "المتوقع أكبر من المطلوب يعني:",
+    "opts": [
+     "جاذبية",
+     "مبالغة في التقييم",
+     "تعادل",
+     "لا معنى"
+    ],
+    "a": 0,
+    "why": "قرار."
+   },
+   {
+    "q": "تقييم مدمج يهدف إلى:",
+    "opts": [
+     "نطاق قيمة",
+     "رقم واحد",
+     "إلغاء الخصم",
+     "تسويق"
+    ],
+    "a": 0,
+    "why": "نطاق."
+   }
+  ]
+ },
+ "en": {
+  "title": "Sources of equity returns; introduction to equity valuation",
+  "sub": "Level I, equity - sources of equity return and the required return, and an overview of valuation approaches: discounted flow, multiples and asset based, with the use and limits of each.",
+  "tree": [
+   {
+    "t": "Return",
+    "kids": [
+     "Dividend",
+     "Growth",
+     "Required"
+    ]
+   },
+   {
+    "t": "Valuation",
+    "kids": [
+     "Discounted",
+     "Multiples",
+     "Assets"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Equity return comes from:",
+    "opts": [
+     "dividend and growth",
+     "dividend only",
+     "growth only",
+     "interest"
+    ],
+    "a": 0,
+    "why": "Two sources."
+   },
+   {
+    "q": "Required return =",
+    "opts": [
+     "risk-free plus premium",
+     "dividend / price",
+     "growth",
+     "price"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "P/E requires:",
+    "opts": [
+     "a comparable sector",
+     "no comparison",
+     "assets",
+     "debt"
+    ],
+    "a": 0,
+    "why": "Comparison."
+   },
+   {
+    "q": "Asset based valuation fits:",
+    "opts": [
+     "asset heavy firms",
+     "all firms",
+     "service firms only",
+     "banks only"
+    ],
+    "a": 0,
+    "why": "Assets."
+   },
+   {
+    "q": "A high growth, low yield share:",
+    "opts": [
+     "may be attractive",
+     "always weak",
+     "is not valued",
+     "is banned"
+    ],
+    "a": 0,
+    "why": "Growth."
+   },
+   {
+    "q": "FCFF is used when:",
+    "opts": [
+     "there are no dividends",
+     "dividends exist",
+     "assets are heavy",
+     "no data"
+    ],
+    "a": 0,
+    "why": "Free cash."
+   },
+   {
+    "q": "Expected above required means:",
+    "opts": [
+     "attractive",
+     "overvalued",
+     "neutral",
+     "meaningless"
+    ],
+    "a": 0,
+    "why": "Decision."
+   },
+   {
+    "q": "A blended valuation aims at:",
+    "opts": [
+     "a value range",
+     "one number",
+     "removing discounting",
+     "marketing"
+    ],
+    "a": 0,
+    "why": "Range."
+   }
+  ]
+ }
+}

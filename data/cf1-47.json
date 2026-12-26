@@ -1,0 +1,639 @@
+{
+ "slug": "cf1-47",
+ "crumb_ar": "المستوى الأول · الأسهم",
+ "crumb_en": "Level I · Equity",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "نموذج النمو الثابت",
+   "Constant growth model"
+  ],
+  [
+   "النمو المستدام والمراحل",
+   "Sustainable growth and stages"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقييم بالخصم يعني: قيمة السهم هي القيمة الحالية للتوزيعات أو التدفقات الحرة المتوقعة مخصومة بمعدل يعكس المخاطرة. وكل نموذج يختلف في شكل التوقع لا في المبدأ."
+    },
+    {
+     "type": "p",
+     "t": "والنموذجان الأساسيان: نمو ثابت (جوردون) ونمو متعدد المراحل. وكلاهما يحتاج معدل نمو أقل من معدل الخصم."
+    },
+    {
+     "type": "note",
+     "t": "النموذج يتغير، والمبدأ ثابت: توقعات مخصومة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Discounted valuation sets value as the present value of expected dividends or free cash flows at a risk-based rate; models differ in the forecast pattern, not the principle."
+    },
+    {
+     "type": "note",
+     "t": "Expectations discounted."
+    }
+   ]
+  },
+  {
+   "h_ar": "نموذج النمو الثابت",
+   "h_en": "Constant growth model",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القيمة = التوزيع المتوقع للسنة القادمة ÷ (معدل العائد المطلوب − معدل النمو). ويصلح للشركات الناضجة ذات النمو المستقر، ويفشل إذا اقترب النمو من معدل الخصم."
+    },
+    {
+     "type": "table",
+     "title": "المدخل",
+     "head": "",
+     "rows": [
+      [
+       "المدخل",
+       "المعنى",
+       "ملاحظة"
+      ],
+      [
+       "D1",
+       "التوزيع المتوقع السنة القادمة",
+       "لا التوزيع الحالي"
+      ],
+      [
+       "r",
+       "العائد المطلوب",
+       "مخاطرة"
+      ],
+      [
+       "g",
+       "نمو دائم",
+       "أقل من r"
+      ],
+      [
+       "حساسية",
+       "تغيّر صغير في g يغيّر القيمة كثيرًا",
+       "حذر"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "D1 لا D0: التوزيع الحالي يجب أن يُنمى سنة قبل الاستخدام."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Value equals next year dividend divided by (required return minus growth), suitable for mature stable growth and failing when growth nears the discount rate."
+    },
+    {
+     "type": "table",
+     "title": "Input",
+     "head": "",
+     "rows": [
+      [
+       "Input",
+       "Meaning",
+       "Note"
+      ],
+      [
+       "D1",
+       "Next year dividend",
+       "Not the current one"
+      ],
+      [
+       "r",
+       "Required return",
+       "Risk"
+      ],
+      [
+       "g",
+       "Perpetual growth",
+       "Below r"
+      ],
+      [
+       "Sensitivity",
+       "A small change in g moves value a lot",
+       "Caution"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Use D1, not D0."
+    }
+   ]
+  },
+  {
+   "h_ar": "النمو المستدام والمراحل",
+   "h_en": "Sustainable growth and stages",
+   "ar": [
+    {
+     "type": "p",
+     "t": "النمو المستدام = نسبة الاحتفاظ × العائد على حقوق الملكية. والنمو الأعلى من ذلك يحتاج تمويلًا خارجيًا. والنماذج متعددة المراحل تفصل مرحلة نمو عالٍ ثم انتقال ثم نمو ثابت."
+    },
+    {
+     "type": "table",
+     "title": "المفهوم",
+     "head": "",
+     "rows": [
+      [
+       "المفهوم",
+       "المعادلة",
+       "ملاحظة"
+      ],
+      [
+       "نسبة الاحتفاظ",
+       "١ − نسبة التوزيع",
+       "b"
+      ],
+      [
+       "النمو المستدام",
+       "b × ROE",
+       "بلا تمويل خارجي"
+      ],
+      [
+       "نمو أعلى",
+       "يحتاج تمويلًا",
+       "إصدار أسهم أو دين"
+      ],
+      [
+       "مراحل",
+       "عالٍ ثم انتقال ثم ثابت",
+       "أدق"
+      ],
+      [
+       "قيمة نهائية",
+       "جوردون في نهاية المرحلة",
+       "حساسة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القيمة النهائية تمثل غالبية القيمة في النماذج متعددة المراحل: حساسيتها عالية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Sustainable growth equals retention ratio times return on equity; higher growth needs external finance, and multi-stage models separate high growth, transition and steady state."
+    },
+    {
+     "type": "table",
+     "title": "Concept",
+     "head": "",
+     "rows": [
+      [
+       "Concept",
+       "Formula",
+       "Note"
+      ],
+      [
+       "Retention",
+       "1 - payout",
+       "b"
+      ],
+      [
+       "Sustainable growth",
+       "b x ROE",
+       "No external finance"
+      ],
+      [
+       "Higher growth",
+       "Needs funding",
+       "Equity or debt"
+      ],
+      [
+       "Stages",
+       "High, transition, steady",
+       "More accurate"
+      ],
+      [
+       "Terminal value",
+       "Gordon at the end",
+       "Sensitive"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Terminal value dominates and is highly sensitive."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "P = D1 ÷ (r − g)",
+       "جوردون"
+      ],
+      [
+       "مثال: D1=٣، r=١٠٪، g=٦٪ ⇒ ٣ ÷ ٠٫٠٤ = ٧٥",
+       "مثال"
+      ],
+      [
+       "g = b × ROE — مثال: b=٠٫٤ وROE=١٥٪ ⇒ ٦٪",
+       "نمو مستدام"
+      ],
+      [
+       "D1 = D0 × (١ + g)",
+       "توزيع متوقع"
+      ],
+      [
+       "شرط النموذج: g < r",
+       "قيد"
+      ],
+      [
+       "القيمة النهائية = D(n+1) ÷ (r − g)",
+       "مراحل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الأمثلة محسوبة: ٧٥ للسهم، ونمو مستدام ٦٪. راجع اتجاه الضرب قبل الجمع."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "P = D1 / (r - g)",
+       "Gordon"
+      ],
+      [
+       "Example: D1=3, r=10%, g=6% gives 3 / 0.04 = 75",
+       "Example"
+      ],
+      [
+       "g = b x ROE, e.g. b=0.4 and ROE=15% gives 6%",
+       "Sustainable"
+      ],
+      [
+       "D1 = D0 x (1 + g)",
+       "Expected dividend"
+      ],
+      [
+       "The model needs g < r",
+       "Condition"
+      ],
+      [
+       "Terminal value = D(n+1) / (r - g)",
+       "Stages"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The examples are computed."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "استخدام D0",
+       "D1"
+      ],
+      [
+       "g قريب من r مقبول",
+       "يفشل النموذج"
+      ],
+      [
+       "القيمة النهائية تفصيل",
+       "غالبية القيمة"
+      ],
+      [
+       "النمو المستدام بلا حد",
+       "b × ROE"
+      ],
+      [
+       "نمو أعلى بلا تمويل",
+       "يحتاج تمويلًا"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Using D0",
+       "Use D1"
+      ],
+      [
+       "g near r is fine",
+       "The model fails"
+      ],
+      [
+       "Terminal value is a detail",
+       "It dominates"
+      ],
+      [
+       "Sustainable growth is unlimited",
+       "b x ROE"
+      ],
+      [
+       "Higher growth needs no funding",
+       "It does"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التقييم بالخصم والنماذج الرشيدة",
+  "sub": "المستوى الأول · الأسهم — نموذج النمو الثابت والنمو المستدام، والنماذج متعددة المراحل والقيمة النهائية، بأمثلة رقمية محسوبة.",
+  "tree": [
+   {
+    "t": "نموذج",
+    "kids": [
+     "D1",
+     "r",
+     "g"
+    ]
+   },
+   {
+    "t": "نمو",
+    "kids": [
+     "مستدام",
+     "مراحل",
+     "قيمة نهائية"
+    ]
+   },
+   {
+    "t": "قيود",
+    "kids": [
+     "g < r",
+     "حساسية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "نموذج جوردون: P =",
+    "opts": [
+     "D1 ÷ (r − g)",
+     "D0 ÷ r",
+     "D1 × (r − g)",
+     "D1 ÷ g"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "في المثال (D1=٣، r=١٠٪، g=٦٪) القيمة:",
+    "opts": [
+     "٧٥",
+     "٥٠",
+     "٣٠",
+     "١٠٠"
+    ],
+    "a": 0,
+    "why": "٣÷٠٫٠٤."
+   },
+   {
+    "q": "النمو المستدام =",
+    "opts": [
+     "b × ROE",
+     "ROE ÷ b",
+     "b + ROE",
+     "D1 ÷ P"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "يُستخدم D1 لا D0 لأن:",
+    "opts": [
+     "القيمة على التوزيع المتوقع القادم",
+     "D0 غير معروف",
+     "D1 أكبر",
+     "لا فرق"
+    ],
+    "a": 0,
+    "why": "توقع."
+   },
+   {
+    "q": "إذا اقترب g من r:",
+    "opts": [
+     "يفشل النموذج",
+     "يزيد الدقة",
+     "لا أثر",
+     "تصبح القيمة صفرًا"
+    ],
+    "a": 0,
+    "why": "قيد."
+   },
+   {
+    "q": "القيمة النهائية في النماذج متعددة المراحل:",
+    "opts": [
+     "تمثل غالبية القيمة",
+     "مهملة",
+     "دقيقة جدًا",
+     "لا تُحسب"
+    ],
+    "a": 0,
+    "why": "حساسية."
+   },
+   {
+    "q": "نمو أعلى من المستدام:",
+    "opts": [
+     "يحتاج تمويلًا خارجيًا",
+     "ممكن دائمًا",
+     "لا يحتاج",
+     "يُلغي النموذج"
+    ],
+    "a": 0,
+    "why": "تمويل."
+   },
+   {
+    "q": "نسبة الاحتفاظ =",
+    "opts": [
+     "١ − نسبة التوزيع",
+     "نسبة التوزيع",
+     "ROE × b",
+     "D1 ÷ P"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   }
+  ]
+ },
+ "en": {
+  "title": "Discounted cash flow and growth models",
+  "sub": "Level I, equity - the constant growth model, sustainable growth, multi-stage models and terminal value, with computed numeric examples.",
+  "tree": [
+   {
+    "t": "Model",
+    "kids": [
+     "D1",
+     "r",
+     "g"
+    ]
+   },
+   {
+    "t": "Growth",
+    "kids": [
+     "Sustainable",
+     "Stages",
+     "Terminal"
+    ]
+   },
+   {
+    "t": "Limits",
+    "kids": [
+     "g below r",
+     "Sensitivity"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Gordon model: P =",
+    "opts": [
+     "D1 / (r - g)",
+     "D0 / r",
+     "D1 x (r - g)",
+     "D1 / g"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "In the example (D1=3, r=10%, g=6%) the value is:",
+    "opts": [
+     "75",
+     "50",
+     "30",
+     "100"
+    ],
+    "a": 0,
+    "why": "3/0.04."
+   },
+   {
+    "q": "Sustainable growth =",
+    "opts": [
+     "b x ROE",
+     "ROE / b",
+     "b + ROE",
+     "D1 / P"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "D1 is used because:",
+    "opts": [
+     "value rests on next year expected dividend",
+     "D0 is unknown",
+     "D1 is larger",
+     "no difference"
+    ],
+    "a": 0,
+    "why": "Expectation."
+   },
+   {
+    "q": "If g approaches r:",
+    "opts": [
+     "the model fails",
+     "accuracy rises",
+     "no effect",
+     "value becomes zero"
+    ],
+    "a": 0,
+    "why": "Condition."
+   },
+   {
+    "q": "The terminal value in multi-stage models:",
+    "opts": [
+     "dominates value",
+     "is ignored",
+     "is very precise",
+     "is not computed"
+    ],
+    "a": 0,
+    "why": "Sensitivity."
+   },
+   {
+    "q": "Growth above sustainable:",
+    "opts": [
+     "needs external finance",
+     "is always possible",
+     "needs none",
+     "voids the model"
+    ],
+    "a": 0,
+    "why": "Funding."
+   },
+   {
+    "q": "The retention ratio =",
+    "opts": [
+     "1 - payout ratio",
+     "the payout ratio",
+     "ROE x b",
+     "D1 / P"
+    ],
+    "a": 0,
+    "why": "Definition."
+   }
+  ]
+ }
+}
