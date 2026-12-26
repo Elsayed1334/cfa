@@ -1,0 +1,925 @@
+{
+ "slug": "cf1-23",
+ "crumb_ar": "المستوى الأول · القسم ب · الموضوع ٣",
+ "crumb_en": "Level I · Section B · Topic 3",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التراكم والخصم",
+   "Compounding and discounting"
+  ],
+  [
+   "الأقساط والدفعات المتساوية",
+   "Annuities and level payments"
+  ],
+  [
+   "التدفقات غير المتساوية ومعدل العائد الداخلي",
+   "Uneven cash flows and IRR"
+  ],
+  [
+   "التطبيق المهني",
+   "In practice"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القيمة الزمنية للنقود هي الفكرة التي يقوم عليها كل تقييم: مبلغ اليوم أكبر من نفس المبلغ غدًا، لأن اليوم يمكن استثماره. ومنها تُشتق كل معادلات الخصم والتراكم والأقساط."
+    },
+    {
+     "type": "p",
+     "t": "وفي الامتحان تُسأل في صور ثلاثة: قيمة حالية لمبلغ واحد، قيمة حالية لسلسلة دفعات، وقيمة حالية لسلسلة غير متساوية. والفرق بينها في المعامل المستخدم لا في المنطق."
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات تفتح الموضوع: تدفق، معدل، زمن. غيّر واحدة تتغير القيمة كلها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The time value of money is the idea every valuation rests on: an amount today is worth more than the same amount tomorrow, because today's can be invested. Every discounting, compounding and annuity formula derives from it."
+    },
+    {
+     "type": "p",
+     "t": "The exam asks it in three shapes: the present value of a single amount, of an annuity series, and of an uneven series. The difference is the factor used, not the logic."
+    },
+    {
+     "type": "note",
+     "t": "Three words open the topic: flow, rate, time. Change one and the value changes entirely."
+    }
+   ]
+  },
+  {
+   "h_ar": "التراكم والخصم",
+   "h_en": "Compounding and discounting",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التراكم هو الانتقال من اليوم إلى المستقبل، والخصم هو العودة من المستقبل إلى اليوم. والاثنان عملية واحدة في اتجاهين، والمعدل هو ما يربطهما."
+    },
+    {
+     "type": "calc",
+     "title": "المعادلات الأساسية",
+     "lines": [
+      [
+       "القيمة المستقبلية = القيمة الحالية × (١ + ر)ⁿ",
+       "تراكم"
+      ],
+      [
+       "القيمة الحالية = القيمة المستقبلية ÷ (١ + ر)ⁿ",
+       "خصم"
+      ],
+      [
+       "التراكم المستمر: القيمة المستقبلية = الحالية × e^(ر×ن)",
+       "حالة خاصة"
+      ],
+      [
+       "المعدل الفعلي = (١ + ر÷م)^م − ١ عند التراكم م مرة سنويًا",
+       "تحويل"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال",
+     "lines": [
+      [
+       "١٠٠ ألف اليوم، معدل ٨٪، ٥ سنوات، تراكم سنوي",
+       "بيانات"
+      ],
+      [
+       "القيمة المستقبلية = ١٠٠ × ١٫٤٦٩ = ١٤٦٫٩ ألف",
+       "حساب"
+      ],
+      [
+       "لو كان التراكم نصف سنوي: ١٠٠ × (١ + ٠٫٠٤)^١٠ = ١٤٨ ألف",
+       "مقارنة"
+      ],
+      [
+       "كل زيادة في تكرار التراكم ترفع القيمة النهائية",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا تخلط معدلًا سنويًا مع فترة شهرية. حوّل أحدهما إلى الآخر قبل الحساب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Compounding moves from today to the future; discounting returns from the future to today. They are one operation in two directions, and the rate links them."
+    },
+    {
+     "type": "calc",
+     "title": "Core formulas",
+     "lines": [
+      [
+       "Future value = present value x (1 + r)^n",
+       "Compounding"
+      ],
+      [
+       "Present value = future value / (1 + r)^n",
+       "Discounting"
+      ],
+      [
+       "Continuous compounding: FV = PV x e^(r x n)",
+       "Special case"
+      ],
+      [
+       "Effective rate = (1 + r/m)^m - 1 for m compounds a year",
+       "Conversion"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example",
+     "lines": [
+      [
+       "100k today at 8% for five years, annual compounding",
+       "Data"
+      ],
+      [
+       "Future value = 100 x 1.469 = 146.9k",
+       "Computation"
+      ],
+      [
+       "With semi-annual compounding: 100 x (1 + 0.04)^10 = 148k",
+       "Comparison"
+      ],
+      [
+       "More frequent compounding raises the ending value",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: never mix an annual rate with a monthly period. Convert one to the other before computing."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأقساط والدفعات المتساوية",
+   "h_en": "Annuities and level payments",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القسط سلسلة دفعات متساوية على فترات منتظمة. ونوعه يحدد المعامل: قسط عادي (الدفعة في نهاية الفترة)، أو قسط مستحق (الدفعة في بدايتها)، أو قسط دائم (بلا نهاية)."
+    },
+    {
+     "type": "calc",
+     "title": "معاملات الأقساط",
+     "lines": [
+      [
+       "قسط عادي: [١ − (١+ر)^−ن] ÷ ر",
+       "قيمة حالية"
+      ],
+      [
+       "قسط مستحق = قسط عادي × (١ + ر)",
+       "تعديل"
+      ],
+      [
+       "قسط دائم = الدفعة ÷ ر",
+       "بلا نهاية"
+      ],
+      [
+       "الدفعة السنوية المكافئة = القيمة الحالية ÷ معامل القسط",
+       "استخدام"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: قرض يُسدَّد بأقساط",
+     "lines": [
+      [
+       "قرض ٥٠٠ ألف، فائدة ٦٪، ١٠ سنوات، قسط سنوي في نهاية السنة",
+       "بيانات"
+      ],
+      [
+       "المعامل = [١ − ١٫٠٦^−١٠] ÷ ٠٫٠٦ = ٧٫٣٦",
+       "معامل"
+      ],
+      [
+       "القسط = ٥٠٠ ÷ ٧٫٣٦ = ٦٧٫٩ ألف سنويًا",
+       "حساب"
+      ],
+      [
+       "إجمالي المدفوع ٦٧٩ ألفًا، منها ١٧٩ ألف فائدة",
+       "تفسير"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: حدد توقيت الدفعة أولًا (بداية أم نهاية). الفرق بينهما معامل واحد، لكنه يغيّر الجواب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An annuity is a series of equal payments at regular intervals. Its type sets the factor: an ordinary annuity (payment at period end), an annuity due (payment at the start), or a perpetuity (no end)."
+    },
+    {
+     "type": "calc",
+     "title": "Annuity factors",
+     "lines": [
+      [
+       "Ordinary annuity: [1 - (1+r)^-n] / r",
+       "Present value"
+      ],
+      [
+       "Annuity due = ordinary annuity x (1 + r)",
+       "Adjustment"
+      ],
+      [
+       "Perpetuity = payment / r",
+       "No end"
+      ],
+      [
+       "Equivalent annual payment = present value / annuity factor",
+       "Use"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a loan repaid in instalments",
+     "lines": [
+      [
+       "Loan 500k at 6% for ten years, payment at year end",
+       "Data"
+      ],
+      [
+       "Factor = [1 - 1.06^-10] / 0.06 = 7.36",
+       "Factor"
+      ],
+      [
+       "Payment = 500 / 7.36 = 67.9k a year",
+       "Computation"
+      ],
+      [
+       "Total paid 679k, of which 179k is interest",
+       "Interpretation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: fix the payment timing first (start or end). One factor separates them, but it changes the answer."
+    }
+   ]
+  },
+  {
+   "h_ar": "التدفقات غير المتساوية ومعدل العائد الداخلي",
+   "h_en": "Uneven cash flows and IRR",
+   "ar": [
+    {
+     "type": "p",
+     "t": "حين تختلف الدفعات، لا يصلح معامل القسط: تُخصم كل دفعة بمعاملها ثم تُجمع. ومعدل العائد الداخلي هو المعدل الذي يجعل مجموع القيم الحالية صفرًا، أي معدل العائد الفعلي للمشروع."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: تدفقات مختلفة",
+     "lines": [
+      [
+       "تدفقات: ٣٠٠، ٤٠٠، ٥٠٠ ألف في ثلاث سنوات، معدل ٧٪",
+       "بيانات"
+      ],
+      [
+       "القيم الحالية: ٢٨٠٫٤ + ٣٤٩٫٤ + ٤٠٨٫٢ = ١٫٠٣٨ مليون",
+       "حساب"
+      ],
+      [
+       "لو كان الاستثمار ٩٠٠ ألف، فصافي القيمة الحالية ١٣٨ ألفًا",
+       "قرار"
+      ],
+      [
+       "معدل العائد الداخلي: المعدل الذي يجعل الصافي صفرًا (بين ١٢٪ و١٤٪ هنا)",
+       "IRR"
+      ]
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "معدل العائد الداخلي قد يكون له أكثر من حل عند تغيّر إشارة التدفقات، فيُستخدم صافي القيمة الحالية للحكم.",
+      "معدل العائد الداخلي المعدّل يفترض إعادة استثمار التدفقات بتكلفة رأس المال، وهو أقرب للواقع.",
+      "عند المقارنة بين مشاريع مختلفة الحجم أو العمر، صافي القيمة الحالية أو الدفعة السنوية المكافئة هي الأداة.",
+      "المعدل الفعلي السنوي يختلف عن المعدل الاسمي عند تكرار التراكم، ويُقارن به."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: المعدل ليس رقمًا واحدًا يصلح لكل قرار. IRR للمشروع، وWACC للخصم، والمعدل الفعلي للمقارنة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "When payments differ, the annuity factor does not apply: each payment is discounted with its own factor and the results summed. The internal rate of return is the rate that drives the sum of present values to zero, i.e. the project's own return."
+    },
+    {
+     "type": "calc",
+     "title": "Example: uneven flows",
+     "lines": [
+      [
+       "Flows 300, 400 and 500k over three years at 7%",
+       "Data"
+      ],
+      [
+       "Present values 280.4 + 349.4 + 408.2 = 1,038k",
+       "Computation"
+      ],
+      [
+       "Against a 900k investment, net present value is 138k",
+       "Decision"
+      ],
+      [
+       "IRR is the rate at which the net is zero (between 12% and 14% here)",
+       "IRR"
+      ]
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "IRR can have multiple solutions when the sign of the flows changes, so net present value is used to decide.",
+      "Modified IRR assumes flows are reinvested at the cost of capital, which is closer to reality.",
+      "Comparing projects of different size or life calls for net present value or the equivalent annual payment.",
+      "The effective annual rate differs from the nominal rate with compounding, and that is the rate to compare."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: no single rate serves every decision. IRR for the project, WACC for discounting, the effective rate for comparison."
+    }
+   ]
+  },
+  {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل تُستخدم القيمة الزمنية في ثلاثة مواضع: تسعير الأدوات (سندات وأسهم)، تقييم المشاريع، وحساب الالتزامات المستقبلية (معاشات وأقساط). والخطأ الشائع هو استخدام معدل واحد لكل حالة بلا تعديل للمخاطرة."
+    },
+    {
+     "type": "table",
+     "title": "الاستخدام والمعدل",
+     "head": [
+      "الحالة",
+      "المعدل المناسب",
+      "الخطأ الشائع"
+     ],
+     "rows": [
+      [
+       "تسعير سند",
+       "العائد حتى الاستحقاق",
+       "استخدام القسيمة"
+      ],
+      [
+       "تقييم مشروع",
+       "متوسط تكلفة رأس المال",
+       "استخدام معدل الاقتراض"
+      ],
+      [
+       "التزام معاشي",
+       "معدل خصم يعكس المخاطرة",
+       "استخدام معدل السوق قصير الأجل"
+      ],
+      [
+       "مقارنة استثمارات",
+       "المعدل الفعلي السنوي",
+       "مقارنة معدلات اسمية"
+      ]
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المعدل يعكس المخاطرة والزمن معًا، وليس التضخم فقط.",
+      "الخلط بين الاسمي والحقيقي يُنتج قيمة غير قابلة للمقارنة.",
+      "الافتراضات (معدل، نمو، عمر) تُكتب في التقرير، لأن القيمة بلا افتراضاتها بلا معنى.",
+      "الحساسية إلزامية: القيمة عند معدل أعلى وأقل بنقطة أو نقطتين."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: القيمة رقم وافتراضات. من ذكر الرقم بلا افتراضاته لم يقدّم تحليلًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice the time value appears in three places: pricing instruments (bonds and shares), appraising projects, and valuing future obligations (pensions and instalments). The common error is using one rate everywhere without adjusting for risk."
+    },
+    {
+     "type": "table",
+     "title": "Use and rate",
+     "head": [
+      "Case",
+      "Appropriate rate",
+      "Common error"
+     ],
+     "rows": [
+      [
+       "Pricing a bond",
+       "Yield to maturity",
+       "Using the coupon"
+      ],
+      [
+       "Appraising a project",
+       "Weighted average cost of capital",
+       "Using the borrowing rate"
+      ],
+      [
+       "A pension obligation",
+       "A risk-reflecting discount rate",
+       "Using the short-term market rate"
+      ],
+      [
+       "Comparing investments",
+       "Effective annual rate",
+       "Comparing nominal rates"
+      ]
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "The rate reflects risk and time together, not inflation alone.",
+      "Mixing nominal and real produces a value that cannot be compared.",
+      "Assumptions (rate, growth, life) are stated in the report, because a value without its assumptions means nothing.",
+      "Sensitivity is mandatory: the value at a rate one or two points higher and lower."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: a value is a number plus assumptions. A number without its assumptions is not analysis."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "القيمة المستقبلية = الحالية × (١ + ر)ⁿ",
+       "تراكم"
+      ],
+      [
+       "القيمة الحالية = المستقبلية ÷ (١ + ر)ⁿ",
+       "خصم"
+      ],
+      [
+       "معامل القسط العادي = [١ − (١ + ر)^−ن] ÷ ر",
+       "قسط"
+      ],
+      [
+       "القسط الدائم = الدفعة ÷ ر",
+       "دائم"
+      ],
+      [
+       "المعدل الفعلي = (١ + ر÷م)^م − ١",
+       "تحويل"
+      ],
+      [
+       "صافي القيمة الحالية = Σ التدفقات المخصومة − الاستثمار",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "وحّد الزمن والمعدل قبل الحساب",
+       "قاعدة"
+      ],
+      [
+       "حدد توقيت الدفعة: بداية أم نهاية",
+       "قاعدة"
+      ],
+      [
+       "لا تخلط اسميًا بحقيقي",
+       "قاعدة"
+      ],
+      [
+       "IRR ليس حكمًا عند تعارض التدفقات",
+       "قاعدة"
+      ],
+      [
+       "كل قيمة تُنشر بافتراضاتها",
+       "قاعدة"
+      ],
+      [
+       "حساسية إلزامية عند التقييم",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ستة معادلات تكفي المستوى الأول: تراكم، خصم، قسط، دائم، معدل فعلي، صافي قيمة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "FV = PV x (1 + r)^n",
+       "Compounding"
+      ],
+      [
+       "PV = FV / (1 + r)^n",
+       "Discounting"
+      ],
+      [
+       "Ordinary annuity factor = [1 - (1 + r)^-n] / r",
+       "Annuity"
+      ],
+      [
+       "Perpetuity = payment / r",
+       "Perpetuity"
+      ],
+      [
+       "Effective rate = (1 + r/m)^m - 1",
+       "Conversion"
+      ],
+      [
+       "NPV = sum of discounted flows - investment",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Align the period and the rate before computing",
+       "Rule"
+      ],
+      [
+       "Fix payment timing: start or end",
+       "Rule"
+      ],
+      [
+       "Never mix nominal and real",
+       "Rule"
+      ],
+      [
+       "IRR is not the deciding rule with sign-changing flows",
+       "Rule"
+      ],
+      [
+       "Every value is published with its assumptions",
+       "Rule"
+      ],
+      [
+       "Sensitivity is mandatory in valuation",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six formulas cover Level I: compounding, discounting, annuity, perpetuity, effective rate, net present value."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "القيمة الزمنية للنقود في التمويل",
+  "sub": "الجزء الأول · القسم ب — التراكم والخصم، الأقساط والدفعات المتساوية، التدفقات غير المتساوية ومعدل العائد الداخلي، والمعدل الفعلي (وفق وحدة The Time Value of Money in Finance في منهج المستوى الأول).",
+  "tree": [
+   {
+    "t": "أساسيات",
+    "kids": [
+     "تراكم",
+     "خصم",
+     "معدل فعلي"
+    ]
+   },
+   {
+    "t": "أقساط",
+    "kids": [
+     "عادي",
+     "مستحق",
+     "دائم",
+     "معدل النمو"
+    ]
+   },
+   {
+    "t": "قرارات",
+    "kids": [
+     "صافي القيمة",
+     "IRR",
+     "MIRR",
+     "حساسية"
+    ]
+   },
+   {
+    "t": "تطبيقات",
+    "kids": [
+     "سندات",
+     "أسهم",
+     "مشاريع",
+     "التزامات"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "١٠٠ ألف اليوم بمعدل ١٠٪ لمدة ٣ سنوات. القيمة المستقبلية:",
+    "opts": [
+     "١٣٠ ألف",
+     "١٣٣٫١ ألف",
+     "١٢١ ألف",
+     "١٤٠ ألف"
+    ],
+    "a": 1,
+    "why": "١٠٠ × ١٫١^٣ = ١٣٣٫١ ألف."
+   },
+   {
+    "q": "قيمة مستقبلية ٢٠٠ ألف بعد ٤ سنوات ومعدل ٨٪. القيمة الحالية:",
+    "opts": [
+     "١٤٧ ألف",
+     "١٦٠ ألف",
+     "١٣٦ ألف",
+     "١٥٢ ألف"
+    ],
+    "a": 0,
+    "why": "٢٠٠ ÷ ١٫٠٨^٤ = ١٤٧ ألفًا تقريبًا."
+   },
+   {
+    "q": "قرض ٣٠٠ ألف بمعدل ٥٪ لعشر سنوات بقسط سنوي في نهاية السنة. القسط:",
+    "opts": [
+     "٣٠ ألف",
+     "٣٨٫٩ ألف",
+     "٤٢ ألف",
+     "٣٥ ألف"
+    ],
+    "a": 1,
+    "why": "المعامل ٧٫٧٢، والقسط ٣٠٠ ÷ ٧٫٧٢ = ٣٨٫٩ ألفًا."
+   },
+   {
+    "q": "قسط دائم ١٢ ألفًا سنويًا ومعدل ٦٪. قيمته الحالية:",
+    "opts": [
+     "١٢٠ ألف",
+     "٢٠٠ ألف",
+     "٧٢ ألف",
+     "١٥٠ ألف"
+    ],
+    "a": 1,
+    "why": "١٢ ÷ ٠٫٠٦ = ٢٠٠ ألف."
+   },
+   {
+    "q": "معدل اسمي ٨٪ بتراكم نصف سنوي. المعدل الفعلي:",
+    "opts": [
+     "٨٪",
+     "٨٫١٦٪",
+     "٨٫٤٪",
+     "٤٪"
+    ],
+    "a": 1,
+    "why": "(١ + ٠٫٠٤)^٢ − ١ = ٨٫١٦٪."
+   },
+   {
+    "q": "القسط المستحق يختلف عن العادي في أنه:",
+    "opts": [
+     "أكبر بقيمة (١ + ر)",
+     "أصغر بقيمة (١ − ر)",
+     "مساوٍ له",
+     "لا يمكن حسابه"
+    ],
+    "a": 0,
+    "why": "الدفعة في البداية تُضرب في (١ + ر)."
+   },
+   {
+    "q": "تدفقات مشروع تتغير إشارتها مرتين. الأداة الأنسب للحكم:",
+    "opts": [
+     "IRR",
+     "صافي القيمة الحالية",
+     "فترة الاسترداد",
+     "معدل القسيمة"
+    ],
+    "a": 1,
+    "why": "تغيّر الإشارة قد يُنتج أكثر من IRR، فالحكم بصافي القيمة."
+   },
+   {
+    "q": "مقارنة استثمارين بتراكم شهري وأخرى سنوي:",
+    "opts": [
+     "مقارنة المعدلات الاسمية",
+     "مقارنة المعدل الفعلي السنوي",
+     "مقارنة المدة",
+     "مقارنة رأس المال"
+    ],
+    "a": 1,
+    "why": "المعدل الفعلي يوحّد أثر تكرار التراكم."
+   },
+   {
+    "q": "مبلغ ٥٠ ألفًا سنويًا لمدة ٥ سنوات بمعدل ٦٪ (قسط عادي). القيمة الحالية:",
+    "opts": [
+     "٢١٠٫٦ ألف",
+     "٢٥٠ ألف",
+     "١٩٨ ألف",
+     "٢٣٠ ألف"
+    ],
+    "a": 0,
+    "why": "المعامل ٤٫٢١٢ × ٥٠ = ٢١٠٫٦ ألفًا."
+   },
+   {
+    "q": "الخلط بين معدل اسمي وتدفقات حقيقية:",
+    "opts": [
+     "مقبول",
+     "يُنتج قيمة غير صحيحة",
+     "لا أثر",
+     "مطلوب في التضخم المرتفع"
+    ],
+    "a": 1,
+    "why": "لا بد من توحيد الأساس: اسمي مع اسمي أو حقيقي مع حقيقي."
+   }
+  ]
+ },
+ "en": {
+  "title": "The time value of money in finance",
+  "sub": "Level I · Section B - compounding and discounting, annuities and level payments, uneven cash flows and IRR, and the effective rate (following the Time Value of Money in Finance module of the Level I curriculum).",
+  "tree": [
+   {
+    "t": "Basics",
+    "kids": [
+     "Compounding",
+     "Discounting",
+     "Effective rate"
+    ]
+   },
+   {
+    "t": "Annuities",
+    "kids": [
+     "Ordinary",
+     "Due",
+     "Perpetuity",
+     "Growing"
+    ]
+   },
+   {
+    "t": "Decisions",
+    "kids": [
+     "NPV",
+     "IRR",
+     "MIRR",
+     "Sensitivity"
+    ]
+   },
+   {
+    "t": "Applications",
+    "kids": [
+     "Bonds",
+     "Equities",
+     "Projects",
+     "Obligations"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "100k today at 10% for three years. Future value:",
+    "opts": [
+     "130k",
+     "133.1k",
+     "121k",
+     "140k"
+    ],
+    "a": 1,
+    "why": "100 x 1.1^3 = 133.1k."
+   },
+   {
+    "q": "A future value of 200k in four years at 8%. Present value:",
+    "opts": [
+     "147k",
+     "160k",
+     "136k",
+     "152k"
+    ],
+    "a": 0,
+    "why": "200 / 1.08^4 is about 147k."
+   },
+   {
+    "q": "A 300k loan at 5% for ten years with an ordinary annuity payment. The payment:",
+    "opts": [
+     "30k",
+     "38.9k",
+     "42k",
+     "35k"
+    ],
+    "a": 1,
+    "why": "Factor 7.72, so 300 / 7.72 = 38.9k."
+   },
+   {
+    "q": "A perpetuity of 12k a year at 6%. Present value:",
+    "opts": [
+     "120k",
+     "200k",
+     "72k",
+     "150k"
+    ],
+    "a": 1,
+    "why": "12 / 0.06 = 200k."
+   },
+   {
+    "q": "A nominal rate of 8% with semi-annual compounding. Effective rate:",
+    "opts": [
+     "8%",
+     "8.16%",
+     "8.4%",
+     "4%"
+    ],
+    "a": 1,
+    "why": "(1 + 0.04)^2 - 1 = 8.16%."
+   },
+   {
+    "q": "An annuity due differs from an ordinary annuity in being:",
+    "opts": [
+     "Larger by (1 + r)",
+     "Smaller by (1 - r)",
+     "Equal",
+     "Impossible to compute"
+    ],
+    "a": 0,
+    "why": "A payment at the start is multiplied by (1 + r)."
+   },
+   {
+    "q": "Project flows change sign twice. The best decision tool:",
+    "opts": [
+     "IRR",
+     "Net present value",
+     "Payback",
+     "Coupon rate"
+    ],
+    "a": 1,
+    "why": "Sign changes can produce multiple IRRs, so net present value decides."
+   },
+   {
+    "q": "Comparing an investment compounding monthly with one compounding annually:",
+    "opts": [
+     "Compare nominal rates",
+     "Compare effective annual rates",
+     "Compare duration",
+     "Compare principal"
+    ],
+    "a": 1,
+    "why": "The effective rate standardises the compounding effect."
+   },
+   {
+    "q": "50k a year for five years at 6% (ordinary annuity). Present value:",
+    "opts": [
+     "210.6k",
+     "250k",
+     "198k",
+     "230k"
+    ],
+    "a": 0,
+    "why": "Factor 4.212 x 50 = 210.6k."
+   },
+   {
+    "q": "Mixing a nominal rate with real cash flows:",
+    "opts": [
+     "Acceptable",
+     "Produces a wrong value",
+     "Has no effect",
+     "Required in high inflation"
+    ],
+    "a": 1,
+    "why": "Use both nominal or both real."
+   }
+  ]
+ }
+}
