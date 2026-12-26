@@ -1,0 +1,655 @@
+{
+ "slug": "cf1-42",
+ "crumb_ar": "المستوى الأول · التمويل المؤسسي",
+ "crumb_en": "Level I · Corporate finance",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "دورة التحويل النقدي",
+   "The cash conversion cycle"
+  ],
+  [
+   "السيولة ومصادرها",
+   "Liquidity and its sources"
+  ],
+  [
+   "السياسات والمقايضة",
+   "Policies and the trade-off"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "رأس المال العامل هو الفرق بين الأصول المتداولة والالتزامات المتداولة، ويقيس قدرة الشركة على تشغيل يومها. وإدارته موازنة بين السيولة والربحية."
+    },
+    {
+     "type": "p",
+     "t": "والقاعدة العملية: كل يوم تُقصره من دورة التحويل النقدي يحرر نقدًا بلا تمويل جديد."
+    },
+    {
+     "type": "note",
+     "t": "دورة التحويل النقدي = أيام المخزون + أيام الذمم − أيام الدائنين."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Working capital is current assets less current liabilities; managing it balances liquidity and profitability."
+    },
+    {
+     "type": "note",
+     "t": "Cash conversion cycle = inventory days + receivable days - payable days."
+    }
+   ]
+  },
+  {
+   "h_ar": "دورة التحويل النقدي",
+   "h_en": "The cash conversion cycle",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الدورة تقيس المدة بين دفع الموردين وتحصيل العملاء. وتقصيرها يحرر نقدًا، وتطويلها يحتاج تمويلًا إضافيًا."
+    },
+    {
+     "type": "table",
+     "title": "المكوّن",
+     "head": "",
+     "rows": [
+      [
+       "المكوّن",
+       "المعادلة",
+       "الأثر"
+      ],
+      [
+       "أيام المخزون",
+       "المخزون ÷ تكلفة المبيعات × ٣٦٥",
+       "كلما طالت زاد التمويل"
+      ],
+      [
+       "أيام الذمم",
+       "الذمم ÷ المبيعات × ٣٦٥",
+       "كلما طالت زاد التمويل"
+      ],
+      [
+       "أيام الدائنين",
+       "الدائنة ÷ تكلفة المبيعات × ٣٦٥",
+       "كلما طالت قل التمويل"
+      ],
+      [
+       "الدورة",
+       "مجموع الأولين − الثالث",
+       "نقد محتجز"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإطالة أيام الدائنين ليست مجانية: قد تُفقد خصومات السداد السريع وتُضر العلاقة بالموردين."
+    },
+    {
+     "type": "note",
+     "t": "الدورة السالبة تعني أن العملاء يموّلون التشغيل: ميزة نموذج أعمال لا خطأ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The cycle measures the time between paying suppliers and collecting from customers."
+    },
+    {
+     "type": "table",
+     "title": "Component",
+     "head": "",
+     "rows": [
+      [
+       "Component",
+       "Formula",
+       "Effect"
+      ],
+      [
+       "Inventory days",
+       "Inventory / cost of sales x 365",
+       "Longer needs more funding"
+      ],
+      [
+       "Receivable days",
+       "Receivables / sales x 365",
+       "Longer needs more funding"
+      ],
+      [
+       "Payable days",
+       "Payables / cost of sales x 365",
+       "Longer needs less"
+      ],
+      [
+       "Cycle",
+       "First two minus the third",
+       "Cash tied up"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A negative cycle means customers fund operations."
+    }
+   ]
+  },
+  {
+   "h_ar": "السيولة ومصادرها",
+   "h_en": "Liquidity and its sources",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مصادر السيولة: النقد والاحتياطيات، والتدفق التشغيلي، وحدود الائتمان غير المسحوبة، وبيع أصول. والاعتماد على مصدر واحد مخاطرة."
+    },
+    {
+     "type": "table",
+     "title": "المصدر",
+     "head": "",
+     "rows": [
+      [
+       "المصدر",
+       "الميزة",
+       "الحد"
+      ],
+      [
+       "نقد",
+       "فوري",
+       "محدود"
+      ],
+      [
+       "تدفق تشغيلي",
+       "مستدام",
+       "متقلب"
+      ],
+      [
+       "حدود ائتمان",
+       "مرن",
+       "قد تُلغى"
+      ],
+      [
+       "بيع أصول",
+       "سيولة سريعة",
+       "يقلل الطاقة"
+      ],
+      [
+       "إصدار أسهم",
+       "بلا استحقاق",
+       "تخفيف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "حدود الائتمان غير المسحوبة سيولة حقيقية لكنها ليست مضمونة وقت الأزمة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Sources of liquidity are cash, operating cash flow, undrawn credit lines and asset sales, and relying on one source is a risk."
+    },
+    {
+     "type": "table",
+     "title": "Source",
+     "head": "",
+     "rows": [
+      [
+       "Source",
+       "Advantage",
+       "Limit"
+      ],
+      [
+       "Cash",
+       "Immediate",
+       "Limited"
+      ],
+      [
+       "Operating cash",
+       "Sustainable",
+       "Volatile"
+      ],
+      [
+       "Credit lines",
+       "Flexible",
+       "May be withdrawn"
+      ],
+      [
+       "Asset sales",
+       "Fast",
+       "Reduces capacity"
+      ],
+      [
+       "Equity",
+       "No maturity",
+       "Dilution"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Undrawn lines are real but not assured in a crisis."
+    }
+   ]
+  },
+  {
+   "h_ar": "السياسات والمقايضة",
+   "h_en": "Policies and the trade-off",
+   "ar": [
+    {
+     "type": "p",
+     "t": "سياسة رأس المال العامل: متحفظة (سيولة أعلى وربحية أقل) أو هجومية (ربحية أعلى ومخاطرة سيولة أكبر). والاختيار بحسب طبيعة النشاط وقدرة الوصول للتمويل."
+    },
+    {
+     "type": "table",
+     "title": "السياسة",
+     "head": "",
+     "rows": [
+      [
+       "السياسة",
+       "السيولة",
+       "الربحية"
+      ],
+      [
+       "متحفظة",
+       "عالية",
+       "أقل"
+      ],
+      [
+       "متوسطة",
+       "متوازنة",
+       "متوازنة"
+      ],
+      [
+       "هجومية",
+       "منخفضة",
+       "أعلى"
+      ],
+      [
+       "موسمية",
+       "تمويل قصير",
+       "بحسب الموسم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الشركة الصغيرة بلا وصول للتمويل تحتاج سياسة أكثر تحفظًا من شركة كبيرة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Working capital policy is conservative, moderate or aggressive, chosen by activity nature and access to finance."
+    },
+    {
+     "type": "table",
+     "title": "Policy",
+     "head": "",
+     "rows": [
+      [
+       "Policy",
+       "Liquidity",
+       "Profitability"
+      ],
+      [
+       "Conservative",
+       "High",
+       "Lower"
+      ],
+      [
+       "Moderate",
+       "Balanced",
+       "Balanced"
+      ],
+      [
+       "Aggressive",
+       "Low",
+       "Higher"
+      ],
+      [
+       "Seasonal",
+       "Short-term funding",
+       "By season"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Small firms with limited access need more conservatism."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "إطالة الدائنين مجانية",
+       "قد تُفقد خصومات وتُضر العلاقة"
+      ],
+      [
+       "الدورة السالبة خطأ",
+       "ميزة نموذج"
+      ],
+      [
+       "حدود الائتمان مضمونة",
+       "قد تُلغى"
+      ],
+      [
+       "السيولة دائمًا أفضل",
+       "مقايضة مع الربحية"
+      ],
+      [
+       "رأس المال العامل = النقد",
+       "الفرق بين متداول والتزام"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Longer payables are free",
+       "Discounts and relations may suffer"
+      ],
+      [
+       "A negative cycle is an error",
+       "A business model advantage"
+      ],
+      [
+       "Credit lines are assured",
+       "They may be withdrawn"
+      ],
+      [
+       "More liquidity is always better",
+       "A trade-off"
+      ],
+      [
+       "Working capital is cash",
+       "Current assets less current liabilities"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "رأس المال العامل والسيولة",
+  "sub": "المستوى الأول · التمويل المؤسسي — دورة التحويل النقدي ومكوناتها، ومصادر السيولة وحدودها، وسياسات رأس المال العامل والمقايضة بين السيولة والربحية.",
+  "tree": [
+   {
+    "t": "دورة",
+    "kids": [
+     "مخزون",
+     "ذمم",
+     "دائنين"
+    ]
+   },
+   {
+    "t": "سيولة",
+    "kids": [
+     "نقد",
+     "تشغيلي",
+     "حدود ائتمان"
+    ]
+   },
+   {
+    "t": "سياسات",
+    "kids": [
+     "متحفظة",
+     "هجومية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "دورة التحويل النقدي =",
+    "opts": [
+     "أيام المخزون + الذمم − الدائنين",
+     "المخزون + النقد",
+     "الذمم − النقد",
+     "الأصول − الالتزامات"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "إطالة أيام الدائنين:",
+    "opts": [
+     "تقلل التمويل المطلوب لكن لها تكلفة",
+     "مجانية",
+     "تزيد التمويل",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "مقايضة."
+   },
+   {
+    "q": "الدورة السالبة تعني:",
+    "opts": [
+     "العملاء يموّلون التشغيل",
+     "خطأ محاسبي",
+     "إفلاس",
+     "نقص مخزون فقط"
+    ],
+    "a": 0,
+    "why": "ميزة."
+   },
+   {
+    "q": "حدود الائتمان غير المسحوبة:",
+    "opts": [
+     "سيولة قد تُلغى في الأزمة",
+     "نقد مضمون",
+     "غير مهمة",
+     "أصل ثابت"
+    ],
+    "a": 0,
+    "why": "حد."
+   },
+   {
+    "q": "السياسة المتحفظة:",
+    "opts": [
+     "سيولة أعلى وربحية أقل",
+     "ربحية أعلى",
+     "لا فرق",
+     "ممنوعة"
+    ],
+    "a": 0,
+    "why": "مقايضة."
+   },
+   {
+    "q": "رأس المال العامل =",
+    "opts": [
+     "المتداول − الالتزامات المتداولة",
+     "النقد",
+     "الأصول − الالتزامات",
+     "المخزون"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "أيام المخزون =",
+    "opts": [
+     "المخزون ÷ تكلفة المبيعات × ٣٦٥",
+     "المخزون ÷ المبيعات",
+     "المبيعات ÷ المخزون",
+     "النقد ÷ المخزون"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "شركة صغيرة بلا وصول للتمويل تحتاج سياسة:",
+    "opts": [
+     "أكثر تحفظًا",
+     "هجومية",
+     "موسمية فقط",
+     "بلا سياسة"
+    ],
+    "a": 0,
+    "why": "تحفظ."
+   }
+  ]
+ },
+ "en": {
+  "title": "Working capital and liquidity",
+  "sub": "Level I, corporate finance - the cash conversion cycle and its components, sources and limits of liquidity, working capital policies and the liquidity-profitability trade-off.",
+  "tree": [
+   {
+    "t": "Cycle",
+    "kids": [
+     "Inventory",
+     "Receivables",
+     "Payables"
+    ]
+   },
+   {
+    "t": "Liquidity",
+    "kids": [
+     "Cash",
+     "Operating",
+     "Credit lines"
+    ]
+   },
+   {
+    "t": "Policies",
+    "kids": [
+     "Conservative",
+     "Aggressive"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Cash conversion cycle =",
+    "opts": [
+     "inventory days + receivable days - payable days",
+     "inventory + cash",
+     "receivables - cash",
+     "assets - liabilities"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Longer payable days:",
+    "opts": [
+     "reduce funding needs but cost something",
+     "are free",
+     "raise funding needs",
+     "have no effect"
+    ],
+    "a": 0,
+    "why": "Trade-off."
+   },
+   {
+    "q": "A negative cycle means:",
+    "opts": [
+     "customers fund operations",
+     "an accounting error",
+     "bankruptcy",
+     "inventory shortage only"
+    ],
+    "a": 0,
+    "why": "Advantage."
+   },
+   {
+    "q": "Undrawn credit lines:",
+    "opts": [
+     "are liquidity that may be withdrawn",
+     "are assured cash",
+     "do not matter",
+     "are fixed assets"
+    ],
+    "a": 0,
+    "why": "Limit."
+   },
+   {
+    "q": "A conservative policy:",
+    "opts": [
+     "higher liquidity, lower profitability",
+     "higher profitability",
+     "no difference",
+     "is banned"
+    ],
+    "a": 0,
+    "why": "Trade-off."
+   },
+   {
+    "q": "Working capital =",
+    "opts": [
+     "current assets less current liabilities",
+     "cash",
+     "assets less liabilities",
+     "inventory"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Inventory days =",
+    "opts": [
+     "inventory / cost of sales x 365",
+     "inventory / sales",
+     "sales / inventory",
+     "cash / inventory"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "A small firm with limited finance needs a policy that is:",
+    "opts": [
+     "more conservative",
+     "aggressive",
+     "seasonal only",
+     "absent"
+    ],
+    "a": 0,
+    "why": "Conservatism."
+   }
+  ]
+ }
+}

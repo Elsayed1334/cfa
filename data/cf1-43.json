@@ -1,0 +1,685 @@
+{
+ "slug": "cf1-43",
+ "crumb_ar": "المستوى الأول · التمويل المؤسسي",
+ "crumb_en": "Level I · Corporate finance",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "معايير القرار",
+   "Decision criteria"
+  ],
+  [
+   "التدفق النقدي المناسب والخصم",
+   "Relevant cash flow and discounting"
+  ],
+  [
+   "تخصيص رأس المال",
+   "Capital allocation"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قرار الاستثمار الرأسمالي هو: هل نضخ مالًا الآن مقابل تدفقات لاحقة؟ وتُحسم المقارنة بالقيمة الحالية الصافية أو معدل العائد الداخلي، لا بالحدس."
+    },
+    {
+     "type": "p",
+     "t": "وتخصيص رأس المال هو كيف توزع الشركة مواردها بين المشروعات والأنشطة: وهو من أهم ما يفرق بين إدارة وأخرى."
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أرقام تكفي: التدفق الحر، ومعدل الخصم، والقيمة الحالية الصافية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A capital investment decision asks whether to spend now for later cash flows, settled by NPV or IRR, and capital allocation is how the firm distributes resources."
+    },
+    {
+     "type": "note",
+     "t": "Free cash flow, discount rate, NPV."
+    }
+   ]
+  },
+  {
+   "h_ar": "معايير القرار",
+   "h_en": "Decision criteria",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القيمة الحالية الصافية: الفرق بين القيمة الحالية للتدفقات والتكلفة؛ تُقبل إذا كانت موجبة. ومعدل العائد الداخلي: المعدل الذي يجعل الصافي صفرًا؛ يُقبل إذا تجاوز تكلفة رأس المال. وفترة الاسترداد بسيطة لكنها تتجاهل القيمة الزمنية."
+    },
+    {
+     "type": "table",
+     "title": "المعيار",
+     "head": "",
+     "rows": [
+      [
+       "المعيار",
+       "القاعدة",
+       "العيب"
+      ],
+      [
+       "NPV",
+       "موجبة ← اقبل",
+       "الأدق"
+      ],
+      [
+       "IRR",
+       "أعلى من تكلفة رأس المال",
+       "قد يضلل مع تدفقات متغيرة"
+      ],
+      [
+       "فترة الاسترداد",
+       "أقصر من حد",
+       "تتجاهل ما بعدها"
+      ],
+      [
+       "مؤشر الربحية",
+       "أكبر من ١",
+       "قريب من NPV"
+      ],
+      [
+       "EAA",
+       "للمشروعات مختلفة العمر",
+       "مقارنة عادلة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "عند تعارض NPV وIRR في مشروعات متعارضة، الحكم لـNPV لأنه يقيس القيمة المضافة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "NPV is the difference between present value of flows and cost, accepted when positive; IRR is the rate making NPV zero, accepted above the cost of capital; payback ignores time value."
+    },
+    {
+     "type": "table",
+     "title": "Criterion",
+     "head": "",
+     "rows": [
+      [
+       "Criterion",
+       "Rule",
+       "Flaw"
+      ],
+      [
+       "NPV",
+       "Positive means accept",
+       "The most precise"
+      ],
+      [
+       "IRR",
+       "Above cost of capital",
+       "Can mislead with changing flows"
+      ],
+      [
+       "Payback",
+       "Shorter than a limit",
+       "Ignores later flows"
+      ],
+      [
+       "Profitability index",
+       "Above 1",
+       "Close to NPV"
+      ],
+      [
+       "EAA",
+       "For unequal lives",
+       "Fair comparison"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "When NPV and IRR conflict, NPV wins."
+    }
+   ]
+  },
+  {
+   "h_ar": "التدفق النقدي المناسب والخصم",
+   "h_en": "Relevant cash flow and discounting",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التدفق المناسب هو التدفق الإضافي بعد الضريبة، ويشمل الإنفاق الرأسمالي وتغيرات رأس المال العامل وقيمة الإنقاذ، ويستبعد التكاليف الغارقة. ومعدل الخصم يعكس مخاطرة المشروع لا الشركة وحدها."
+    },
+    {
+     "type": "table",
+     "title": "البند",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "يُدرج؟",
+       "ملاحظة"
+      ],
+      [
+       "تكلفة غارقة",
+       "لا",
+       "لا تُسترد"
+      ],
+      [
+       "تكلفة فرصة",
+       "نعم",
+       "بديل مهمل"
+      ],
+      [
+       "رأس مال عامل",
+       "نعم",
+       "استرداد في النهاية"
+      ],
+      [
+       "قيمة إنقاذ",
+       "نعم",
+       "بعد الضريبة"
+      ],
+      [
+       "فوائد التمويل",
+       "لا",
+       "في معدل الخصم"
+      ],
+      [
+       "تضخم",
+       "نعم",
+       "اتساق الاسمي والحقيقي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "لا تخصم فوائد الدين في التدفق وتضيفها في معدل الخصم: ازدواج."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The relevant flow is incremental after-tax cash flow including capex, working capital changes and salvage, excluding sunk costs, discounted at a project-specific rate."
+    },
+    {
+     "type": "table",
+     "title": "Item",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Included",
+       "Note"
+      ],
+      [
+       "Sunk cost",
+       "No",
+       "Not recoverable"
+      ],
+      [
+       "Opportunity cost",
+       "Yes",
+       "Foregone alternative"
+      ],
+      [
+       "Working capital",
+       "Yes",
+       "Recovered at the end"
+      ],
+      [
+       "Salvage",
+       "Yes",
+       "After tax"
+      ],
+      [
+       "Interest",
+       "No",
+       "In the discount rate"
+      ],
+      [
+       "Inflation",
+       "Yes",
+       "Consistent nominal and real"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Do not double count financing."
+    }
+   ]
+  },
+  {
+   "h_ar": "تخصيص رأس المال",
+   "h_en": "Capital allocation",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الشركة توزع رأس المال بين: نمو عضوي، واستحواذ، وسداد دين، وتوزيعات، وإعادة شراء أسهم. والقرار الجيد يقارن العائد المتوقع لكل بديل بمخاطره."
+    },
+    {
+     "type": "table",
+     "title": "البديل",
+     "head": "",
+     "rows": [
+      [
+       "البديل",
+       "العائد المتوقع",
+       "ملاحظة"
+      ],
+      [
+       "نمو عضوي",
+       "عائد المشروع",
+       "أساسي"
+      ],
+      [
+       "استحواذ",
+       "عائد الاستحواذ",
+       "مخاطرة تنفيذ"
+      ],
+      [
+       "سداد دين",
+       "توفير فائدة",
+       "يزيد المرونة"
+      ],
+      [
+       "توزيعات",
+       "نقد للمساهم",
+       "انتظام"
+      ],
+      [
+       "إعادة شراء",
+       "تحسين السهم",
+       "بحسب التقييم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "إعادة الشراء في سهم مبالغ في تقييمه تهدر قيمة: القرار يعتمد على التقييم لا على توفير النقد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Capital is allocated among organic growth, acquisitions, debt repayment, dividends and buybacks, comparing expected return against risk."
+    },
+    {
+     "type": "table",
+     "title": "Option",
+     "head": "",
+     "rows": [
+      [
+       "Option",
+       "Expected return",
+       "Note"
+      ],
+      [
+       "Organic growth",
+       "Project return",
+       "The base"
+      ],
+      [
+       "Acquisition",
+       "Deal return",
+       "Execution risk"
+      ],
+      [
+       "Debt repayment",
+       "Interest saved",
+       "Flexibility"
+      ],
+      [
+       "Dividends",
+       "Cash to owners",
+       "Regularity"
+      ],
+      [
+       "Buyback",
+       "Share support",
+       "Depends on valuation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Buying back an overvalued share destroys value."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "IRR يتقدم على NPV",
+       "NPV"
+      ],
+      [
+       "التكلفة الغارقة تُدرج",
+       "تُستبعد"
+      ],
+      [
+       "الفوائد في التدفق",
+       "في معدل الخصم"
+      ],
+      [
+       "الاسترداد يقيس القيمة",
+       "يتجاهل الزمن"
+      ],
+      [
+       "إعادة الشراء مفيدة دائمًا",
+       "بحسب التقييم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "IRR beats NPV",
+       "NPV"
+      ],
+      [
+       "Include sunk costs",
+       "Exclude"
+      ],
+      [
+       "Interest in the flow",
+       "In the discount rate"
+      ],
+      [
+       "Payback measures value",
+       "It ignores time"
+      ],
+      [
+       "Buybacks always help",
+       "Depends on valuation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "قرارات الاستثمار وتخصيص رأس المال",
+  "sub": "المستوى الأول · التمويل المؤسسي — معايير القرار (NPV وIRR والاسترداد)، والتدفق النقدي المناسب ومعدل الخصم، وتخصيص رأس المال بين النمو والاستحواذ والتوزيعات وإعادة الشراء.",
+  "tree": [
+   {
+    "t": "معايير",
+    "kids": [
+     "NPV",
+     "IRR",
+     "استرداد"
+    ]
+   },
+   {
+    "t": "تدفق",
+    "kids": [
+     "إضافي",
+     "غارقة",
+     "رأس مال عامل"
+    ]
+   },
+   {
+    "t": "تخصيص",
+    "kids": [
+     "نمو",
+     "استحواذ",
+     "توزيعات",
+     "شراء"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "المعيار الأدق للقرار:",
+    "opts": [
+     "NPV",
+     "IRR",
+     "فترة الاسترداد",
+     "مؤشر الربحية"
+    ],
+    "a": 0,
+    "why": "NPV."
+   },
+   {
+    "q": "التكلفة الغارقة:",
+    "opts": [
+     "تُستبعد",
+     "تُدرج",
+     "تُخصم مرتين",
+     "تُهمل الضريبة"
+    ],
+    "a": 0,
+    "why": "غارقة."
+   },
+   {
+    "q": "الفوائد على الدين تُعالج:",
+    "opts": [
+     "في معدل الخصم لا التدفق",
+     "في التدفق",
+     "لا تُعالج",
+     "في الضريبة"
+    ],
+    "a": 0,
+    "why": "خصم."
+   },
+   {
+    "q": "عند تعارض NPV وIRR:",
+    "opts": [
+     "NPV",
+     "IRR",
+     "الاسترداد",
+     "الأكبر رقمًا"
+    ],
+    "a": 0,
+    "why": "NPV."
+   },
+   {
+    "q": "إعادة شراء الأسهم:",
+    "opts": [
+     "بحسب التقييم",
+     "مفيدة دائمًا",
+     "ضارة دائمًا",
+     "لا تُحسب"
+    ],
+    "a": 0,
+    "why": "تقييم."
+   },
+   {
+    "q": "رأس المال العامل في المشروع:",
+    "opts": [
+     "يُدرج ويُسترد في النهاية",
+     "لا يُدرج",
+     "يُهمل",
+     "يُضاعف"
+    ],
+    "a": 0,
+    "why": "إدراج."
+   },
+   {
+    "q": "فترة الاسترداد:",
+    "opts": [
+     "تتجاهل القيمة الزمنية",
+     "تقيس القيمة",
+     "أدق من NPV",
+     "تشمل الإنقاذ"
+    ],
+    "a": 0,
+    "why": "عيب."
+   },
+   {
+    "q": "معدل الخصم يعكس:",
+    "opts": [
+     "مخاطرة المشروع",
+     "مخاطرة الشركة فقط",
+     "التضخم فقط",
+     "الضريبة فقط"
+    ],
+    "a": 0,
+    "why": "مخاطرة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Capital investments and capital allocation",
+  "sub": "Level I, corporate finance - decision criteria (NPV, IRR, payback), relevant cash flow and the discount rate, and allocating capital across growth, acquisitions, dividends and buybacks.",
+  "tree": [
+   {
+    "t": "Criteria",
+    "kids": [
+     "NPV",
+     "IRR",
+     "Payback"
+    ]
+   },
+   {
+    "t": "Cash flow",
+    "kids": [
+     "Incremental",
+     "Sunk",
+     "Working capital"
+    ]
+   },
+   {
+    "t": "Allocation",
+    "kids": [
+     "Growth",
+     "Acquisition",
+     "Dividends",
+     "Buyback"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The most precise criterion:",
+    "opts": [
+     "NPV",
+     "IRR",
+     "payback",
+     "profitability index"
+    ],
+    "a": 0,
+    "why": "NPV."
+   },
+   {
+    "q": "A sunk cost is:",
+    "opts": [
+     "excluded",
+     "included",
+     "double discounted",
+     "tax ignored"
+    ],
+    "a": 0,
+    "why": "Sunk."
+   },
+   {
+    "q": "Interest on debt is handled:",
+    "opts": [
+     "in the discount rate, not the flow",
+     "in the flow",
+     "not at all",
+     "in tax"
+    ],
+    "a": 0,
+    "why": "Discount."
+   },
+   {
+    "q": "When NPV and IRR conflict:",
+    "opts": [
+     "NPV",
+     "IRR",
+     "payback",
+     "the larger number"
+    ],
+    "a": 0,
+    "why": "NPV."
+   },
+   {
+    "q": "A share buyback:",
+    "opts": [
+     "depends on valuation",
+     "always helps",
+     "always hurts",
+     "is not counted"
+    ],
+    "a": 0,
+    "why": "Valuation."
+   },
+   {
+    "q": "Project working capital:",
+    "opts": [
+     "is included and recovered at the end",
+     "is excluded",
+     "is ignored",
+     "is doubled"
+    ],
+    "a": 0,
+    "why": "Included."
+   },
+   {
+    "q": "Payback:",
+    "opts": [
+     "ignores time value",
+     "measures value",
+     "is more precise than NPV",
+     "includes salvage"
+    ],
+    "a": 0,
+    "why": "Flaw."
+   },
+   {
+    "q": "The discount rate reflects:",
+    "opts": [
+     "project risk",
+     "firm risk only",
+     "inflation only",
+     "tax only"
+    ],
+    "a": 0,
+    "why": "Risk."
+   }
+  ]
+ }
+}

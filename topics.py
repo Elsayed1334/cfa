@@ -70,7 +70,9 @@ PARTS = [
      ('cf1-44','هيكل رأس المال','Capital structure'),
      ('cf1-45','نماذج الأعمال','Business models'),
      ('cf1-40','المستثمرون وأصحاب المصلحة','Investors and other stakeholders'),
-     ('cf1-41','حوكمة الشركات: التعارضات والآليات والمخاطر','Corporate governance: conflicts, mechanisms, risks and benefits')
+     ('cf1-41','حوكمة الشركات: التعارضات والآليات والمخاطر','Corporate governance: conflicts, mechanisms, risks and benefits'),
+     ('cf1-42','رأس المال العامل والسيولة','Working capital and liquidity'),
+     ('cf1-43','قرارات الاستثمار وتخصيص رأس المال','Capital investments and capital allocation')
    ]},
    {'k':'F','ar':'الأسهم','en':'Equities','pct':'11–14','topics':[
      ('cf1-09','خصائص أدوات الأسهم وأسواقها ومؤشراتها','Equity instrument features; equity issuance and trading; equity indexes'),
