@@ -1,0 +1,565 @@
+{
+ "slug": "cf1-62",
+ "crumb_ar": "المستوى الأول · البدائل",
+ "crumb_en": "Level I · Alternatives",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأنواع والبنية",
+   "Types and structure"
+  ],
+  [
+   "المخاطر والتنظيم",
+   "Risks and regulation"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأصل الرقمي سجل على شبكة موزعة (blockchain): التحويل يُسجَّل ويُتحقق منه دون وسيط مركزي، ويُؤمَّن بالتشفير."
+    },
+    {
+     "type": "p",
+     "t": "وأنواعه: عملات (مثل البتكوين) ورموز (tokens) قد تمثل حقًا أو أصلًا، وعقود ذكية تنفذ شروطًا آليًا."
+    },
+    {
+     "type": "note",
+     "t": "الأصل الرقمي ليس نقدًا قانونيًا بالضرورة، وقيمته من الطلب لا من ضمان مُصدر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A digital asset is a record on a distributed ledger, verified without a central intermediary and secured by cryptography."
+    },
+    {
+     "type": "note",
+     "t": "Its value comes from demand, not an issuer guarantee."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأنواع والبنية",
+   "h_en": "Types and structure",
+   "ar": [
+    {
+     "type": "table",
+     "title": "النوع",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "الوصف",
+       "ملاحظة"
+      ],
+      [
+       "عملة",
+       "وسيلة تبادل",
+       "تقلب مرتفع"
+      ],
+      [
+       "رمز أصل",
+       "يمثل حقًا في أصل",
+       "يعتمد على المُصدر"
+      ],
+      [
+       "عقد ذكي",
+       "ينفذ شرطًا آليًا",
+       "مخاطرة برمجة"
+      ],
+      [
+       "عملة مستقرة",
+       "مرتبطة بأصل",
+       "مخاطرة الاحتياطي"
+      ],
+      [
+       "رمز غير قابل للاستبدال",
+       "ملكية فريدة",
+       "سيولة ضعيفة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "العملة المستقرة تحاول تثبيت القيمة، لكن استقرارها يعتمد على جودة الاحتياطي وشفافيته."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Type",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "Description",
+       "Note"
+      ],
+      [
+       "Coin",
+       "Medium of exchange",
+       "High volatility"
+      ],
+      [
+       "Asset token",
+       "Claim on an asset",
+       "Issuer dependent"
+      ],
+      [
+       "Smart contract",
+       "Executes terms automatically",
+       "Code risk"
+      ],
+      [
+       "Stablecoin",
+       "Pegged to an asset",
+       "Reserve risk"
+      ],
+      [
+       "NFT",
+       "Unique ownership",
+       "Weak liquidity"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A stablecoin is only as stable as its reserve."
+    }
+   ]
+  },
+  {
+   "h_ar": "المخاطر والتنظيم",
+   "h_en": "Risks and regulation",
+   "ar": [
+    {
+     "type": "table",
+     "title": "المخاطرة",
+     "head": "",
+     "rows": [
+      [
+       "المخاطرة",
+       "المصدر",
+       "الأثر"
+      ],
+      [
+       "تقلب",
+       "السوق",
+       "خسائر كبيرة"
+      ],
+      [
+       "حفظ",
+       "المفاتيح",
+       "فقد دائم"
+      ],
+      [
+       "تنظيمي",
+       "الجهات",
+       "قيود ومخالفات"
+      ],
+      [
+       "سيولة",
+       "السوق",
+       "صعوبة الخروج"
+      ],
+      [
+       "احتيال",
+       "المُصدر",
+       "خسارة كاملة"
+      ],
+      [
+       "تشغيل",
+       "الشبكة",
+       "توقف أو هجوم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "فقد المفاتيح الخاصة يعني فقد الأصل نهائيًا: لا جهة تُعيده."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Risk",
+     "head": "",
+     "rows": [
+      [
+       "Risk",
+       "Source",
+       "Effect"
+      ],
+      [
+       "Volatility",
+       "Market",
+       "Large losses"
+      ],
+      [
+       "Custody",
+       "Keys",
+       "Permanent loss"
+      ],
+      [
+       "Regulatory",
+       "Authorities",
+       "Restrictions"
+      ],
+      [
+       "Liquidity",
+       "Market",
+       "Hard exit"
+      ],
+      [
+       "Fraud",
+       "Issuer",
+       "Total loss"
+      ],
+      [
+       "Operational",
+       "Network",
+       "Outage or attack"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Lost keys mean a permanently lost asset."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "الأصل الرقمي نقد",
+       "ليس بالضرورة"
+      ],
+      [
+       "العملة المستقرة بلا مخاطرة",
+       "مخاطرة احتياطي"
+      ],
+      [
+       "الشبكة تضمن القيمة",
+       "تضمن السجل"
+      ],
+      [
+       "الحفظ مسؤولية المنصة",
+       "مسؤولية الحامل"
+      ],
+      [
+       "كل رمز يمثل أصلًا",
+       "قد لا يمثل شيئًا"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "A digital asset is money",
+       "Not necessarily"
+      ],
+      [
+       "Stablecoins are risk-free",
+       "Reserve risk exists"
+      ],
+      [
+       "The network guarantees value",
+       "It guarantees the record"
+      ],
+      [
+       "The platform owns custody risk",
+       "The holder does"
+      ],
+      [
+       "Every token represents an asset",
+       "Some represent nothing"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الأصول الرقمية",
+  "sub": "المستوى الأول · البدائل — السجل الموزع والتشفير، وأنواع الأصول الرقمية (عملات ورموز وعقود ذكية وعملات مستقرة)، ومخاطرها وحفظها وتنظيمها.",
+  "tree": [
+   {
+    "t": "أنواع",
+    "kids": [
+     "عملة",
+     "رمز",
+     "عقد ذكي",
+     "مستقرة"
+    ]
+   },
+   {
+    "t": "مخاطر",
+    "kids": [
+     "تقلب",
+     "حفظ",
+     "تنظيم"
+    ]
+   },
+   {
+    "t": "بنية",
+    "kids": [
+     "سجل موزع",
+     "تشفير"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "قيمة الأصل الرقمي تأتي من:",
+    "opts": [
+     "الطلب",
+     "ضمان المُصدر",
+     "البنك المركزي",
+     "الذهب"
+    ],
+    "a": 0,
+    "why": "طلب."
+   },
+   {
+    "q": "فقد المفاتيح الخاصة يعني:",
+    "opts": [
+     "فقد الأصل نهائيًا",
+     "استعادته من المنصة",
+     "تعويضًا",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "حفظ."
+   },
+   {
+    "q": "العملة المستقرة تعتمد على:",
+    "opts": [
+     "جودة الاحتياطي",
+     "التقلب",
+     "الشبكة",
+     "الطلب فقط"
+    ],
+    "a": 0,
+    "why": "احتياطي."
+   },
+   {
+    "q": "العقد الذكي ينفذ:",
+    "opts": [
+     "شروطًا آليًا",
+     "تداولًا يدويًا",
+     "إصدار نقد",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "الشبكة تضمن:",
+    "opts": [
+     "صحة السجل",
+     "قيمة الأصل",
+     "ربحًا",
+     "سيولة"
+    ],
+    "a": 0,
+    "why": "سجل."
+   },
+   {
+    "q": "من مخاطر الأصول الرقمية:",
+    "opts": [
+     "التنظيمي",
+     "انعدام التقلب",
+     "ضمان السيولة",
+     "ثبات القيمة"
+    ],
+    "a": 0,
+    "why": "تنظيم."
+   },
+   {
+    "q": "الرمز غير القابل للاستبدال يمثل:",
+    "opts": [
+     "ملكية فريدة",
+     "عملة",
+     "سندًا",
+     "سهمًا"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "التقلب في الأصول الرقمية:",
+    "opts": [
+     "مرتفع",
+     "منخفض",
+     "صفر",
+     "ثابت"
+    ],
+    "a": 0,
+    "why": "تقلب."
+   }
+  ]
+ },
+ "en": {
+  "title": "Digital assets",
+  "sub": "Level I, alternatives - distributed ledgers and cryptography, digital asset types (coins, tokens, smart contracts, stablecoins), and their risks, custody and regulation.",
+  "tree": [
+   {
+    "t": "Types",
+    "kids": [
+     "Coin",
+     "Token",
+     "Smart contract",
+     "Stablecoin"
+    ]
+   },
+   {
+    "t": "Risks",
+    "kids": [
+     "Volatility",
+     "Custody",
+     "Regulation"
+    ]
+   },
+   {
+    "t": "Structure",
+    "kids": [
+     "Distributed ledger",
+     "Cryptography"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A digital asset derives value from:",
+    "opts": [
+     "demand",
+     "an issuer guarantee",
+     "a central bank",
+     "gold"
+    ],
+    "a": 0,
+    "why": "Demand."
+   },
+   {
+    "q": "Losing private keys means:",
+    "opts": [
+     "permanent loss of the asset",
+     "the platform restores it",
+     "compensation",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Custody."
+   },
+   {
+    "q": "A stablecoin depends on:",
+    "opts": [
+     "reserve quality",
+     "volatility",
+     "the network",
+     "demand only"
+    ],
+    "a": 0,
+    "why": "Reserve."
+   },
+   {
+    "q": "A smart contract:",
+    "opts": [
+     "executes terms automatically",
+     "trades manually",
+     "issues money",
+     "does nothing"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "The network guarantees:",
+    "opts": [
+     "the integrity of the record",
+     "the asset value",
+     "a profit",
+     "liquidity"
+    ],
+    "a": 0,
+    "why": "Record."
+   },
+   {
+    "q": "One digital asset risk is:",
+    "opts": [
+     "regulatory",
+     "zero volatility",
+     "guaranteed liquidity",
+     "fixed value"
+    ],
+    "a": 0,
+    "why": "Regulation."
+   },
+   {
+    "q": "An NFT represents:",
+    "opts": [
+     "unique ownership",
+     "a currency",
+     "a bond",
+     "a share"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Digital asset volatility is:",
+    "opts": [
+     "high",
+     "low",
+     "zero",
+     "fixed"
+    ],
+    "a": 0,
+    "why": "Volatility."
+   }
+  ]
+ }
+}

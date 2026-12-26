@@ -1,0 +1,521 @@
+{
+ "slug": "cf1-64",
+ "crumb_ar": "المستوى الأول · البدائل",
+ "crumb_en": "Level I · Alternatives",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الطرق والخصوم",
+   "Methods and discounts"
+  ],
+  [
+   "العائد المطلوب",
+   "Required return"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تقييم شركة غير مدرجة يحتاج تقديرًا: خصم التدفقات، أو مضاعفات شركات مدرجة مشابهة مع خصم سيولة، أو مضاعفات صفقات سابقة."
+    },
+    {
+     "type": "p",
+     "t": "ويُضاف خصم السيولة وخصم انعدام السيطرة عند تقييم حصة أقلية. وبدون هذه الخصوم يبالغ التقييم."
+    },
+    {
+     "type": "note",
+     "t": "خصم السيولة ليس تفصيلًا: قد يبلغ ٢٠–٣٠٪ أو أكثر في الحصص الصغيرة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Private company valuation uses DCF, listed comparables with a liquidity discount, or prior transaction multiples."
+    },
+    {
+     "type": "note",
+     "t": "A liquidity discount is material."
+    }
+   ]
+  },
+  {
+   "h_ar": "الطرق والخصوم",
+   "h_en": "Methods and discounts",
+   "ar": [
+    {
+     "type": "table",
+     "title": "الطريقة",
+     "head": "",
+     "rows": [
+      [
+       "الطريقة",
+       "الأساس",
+       "الاستخدام"
+      ],
+      [
+       "خصم التدفقات",
+       "تدفقات ومعدل",
+       "شركة ذات تدفق مستقر"
+      ],
+      [
+       "مضاعفات مدرجة",
+       "مضاعف نظير",
+       "مقارنة سريعة"
+      ],
+      [
+       "صفقات سابقة",
+       "مضاعف صفقة",
+       "سوق خاص"
+      ],
+      [
+       "قيمة الأصول",
+       "صافي الأصول",
+       "شركات أصولية"
+      ],
+      [
+       "رأس المال المخاطر",
+       "عائد مطلوب مرتفع",
+       "مبكر"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خصم انعدام السيطرة يُطبَّق على حصة أقلية لأنها لا تستطيع توجيه الشركة."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Method",
+     "head": "",
+     "rows": [
+      [
+       "Method",
+       "Basis",
+       "Use"
+      ],
+      [
+       "DCF",
+       "Cash flows and rate",
+       "Stable cash flow"
+      ],
+      [
+       "Listed multiples",
+       "Peer multiple",
+       "Quick comparison"
+      ],
+      [
+       "Transaction multiples",
+       "Deal multiple",
+       "Private market"
+      ],
+      [
+       "Asset based",
+       "Net assets",
+       "Asset-heavy firms"
+      ],
+      [
+       "Venture method",
+       "High required return",
+       "Early stage"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A control discount applies to minority stakes."
+    }
+   ]
+  },
+  {
+   "h_ar": "العائد المطلوب",
+   "h_en": "Required return",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "العائد",
+     "lines": [
+      [
+       "العائد المطلوب = عائد بلا مخاطرة + علاوة سيولة + علاوة حجم + علاوة تنفيذ",
+       "بناء"
+      ],
+      [
+       "مثال: ٤٪ + ٥٪ + ٣٪ = ١٢٪",
+       "مثال"
+      ],
+      [
+       "صافي IRR = (القيمة النهائية ÷ الاستثمار)^(١÷السنوات) − ١",
+       "قياس"
+      ],
+      [
+       "مضاعف رأس المال = التوزيعات ÷ الاستثمار",
+       "قياس"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المثال محسوب: ٤ + ٥ + ٣ = ١٢٪."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Return",
+     "lines": [
+      [
+       "Required return = risk-free + liquidity + size + execution premiums",
+       "Build-up"
+      ],
+      [
+       "Example: 4% + 5% + 3% = 12%",
+       "Example"
+      ],
+      [
+       "Net IRR = (terminal value / investment)^(1/years) - 1",
+       "Measure"
+      ],
+      [
+       "Capital multiple = distributions / investment",
+       "Measure"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "4 + 5 + 3 = 12%."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "التقييم دقيق",
+       "تقديري"
+      ],
+      [
+       "خصم السيولة صغير",
+       "قد يكون كبيرًا"
+      ],
+      [
+       "الحصة الصغيرة تُقيَّم كسيطرة",
+       "خصم انعدام سيطرة"
+      ],
+      [
+       "مضاعف المدرجة يكفي",
+       "يحتاج تعديلًا"
+      ],
+      [
+       "IRR = مضاعف رأس المال",
+       "مقياسان"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Private valuation is exact",
+       "It is an estimate"
+      ],
+      [
+       "The liquidity discount is small",
+       "It can be large"
+      ],
+      [
+       "A minority stake is valued as control",
+       "A minority discount applies"
+      ],
+      [
+       "Listed multiples suffice",
+       "They need adjustment"
+      ],
+      [
+       "IRR is the capital multiple",
+       "Different measures"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تقييم الشركات الخاصة",
+  "sub": "المستوى الأول · البدائل — طرق التقييم (خصم التدفقات والمضاعفات وقيمة الأصول)، وخصم السيولة وانعدام السيطرة، وبناء العائد المطلوب.",
+  "tree": [
+   {
+    "t": "طرق",
+    "kids": [
+     "خصم تدفقات",
+     "مضاعفات",
+     "أصول"
+    ]
+   },
+   {
+    "t": "خصوم",
+    "kids": [
+     "سيولة",
+     "انعدام سيطرة"
+    ]
+   },
+   {
+    "t": "عائد",
+    "kids": [
+     "IRR",
+     "مضاعف رأس المال"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "خصم السيولة يُطبَّق على:",
+    "opts": [
+     "الشركات غير المدرجة",
+     "المدرجة الكبيرة",
+     "السندات",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "سيولة."
+   },
+   {
+    "q": "حصة أقلية تحتاج:",
+    "opts": [
+     "خصم انعدام سيطرة",
+     "علاوة سيطرة",
+     "لا تعديل",
+     "خصمًا صفريًا"
+    ],
+    "a": 0,
+    "why": "أقلية."
+   },
+   {
+    "q": "٤٪ + ٥٪ + ٣٪ =",
+    "opts": [
+     "١٢٪",
+     "٩٪",
+     "٧٪",
+     "١٠٪"
+    ],
+    "a": 0,
+    "why": "جمع."
+   },
+   {
+    "q": "تقييم شركة خاصة:",
+    "opts": [
+     "تقديري",
+     "دقيق",
+     "سوقي يومي",
+     "ثابت"
+    ],
+    "a": 0,
+    "why": "تقدير."
+   },
+   {
+    "q": "مضاعفات الصفقات السابقة تعتمد على:",
+    "opts": [
+     "سوق خاص",
+     "بورصة",
+     "بنك مركزي",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "صفقات."
+   },
+   {
+    "q": "طريقة قيمة الأصول تناسب:",
+    "opts": [
+     "الشركات الأصولية",
+     "الشركات بلا أصول",
+     "البنوك فقط",
+     "لا أحد"
+    ],
+    "a": 0,
+    "why": "أصول."
+   },
+   {
+    "q": "IRR يقيس:",
+    "opts": [
+     "عائدًا سنويًا مركبًا",
+     "مضاعف رأس المال",
+     "السعر",
+     "المخاطرة"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "خصم السيولة الكبير يعني:",
+    "opts": [
+     "تقييمًا أقل",
+     "تقييمًا أعلى",
+     "لا أثر",
+     "سيولة أعلى"
+    ],
+    "a": 0,
+    "why": "أثر."
+   }
+  ]
+ },
+ "en": {
+  "title": "Private company valuation",
+  "sub": "Level I, alternatives - valuation methods (DCF, multiples, asset based), liquidity and minority discounts, and building the required return.",
+  "tree": [
+   {
+    "t": "Methods",
+    "kids": [
+     "DCF",
+     "Multiples",
+     "Asset based"
+    ]
+   },
+   {
+    "t": "Discounts",
+    "kids": [
+     "Liquidity",
+     "Minority"
+    ]
+   },
+   {
+    "t": "Return",
+    "kids": [
+     "IRR",
+     "Capital multiple"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A liquidity discount applies to:",
+    "opts": [
+     "private companies",
+     "large listed firms",
+     "bonds",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Liquidity."
+   },
+   {
+    "q": "A minority stake needs:",
+    "opts": [
+     "a minority discount",
+     "a control premium",
+     "no adjustment",
+     "a zero discount"
+    ],
+    "a": 0,
+    "why": "Minority."
+   },
+   {
+    "q": "4% + 5% + 3% equals:",
+    "opts": [
+     "12%",
+     "9%",
+     "7%",
+     "10%"
+    ],
+    "a": 0,
+    "why": "Sum."
+   },
+   {
+    "q": "Private company valuation is:",
+    "opts": [
+     "an estimate",
+     "exact",
+     "a daily market price",
+     "fixed"
+    ],
+    "a": 0,
+    "why": "Estimate."
+   },
+   {
+    "q": "Prior transaction multiples rely on:",
+    "opts": [
+     "the private market",
+     "an exchange",
+     "a central bank",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Deals."
+   },
+   {
+    "q": "The asset-based method suits:",
+    "opts": [
+     "asset-heavy firms",
+     "firms without assets",
+     "banks only",
+     "nobody"
+    ],
+    "a": 0,
+    "why": "Assets."
+   },
+   {
+    "q": "IRR measures:",
+    "opts": [
+     "a compounded annual return",
+     "the capital multiple",
+     "the price",
+     "the risk"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "A large liquidity discount means:",
+    "opts": [
+     "a lower valuation",
+     "a higher valuation",
+     "no effect",
+     "more liquidity"
+    ],
+    "a": 0,
+    "why": "Effect."
+   }
+  ]
+ }
+}

@@ -1,0 +1,471 @@
+{
+ "slug": "cf1-63",
+ "crumb_ar": "المستوى الأول · البدائل",
+ "crumb_en": "Level I · Alternatives",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الرسوم والقفل",
+   "Fees and lock-ups"
+  ],
+  [
+   "الفحص والتقييم",
+   "Due diligence and valuation"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "البدائل تُنظَّم عادة في شراكة محدودة: شريك عام يدير، وشركاء موصون يقدمون رأس المال بمسؤولية محدودة. والقفل الزمني يمنع الخروج السريع."
+    },
+    {
+     "type": "p",
+     "t": "والرسوم على طبقتين: إدارة (على رأس المال) وحافز أداء (نسبة من الأرباح فوق حد أدنى). وهذا يقلل العائد الصافي للمستثمر."
+    },
+    {
+     "type": "note",
+     "t": "الرسوم المركبة تأكل العائد: ٢٪ إدارة + ٢٠٪ أداء = عبء كبير على المدى الطويل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Alternatives are usually structured as limited partnerships with lock-ups, charging management and performance fees."
+    },
+    {
+     "type": "note",
+     "t": "Two and twenty is a heavy long-run drag."
+    }
+   ]
+  },
+  {
+   "h_ar": "الرسوم والقفل",
+   "h_en": "Fees and lock-ups",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الرسوم",
+     "lines": [
+      [
+       "رسوم الإدارة = نسبة × رأس المال",
+       "عادة ١–٢٪"
+      ],
+      [
+       "رسوم الأداء = نسبة × الربح فوق الحد الأدنى",
+       "عادة ٢٠٪"
+      ],
+      [
+       "مثال: ربح ١٠٠ وحد أدنى ٥٪ على ١٠٠٠ ⇒ ٢٠٪ من ٥٠ = ١٠",
+       "مثال"
+      ],
+      [
+       "قفل ٣–١٠ سنوات في الملكية الخاصة",
+       "سيولة"
+      ],
+      [
+       "بوابة السحب تحدّ السحب ربع السنوي",
+       "حماية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المثال محسوب: العائد فوق الحد الأدنى ٥٠، و٢٠٪ منها = ١٠."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Fees",
+     "lines": [
+      [
+       "Management fee = rate x capital",
+       "Usually 1-2%"
+      ],
+      [
+       "Performance fee = rate x profit above a hurdle",
+       "Usually 20%"
+      ],
+      [
+       "Example: profit 100 with a 5% hurdle on 1,000 charges 20% of 50 = 10",
+       "Example"
+      ],
+      [
+       "Lock-ups run 3-10 years in private capital",
+       "Liquidity"
+      ],
+      [
+       "Gates limit withdrawals",
+       "Protection"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "20% of the 50 above the hurdle is 10."
+    }
+   ]
+  },
+  {
+   "h_ar": "الفحص والتقييم",
+   "h_en": "Due diligence and valuation",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الفحص النافي للجهالة يشمل: الاستراتيجية، والسجل، والفريق، والحفظ، والمراجع، وتقييم الأصول غير المتداولة."
+    },
+    {
+     "type": "p",
+     "t": "وتقييم الأصول غير المتداولة تقديري لأنها لا تُسعَّر يوميًا، ولهذا قد تتأخر الخسائر في الظهور."
+    },
+    {
+     "type": "note",
+     "t": "التقييم التقديري للأصول غير المتداولة قد يخفي تقلبات حقيقية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Due diligence covers strategy, track record, team, custody, auditors and the valuation of illiquid holdings."
+    },
+    {
+     "type": "note",
+     "t": "Stale marks can hide real volatility."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "الرسوم على رأس المال فقط",
+       "إدارة وأداء"
+      ],
+      [
+       "الحد الأدنى لا يؤثر",
+       "يؤثر في الرسوم"
+      ],
+      [
+       "البدائل سائلة",
+       "مقفلة"
+      ],
+      [
+       "التقييم يومي",
+       "تقديري"
+      ],
+      [
+       "الشريك الموصي يدير",
+       "الشريك العام يدير"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Fees are on capital only",
+       "Management and performance"
+      ],
+      [
+       "A hurdle does not matter",
+       "It changes the fee"
+      ],
+      [
+       "Alternatives are liquid",
+       "They are locked up"
+      ],
+      [
+       "Valuation is daily",
+       "It is estimated"
+      ],
+      [
+       "The limited partner manages",
+       "The general partner does"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "هياكل البدائل ورسومها وسيولتها",
+  "sub": "المستوى الأول · البدائل — الشراكة المحدودة والقفل الزمني، ورسوم الإدارة والأداء والحد الأدنى، والفحص النافي للجهالة وتقييم الأصول غير المتداولة.",
+  "tree": [
+   {
+    "t": "هيكل",
+    "kids": [
+     "شريك عام",
+     "شريك موصي",
+     "قفل"
+    ]
+   },
+   {
+    "t": "رسوم",
+    "kids": [
+     "إدارة",
+     "أداء",
+     "حد أدنى"
+    ]
+   },
+   {
+    "t": "فحص",
+    "kids": [
+     "سجل",
+     "حفظ",
+     "تقييم"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "رسوم الأداء تُحسب على:",
+    "opts": [
+     "الربح فوق الحد الأدنى",
+     "رأس المال",
+     "إجمالي الأصول",
+     "السعر"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "ربح ١٠٠ وحد أدنى ٥٪ على ١٠٠٠ ورسوم ٢٠٪ ⇒",
+    "opts": [
+     "١٠",
+     "٢٠",
+     "٥",
+     "١٠٠"
+    ],
+    "a": 0,
+    "why": "٢٠٪ من ٥٠."
+   },
+   {
+    "q": "القفل الزمني يعني:",
+    "opts": [
+     "منع الخروج السريع",
+     "سيولة يومية",
+     "ضمان عائد",
+     "إلغاء الرسوم"
+    ],
+    "a": 0,
+    "why": "سيولة."
+   },
+   {
+    "q": "من يدير الشراكة:",
+    "opts": [
+     "الشريك العام",
+     "الشريك الموصي",
+     "المراجع",
+     "البنك"
+    ],
+    "a": 0,
+    "why": "هيكل."
+   },
+   {
+    "q": "تقييم الأصول غير المتداولة:",
+    "opts": [
+     "تقديري",
+     "يومي",
+     "سوقي دقيق",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "تقييم."
+   },
+   {
+    "q": "رسوم الإدارة تُحسب على:",
+    "opts": [
+     "رأس المال",
+     "الربح",
+     "الأداء",
+     "العائد"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "بوابة السحب:",
+    "opts": [
+     "تحد من السحوبات",
+     "تضمن السحب",
+     "تلغي الرسوم",
+     "تزيد السيولة"
+    ],
+    "a": 0,
+    "why": "حماية."
+   },
+   {
+    "q": "التقييم التقديري قد:",
+    "opts": [
+     "يخفي تقلبات حقيقية",
+     "يزيد الشفافية",
+     "يمنع الرسوم",
+     "لا يؤثر"
+    ],
+    "a": 0,
+    "why": "أثر."
+   }
+  ]
+ },
+ "en": {
+  "title": "Alternative investment structures, fees and liquidity",
+  "sub": "Level I, alternatives - limited partnerships and lock-ups, management and performance fees with hurdles, due diligence and illiquid valuation.",
+  "tree": [
+   {
+    "t": "Structure",
+    "kids": [
+     "General partner",
+     "Limited partner",
+     "Lock-up"
+    ]
+   },
+   {
+    "t": "Fees",
+    "kids": [
+     "Management",
+     "Performance",
+     "Hurdle"
+    ]
+   },
+   {
+    "t": "Diligence",
+    "kids": [
+     "Track record",
+     "Custody",
+     "Valuation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A performance fee is charged on:",
+    "opts": [
+     "profit above the hurdle",
+     "capital",
+     "total assets",
+     "price"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Profit 100 with a 5% hurdle on 1,000 and a 20% fee gives:",
+    "opts": [
+     "10",
+     "20",
+     "5",
+     "100"
+    ],
+    "a": 0,
+    "why": "20% of 50."
+   },
+   {
+    "q": "A lock-up:",
+    "opts": [
+     "prevents quick exit",
+     "allows daily liquidity",
+     "guarantees a return",
+     "waives fees"
+    ],
+    "a": 0,
+    "why": "Liquidity."
+   },
+   {
+    "q": "Who manages the partnership:",
+    "opts": [
+     "the general partner",
+     "the limited partner",
+     "the auditor",
+     "the bank"
+    ],
+    "a": 0,
+    "why": "Structure."
+   },
+   {
+    "q": "Illiquid holdings are valued:",
+    "opts": [
+     "by estimate",
+     "daily",
+     "at exact market prices",
+     "at zero"
+    ],
+    "a": 0,
+    "why": "Valuation."
+   },
+   {
+    "q": "The management fee is charged on:",
+    "opts": [
+     "capital",
+     "profit",
+     "performance",
+     "return"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "A gate:",
+    "opts": [
+     "limits withdrawals",
+     "guarantees withdrawals",
+     "waives fees",
+     "adds liquidity"
+    ],
+    "a": 0,
+    "why": "Protection."
+   },
+   {
+    "q": "Estimated valuation may:",
+    "opts": [
+     "hide real volatility",
+     "improve transparency",
+     "prevent fees",
+     "have no effect"
+    ],
+    "a": 0,
+    "why": "Effect."
+   }
+  ]
+ }
+}
