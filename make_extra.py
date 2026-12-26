@@ -38,7 +38,7 @@ def gen_register():
     # 1 steps
     ar = '<ol>' + ''.join('<li>%s</li>' % x for x in [
         'أنشئ حساب IIA Global ثم ملفًا في نظام CCMS (مجانًا).',
-        'اختر برنامج CIA وقدّم الطلب وادفع رسم الطلب.',
+        'اختر برنامج CFA وقدّم الطلب وادفع رسم الطلب.',
         'ارفع المستندات: إثبات التعليم (شهادة أو كشف درجات)، وهوية حكومية بالصورة، والمرجع الشخصي (Character Reference).',
         'انتظر الموافقة على الطلب. بعد دفع الرسم لديك ٩٠ يومًا لإكمال الطلب.',
         'بعد الموافقة: سجّل لكل جزء تقدم له وادفع رسمه على حدة.',
@@ -46,7 +46,7 @@ def gen_register():
         'بعد النجاح في الأجزاء الثلاثة: وثّق خبرة العمل عبر CCMS، ولا تُمنح الشهادة قبل التحقق منها.']) + '</ol>'
     en = '<ol>' + ''.join('<li>%s</li>' % x for x in [
         'Create an IIA Global Account and a profile in CCMS (free).',
-        'Select the CIA program, submit the application and pay the application fee.',
+        'Select the CFA program, submit the application and pay the application fee.',
         'Upload the documents: proof of education, a government-issued photo ID and a character reference.',
         'Wait for approval. Once payment is processed you have 90 days to complete the application.',
         'After approval, register for each part you are sitting and pay that part’s fee.',
@@ -59,7 +59,7 @@ def gen_register():
         ('ماجستير أو ما يعادله أو أعلى', 'Master’s degree or equivalent or higher', 'سنة خبرة', '1 year'),
         ('بكالوريوس أو ما يعادله', 'Bachelor’s degree or equivalent', 'سنتان خبرة', '2 years'),
         ('حامل IAP نشط', 'Active Internal Audit Practitioner', 'إعفاء من الجزء الأول + ٥ سنوات خبرة (منها سنتان في آخر ٣ سنوات)', 'Part 1 waiver + 5 years (2 of them in the last 3)'),
-        ('طالب جامعي نشط أو بلا درجة', 'Active student or without a degree', 'مسار IAP أولًا ثم التقدم لـCIA بإعفاء الجزء الأول', 'IAP route first, then CIA with a Part 1 waiver'),
+        ('طالب جامعي نشط أو بلا درجة', 'Active student or without a degree', 'مسار IAP أولًا ثم التقدم لـCFA بإعفاء الجزء الأول', 'IAP route first, then CFA with a Part 1 waiver'),
     ]
     ar = tw(['المؤهل', 'الخبرة المطلوبة'], [[a, c] for a, b, c, d in rows])
     en = tw(['Education', 'Experience required'], [[b, d] for a, b, c, d in rows])
@@ -166,8 +166,8 @@ def gen_register():
     body.append(sec('٨) المصادر الرسمية', '8) Official sources', src, src_en))
 
     open(os.path.join(ROOT, 'register.html'), 'w', encoding='utf-8').write(
-        B.page('تسجيل CIA والرسوم والمواعيد — إتقان CFA · FMVA',
-               'رسوم CIA الرسمية وشروط الأهلية ومدد الصلاحية وإعادة الجدولة وسياسة الإعادة، مع تنبيه مخطط ٢٠١٩ للعربية.',
+        B.page('تسجيل CFA والرسوم والمواعيد — إتقان CFA · FMVA',
+               'رسوم CFA الرسمية وشروط الأهلية ومدد الصلاحية وإعادة الجدولة وسياسة الإعادة، مع تنبيه مخطط ٢٠١٩ للعربية.',
                SITE + '/register.html', ''.join(body)))
     print('register.html')
     pdf_from('register.html', 'register.pdf')
@@ -298,7 +298,7 @@ def gen_formulas():
                 '<span class="en">Note: materiality and performance materiality percentages are common professional practice, not text in the Standards; each engagement documents and justifies its own judgment. The Standards set the principle, not the percentage.</span></p>')
     open(os.path.join(ROOT, 'formulas.html'), 'w', encoding='utf-8').write(
         B.page('الصيغ والمعادلات الشاملة — إتقان CFA · FMVA',
-               'كل معادلات CIA في صفحة واحدة: مخاطر التدقيق، الأهمية النسبية، العينات، الإسقاط، الموارد، المتابعة، القيمة، والمالية.',
+               'كل معادلات CFA في صفحة واحدة: مخاطر التدقيق، الأهمية النسبية، العينات، الإسقاط، الموارد، المتابعة، القيمة، والمالية.',
                SITE + '/formulas.html', ''.join(body)))
     print('formulas.html')
     pdf_from('formulas.html', 'formulas.pdf')

@@ -21,8 +21,8 @@ def cover(part, topics):
     for t in topics:
         body.append('<li>%s — <span class="en">%s</span></li>' % (t['ar'], t['en']))
     body.append('</ol></section>')
-    body.append('<p class="fine"><span class="ar">إتقان CFA · FMVA — من إعداد شبكة إتقان — المحاسب: السيد إبراهيم. المحتوى من تأليفنا ومبني على منهج CIA الرسمي الصادر عن IIA.</span>'
-                '<span class="en">Itqan CFA · FMVA — prepared by Itqan Network — Accountant: Elsayed Ibrahim. Original content built on the official IIA CIA syllabi.</span></p>')
+    body.append('<p class="fine"><span class="ar">إتقان CFA · FMVA — من إعداد شبكة إتقان — المحاسب: السيد إبراهيم. المحتوى من تأليفنا ومبني على منهج CFA الرسمي الصادر عن CFA Institute.</span>'
+                '<span class="en">Itqan CFA · FMVA — prepared by Itqan Network — Accountant: Elsayed Ibrahim. Original content built on the official CFA Institute curriculum.</span></p>')
     html_doc = B.page('%s — إتقان CFA · FMVA' % ar_t, 'حزمة PDF لموضوعات %s' % en_t, SITE + '/part%d.html' % part, ''.join(body))
     src = os.path.join(ROOT, '_bundle_cover_%d.html' % part)
     open(src, 'w', encoding='utf-8').write(html_doc)

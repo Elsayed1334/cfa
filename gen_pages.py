@@ -21,15 +21,15 @@ def gen_index():
     total = sum(len(s['topics']) for p in PARTS for s in p['sections'])
     pub = sum(1 for p in PARTS for s in p['sections'] for t in s['topics'] if published(t[0]))
     body = []
-    body.append('<h1><span class="ar">إتقان CFA · FMVA — شهادة المراجع الداخلي المعتمد بالعربي</span><span class="en">Itqan CFA · FMVA — the Certified Internal Auditor credential, explained properly</span></h1>')
-    body.append('<p class="sub"><span class="ar">شرح مفصّل لكل موضوع في الأجزاء الثلاثة، حالات عملية بالأرقام، أسئلة بإجابات مشروحة، قواعد القرار، وملخص لكل موضوع، وملف PDF للتحميل. مبني على المنهج الرسمي لامتحان CIA الصادر عن IIA، وليس منقولًا من مواد محمية الحقوق.</span>'
-                '<span class="en">Detailed coverage of every topic in the three parts, numeric practice cases, questions with explained answers, decision rules, a summary per topic and a downloadable PDF. Built on the official IIA CIA syllabi; no copyrighted materials reproduced.</span></p>')
+    body.append('<h1><span class="ar">إتقان CFA · FMVA — المحلل المالي المعتمد والنمذجة المالية بالعربي</span><span class="en">Itqan CFA · FMVA — the CFA charter and financial modeling, explained properly</span></h1>')
+    body.append('<p class="sub"><span class="ar">شرح مفصّل لكل موضوع في مستويات CFA الثلاثة وفي قسم FMVA: حالات عملية بالأرقام، أسئلة بإجابات مشروحة، قواعد وملخصات وملف PDF لكل موضوع. المحتوى من تأليفنا ومبني على المهارات التي يغطيها المنهجان، وليس منقولًا من مواد محمية الحقوق.</span>'
+                '<span class="en">Detailed coverage of every topic across the three CFA levels and the FMVA section: numeric practice cases, questions with explained answers, rules, summaries and a PDF per topic. Original content built on the skills both syllabi cover; no copyrighted materials reproduced.</span></p>')
     body.append('<div class="chips"><a class="chip" href="part1.html"><span class="ar">ابدأ الجزء الأول</span><span class="en">Start Part 1</span></a>'
                 '<a class="chip" href="part2.html"><span class="ar">ابدأ الجزء الثاني</span><span class="en">Start Part 2</span></a>'
                 '<a class="chip" href="part3.html"><span class="ar">ابدأ الجزء الثالث</span><span class="en">Start Part 3</span></a>'
                 '<a class="chip" href="part4.html"><span class="ar">قسم FMVA — النمذجة المالية والتقييم</span><span class="en">FMVA section — financial modeling and valuation</span></a>'
                 '<a class="chip" href="plan.html"><span class="ar">خطة مذاكرة ١٠ أسابيع</span><span class="en">10-week study plan</span></a>'
-                '<a class="chip" href="exams.html"><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></a><a class="chip" href="register.html"><span class="ar">الرسوم والتسجيل</span><span class="en">Fees and registration</span></a><a class="chip" href="formulas.html"><span class="ar">الصيغ والمعادلات</span><span class="en">Formula sheet</span></a><a class="chip" href="glossary.html"><span class="ar">قاموس المصطلحات</span><span class="en">Glossary</span></a><a class="chip" href="cards.html"><span class="ar">بطاقات واختبار سريع</span><span class="en">Flashcards</span></a><a class="chip" href="faq.html"><span class="ar">الأسئلة الشائعة</span><span class="en">FAQ</span></a><a class="chip" href="mock.html"><span class="ar">محاكي بالوقت</span><span class="en">Timed mock</span></a></div>')
+                '<a class="chip" href="exams.html"><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></a></div>')
     body.append('<section class="sec"><h2><span class="ar">الأجزاء الثلاثة</span><span class="en">The three parts</span></h2><div class="grid">')
     for p in PARTS:
         body.append(card('الجزء %d' % p['n'], 'Part %d' % p['n'], 'part%d.html' % p['n'],
@@ -47,23 +47,22 @@ def gen_index():
         ('ملخص وقواعد وPDF', 'Summary, rules, PDF', 'ملخص الفصل وقواعده وملف تحميل', 'Chapter summary, rules and a download')]:
         body.append(card(a, e, '#', d_ar, d_en))
     body.append('</div></section>')
-    body.append('''<div class="note"><span class="ar"><b>تنبيه لمن يختبر بالعربية:</b> الاختبار بالعربية ما زال على مخطط ٢٠١٩ حتى ٢٧ ديسمبر ٢٠٢٦ (الجزء الأول Internal Audit Basics، والثاني Internal Audit Practice، والثالث Internal Audit Knowledge Elements)، وينتقل إلى مخطط ٢٠٢٥ المستخدم في هذا الموقع في ٢٨ ديسمبر ٢٠٢٦. راجع <a href="register.html">صفحة الرسوم والتسجيل</a> للتفصيل.</span><span class="en"><b>If you sit in Arabic:</b> the Arabic exam stays on the 2019 syllabus through 27 December 2026 (Part 1 Internal Audit Basics, Part 2 Internal Audit Practice, Part 3 Internal Audit Knowledge Elements) and moves to the 2025 syllabus used on this site on 28 December 2026. See the <a href="register.html">fees and registration page</a> for the detail.</span></div>''')
     body.append('<section class="sec"><h2><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></h2>'
-                '<div class="ar"><ul><li>ثلاثة أجزاء، كلها أسئلة اختيار من متعدد على الحاسب، بدون أسئلة مقالية.</li>'
-                '<li>الجزء الأول ١٢٥ سؤالًا في ١٥٠ دقيقة، والجزء الثاني ١٠٠ سؤال في ١٢٠ دقيقة، والجزء الثالث ١٠٠ سؤال في ١٢٠ دقيقة.</li>'
-                '<li>النجاح ٦٠٠ من ٧٥٠ في كل جزء، والدرجات لا تُجمع بين الأجزاء.</li>'
-                '<li>لا توجد نوافذ اختبار محددة: بعد دفع رسم كل جزء لديك ١٨٠ يومًا لحجز الموعد والحضور في مركز Pearson VUE أو عبر الاختبار المراقب عن بُعد.</li></ul></div>'
-                '<div class="en"><ul><li>Three parts, all multiple-choice on computer; there are no essay questions.</li>'
-                '<li>Part 1 is 125 questions in 150 minutes, Part 2 is 100 questions in 120 minutes, Part 3 is 100 questions in 120 minutes.</li>'
-                '<li>The passing score is 600 out of 750 per part; scores do not carry between parts.</li>'
-                '<li>There are no fixed testing windows: once a part fee is paid you have 180 days to schedule and sit it at a Pearson VUE centre or online proctored.</li></ul></div>'
-                '<p class="fine"><span class="ar">المصدر: منهج CIA الرسمي الصادر عن IIA (النسخة المعدّلة السارية من ٢٠٢٥)، المواءم مع المعايير العالمية للمراجعة الداخلية السارية من يناير ٢٠٢٥.</span>'
-                '<span class="en">Source: The IIA CIA exam syllabi, revised version effective 2025, aligned with the Global Internal Audit Standards effective January 2025.</span></p></section>')
+                '<div class="ar"><ul><li>ثلاثة مستويات متتابعة: الأول والثاني أسئلة اختيار من متعدد، والثالث يجمع أسئلة مقالية ومجموعات أسئلة.</li>'
+                '<li>الاختبارات على الحاسب في مراكز معتمدة، وتُحجز من خلال معهد CFA.</li>'
+                '<li>لكل مستوى رسوم تسجيل تختلف بحسب نافذة التسجيل، وتُعتمد من صفحة الرسوم الرسمية للمعهد.</li>'
+                '<li>قسم FMVA في هذا الموقع يقيس مهارات النمذجة والتقييم العملية، ولا يمثل امتحانًا رسميًا من أي جهة.</li></ul></div>'
+                '<div class="en"><ul><li>Three sequential levels: Levels I and II are multiple choice, Level III combines constructed response and item sets.</li>'
+                '<li>Exams are computer-based at test centres and booked through CFA Institute.</li>'
+                '<li>Registration fees differ by registration window; always confirm them on CFA Institute official fees page.</li>'
+                '<li>The FMVA section covers practical modeling and valuation skills and is not an official exam of any body.</li></ul></div>'
+                '<p class="fine"><span class="ar">المصدر: صفحات معهد CFA الرسمية لبنية الامتحان والتسجيل. راجع المعهد للأرقام والمواعيد السارية.</span>'
+                '<span class="en">Source: CFA Institute official exam-structure and registration pages. Check the Institute for current numbers and dates.</span></p></section>')
     body.append('<section class="sec"><h2><span class="ar">منهجية المحتوى</span><span class="en">How the content is written</span></h2>'
-                '<div class="ar"><p>كل موضوع مكتوب من الصفر: الشرح والحالات والأسئلة من تأليفنا، مبنية على بنود المنهج الرسمي وعلى المعايير العالمية للمراجعة الداخلية (GIAS) وعلى المعرفة المهنية المتعارف عليها. لا ننسخ نصوصًا من مواد IIA أو Gleim أو Wiley أو Becker، ولا نعيد نشر أسئلة امتحانات سابقة.</p></div>'
-                '<div class="en"><p>Every topic is written from scratch: explanations, cases and questions are ours, built on the official syllabus items, the Global Internal Audit Standards (GIAS) and standard professional knowledge. We do not reproduce text from IIA, Gleim, Wiley or Becker materials, and we do not republish past exam questions.</p></div></section>')
+                '<div class="ar"><p>كل موضوع مكتوب من الصفر: الشرح والحالات والأسئلة من تأليفنا، مبنية على بنود المنهج الرسمي وعلى المعايير العالمية للمراجعة الداخلية (GIAS) وعلى المعرفة المهنية المتعارف عليها. لا ننسخ نصوصًا من مواد CFA Institute أو Gleim أو Wiley أو Becker، ولا نعيد نشر أسئلة امتحانات سابقة.</p></div>'
+                '<div class="en"><p>Every topic is written from scratch: explanations, cases and questions are ours, built on the official syllabus items, the Global Internal Audit Standards (GIAS) and standard professional knowledge. We do not reproduce text from CFA Institute, Gleim, Wiley or Becker materials, and we do not republish past exam questions.</p></div></section>')
     open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(
-        B.page('إتقان CFA · FMVA — شرح شهادة المراجع الداخلي المعتمد بالعربي', 'شرح مفصّل لكل مواضيع CIA في الأجزاء الثلاثة: حالات عملية، أسئلة مشروحة، قواعد وملخصات وPDF. Free CIA study site.', SITE + '/', ''.join(body)))
+        B.page('إتقان CFA · FMVA — المحلل المالي المعتمد والنمذجة المالية بالعربي', 'شرح مفصّل لكل مواضيع CFA في الأجزاء الثلاثة: حالات عملية، أسئلة مشروحة، قواعد وملخصات وPDF. Free CFA study site.', SITE + '/', ''.join(body)))
     print('index.html')
 
 def gen_part(p):
@@ -115,25 +114,25 @@ def gen_plan():
             '<li>The exam is all multiple choice: practise speed, about 72 seconds per question.</li>'
             '<li>In week 10 sit a full timed mock for each part you are sitting.</li></ul></div></section>']
     open(os.path.join(ROOT, 'plan.html'), 'w', encoding='utf-8').write(
-        B.page('خطة مذاكرة CIA — ١٠ أسابيع', 'A 10-week CIA study plan covering the three parts, week by week.', SITE + '/plan.html', ''.join(body)))
+        B.page('خطة مذاكرة CFA — ١٠ أسابيع', 'A 10-week CFA study plan covering the three parts, week by week.', SITE + '/plan.html', ''.join(body)))
     print('plan.html')
 
 def gen_exams():
-    body = ['<h1><span class="ar">بنية امتحان CIA والاستعداد له</span><span class="en">The CIA exam: structure and how to prepare</span></h1>',
+    body = ['<h1><span class="ar">بنية امتحان CFA والاستعداد له</span><span class="en">The CFA exam: structure and how to prepare</span></h1>',
             '<p class="sub"><span class="ar">ما يقيسه الامتحان، وكيف توزّع وقتك، وكيف تتعامل مع الأسئلة السيناريوية.</span><span class="en">What the exam measures, how to budget time, and how to handle scenario questions.</span></p>',
             '''<div class="note"><span class="ar"><b>تنبيه لمن يختبر بالعربية:</b> الاختبار بالعربية ما زال على مخطط ٢٠١٩ حتى ٢٧ ديسمبر ٢٠٢٦ (الجزء الأول Internal Audit Basics، والثاني Internal Audit Practice، والثالث Internal Audit Knowledge Elements)، وينتقل إلى مخطط ٢٠٢٥ المستخدم في هذا الموقع في ٢٨ ديسمبر ٢٠٢٦. راجع <a href="register.html">صفحة الرسوم والتسجيل</a> للتفصيل.</span><span class="en"><b>If you sit in Arabic:</b> the Arabic exam stays on the 2019 syllabus through 27 December 2026 (Part 1 Internal Audit Basics, Part 2 Internal Audit Practice, Part 3 Internal Audit Knowledge Elements) and moves to the 2025 syllabus used on this site on 28 December 2026. See the <a href="register.html">fees and registration page</a> for the detail.</span></div>''',
             '<section class="sec"><h2><span class="ar">الشكل الرسمي</span><span class="en">The official format</span></h2><div class="tw"><table><thead><tr><th><span class="ar">الجزء</span><span class="en">Part</span></th><th><span class="ar">الأسئلة</span><span class="en">Questions</span></th><th><span class="ar">الوقت</span><span class="en">Time</span></th></tr></thead><tbody>'
             '<tr><td><span class="ar">الأول: أساسيات المراجعة الداخلية</span><span class="en">Part 1: Internal Audit Fundamentals</span></td><td>١٢٥ / 125</td><td><span class="ar">١٥٠ دقيقة</span><span class="en">150 minutes</span></td></tr>'
             '<tr><td><span class="ar">الثاني: تنفيذ مهمة المراجعة</span><span class="en">Part 2: Internal Audit Engagement</span></td><td>١٠٠ / 100</td><td><span class="ar">١٢٠ دقيقة</span><span class="en">120 minutes</span></td></tr>'
             '<tr><td><span class="ar">الثالث: وظيفة المراجعة الداخلية</span><span class="en">Part 3: Internal Audit Function</span></td><td>١٠٠ / 100</td><td><span class="ar">١٢٠ دقيقة</span><span class="en">120 minutes</span></td></tr>'
-            '</tbody></table></div><p class="fine"><span class="ar">كل الأسئلة اختيار من متعدد، والنجاح ٦٠٠ من ٧٥٠ في كل جزء. المصدر: منهج CIA الرسمي الصادر عن IIA، النسخة المعدّلة السارية من ٢٠٢٥.</span>'
-            '<span class="en">All questions are multiple choice, and the passing score is 600 out of 750 per part. Source: The IIA CIA exam syllabi, revised version effective 2025.</span></p></section>',
+            '</tbody></table></div><p class="fine"><span class="ar">كل الأسئلة اختيار من متعدد، والنجاح ٦٠٠ من ٧٥٠ في كل جزء. المصدر: منهج CFA الرسمي الصادر عن CFA Institute، النسخة المعدّلة السارية من ٢٠٢٥.</span>'
+            '<span class="en">All questions are multiple choice, and the passing score is 600 out of 750 per part. Source: The CFA Institute exam syllabi, revised version effective 2025.</span></p></section>',
             '<section class="sec"><h2><span class="ar">توزيع الوقت داخل الامتحان</span><span class="en">Budgeting time in the exam</span></h2><div class="ar"><ul>'
             '<li>الجزء الأول: ١٢٥ سؤالًا في ١٥٠ دقيقة = ٧٢ ثانية للسؤال.</li>'
             '<li>الجزء الثاني والثالث: ١٠٠ سؤال في ١٢٠ دقيقة = ٧٢ ثانية للسؤال.</li>'
             '<li>أي سؤال ياخد أكثر من دقيقتين يُعلَّم ويُرجع له في الآخر، ولا تترك سؤالًا فارغًا.</li>'
             '<li>الأسئلة السيناريوية تُقرأ من الآخر: المطلوب أولًا، ثم الشرط الاستثنائي (أي عبارة فيها «الأفضل» أو «الأولى» أو «ما عدا»).</li>'
-            '<li>في أسئلة «أفضل إجراء» لا تختر الإجراء الصحيح فقط، بل الإجراء الذي يقع داخل دور المراجع الداخلي وحدود معاييره.</li></ul></div>'
+            '<li>في أسئلة «أفضل إجراء» لا تختر الإجراء الصحيح فقط، بل الإجراء الذي يقع داخل دور المحلل المالي وحدود معاييره.</li></ul></div>'
             '<div class="en"><ul><li>Part 1: 125 questions in 150 minutes is 72 seconds each.</li>'
             '<li>Parts 2 and 3: 100 questions in 120 minutes is also 72 seconds each.</li>'
             '<li>Flag anything over two minutes and return to it; never leave a blank.</li>'
@@ -143,7 +142,7 @@ def gen_exams():
             '<p><span class="ar">بنك الأسئلة الكامل والامتحانات المحاكية للأجزاء الثلاثة بيتنزّلوا على دفعات بعد ما تخلص صفحات المواضيع، لأن كل امتحان يُبنى من المواضيع المنشورة فعلًا حتى لا يُسأل الدارس في موضوع لم يقرأه.</span>'
             '<span class="en">The full question bank and mock exams for the three parts follow in batches once the topic pages are complete, because each mock is built only from topics already published.</span></p></section>']
     open(os.path.join(ROOT, 'exams.html'), 'w', encoding='utf-8').write(
-        B.page('امتحان CIA: البنية والاستعداد — إتقان CFA · FMVA', 'CIA exam format, timing strategy and how to handle scenario questions.', SITE + '/exams.html', ''.join(body)))
+        B.page('امتحان CFA: البنية والاستعداد — إتقان CFA · FMVA', 'CFA exam format, timing strategy and how to handle scenario questions.', SITE + '/exams.html', ''.join(body)))
     print('exams.html')
 
 def gen_misc():

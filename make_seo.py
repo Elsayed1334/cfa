@@ -94,7 +94,7 @@ def patch_index():
         "url": SITE + "/", "logo": SITE + "/assets/logo.svg",
         "sameAs": ["https://sites.itqan-ifrs.com"],
         "founder": {"@type": "Person", "name": "Elsayed Ibrahim"},
-        "description": "Free Arabic and English study site for the IIA Certified Internal Auditor (CIA) exam."
+        "description": "Free Arabic and English study site for CFA Institute Certified Internal Auditor (CIA) exam."
     })
     site = ld({
         "@context": "https://schema.org", "@type": "WebSite",
@@ -102,8 +102,8 @@ def patch_index():
     })
     course = ld({
         "@context": "https://schema.org", "@type": "Course",
-        "name": "CIA exam preparation — Arabic and English",
-        "description": "Full coverage of the three CIA parts: 27 topics, explained questions, a 1,097-question bank, a timed mock exam, flashcards, a glossary and PDFs.",
+        "name": "CFA exam preparation — Arabic and English",
+        "description": "Full coverage of the three CFA parts: 27 topics, explained questions, a 1,097-question bank, a timed mock exam, flashcards, a glossary and PDFs.",
         "url": SITE + "/", "inLanguage": ["ar", "en"],
         "provider": {"@type": "Organization", "name": "Itqan Network", "url": "https://sites.itqan-ifrs.com"},
         "isAccessibleForFree": True,
@@ -122,8 +122,8 @@ def patch_index():
 
 def patch_faq_quiz():
     """Quiz schema على صفحة المحاكي وصفحة البطاقات."""
-    for name, title, desc in [('mock.html', 'CIA timed mock exam', 'A timed mock exam for the three CIA parts with explained answers.'),
-                              ('cards.html', 'CIA flashcards and quick quiz', 'Term flashcards and a ten-question quick quiz for the CIA exam.')]:
+    for name, title, desc in [('mock.html', 'CFA timed mock exam', 'A timed mock exam for the three CFA parts with explained answers.'),
+                              ('cards.html', 'CFA flashcards and quick quiz', 'Term flashcards and a ten-question quick quiz for the CFA exam.')]:
         f = os.path.join(ROOT, name)
         if not os.path.exists(f):
             continue

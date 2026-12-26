@@ -60,7 +60,7 @@ def gen_glossary():
     cats = d['cats']; terms = d['terms']
     body = []
     body.append(STYLE)
-    body.append('<h1><span class="ar">قاموس مصطلحات CIA</span><span class="en">CIA glossary</span></h1>')
+    body.append('<h1><span class="ar">قاموس مصطلحات CFA</span><span class="en">CFA glossary</span></h1>')
     body.append('<p class="sub"><span class="ar">%s مصطلحًا أساسيًا في المراجعة الداخلية والمخاطر والضوابط والحوكمة، عربي وإنجليزي مع تعريف موجز لكل مصطلح. ابحث بالعربي أو الإنجليزي، أو رشّح بالقسم.</span>'
                 '<span class="en">%d core terms in internal auditing, risk, controls and governance, Arabic and English with a short definition of each. Search in either language, or filter by section.</span></p>' % (ad(len(terms)), len(terms)))
     body.append('<div class="gsearch"><input id="gq" type="search" placeholder="ابحث عن مصطلح… / Search a term…" aria-label="search glossary">'
@@ -82,8 +82,8 @@ def gen_glossary():
                         % (c['k'], esc(t['a']), esc(t['e']), esc(t['da']), esc(t['de'])))
         body.append('</tbody></table></div>')
     body.append(JS)
-    out = B.page('قاموس مصطلحات CIA عربي وإنجليزي — إتقان CFA · FMVA',
-                 'قاموس مصطلحات المراجعة الداخلية لشهادة CIA: تعريف عربي وإنجليزي لأكثر من ٨٠ مصطلحًا في الحوكمة والمخاطر والضوابط والغش والتقنية.',
+    out = B.page('قاموس مصطلحات CFA عربي وإنجليزي — إتقان CFA · FMVA',
+                 'قاموس مصطلحات المراجعة الداخلية لشهادة CFA: تعريف عربي وإنجليزي لأكثر من ٨٠ مصطلحًا في الحوكمة والمخاطر والضوابط والغش والتقنية.',
                  SITE + '/glossary.html', ''.join(body))
     p = os.path.join(ROOT, 'glossary.html')
     open(p, 'w', encoding='utf-8').write(out)

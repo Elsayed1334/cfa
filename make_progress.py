@@ -174,7 +174,7 @@ def gen_progress():
                 '<p><button class="pbtn" id="reset" type="button"><span class="ar">مسح كل بيانات التقدم</span><span class="en">Erase all progress data</span></button></p></section>')
     body.append('<script>window.CIA_TOPICS=' + data + ';</script>')
     body.append(JS)
-    out = B.page('تقدمي — إتقان CFA · FMVA', 'متابعة تقدمك في دراسة CIA: المواضيع المقروءة، نتائج المحاكي، وأضعف المجالات — محفوظة في متصفحك.', SITE + '/progress.html', ''.join(body))
+    out = B.page('تقدمي — إتقان CFA · FMVA', 'متابعة تقدمك في دراسة CFA: المواضيع المقروءة، نتائج المحاكي، وأضعف المجالات — محفوظة في متصفحك.', SITE + '/progress.html', ''.join(body))
     open(os.path.join(ROOT, 'progress.html'), 'w', encoding='utf-8').write(out)
     print('progress.html', os.path.getsize(os.path.join(ROOT, 'progress.html')))
 

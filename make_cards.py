@@ -76,7 +76,7 @@ def gen_cards():
     body.append('<script>window.CIA_TERMS=' + json.dumps(terms, ensure_ascii=False) + ';</script>')
     body.append(JS)
     out = B.page('بطاقات المراجعة والاختبار السريع — إتقان CFA · FMVA',
-                 'بطاقات مصطلحات CIA عربي/إنجليزي واختبار سريع من عشرة أسئلة بإجابات مشروحة، يعمل في المتصفح بلا حساب.',
+                 'بطاقات مصطلحات CFA عربي/إنجليزي واختبار سريع من عشرة أسئلة بإجابات مشروحة، يعمل في المتصفح بلا حساب.',
                  SITE + '/cards.html', ''.join(body))
     p = os.path.join(ROOT, 'cards.html')
     open(p, 'w', encoding='utf-8').write(out)

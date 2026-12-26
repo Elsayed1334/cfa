@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""صفحة الأسئلة الشائعة عن شهادة CIA + بيانات منظمة FAQPage."""
+"""صفحة الأسئلة الشائعة عن شهادة CFA + بيانات منظمة FAQPage."""
 import os, sys, json, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build as B
@@ -12,9 +12,9 @@ def esc(t): return html.escape(str(t), quote=False)
 
 # (سؤال عربي، سؤال إنجليزي، جواب عربي (HTML)، جواب إنجليزي (HTML), نص الجواب للإنجليزية للبيانات المنظمة)
 Q = [
- ("ما شهادة CIA ومن يمنحها؟",
-  "What is the CIA and who awards it?",
-  "شهادة المراجع الداخلي المعتمد (CIA) شهادة مهنية في المراجعة الداخلية تمنحها جمعية المراجعين الداخليين (IIA). تتكون من ثلاثة أجزاء كلها أسئلة اختيار من متعدد على الحاسب.",
+ ("ما شهادة CFA ومن يمنحها؟",
+  "What is the CFA and who awards it?",
+  "شهادة المحلل المالي المعتمد (CIA) شهادة مهنية في المراجعة الداخلية تمنحها جمعية المراجعين الداخليين (IIA). تتكون من ثلاثة أجزاء كلها أسئلة اختيار من متعدد على الحاسب.",
   "The Certified Internal Auditor (CIA) is the professional internal audit credential awarded by The Institute of Internal Auditors (IIA). It has three parts, all multiple-choice on computer."),
  ("ما شروط الأهلية للشهادة؟",
   "What are the eligibility requirements?",
@@ -26,8 +26,8 @@ Q = [
   "Yes. You can sit the exam before completing the experience, then verify the experience in CCMS after passing all three parts. The certification is not granted before that verification."),
  ("كم رسوم الطلب ورسوم كل جزء؟",
   "What are the application and part fees?",
-  "رسم طلب CIA: ١٢٠ دولارًا للأعضاء و٢٤٠ لغير الأعضاء. الجزء الأول: ٣١٠ دولارات للأعضاء و٤٤٥ لغير الأعضاء. الجزء الثاني: ٢٨٠ و٤١٥. الجزء الثالث: ٢٨٠ و٤١٥. رسم إعادة الجدولة ٧٥ دولارًا، وتمديد أهلية البرنامج ١٢ شهرًا ٢٧٥ دولارًا، وتجديد الشهادة ٣٠ دولارًا للأعضاء و١٢٠ لغير الأعضاء.",
-  "The CIA application fee is USD 120 for members and 240 for non-members. Part 1 is USD 310 member and 445 non-member; Part 2 is 280 and 415; Part 3 is 280 and 415. Rescheduling costs USD 75, a 12-month program eligibility extension USD 275, and renewal USD 30 for members and 120 for non-members."),
+  "رسم طلب CFA: ١٢٠ دولارًا للأعضاء و٢٤٠ لغير الأعضاء. الجزء الأول: ٣١٠ دولارات للأعضاء و٤٤٥ لغير الأعضاء. الجزء الثاني: ٢٨٠ و٤١٥. الجزء الثالث: ٢٨٠ و٤١٥. رسم إعادة الجدولة ٧٥ دولارًا، وتمديد أهلية البرنامج ١٢ شهرًا ٢٧٥ دولارًا، وتجديد الشهادة ٣٠ دولارًا للأعضاء و١٢٠ لغير الأعضاء.",
+  "The CFA application fee is USD 120 for members and 240 for non-members. Part 1 is USD 310 member and 445 non-member; Part 2 is 280 and 415; Part 3 is 280 and 415. Rescheduling costs USD 75, a 12-month program eligibility extension USD 275, and renewal USD 30 for members and 120 for non-members."),
  ("هل هذه الرسوم ثابتة؟",
   "Are these fees stable?",
   "لا. أعلنت IIA أن الرسوم ستتغير بدءًا من ٤ يناير ٢٠٢٧، والأرقام أعلاه هي المنشورة على موقعها في ٢٥ ديسمبر ٢٠٢٦. راجع صفحة الرسوم الرسمية قبل الدفع.",
@@ -91,22 +91,22 @@ Q = [
  ("كيف أُجدد الشهادة بعد الحصول عليها؟",
   "How do I renew the certification afterwards?",
   "التجديد سنوي: ٣٠ دولارًا للأعضاء و١٢٠ لغير الأعضاء، مع استيفاء متطلبات التعليم المهني المستمر التي تحددها IIA. تفاصيل الساعات وشروط الإبلاغ على موقع IIA.",
-  "Renewal is annual: USD 30 for members and 120 for non-members, along with the continuing professional education requirements the IIA sets. Hour requirements and reporting rules are on the IIA site."),
- ("هل محتوى الموقع مترجم من مواد IIA أو غيرها؟",
-  "Is the site content translated from IIA or other publishers’ material?",
-  "لا. المحتوى من تأليفنا ومبني على المناهج الرسمية المعلنة، مع الإشارة إلى المصدر عند ذكر رقم رسمي. لا ننسخ مواد IIA أو Gleim أو Becker أو Wiley أو Surgent ولا نعيد نشرها.",
-  "No. The content is written by us from the published syllabi, with sources cited whenever an official figure appears. We do not copy or republish material from the IIA, Gleim, Becker, Wiley or Surgent."),
+  "Renewal is annual: USD 30 for members and 120 for non-members, along with the continuing professional education requirements CFA Institute sets. Hour requirements and reporting rules are on CFA Institute site."),
+ ("هل محتوى الموقع مترجم من مواد CFA Institute أو غيرها؟",
+  "Is the site content translated from CFA Institute or other publishers’ material?",
+  "لا. المحتوى من تأليفنا ومبني على المناهج الرسمية المعلنة، مع الإشارة إلى المصدر عند ذكر رقم رسمي. لا ننسخ مواد CFA Institute أو Gleim أو Becker أو Wiley أو Surgent ولا نعيد نشرها.",
+  "No. The content is written by us from the published syllabi, with sources cited whenever an official figure appears. We do not copy or republish material from CFA Institute, Gleim, Becker, Wiley or Surgent."),
  ("هل يمكن الاعتماد على أرقام الموقع في القرار؟",
   "Can I rely on the site’s figures for a decision?",
   "الأرقام الرسمية في صفحات الرسوم والامتحان منقولة من موقع IIA ومؤرخة بتاريخ التحقق، لكنها تتغير. قبل أي دفع راجع صفحة الرسوم على theiia.org أو نظام CCMS، فهي المرجع النهائي.",
-  "The official figures on the fees and exam pages are taken from the IIA site and dated when verified, but they change. Before paying anything, check the pricing page on theiia.org or CCMS, which are the final authority."),
+  "The official figures on the fees and exam pages are taken from CFA Institute site and dated when verified, but they change. Before paying anything, check the pricing page on theiia.org or CCMS, which are the final authority."),
 ]
 
 def gen_faq():
     body = []
-    body.append('<h1><span class="ar">الأسئلة الشائعة عن شهادة CIA</span><span class="en">CIA frequently asked questions</span></h1>')
+    body.append('<h1><span class="ar">الأسئلة الشائعة عن شهادة CFA</span><span class="en">CFA frequently asked questions</span></h1>')
     body.append('<p class="sub"><span class="ar">أجوبة مباشرة عن الأهلية والرسوم والمواعيد والدرجات واللغة العربية وإعادة الاختبار، بلا حشو. الأرقام الرسمية منقولة من موقع IIA في ٢٥ ديسمبر ٢٠٢٦.</span>'
-                '<span class="en">Direct answers on eligibility, fees, dates, scores, the Arabic exam and retakes. Official figures are taken from the IIA site on 25 December 2026.</span></p>')
+                '<span class="en">Direct answers on eligibility, fees, dates, scores, the Arabic exam and retakes. Official figures are taken from CFA Institute site on 25 December 2026.</span></p>')
     body.append('<div class="chips">' + ''.join(
         '<a class="chip" href="#f%d">%d</a>' % (i, i) for i in range(1, len(Q) + 1)) +
         '<a class="chip" href="pdfs/faq.pdf" target="_blank" rel="noopener"><span class="ar">تحميل PDF</span><span class="en">Download PDF</span></a></div>')
@@ -125,8 +125,8 @@ def gen_faq():
         } for (qa, qe, aa, ae) in Q]
     }
     body.append('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>')
-    out = B.page('الأسئلة الشائعة عن شهادة CIA — إتقان CFA · FMVA',
-                 'أجوبة عن أشهر أسئلة شهادة المراجع الداخلي المعتمد CIA: الأهلية، الرسوم، المواعيد، درجة النجاح، الاختبار بالعربية، وإعادة الاختبار.',
+    out = B.page('الأسئلة الشائعة عن شهادة CFA — إتقان CFA · FMVA',
+                 'أجوبة عن أشهر أسئلة شهادة المحلل المالي المعتمد CFA: الأهلية، الرسوم، المواعيد، درجة النجاح، الاختبار بالعربية، وإعادة الاختبار.',
                  SITE + '/faq.html', ''.join(body))
     p = os.path.join(ROOT, 'faq.html')
     open(p, 'w', encoding='utf-8').write(out)
