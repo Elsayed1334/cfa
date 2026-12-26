@@ -1,0 +1,569 @@
+{
+ "slug": "cf1-65",
+ "crumb_ar": "المستوى الأول · إدارة المحافظ",
+ "crumb_en": "Level I · Portfolio management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأهداف والقيود",
+   "Objectives and constraints"
+  ],
+  [
+   "أنواع المستثمرين",
+   "Investor types"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "إدارة المحفظة تبدأ بالمستثمر لا بالورقة المالية: من هو، وما أهدافه، وما قيوده، وما مخاطرته المقبولة. ثم تُبنى المحفظة على هذا الأساس."
+    },
+    {
+     "type": "p",
+     "t": "والوثيقة التي تجمع ذلك هي بيان السياسة الاستثمارية (IPS): أهداف العائد والمخاطرة، والقيود، والمعايير، والمراجعة."
+    },
+    {
+     "type": "note",
+     "t": "بدون IPS مكتوبة يصبح القرار مزاجيًا، ويصعب تقييم الأداء لأنه بلا معيار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Portfolio management starts with the investor: objectives, constraints and risk tolerance, captured in an investment policy statement."
+    },
+    {
+     "type": "note",
+     "t": "Without an IPS, decisions drift and performance has no benchmark."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأهداف والقيود",
+   "h_en": "Objectives and constraints",
+   "ar": [
+    {
+     "type": "table",
+     "title": "العنصر",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "المعنى",
+       "مثال"
+      ],
+      [
+       "عائد مطلوب",
+       "هدف العائد",
+       "نمو فوق التضخم"
+      ],
+      [
+       "تحمل المخاطرة",
+       "القدرة والرغبة",
+       "أقل تقلبًا"
+      ],
+      [
+       "السيولة",
+       "حاجة نقدية",
+       "مصروف قريب"
+      ],
+      [
+       "الأفق الزمني",
+       "مدة الاستثمار",
+       "تقاعد بعد ٢٠ سنة"
+      ],
+      [
+       "الضريبة",
+       "أثر ضريبي",
+       "حساب معفى"
+      ],
+      [
+       "قانوني/تنظيمي",
+       "قيود إلزامية",
+       "حدود حيازة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القدرة على تحمل المخاطرة والرغبة فيها قد تختلفان: تُؤخذ الأقل عند التعارض ويُشرح الفرق للمستثمر."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Element",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "Meaning",
+       "Example"
+      ],
+      [
+       "Return objective",
+       "Target return",
+       "Growth above inflation"
+      ],
+      [
+       "Risk tolerance",
+       "Ability and willingness",
+       "Lower volatility"
+      ],
+      [
+       "Liquidity",
+       "Cash needs",
+       "Near-term expense"
+      ],
+      [
+       "Time horizon",
+       "Investment period",
+       "Retirement in 20 years"
+      ],
+      [
+       "Tax",
+       "Tax effect",
+       "Tax-exempt account"
+      ],
+      [
+       "Legal",
+       "Binding limits",
+       "Holding limits"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "When ability and willingness differ, use the lower and explain it."
+    }
+   ]
+  },
+  {
+   "h_ar": "أنواع المستثمرين",
+   "h_en": "Investor types",
+   "ar": [
+    {
+     "type": "table",
+     "title": "المستثمر",
+     "head": "",
+     "rows": [
+      [
+       "المستثمر",
+       "الأفق",
+       "التركيز"
+      ],
+      [
+       "فرد",
+       "بحسب العمر",
+       "أهداف شخصية"
+      ],
+      [
+       "بنك",
+       "قصير",
+       "سيولة وتنظيم"
+      ],
+      [
+       "شركة تأمين",
+       "طويل",
+       "مطابقة التزامات"
+      ],
+      [
+       "صندوق تقاعد",
+       "طويل جدًا",
+       "التزامات آجلة"
+      ],
+      [
+       "وقف",
+       "دائم",
+       "حفظ رأس المال الحقيقي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "صندوق التقاعد يواجه فجوة بين الأصول والالتزامات: تُقاس بالمدة لا بالعائد وحده."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Investor",
+     "head": "",
+     "rows": [
+      [
+       "Investor",
+       "Horizon",
+       "Focus"
+      ],
+      [
+       "Individual",
+       "Varies with age",
+       "Personal goals"
+      ],
+      [
+       "Bank",
+       "Short",
+       "Liquidity and regulation"
+      ],
+      [
+       "Insurer",
+       "Long",
+       "Liability matching"
+      ],
+      [
+       "Pension",
+       "Very long",
+       "Deferred liabilities"
+      ],
+      [
+       "Endowment",
+       "Perpetual",
+       "Real capital preservation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Pension funds measure funding gaps with duration."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "ابدأ بالأوراق",
+       "ابدأ بالمستثمر"
+      ],
+      [
+       "الرغبة = القدرة",
+       "قد تختلفان"
+      ],
+      [
+       "IPS شكلية",
+       "وثيقة تشغيلية"
+      ],
+      [
+       "كل المستثمرين متشابهون",
+       "أنواع مختلفة"
+      ],
+      [
+       "الأفق لا يؤثر",
+       "يحدد التوزيع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Start with securities",
+       "Start with the investor"
+      ],
+      [
+       "Willingness equals ability",
+       "They can differ"
+      ],
+      [
+       "The IPS is paperwork",
+       "It is an operating document"
+      ],
+      [
+       "All investors are alike",
+       "Types differ"
+      ],
+      [
+       "Horizon does not matter",
+       "It drives allocation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "إدارة المحافظ: نظرة عامة وبيان السياسة",
+  "sub": "المستوى الأول · إدارة المحافظ — أهداف العائد والمخاطرة، وقيود IPS (السيولة والأفق والضريبة والقانوني)، وأنواع المستثمرين.",
+  "tree": [
+   {
+    "t": "IPS",
+    "kids": [
+     "أهداف",
+     "قيود",
+     "معايير"
+    ]
+   },
+   {
+    "t": "قيود",
+    "kids": [
+     "سيولة",
+     "أفق",
+     "ضريبة",
+     "قانوني"
+    ]
+   },
+   {
+    "t": "مستثمرون",
+    "kids": [
+     "فرد",
+     "بنك",
+     "تأمين",
+     "تقاعد"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "إدارة المحفظة تبدأ بـ:",
+    "opts": [
+     "المستثمر",
+     "الورقة المالية",
+     "السوق",
+     "المؤشر"
+    ],
+    "a": 0,
+    "why": "ترتيب."
+   },
+   {
+    "q": "IPS تعني:",
+    "opts": [
+     "بيان السياسة الاستثمارية",
+     "مؤشر سعري",
+     "صندوق مؤشر",
+     "نسبة مخاطرة"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "تعارض القدرة والرغبة ⇒",
+    "opts": [
+     "الأقل",
+     "الأعلى",
+     "الوسط",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "قاعدة."
+   },
+   {
+    "q": "من قيود IPS:",
+    "opts": [
+     "السيولة",
+     "العائد",
+     "المخاطرة",
+     "المعيار"
+    ],
+    "a": 0,
+    "why": "قيود."
+   },
+   {
+    "q": "صندوق التقاعد أفقه:",
+    "opts": [
+     "طويل جدًا",
+     "قصير",
+     "يومي",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "التزامات."
+   },
+   {
+    "q": "بدون IPS:",
+    "opts": [
+     "يصعب تقييم الأداء",
+     "يزيد العائد",
+     "تنخفض المخاطرة",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "معيار."
+   },
+   {
+    "q": "البنك يركز على:",
+    "opts": [
+     "السيولة والتنظيم",
+     "النمو الطويل",
+     "المضاربة",
+     "السلع"
+    ],
+    "a": 0,
+    "why": "طبيعة."
+   },
+   {
+    "q": "الأفق الزمني يحدد:",
+    "opts": [
+     "التوزيع",
+     "الرسوم",
+     "الضريبة فقط",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "توزيع."
+   }
+  ]
+ },
+ "en": {
+  "title": "Portfolio management overview and the IPS",
+  "sub": "Level I, portfolio management - return and risk objectives, IPS constraints (liquidity, horizon, tax, legal), and investor types.",
+  "tree": [
+   {
+    "t": "IPS",
+    "kids": [
+     "Objectives",
+     "Constraints",
+     "Benchmarks"
+    ]
+   },
+   {
+    "t": "Constraints",
+    "kids": [
+     "Liquidity",
+     "Horizon",
+     "Tax",
+     "Legal"
+    ]
+   },
+   {
+    "t": "Investors",
+    "kids": [
+     "Individual",
+     "Bank",
+     "Insurer",
+     "Pension"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Portfolio management starts with:",
+    "opts": [
+     "the investor",
+     "the security",
+     "the market",
+     "the index"
+    ],
+    "a": 0,
+    "why": "Order."
+   },
+   {
+    "q": "IPS stands for:",
+    "opts": [
+     "investment policy statement",
+     "index price series",
+     "index fund",
+     "risk ratio"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "If ability and willingness conflict, use:",
+    "opts": [
+     "the lower",
+     "the higher",
+     "the average",
+     "neither"
+    ],
+    "a": 0,
+    "why": "Rule."
+   },
+   {
+    "q": "An IPS constraint is:",
+    "opts": [
+     "liquidity",
+     "return",
+     "risk",
+     "benchmark"
+    ],
+    "a": 0,
+    "why": "Constraints."
+   },
+   {
+    "q": "A pension fund horizon is:",
+    "opts": [
+     "very long",
+     "short",
+     "daily",
+     "zero"
+    ],
+    "a": 0,
+    "why": "Liabilities."
+   },
+   {
+    "q": "Without an IPS:",
+    "opts": [
+     "performance is hard to judge",
+     "returns rise",
+     "risk falls",
+     "nothing changes"
+    ],
+    "a": 0,
+    "why": "Benchmark."
+   },
+   {
+    "q": "A bank focuses on:",
+    "opts": [
+     "liquidity and regulation",
+     "long-term growth",
+     "speculation",
+     "commodities"
+    ],
+    "a": 0,
+    "why": "Nature."
+   },
+   {
+    "q": "The time horizon drives:",
+    "opts": [
+     "allocation",
+     "fees",
+     "tax only",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Allocation."
+   }
+  ]
+ }
+}

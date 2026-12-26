@@ -130,6 +130,9 @@ PARTS = [
      ('cf1-12','إدارة المحافظ: نظرة عامة وتخطيط وبناء','Portfolio management: an overview; basics of portfolio planning and construction'),
      ('cf1-66','التحيزات السلوكية للأفراد','The behavioral biases of individuals'),
      ('cf1-67','مقدمة في إدارة المخاطر','Introduction to risk management'),
+     ('cf1-65','إدارة المحافظ: نظرة عامة وبيان السياسة','Portfolio management overview and the IPS'),
+     ('cf1-66','المخاطرة والعائد للمحفظة والتنويع','Portfolio risk and return; diversification'),
+     ('cf1-67','CAPM وخط سوق الأوراق ومقاييس الأداء','CAPM, the SML and performance measures')
    ]},
   ]},
  {'n':2,'ar':'المستوى الثاني: التحليل والتقييم','en':'Level II: analysis and valuation','sections':[

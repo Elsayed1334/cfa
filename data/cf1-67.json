@@ -1,0 +1,527 @@
+{
+ "slug": "cf1-67",
+ "crumb_ar": "المستوى الأول · إدارة المحافظ",
+ "crumb_en": "Level I · Portfolio management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "مقاييس الأداء",
+   "Performance measures"
+  ],
+  [
+   "ألفا والأداء",
+   "Alpha and performance"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "خط سوق رأس المال يعبّر عن المخاطرة الكلية، وخط سوق الأوراق المالية (SML) يعبّر عن المخاطرة المنتظمة (بيتا). ولأن المستثمر يستطيع التنويع، فالتسعير يقوم على بيتا."
+    },
+    {
+     "type": "p",
+     "t": "وإذا كان العائد المتوقع أعلى من عائد SML فالسهم مقيم بأقل من قيمته، والعكس صحيح."
+    },
+    {
+     "type": "note",
+     "t": "SML أداة تسعير: العائد المتوقع = عائد بلا مخاطرة + β × علاوة السوق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The SML prices systematic risk through beta; a security above the line is undervalued."
+    },
+    {
+     "type": "note",
+     "t": "E(R) = Rf + beta x market premium."
+    }
+   ]
+  },
+  {
+   "h_ar": "مقاييس الأداء",
+   "h_en": "Performance measures",
+   "ar": [
+    {
+     "type": "table",
+     "title": "المقياس",
+     "head": "",
+     "rows": [
+      [
+       "المقياس",
+       "يقسم على",
+       "الاستخدام"
+      ],
+      [
+       "شارب",
+       "الانحراف المعياري",
+       "محفظة كاملة"
+      ],
+      [
+       "تريسنور",
+       "بيتا",
+       "محفظة منظمة"
+      ],
+      [
+       "جنسن (ألفا)",
+       "—",
+       "العائد فوق المتوقع"
+      ],
+      [
+       "نسبة المعلومات",
+       "التعقب",
+       "الإدارة النشطة"
+      ],
+      [
+       "M²",
+       "—",
+       "مقارنة معدلة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "شارب يستخدم المخاطرة الكلية، وتريسنور المخاطرة المنتظمة: اختيار المقياس يتبع نوع المحفظة."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Measure",
+     "head": "",
+     "rows": [
+      [
+       "Measure",
+       "Divides by",
+       "Use"
+      ],
+      [
+       "Sharpe",
+       "Standard deviation",
+       "Whole portfolio"
+      ],
+      [
+       "Treynor",
+       "Beta",
+       "Diversified portfolio"
+      ],
+      [
+       "Jensen alpha",
+       "-",
+       "Return above expected"
+      ],
+      [
+       "Information ratio",
+       "Tracking error",
+       "Active management"
+      ],
+      [
+       "M-squared",
+       "-",
+       "Adjusted comparison"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Sharpe uses total risk; Treynor systematic risk."
+    }
+   ]
+  },
+  {
+   "h_ar": "ألفا والأداء",
+   "h_en": "Alpha and performance",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الأداء",
+     "lines": [
+      [
+       "شارب = (عائد المحفظة − عائد بلا مخاطرة) ÷ الانحراف المعياري",
+       "مقياس"
+      ],
+      [
+       "تريسنور = (عائد المحفظة − عائد بلا مخاطرة) ÷ بيتا",
+       "مقياس"
+      ],
+      [
+       "ألفا = العائد الفعلي − العائد المتوقع من CAPM",
+       "مقياس"
+      ],
+      [
+       "مثال: فعلي ١٢٪ ومتوقع ١٠٪ ⇒ ألفا ٢٪",
+       "مثال"
+      ],
+      [
+       "ألفا موجب = أداء فوق المخاطرة",
+       "تفسير"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المثال محسوب: ١٢ − ١٠ = ٢٪."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Performance",
+     "lines": [
+      [
+       "Sharpe = (portfolio return - risk-free) / standard deviation",
+       "Measure"
+      ],
+      [
+       "Treynor = (portfolio return - risk-free) / beta",
+       "Measure"
+      ],
+      [
+       "Alpha = actual return - CAPM expected return",
+       "Measure"
+      ],
+      [
+       "Example: actual 12% and expected 10% gives alpha of 2%",
+       "Example"
+      ],
+      [
+       "Positive alpha means outperformance for the risk",
+       "Interpretation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "12 - 10 = 2%."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "SML يقيس المخاطرة الكلية",
+       "المنتظمة"
+      ],
+      [
+       "شارب يستخدم بيتا",
+       "الانحراف المعياري"
+      ],
+      [
+       "ألفا = العائد",
+       "فوق المتوقع"
+      ],
+      [
+       "أداء أعلى دائمًا أفضل",
+       "بحسب المخاطرة"
+      ],
+      [
+       "CML وSML واحد",
+       "مختلفان"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "The SML uses total risk",
+       "Systematic risk"
+      ],
+      [
+       "Sharpe uses beta",
+       "Standard deviation"
+      ],
+      [
+       "Alpha is the return",
+       "It is the excess"
+      ],
+      [
+       "Higher return is always better",
+       "Risk-adjusted"
+      ],
+      [
+       "CML and SML are the same",
+       "They differ"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "CAPM وخط سوق الأوراق ومقاييس الأداء",
+  "sub": "المستوى الأول · إدارة المحافظ — SML والبيتا، ومقاييس الأداء (شارب وتريسنور وجنسن ألفا ونسبة المعلومات)، وتفسير الألفا.",
+  "tree": [
+   {
+    "t": "SML",
+    "kids": [
+     "بيتا",
+     "علاوة السوق"
+    ]
+   },
+   {
+    "t": "مقاييس",
+    "kids": [
+     "شارب",
+     "تريسنور",
+     "ألفا"
+    ]
+   },
+   {
+    "t": "تفسير",
+    "kids": [
+     "فوق/تحت التقييم"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "SML يعبّر عن المخاطرة:",
+    "opts": [
+     "المنتظمة",
+     "الكلية",
+     "غير المنتظمة",
+     "السيولة"
+    ],
+    "a": 0,
+    "why": "بيتا."
+   },
+   {
+    "q": "شارب يقسم على:",
+    "opts": [
+     "الانحراف المعياري",
+     "بيتا",
+     "العائد",
+     "التعقب"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "تريسنور يقسم على:",
+    "opts": [
+     "بيتا",
+     "الانحراف المعياري",
+     "العائد",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "فعلي ١٢٪ ومتوقع ١٠٪ ⇒ ألفا:",
+    "opts": [
+     "٢٪",
+     "١٠٪",
+     "١٢٪",
+     "−٢٪"
+    ],
+    "a": 0,
+    "why": "١٢−١٠."
+   },
+   {
+    "q": "سهم فوق SML:",
+    "opts": [
+     "مقيم بأقل من قيمته",
+     "مقيم بأعلى",
+     "عادل",
+     "بلا مخاطرة"
+    ],
+    "a": 0,
+    "why": "تفسير."
+   },
+   {
+    "q": "ألفا موجب يعني:",
+    "opts": [
+     "أداء فوق المخاطرة",
+     "مخاطرة أعلى",
+     "عائد أعلى فقط",
+     "خطأ حسابي"
+    ],
+    "a": 0,
+    "why": "تفسير."
+   },
+   {
+    "q": "المقياس المناسب لمحفظة منظمة:",
+    "opts": [
+     "تريسنور",
+     "شارب",
+     "التعقب",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "بيتا."
+   },
+   {
+    "q": "CML وSML:",
+    "opts": [
+     "مختلفان",
+     "متطابقان",
+     "لا علاقة",
+     "كلاهما للمخاطرة الكلية"
+    ],
+    "a": 0,
+    "why": "تمييز."
+   }
+  ]
+ },
+ "en": {
+  "title": "CAPM, the SML and performance measures",
+  "sub": "Level I, portfolio management - the SML and beta, performance measures (Sharpe, Treynor, Jensen alpha, information ratio), and interpreting alpha.",
+  "tree": [
+   {
+    "t": "SML",
+    "kids": [
+     "Beta",
+     "Market premium"
+    ]
+   },
+   {
+    "t": "Measures",
+    "kids": [
+     "Sharpe",
+     "Treynor",
+     "Alpha"
+    ]
+   },
+   {
+    "t": "Interpretation",
+    "kids": [
+     "Over/undervalued"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The SML prices:",
+    "opts": [
+     "systematic risk",
+     "total risk",
+     "unsystematic risk",
+     "liquidity"
+    ],
+    "a": 0,
+    "why": "Beta."
+   },
+   {
+    "q": "Sharpe divides by:",
+    "opts": [
+     "standard deviation",
+     "beta",
+     "return",
+     "tracking error"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Treynor divides by:",
+    "opts": [
+     "beta",
+     "standard deviation",
+     "return",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Actual 12% and expected 10% gives alpha of:",
+    "opts": [
+     "2%",
+     "10%",
+     "12%",
+     "-2%"
+    ],
+    "a": 0,
+    "why": "12-10."
+   },
+   {
+    "q": "A security above the SML is:",
+    "opts": [
+     "undervalued",
+     "overvalued",
+     "fairly valued",
+     "risk-free"
+    ],
+    "a": 0,
+    "why": "Interpretation."
+   },
+   {
+    "q": "Positive alpha means:",
+    "opts": [
+     "outperformance for the risk",
+     "more risk",
+     "more return only",
+     "an error"
+    ],
+    "a": 0,
+    "why": "Interpretation."
+   },
+   {
+    "q": "The measure for a diversified portfolio is:",
+    "opts": [
+     "Treynor",
+     "Sharpe",
+     "tracking error",
+     "none"
+    ],
+    "a": 0,
+    "why": "Beta."
+   },
+   {
+    "q": "The CML and SML are:",
+    "opts": [
+     "different",
+     "identical",
+     "unrelated",
+     "both total risk"
+    ],
+    "a": 0,
+    "why": "Distinction."
+   }
+  ]
+ }
+}

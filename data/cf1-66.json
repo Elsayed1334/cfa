@@ -1,0 +1,477 @@
+{
+ "slug": "cf1-66",
+ "crumb_ar": "المستوى الأول · إدارة المحافظ",
+ "crumb_en": "Level I · Portfolio management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ],
+  [
+   "الحدود الكفؤة",
+   "Efficient frontier"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عائد المحفظة هو المتوسط المرجح لعوائد أصولها. أما مخاطرتها فليست المتوسط المرجح للمخاطر: الارتباط بين الأصول يخفضها."
+    },
+    {
+     "type": "p",
+     "t": "ولهذا التنويع يعمل: كلما انخفض الارتباط اقتربت مخاطرة المحفظة من الصفر النظري عند تعدد الأصول."
+    },
+    {
+     "type": "note",
+     "t": "التنويع يخفض المخاطرة غير المنتظمة، ولا يلغي المخاطرة السوقية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Portfolio return is the weighted average of asset returns; portfolio risk is not, because correlation reduces it."
+    },
+    {
+     "type": "note",
+     "t": "Diversification removes unsystematic risk only."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المحفظة",
+     "lines": [
+      [
+       "عائد المحفظة = Σ وزن × عائد",
+       "تعريف"
+      ],
+      [
+       "تباين محفظة من أصلين = w١²σ١² + w٢²σ٢² + ٢w١w٢ρσ١σ٢",
+       "مخاطرة"
+      ],
+      [
+       "ρ = ١ ⇒ لا فائدة تنويع",
+       "حالة"
+      ],
+      [
+       "ρ = −١ ⇒ إمكان إلغاء المخاطرة",
+       "حالة"
+      ],
+      [
+       "مثال: وزن ٥٠٪ لكل أصل ⇒ عائد = متوسط العائدين",
+       "مثال"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الارتباط −١ يسمح بمحفظة بلا مخاطرة نظريًا، وهو نادر عمليًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Portfolio",
+     "lines": [
+      [
+       "Portfolio return = sum of weight x return",
+       "Definition"
+      ],
+      [
+       "Two-asset variance = w1^2 s1^2 + w2^2 s2^2 + 2 w1 w2 rho s1 s2",
+       "Risk"
+      ],
+      [
+       "Rho of 1 means no diversification benefit",
+       "Case"
+      ],
+      [
+       "Rho of -1 can eliminate risk",
+       "Case"
+      ],
+      [
+       "Example: equal weights give the average return",
+       "Example"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A perfect -1 correlation can eliminate risk in theory."
+    }
+   ]
+  },
+  {
+   "h_ar": "الحدود الكفؤة",
+   "h_en": "Efficient frontier",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الحدود الكفؤة هي مجموعة المحافظ التي تعطي أعلى عائد لكل مستوى مخاطرة. وأي محفظة تحتها غير كفؤة."
+    },
+    {
+     "type": "p",
+     "t": "وإضافة أصل بلا مخاطرة تنتج خط سوق رأس المال (CML)، ونقطة التماس هي محفظة السوق."
+    },
+    {
+     "type": "note",
+     "t": "المحفظة الكفؤة لا تُحدَّد بالعائد وحده ولا بالمخاطرة وحدها، بل بالعلاقة بينهما."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The efficient frontier holds portfolios with the highest return for each risk level; adding a risk-free asset gives the capital market line."
+    },
+    {
+     "type": "note",
+     "t": "Efficiency is a return-risk relationship."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "مخاطرة المحفظة = متوسط المخاطر",
+       "أقل بالارتباط"
+      ],
+      [
+       "التنويع يلغي كل مخاطرة",
+       "غير المنتظمة فقط"
+      ],
+      [
+       "ρ = ١ مفيد",
+       "لا فائدة"
+      ],
+      [
+       "الحدود الكفؤة = كل المحافظ",
+       "أفضلها فقط"
+      ],
+      [
+       "العائد المرجح يحتاج ارتباطًا",
+       "لا يحتاج"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Portfolio risk is the average",
+       "Lower via correlation"
+      ],
+      [
+       "Diversification removes all risk",
+       "Only unsystematic"
+      ],
+      [
+       "Rho of 1 helps",
+       "It adds nothing"
+      ],
+      [
+       "The frontier is all portfolios",
+       "Only the best"
+      ],
+      [
+       "Weighted return needs correlation",
+       "It does not"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المخاطرة والعائد للمحفظة والتنويع",
+  "sub": "المستوى الأول · إدارة المحافظ — العائد المرجح، وتباين المحفظة والارتباط، وأثر التنويع على المخاطرة، والحدود الكفؤة وخط سوق رأس المال.",
+  "tree": [
+   {
+    "t": "عائد",
+    "kids": [
+     "مرجح"
+    ]
+   },
+   {
+    "t": "مخاطرة",
+    "kids": [
+     "ارتباط",
+     "تباين"
+    ]
+   },
+   {
+    "t": "تنويع",
+    "kids": [
+     "منتظم",
+     "غير منتظم"
+    ]
+   },
+   {
+    "t": "حدود",
+    "kids": [
+     "كفؤة",
+     "CML"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "عائد المحفظة =",
+    "opts": [
+     "متوسط مرجح",
+     "متوسط بسيط",
+     "أعلى عائد",
+     "أقل عائد"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "ρ = ١ يعني:",
+    "opts": [
+     "لا فائدة تنويع",
+     "إلغاء المخاطرة",
+     "مخاطرة صفر",
+     "عائد أعلى"
+    ],
+    "a": 0,
+    "why": "حالة."
+   },
+   {
+    "q": "ρ = −١ يسمح بـ:",
+    "opts": [
+     "إلغاء المخاطرة نظريًا",
+     "زيادة المخاطرة",
+     "لا أثر",
+     "عائد صفر"
+    ],
+    "a": 0,
+    "why": "حالة."
+   },
+   {
+    "q": "التنويع يلغي:",
+    "opts": [
+     "المخاطرة غير المنتظمة",
+     "السوقية",
+     "كل المخاطرة",
+     "العائد"
+    ],
+    "a": 0,
+    "why": "نوع."
+   },
+   {
+    "q": "الحدود الكفؤة تعطي:",
+    "opts": [
+     "أعلى عائد لمستوى مخاطرة",
+     "أقل عائد",
+     "أعلى مخاطرة",
+     "كل المحافظ"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "CML تنتج من إضافة:",
+    "opts": [
+     "أصل بلا مخاطرة",
+     "أصل عالي المخاطرة",
+     "سهم واحد",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "مخاطرة المحفظة مقارنة بمتوسط مخاطر الأصول:",
+    "opts": [
+     "أقل بالارتباط",
+     "أعلى",
+     "مساوية",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "ارتباط."
+   },
+   {
+    "q": "محفظة تحت الحدود الكفؤة:",
+    "opts": [
+     "غير كفؤة",
+     "كفؤة",
+     "أفضل",
+     "بلا مخاطرة"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   }
+  ]
+ },
+ "en": {
+  "title": "Portfolio risk and return; diversification",
+  "sub": "Level I, portfolio management - weighted return, portfolio variance and correlation, the effect of diversification, the efficient frontier and the CML.",
+  "tree": [
+   {
+    "t": "Return",
+    "kids": [
+     "Weighted"
+    ]
+   },
+   {
+    "t": "Risk",
+    "kids": [
+     "Correlation",
+     "Variance"
+    ]
+   },
+   {
+    "t": "Diversification",
+    "kids": [
+     "Systematic",
+     "Unsystematic"
+    ]
+   },
+   {
+    "t": "Frontier",
+    "kids": [
+     "Efficient",
+     "CML"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Portfolio return is:",
+    "opts": [
+     "a weighted average",
+     "a simple average",
+     "the highest return",
+     "the lowest return"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "A correlation of 1 means:",
+    "opts": [
+     "no diversification benefit",
+     "risk is eliminated",
+     "zero risk",
+     "higher return"
+    ],
+    "a": 0,
+    "why": "Case."
+   },
+   {
+    "q": "A correlation of -1 allows:",
+    "opts": [
+     "eliminating risk in theory",
+     "adding risk",
+     "no effect",
+     "zero return"
+    ],
+    "a": 0,
+    "why": "Case."
+   },
+   {
+    "q": "Diversification removes:",
+    "opts": [
+     "unsystematic risk",
+     "market risk",
+     "all risk",
+     "return"
+    ],
+    "a": 0,
+    "why": "Type."
+   },
+   {
+    "q": "The efficient frontier gives:",
+    "opts": [
+     "the highest return for a risk level",
+     "the lowest return",
+     "the highest risk",
+     "all portfolios"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "The CML comes from adding:",
+    "opts": [
+     "a risk-free asset",
+     "a high-risk asset",
+     "one stock",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Portfolio risk versus the average asset risk is:",
+    "opts": [
+     "lower via correlation",
+     "higher",
+     "equal",
+     "zero"
+    ],
+    "a": 0,
+    "why": "Correlation."
+   },
+   {
+    "q": "A portfolio below the frontier is:",
+    "opts": [
+     "inefficient",
+     "efficient",
+     "better",
+     "risk-free"
+    ],
+    "a": 0,
+    "why": "Definition."
+   }
+  ]
+ }
+}
