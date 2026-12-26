@@ -1,0 +1,520 @@
+{
+ "sections": [
+  {
+   "h_ar": "المعلومة الجوهرية غير المعلنة: الاختبار الثلاثي",
+   "h_en": "Material non-public information: the three-part test",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ليست كل معلومة داخلية محرّمة، ولا كل معلومة عامة مباحة. الاختبار ثلاثة شروط مجتمعة: أن تكون جوهرية (تغيّر قرار المستثمر)، وغير معلنة (لم يعرفها السوق)، وأن تكون مصدرها إخلال بواجب الثقة. أي شرط يسقط، يسقط التحريم."
+    },
+    {
+     "type": "table",
+     "title": "أمثلة تطبيقية",
+     "head": [
+      "المعلومة",
+      "جوهرية؟",
+      "معلنة؟",
+      "الحكم"
+     ],
+     "rows": [
+      [
+       "نتائج ربع سنوية قبل الإعلان",
+       "نعم",
+       "لا",
+       "محرّمة"
+      ],
+      [
+       "تقرير محلل منشور",
+       "نعم",
+       "نعم",
+       "مباحة"
+      ],
+      [
+       "خطة استحواذ في مرحلة التفاوض",
+       "نعم",
+       "لا",
+       "محرّمة"
+      ],
+      [
+       "ملاحظة عامة عن الطقس",
+       "لا",
+       "نعم",
+       "مباحة"
+      ],
+      [
+       "طلب عميل كبير لم يُعلن",
+       "يُقيَّم",
+       "لا",
+       "يُقيَّم بحذر"
+      ],
+      [
+       "معلومة من اجتماع عام مفتوح",
+       "نعم",
+       "نعم (بحكم العلنية)",
+       "مباحة (Mozaic)"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الاستنتاج من معلومات معلنة (Mosaic)"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "إذا جمعت معلومات معلنة وحلّلتها وخرجت باستنتاج، فالتداول مباح ولو لم يصل إليه غيرك.",
+      "الخطر يبدأ عندما يكون أحد مكوّنات التحليل معلومة داخلية.",
+      "لا تُبرَّر المعلومة الداخلية بأنها «جزء صغير» من التحليل.",
+      "التحليل المعلن لا يصبح محرّمًا لأن نتيجته دقيقة أو لأن السوق لم ينتبه بعد.",
+      "التوثيق: ما هي المصادر، ومتى عُرفت، ومن أين جاءت كل معلومة."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: حدود التحليل",
+     "lines": [
+      [
+       "محلل جمع بيانات مبيعات شهرية منشورة، وشحنات من شركة نقل عامة، وتعليقات إدارة علنية",
+       "مصادر"
+      ],
+      [
+       "استنتج تراجع الإيراد قبل الإعلان وتداول على أساسه",
+       "فعل"
+      ],
+      [
+       "الحكم: مباح، لأن كل المصادر معلنة والاستنتاج جهد المحلل",
+       "نتيجة"
+      ],
+      [
+       "لو أضاف رقمًا من محادثة مع مدير مالي لم يُعلن: يصبح محرّمًا",
+       "حد"
+      ],
+      [
+       "القاعدة: مصدر واحد داخلي يُفسد التحليل كله",
+       "حكم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: التحليل من المعلن مسموح، والاستفادة من الداخلي ممنوعة، والخلط بينهما هو الخطأ الذي يُعاقب عليه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Not every inside fact is prohibited and not every public fact is permitted. The test has three conditions together: material (it would change an investor's decision), non-public (the market does not know it), and obtained through a breach of a duty of trust. If any condition fails, the prohibition fails."
+    },
+    {
+     "type": "table",
+     "title": "Applied examples",
+     "head": [
+      "Information",
+      "Material?",
+      "Public?",
+      "Verdict"
+     ],
+     "rows": [
+      [
+       "Quarterly results before release",
+       "Yes",
+       "No",
+       "Prohibited"
+      ],
+      [
+       "A published analyst report",
+       "Yes",
+       "Yes",
+       "Permitted"
+      ],
+      [
+       "An acquisition plan under negotiation",
+       "Yes",
+       "No",
+       "Prohibited"
+      ],
+      [
+       "A general remark about the weather",
+       "No",
+       "Yes",
+       "Permitted"
+      ],
+      [
+       "A large unannounced client order",
+       "Assess",
+       "No",
+       "Assess with care"
+      ],
+      [
+       "Information from a public open meeting",
+       "Yes",
+       "Yes by its nature",
+       "Permitted (mosaic)"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Mosaic: concluding from public information"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "If you gather public information, analyse it and reach a conclusion, trading is permitted even if nobody else reached it.",
+      "The risk begins when one component of the analysis is inside information.",
+      "Inside information is not justified because it is 'a small part' of the analysis.",
+      "Public analysis does not become prohibited because its conclusion is accurate or the market has not noticed.",
+      "Documentation: the sources, when each was known, and where each fact came from."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: the limits of analysis",
+     "lines": [
+      [
+       "An analyst gathered published monthly sales data, shipments from a public carrier and public management remarks",
+       "Sources"
+      ],
+      [
+       "Concluded revenue was falling before the release and traded on it",
+       "Act"
+      ],
+      [
+       "Verdict: permitted, because every source was public and the conclusion was the analyst's work",
+       "Result"
+      ],
+      [
+       "Adding a figure from an unannounced conversation with the CFO makes it prohibited",
+       "Limit"
+      ],
+      [
+       "Rule: one inside source contaminates the whole analysis",
+       "Judgement"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: analysis from public information is allowed, use of inside information is not, and mixing the two is the error that gets punished."
+    }
+   ]
+  },
+  {
+   "h_ar": "التلاعب بالسوق: الأنواع وحدود التداول المشروع",
+   "h_en": "Market manipulation: types and the limits of legitimate trading",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التلاعب ليس «تداولًا مربحًا»، بل فعل يقصد به تضليل السوق. والنوعان الأساسيان: تلاعب بالمعلومات (نشر ما ليس صحيحًا)، وتلاعب بالمعاملات (إيهام السوق بحركة حقيقية)."
+    },
+    {
+     "type": "table",
+     "title": "الأنواع",
+     "head": [
+      "النوع",
+      "الصورة",
+      "لماذا ممنوع"
+     ],
+     "rows": [
+      [
+       "معلومات مضللة",
+       "نشر شائعة أو تعليق كاذب",
+       "السوق يقرر على أساس غير صحيح"
+      ],
+      [
+       "تثبيت السعر",
+       "تداولات متتالية لرفع السعر",
+       "يُوهم بطلب غير موجود"
+      ],
+      [
+       "ضغط السعر",
+       "بيع متتابع لخفض السعر",
+       "يُوهم بعرض غير موجود"
+      ],
+      [
+       "تداول بالوكالة المتقابلة",
+       "بيع وشراء بين حسابات مرتبطة",
+       "يخلق حجمًا وهميًا"
+      ],
+      [
+       "إغراق السوق",
+       "طلبات تُلغى قبل التنفيذ",
+       "يُوهم بسيولة غير موجودة"
+      ],
+      [
+       "تداول لحظي مفتوح/إغلاق",
+       "تداول قرب الإغلاق لتغيير السعر",
+       "يضلل مؤشرات الإغلاق"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "ما هو تداول مشروع ولو حرّك السعر"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "شراء كبير لأن التقييم منخفض: مشروع، ولو رفع السعر.",
+      "بيع كبير لأن المحفظة تحتاج سيولة: مشروع.",
+      "تداول على أساس تحليل معلن: مشروع.",
+      "الفرق بين المشروع والممنوع هو القصد والتضليل، لا حجم التداول ولا أثره.",
+      "لكن القصد يُستنتج من النمط: توقيت متكرر، حسابات مرتبطة، وإلغاءات متكررة.",
+      "الإفصاح عن مراكزك وحصصك يقلل الشبهة ويحمي السمعة."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: نمط يبدو تلاعبًا",
+     "lines": [
+      [
+       "حسابان مرتبطان يبيعان ويشتريان نفس الورقة في نفس الدقائق خمس مرات أسبوعيًا",
+       "نمط"
+      ],
+      [
+       "الحجم لا يغيّر السعر جوهريًا، لكن السجل يُظهر حركة غير معتادة",
+       "تحليل"
+      ],
+      [
+       "الاستنتاج: معاملات متقابلة لخلق نشاط وهمي",
+       "حكم"
+      ],
+      [
+       "الدفاع المحتمل: إعادة توازن محفظة — يحتاج توثيق قرار مسبق",
+       "دفاع"
+      ],
+      [
+       "الخلاصة: التوثيق المسبق هو ما يفرق بين الاستراتيجية والتلاعب",
+       "درس"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: السوق لا يُضلَّل بالقصد وحده، بل بالفعل. ومن يوثّق سببه قبل التداول يحمي نفسه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Manipulation is not 'profitable trading' but an act intended to mislead the market. The two basic forms: information-based (spreading what is not true) and transaction-based (creating a false impression of activity)."
+    },
+    {
+     "type": "table",
+     "title": "Types",
+     "head": [
+      "Type",
+      "Form",
+      "Why prohibited"
+     ],
+     "rows": [
+      [
+       "Misleading information",
+       "Spreading a rumour or a false comment",
+       "The market decides on wrong facts"
+      ],
+      [
+       "Price pegging",
+       "A series of trades lifting the price",
+       "Implies demand that does not exist"
+      ],
+      [
+       "Price pressure",
+       "Sequential selling to push the price down",
+       "Implies supply that does not exist"
+      ],
+      [
+       "Wash trades",
+       "Buying and selling between related accounts",
+       "Creates artificial volume"
+      ],
+      [
+       "Spoofing",
+       "Orders cancelled before execution",
+       "Implies liquidity that does not exist"
+      ],
+      [
+       "Marking the close",
+       "Trading near the close to move the price",
+       "Distorts closing benchmarks"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "What is legitimate even if it moves the price"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A large purchase because valuation is low: legitimate, even if it lifts the price.",
+      "A large sale because the portfolio needs liquidity: legitimate.",
+      "Trading on published analysis: legitimate.",
+      "The line between legitimate and prohibited is intent and deception, not size or price effect.",
+      "Intent is inferred from pattern: repeated timing, linked accounts, frequent cancellations.",
+      "Disclosing positions and holdings reduces suspicion and protects reputation."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a pattern that looks like manipulation",
+     "lines": [
+      [
+       "Two linked accounts buy and sell the same security within minutes five times a week",
+       "Pattern"
+      ],
+      [
+       "The size does not move the price materially, but the record shows unusual activity",
+       "Analysis"
+      ],
+      [
+       "Conclusion: wash trades to create artificial activity",
+       "Judgement"
+      ],
+      [
+       "Possible defence: portfolio rebalancing, which needs a documented prior decision",
+       "Defence"
+      ],
+      [
+       "Conclusion: prior documentation is what separates strategy from manipulation",
+       "Lesson"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: the market is not misled by intent alone but by the act. Whoever documents the reason before trading protects themselves."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "اختبارات",
+     "lines": [
+      [
+       "جوهرية = هل تغيّر المعلومة قرار المستثمر؟",
+       "شرط ١"
+      ],
+      [
+       "غير معلنة = هل يعرفها السوق؟",
+       "شرط ٢"
+      ],
+      [
+       "إخلال بواجب = هل المصدر مقيّد بسرية؟",
+       "شرط ٣"
+      ],
+      [
+       "التحريم = الشروط الثلاثة مجتمعة",
+       "نتيجة"
+      ],
+      [
+       "تلاعب = قصد التضليل + فعل يُحدثه",
+       "اختبار"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "معلومة داخلية واحدة تُفسد التحليل كله",
+       "قاعدة"
+      ],
+      [
+       "التحليل من المعلن مباح",
+       "قاعدة"
+      ],
+      [
+       "حجم التداول لا يحدد المشروعية",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح عن المركز يحمي السمعة",
+       "قاعدة"
+      ],
+      [
+       "توثيق السبب قبل التداول",
+       "قاعدة"
+      ],
+      [
+       "الاشتباه يُبلَّغ للمسؤول لا يُدار فرديًا",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة شروط وأربع كلمات: جوهرية، غير معلنة، إخلال، تضليل. من حفظها حلّ حالات النزاهة كلها."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Tests",
+     "lines": [
+      [
+       "Material = would it change an investor's decision?",
+       "Condition 1"
+      ],
+      [
+       "Non-public = does the market know it?",
+       "Condition 2"
+      ],
+      [
+       "Breach of duty = is the source bound by confidence?",
+       "Condition 3"
+      ],
+      [
+       "Prohibition = all three conditions together",
+       "Result"
+      ],
+      [
+       "Manipulation = intent to deceive plus an act that does so",
+       "Test"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "One inside fact contaminates the whole analysis",
+       "Rule"
+      ],
+      [
+       "Analysis from public information is permitted",
+       "Rule"
+      ],
+      [
+       "Trade size does not determine legitimacy",
+       "Rule"
+      ],
+      [
+       "Disclosing your position protects reputation",
+       "Rule"
+      ],
+      [
+       "Document the reason before trading",
+       "Rule"
+      ],
+      [
+       "Suspicion is escalated, not managed alone",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three conditions and four words: material, non-public, breach, deception. Holding these solves the integrity cases."
+    }
+   ]
+  }
+ ]
+}
