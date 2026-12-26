@@ -39,6 +39,8 @@ PARTS = [
      ('cf1-05','السياسة النقدية وأسعار الصرف وتدفقات رأس المال','Monetary policy; capital flows and the FX market; exchange rate calculations'),
      ('cf1-32','مقدمة في الجيوسياسة','Introduction to geopolitics'),
      ('cf1-04','التجارة الدولية والاقتصاد الكلي','International trade; microeconomics and macroeconomics'),
+     ('cf1-30','الدورات الاقتصادية','Understanding business cycles'),
+     ('cf1-31','السياسة المالية (المالية العامة)','Fiscal policy')
    ]},
    {'k':'D','ar':'تحليل القوائم المالية','en':'Financial statement analysis','pct':'11–14','topics':[
      ('cf1-33','مقدمة في تحليل القوائم المالية','Introduction to financial statement analysis'),

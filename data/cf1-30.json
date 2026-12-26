@@ -1,0 +1,681 @@
+{
+ "slug": "cf1-30",
+ "crumb_ar": "المستوى الأول · الاقتصاد",
+ "crumb_en": "Level I · Economics",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "مراحل الدورة وخصائصها",
+   "Phases and features"
+  ],
+  [
+   "المؤشرات",
+   "Indicators"
+  ],
+  [
+   "أثر الدورة على الاستثمار",
+   "Investing across the cycle"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الدورة الاقتصادية تذبذب في النشاط الكلي حول اتجاه نمو طويل الأجل: توسع، ثم قمة، ثم انكماش، ثم قاع، ثم توسع. والاستثمار يحتاج معرفة أين نحن في الدورة لا التنبؤ الدقيق بنهايتها."
+    },
+    {
+     "type": "p",
+     "t": "والأدوات: مؤشرات متقدمة تنبئ، ومتزامنة تصف الحاضر، ومتأخرة تؤكد. وخلط الأنواع هو أكثر خطأ في هذا الباب."
+    },
+    {
+     "type": "note",
+     "t": "ثلاثية: متقدم ينبئ، متزامن يصف، متأخر يؤكد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The business cycle is fluctuation of aggregate activity around a long-run growth trend: expansion, peak, contraction, trough."
+    },
+    {
+     "type": "note",
+     "t": "Leading, coincident, lagging."
+    }
+   ]
+  },
+  {
+   "h_ar": "مراحل الدورة وخصائصها",
+   "h_en": "Phases and features",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في التوسع يزيد الإنتاج والتوظيف والأرباح والأسعار. وفي القمة يضيق العرض ويظهر التضخم وتشد السياسة. وفي الانكماش تضعف الطلب وترتفع البطالة. وفي القاع تنخفض الفائدة ويبدأ التعافي."
+    },
+    {
+     "type": "table",
+     "title": "المرحلة",
+     "head": "",
+     "rows": [
+      [
+       "المرحلة",
+       "ما يظهر",
+       "ملاحظة"
+      ],
+      [
+       "توسع",
+       "إنتاج وتوظيف وأرباح",
+       "تضخم لاحق"
+      ],
+      [
+       "قمة",
+       "تضخم وتشديد",
+       "حدود الطاقة"
+      ],
+      [
+       "انكماش",
+       "بطالة وضعف طلب",
+       "مخزون راكد"
+      ],
+      [
+       "قاع",
+       "فائدة منخفضة",
+       "بداية تعافٍ"
+      ],
+      [
+       "عمق الانكماش",
+       "حدة وسرعة",
+       "يختلف بين الدورات"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولا تتشابه الدورات: بعضها عميق وقصير وبعضها طويل وضعيف، والعمق يتأثر بالقطاع المسبب وبالسياسات."
+    },
+    {
+     "type": "note",
+     "t": "المرحلة تُقرأ من مجموعة مؤشرات لا من مؤشر واحد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Expansion lifts output, employment, profits and prices; the peak brings inflation and tightening; contraction weakens demand and lifts unemployment; the trough brings low rates and recovery."
+    },
+    {
+     "type": "table",
+     "title": "Phase",
+     "head": "",
+     "rows": [
+      [
+       "Phase",
+       "Shows",
+       "Note"
+      ],
+      [
+       "Expansion",
+       "Output, jobs, profits",
+       "Later inflation"
+      ],
+      [
+       "Peak",
+       "Inflation and tightening",
+       "Capacity limits"
+      ],
+      [
+       "Contraction",
+       "Unemployment, weak demand",
+       "Inventory builds"
+      ],
+      [
+       "Trough",
+       "Low rates",
+       "Recovery begins"
+      ],
+      [
+       "Depth",
+       "Severity and speed",
+       "Varies"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Read the phase from a set of indicators."
+    }
+   ]
+  },
+  {
+   "h_ar": "المؤشرات",
+   "h_en": "Indicators",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المؤشرات المتقدمة تتغير قبل النشاط (طلبات إعانة البطالة، تصاريح البناء، الطلبات الجديدة، منحنى الفائدة، ثقة المستهلك). والمتزامنة تتغير معه (الإنتاج الصناعي، الدخل الشخصي الحقيقي، المبيعات). والمتأخرة تتغير بعده (معدل البطالة، تضخم الأجور، مخزونات الأعمال)."
+    },
+    {
+     "type": "table",
+     "title": "النوع",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "أمثلة",
+       "الاستخدام"
+      ],
+      [
+       "متقدم",
+       "تصاريح بناء، طلبات إعانة، منحنى الفائدة",
+       "تنبؤ"
+      ],
+      [
+       "متزامن",
+       "إنتاج صناعي، دخل حقيقي، مبيعات",
+       "وصف"
+      ],
+      [
+       "متأخر",
+       "بطالة، تضخم أجور، مخزون",
+       "تأكيد"
+      ],
+      [
+       "دورات الائتمان",
+       "نمو الائتمان وشروط الإقراض",
+       "تضخم الدورة"
+      ],
+      [
+       "دورة الإسكان",
+       "أسعار وبناء",
+       "حساسية للفائدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "البطالة مؤشر متأخر لا متزامن: هذا سؤال متكرر في المستوى الأول."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Leading indicators move before activity, coincident with it, and lagging after it."
+    },
+    {
+     "type": "table",
+     "title": "Type",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "Examples",
+       "Use"
+      ],
+      [
+       "Leading",
+       "Building permits, claims, yield curve",
+       "Forecast"
+      ],
+      [
+       "Coincident",
+       "Industrial production, real income, sales",
+       "Describe"
+      ],
+      [
+       "Lagging",
+       "Unemployment, wage inflation, inventories",
+       "Confirm"
+      ],
+      [
+       "Credit cycle",
+       "Credit growth and lending standards",
+       "Amplifies"
+      ],
+      [
+       "Housing cycle",
+       "Prices and construction",
+       "Rate sensitive"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Unemployment is lagging, not coincident."
+    }
+   ]
+  },
+  {
+   "h_ar": "أثر الدورة على الاستثمار",
+   "h_en": "Investing across the cycle",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قطاعات تتفوق في مراحل معينة: الاستهلاك الأساسي في الانكماش، والدورات الحساسة للاقتصاد في التعافي، والسلع في التضخم. والتنويع بين القطاعات يقلل أثر الخطأ في توقيت الدورة."
+    },
+    {
+     "type": "table",
+     "title": "المرحلة",
+     "head": "",
+     "rows": [
+      [
+       "المرحلة",
+       "قطاعات غالبًا أقوى",
+       "ملاحظة"
+      ],
+      [
+       "انكماش",
+       "استهلاك أساسي وصحي",
+       "طلب ثابت"
+      ],
+      [
+       "تعافٍ",
+       "صناعة ومواد وتجزئة",
+       "حساسية للنمو"
+      ],
+      [
+       "تضخم",
+       "سلع وأصول حقيقية",
+       "تحوط"
+      ],
+      [
+       "تشديد نقدي",
+       "دفاعي وتوزيعات",
+       "فائدة أعلى"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "لا تبنِ القرار على مرحلة واحدة: التنويع يحمي من خطأ التوقيت."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Some sectors lead in certain phases: staples in contraction, cyclicals in recovery, commodities in inflation; diversification reduces timing risk."
+    },
+    {
+     "type": "table",
+     "title": "Phase",
+     "head": "",
+     "rows": [
+      [
+       "Phase",
+       "Often stronger",
+       "Note"
+      ],
+      [
+       "Contraction",
+       "Staples and health",
+       "Stable demand"
+      ],
+      [
+       "Recovery",
+       "Industrials and retail",
+       "Growth sensitive"
+      ],
+      [
+       "Inflation",
+       "Commodities and real assets",
+       "Hedge"
+      ],
+      [
+       "Tightening",
+       "Defensive and dividend payers",
+       "Higher rates"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Do not rely on one phase call."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "البطالة متزامنة",
+       "متأخرة"
+      ],
+      [
+       "مؤشر واحد يحدد المرحلة",
+       "مجموعة مؤشرات"
+      ],
+      [
+       "الدورات كلها متشابهة",
+       "تختلف عمقًا وطولًا"
+      ],
+      [
+       "التوسع بلا تضخم دائمًا",
+       "التضخم يظهر عند حدود الطاقة"
+      ],
+      [
+       "التنبؤ بالتوقيت ممكن بدقة",
+       "الاستعداد أهم من التوقيت"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Unemployment is coincident",
+       "Lagging"
+      ],
+      [
+       "One indicator sets the phase",
+       "A set"
+      ],
+      [
+       "All cycles are alike",
+       "Depth and length vary"
+      ],
+      [
+       "Expansion never inflates",
+       "Inflation appears at capacity"
+      ],
+      [
+       "Timing can be precise",
+       "Preparation beats timing"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الدورات الاقتصادية",
+  "sub": "المستوى الأول · الاقتصاد — مراحل الدورة وخصائصها، والمؤشرات المتقدمة والمتزامنة والمتأخرة، ودورات الائتمان والإسكان، وأثر الدورة على اختيار القطاعات.",
+  "tree": [
+   {
+    "t": "المراحل",
+    "kids": [
+     "توسع",
+     "قمة",
+     "انكماش",
+     "قاع"
+    ]
+   },
+   {
+    "t": "المؤشرات",
+    "kids": [
+     "متقدم",
+     "متزامن",
+     "متأخر"
+    ]
+   },
+   {
+    "t": "دورات خاصة",
+    "kids": [
+     "ائتمان",
+     "إسكان"
+    ]
+   },
+   {
+    "t": "الاستثمار",
+    "kids": [
+     "قطاعات",
+     "تنويع"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "معدل البطالة مؤشر:",
+    "opts": [
+     "متأخر",
+     "متقدم",
+     "متزامن",
+     "محايد"
+    ],
+    "a": 0,
+    "why": "متأخر."
+   },
+   {
+    "q": "تصاريح البناء مؤشر:",
+    "opts": [
+     "متقدم",
+     "متأخر",
+     "متزامن",
+     "مالي"
+    ],
+    "a": 0,
+    "why": "متقدم."
+   },
+   {
+    "q": "في القمة يظهر عادة:",
+    "opts": [
+     "تضخم وتشديد سياسة",
+     "انخفاض تضخم",
+     "بطالة مرتفعة",
+     "فائدة صفرية"
+    ],
+    "a": 0,
+    "why": "قمة."
+   },
+   {
+    "q": "الإنتاج الصناعي مؤشر:",
+    "opts": [
+     "متزامن",
+     "متقدم",
+     "متأخر",
+     "دوري خارجي"
+    ],
+    "a": 0,
+    "why": "متزامن."
+   },
+   {
+    "q": "دورة الائتمان:",
+    "opts": [
+     "تضخم الدورة عبر شروط الإقراض",
+     "لا علاقة لها",
+     "مؤشر متأخر فقط",
+     "خاصة بالإسكان"
+    ],
+    "a": 0,
+    "why": "ائتمان."
+   },
+   {
+    "q": "في التعافي تتفوق عادة:",
+    "opts": [
+     "القطاعات الحساسة للنمو",
+     "الاستهلاك الأساسي",
+     "الدفاعي",
+     "السلع فقط"
+    ],
+    "a": 0,
+    "why": "حساسية."
+   },
+   {
+    "q": "القطاع الدفاعي يُفضّل عند:",
+    "opts": [
+     "التشديد النقدي",
+     "التعافي القوي",
+     "انخفاض الفائدة",
+     "تضخم مرتفع فقط"
+    ],
+    "a": 0,
+    "why": "دفاعي."
+   },
+   {
+    "q": "تحديد المرحلة يعتمد على:",
+    "opts": [
+     "مجموعة مؤشرات",
+     "مؤشر واحد",
+     "سعر سهم واحد",
+     "رأي الإدارة"
+    ],
+    "a": 0,
+    "why": "مجموعة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Understanding business cycles",
+  "sub": "Level I, economics - cycle phases and features, leading, coincident and lagging indicators, credit and housing cycles, and the effect of the cycle on sector choice.",
+  "tree": [
+   {
+    "t": "Phases",
+    "kids": [
+     "Expansion",
+     "Peak",
+     "Contraction",
+     "Trough"
+    ]
+   },
+   {
+    "t": "Indicators",
+    "kids": [
+     "Leading",
+     "Coincident",
+     "Lagging"
+    ]
+   },
+   {
+    "t": "Special cycles",
+    "kids": [
+     "Credit",
+     "Housing"
+    ]
+   },
+   {
+    "t": "Investing",
+    "kids": [
+     "Sectors",
+     "Diversify"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Unemployment is a:",
+    "opts": [
+     "lagging indicator",
+     "leading indicator",
+     "coincident indicator",
+     "neutral indicator"
+    ],
+    "a": 0,
+    "why": "Lagging."
+   },
+   {
+    "q": "Building permits are:",
+    "opts": [
+     "leading",
+     "lagging",
+     "coincident",
+     "financial"
+    ],
+    "a": 0,
+    "why": "Leading."
+   },
+   {
+    "q": "At the peak we usually see:",
+    "opts": [
+     "inflation and tightening",
+     "falling inflation",
+     "high unemployment",
+     "zero rates"
+    ],
+    "a": 0,
+    "why": "Peak."
+   },
+   {
+    "q": "Industrial production is:",
+    "opts": [
+     "coincident",
+     "leading",
+     "lagging",
+     "external"
+    ],
+    "a": 0,
+    "why": "Coincident."
+   },
+   {
+    "q": "The credit cycle:",
+    "opts": [
+     "amplifies the cycle through lending standards",
+     "is unrelated",
+     "is lagging only",
+     "is housing only"
+    ],
+    "a": 0,
+    "why": "Credit."
+   },
+   {
+    "q": "In recovery, which often leads:",
+    "opts": [
+     "growth-sensitive sectors",
+     "staples",
+     "defensives",
+     "commodities only"
+    ],
+    "a": 0,
+    "why": "Sensitivity."
+   },
+   {
+    "q": "Defensives are favoured during:",
+    "opts": [
+     "monetary tightening",
+     "strong recovery",
+     "falling rates",
+     "high inflation only"
+    ],
+    "a": 0,
+    "why": "Defensive."
+   },
+   {
+    "q": "Phase identification relies on:",
+    "opts": [
+     "a set of indicators",
+     "one indicator",
+     "one share price",
+     "management view"
+    ],
+    "a": 0,
+    "why": "A set."
+   }
+  ]
+ }
+}

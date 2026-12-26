@@ -1,0 +1,699 @@
+{
+ "slug": "cf1-31",
+ "crumb_ar": "المستوى الأول · الاقتصاد",
+ "crumb_en": "Level I · Economics",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأدوات والأنواع",
+   "Tools and types"
+  ],
+  [
+   "العجز والدين والمثبتات",
+   "Deficits, debt and stabilizers"
+  ],
+  [
+   "القيود والتنسيق",
+   "Constraints and coordination"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السياسة المالية هي استخدام الإنفاق الحكومي والضرائب للتأثير على النشاط الاقتصادي. وهي أداة الطلب الكلي، بينما السياسة النقدية أداة العرض النقدي والفائدة."
+    },
+    {
+     "type": "p",
+     "t": "وسؤالها الدائم: هل تريد تحفيز الطلب (توسعية) أم كبح التضخم (انكماشية)؟ وبأي ثمن على الدين العام؟"
+    },
+    {
+     "type": "note",
+     "t": "مالية = إنفاق وضرائب. نقدية = فائدة وعرض نقد. لا تخلط."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Fiscal policy uses government spending and taxation to affect activity, the demand-side tool, while monetary policy works on money and rates."
+    },
+    {
+     "type": "note",
+     "t": "Spending and taxes versus rates and money."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأدوات والأنواع",
+   "h_en": "Tools and types",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأدوات: الإنفاق الحكومي، والضرائب، والتحويلات. والسياسة قد تكون توسعية (زيادة إنفاق أو خفض ضرائب) أو انكماشية (العكس)."
+    },
+    {
+     "type": "table",
+     "title": "الأداة",
+     "head": "",
+     "rows": [
+      [
+       "الأداة",
+       "الأثر المباشر",
+       "ملاحظة"
+      ],
+      [
+       "إنفاق حكومي",
+       "يزيد الطلب",
+       "أسرع أثرًا"
+      ],
+      [
+       "خفض ضرائب",
+       "يزيد الدخل المتاح",
+       "أبطأ"
+      ],
+      [
+       "تحويلات",
+       "دعم الدخل",
+       "استهداف"
+      ],
+      [
+       "زيادة ضرائب",
+       "تكبح الطلب",
+       "قد تخفض الاستثمار"
+      ],
+      [
+       "خفض إنفاق",
+       "تكبح",
+       "أثر اجتماعي"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتأثير يعتمد على المضاعف: كم يزيد الناتج مقابل كل وحدة إنفاق. والمضاعف أكبر عندما يكون الاقتصاد دون طاقته."
+    },
+    {
+     "type": "note",
+     "t": "الإنفاق الحكومي عادة أسرع أثرًا من خفض الضرائب، لأن الأخير يعتمد على ميل المستهلك للإنفاق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Tools are government spending, taxes and transfers; policy is expansionary or contractionary."
+    },
+    {
+     "type": "table",
+     "title": "Tool",
+     "head": "",
+     "rows": [
+      [
+       "Tool",
+       "Direct effect",
+       "Note"
+      ],
+      [
+       "Spending",
+       "Raises demand",
+       "Faster"
+      ],
+      [
+       "Tax cut",
+       "Raises disposable income",
+       "Slower"
+      ],
+      [
+       "Transfers",
+       "Supports income",
+       "Targeted"
+      ],
+      [
+       "Tax rise",
+       "Restrains demand",
+       "May cut investment"
+      ],
+      [
+       "Spending cut",
+       "Restrains",
+       "Social effect"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The effect depends on the multiplier, larger when the economy is below capacity."
+    },
+    {
+     "type": "note",
+     "t": "Spending usually acts faster than a tax cut."
+    }
+   ]
+  },
+  {
+   "h_ar": "العجز والدين والمثبتات",
+   "h_en": "Deficits, debt and stabilizers",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العجز هو زيادة الإنفاق على الإيراد في سنة، والدين هو التراكم. والعجز الدوري ينشأ من ضعف النشاط، والهيكلي يبقى حتى في التوازن. والمثبتات التلقائية (إعانات البطالة والضرائب التصاعدية) تكبح الانكماش تلقائيًا."
+    },
+    {
+     "type": "table",
+     "title": "المفهوم",
+     "head": "",
+     "rows": [
+      [
+       "المفهوم",
+       "المعنى",
+       "ملاحظة"
+      ],
+      [
+       "عجز دوري",
+       "من ضعف النشاط",
+       "يزول بالتعافي"
+      ],
+      [
+       "عجز هيكلي",
+       "دائم",
+       "يحتاج إصلاحًا"
+      ],
+      [
+       "المثبتات التلقائية",
+       "تعمل بلا قرار",
+       "تخفف الدورة"
+      ],
+      [
+       "المضاعف",
+       "أثر الإنفاق على الناتج",
+       "أكبر دون الطاقة"
+      ],
+      [
+       "المزاحمة",
+       "إنفاق حكومي يرفع الفائدة فيقل الاستثمار الخاص",
+       "حسب حالة الاقتصاد"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والمزاحمة (crowding out) تحدث عندما يرفع الاقتراض الحكومي أسعار الفائدة فيتراجع الاستثمار الخاص، وهي أقوى عند اقتراب الاقتصاد من طاقته."
+    },
+    {
+     "type": "note",
+     "t": "العجز الهيكلي لا يُعالج بالنمو وحده: يحتاج قرارًا ماليًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A deficit is spending above revenue in a year, debt is the accumulation; cyclical deficits fade with recovery, structural ones do not, and automatic stabilizers work without a decision."
+    },
+    {
+     "type": "table",
+     "title": "Concept",
+     "head": "",
+     "rows": [
+      [
+       "Concept",
+       "Meaning",
+       "Note"
+      ],
+      [
+       "Cyclical deficit",
+       "From weak activity",
+       "Fades with recovery"
+      ],
+      [
+       "Structural deficit",
+       "Persistent",
+       "Needs reform"
+      ],
+      [
+       "Automatic stabilizers",
+       "Work without a decision",
+       "Dampen the cycle"
+      ],
+      [
+       "Multiplier",
+       "Effect of spending on output",
+       "Larger below capacity"
+      ],
+      [
+       "Crowding out",
+       "Public borrowing lifts rates and cuts private investment",
+       "Depends on slack"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A structural deficit is not fixed by growth alone."
+    }
+   ]
+  },
+  {
+   "h_ar": "القيود والتنسيق",
+   "h_en": "Constraints and coordination",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السياسة المالية مقيدة بحجم الدين وتكلفة خدمته وثقة السوق وقدرة التمويل. وتنسيقها مع النقدية مهم: تحفيز مالي مع تشديد نقدي يتبادل الأثر."
+    },
+    {
+     "type": "table",
+     "title": "القيد",
+     "head": "",
+     "rows": [
+      [
+       "القيد",
+       "الأثر",
+       "ملاحظة"
+      ],
+      [
+       "الدين المرتفع",
+       "تكلفة فائدة أعلى",
+       "ثقة السوق"
+      ],
+      [
+       "قدرة التمويل",
+       "سعر الإصدار",
+       "مخاطرة"
+      ],
+      [
+       "التنسيق",
+       "مالية + نقدية",
+       "اتساق"
+      ],
+      [
+       "السياسي",
+       "تأخر القرار",
+       "دورة انتخابية"
+      ],
+      [
+       "الخارجي",
+       "عجز الحساب الجاري",
+       "ضغط على العملة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مصدر تمويل العجز يغيّر أثره: دين محلي مختلف عن دين خارجي بعملة أجنبية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Fiscal policy is constrained by debt size and service cost, market confidence and financing capacity, and must be coordinated with monetary policy."
+    },
+    {
+     "type": "table",
+     "title": "Constraint",
+     "head": "",
+     "rows": [
+      [
+       "Constraint",
+       "Effect",
+       "Note"
+      ],
+      [
+       "High debt",
+       "Higher interest cost",
+       "Market confidence"
+      ],
+      [
+       "Financing capacity",
+       "Issue pricing",
+       "Risk"
+      ],
+      [
+       "Coordination",
+       "Fiscal plus monetary",
+       "Consistency"
+      ],
+      [
+       "Politics",
+       "Delayed decisions",
+       "Electoral cycle"
+      ],
+      [
+       "External",
+       "Current account deficit",
+       "Currency pressure"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The financing source changes the effect."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "السياسة المالية = النقدية",
+       "أدوات مختلفة"
+      ],
+      [
+       "المضاعف ثابت",
+       "يتغير بحالة الاقتصاد"
+      ],
+      [
+       "العجز الدوري كالهيكلي",
+       "مختلفان"
+      ],
+      [
+       "المزاحمة دائمًا حاصلة",
+       "أقوى عند التشغيل الكامل"
+      ],
+      [
+       "الإنفاق أبطأ من الضرائب",
+       "العكس عادة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Fiscal equals monetary",
+       "Different tools"
+      ],
+      [
+       "The multiplier is constant",
+       "It varies with slack"
+      ],
+      [
+       "Cyclical equals structural",
+       "They differ"
+      ],
+      [
+       "Crowding out is always",
+       "Stronger at full employment"
+      ],
+      [
+       "Spending is slower than taxes",
+       "Usually the reverse"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "السياسة المالية (المالية العامة)",
+  "sub": "المستوى الأول · الاقتصاد — أدوات السياسة المالية وأنواعها، والمضاعف، والعجز الدوري والهيكلي والدين العام، والمثبتات التلقائية والمزاحمة، وقيود التنسيق مع السياسة النقدية.",
+  "tree": [
+   {
+    "t": "أدوات",
+    "kids": [
+     "إنفاق",
+     "ضرائب",
+     "تحويلات"
+    ]
+   },
+   {
+    "t": "أنواع",
+    "kids": [
+     "توسعية",
+     "انكماشية"
+    ]
+   },
+   {
+    "t": "عجز",
+    "kids": [
+     "دوري",
+     "هيكلي",
+     "مثبتات"
+    ]
+   },
+   {
+    "t": "قيود",
+    "kids": [
+     "دين",
+     "تنسيق",
+     "مزاحمة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "السياسة المالية تستخدم:",
+    "opts": [
+     "الإنفاق والضرائب",
+     "عرض النقد",
+     "سعر الفائدة فقط",
+     "الاحتياطي"
+    ],
+    "a": 0,
+    "why": "أدوات مالية."
+   },
+   {
+    "q": "المضاعف يكون أكبر عندما:",
+    "opts": [
+     "الاقتصاد دون طاقته",
+     "التضخم مرتفع",
+     "التشغيل كامل",
+     "الفائدة صفرية"
+    ],
+    "a": 0,
+    "why": "طاقة فائضة."
+   },
+   {
+    "q": "العجز الهيكلي:",
+    "opts": [
+     "يبقى حتى في التوازن",
+     "يزول بالتعافي",
+     "خاص بالانكماش",
+     "لا وجود له"
+    ],
+    "a": 0,
+    "why": "هيكلي."
+   },
+   {
+    "q": "المثبتات التلقائية:",
+    "opts": [
+     "تعمل بلا قرار تشريعي",
+     "تحتاج قرارًا سنويًا",
+     "خاصة بالبنك المركزي",
+     "لا أثر لها"
+    ],
+    "a": 0,
+    "why": "تلقائية."
+   },
+   {
+    "q": "المزاحمة أقوى عند:",
+    "opts": [
+     "اقتراب الاقتصاد من طاقته",
+     "بطالة مرتفعة",
+     "فائدة منخفضة",
+     "تضخم صفري"
+    ],
+    "a": 0,
+    "why": "تشغيل كامل."
+   },
+   {
+    "q": "أسرع الأدوات أثرًا عادة:",
+    "opts": [
+     "الإنفاق الحكومي",
+     "خفض الضرائب",
+     "التحويلات المؤجلة",
+     "الإعلان"
+    ],
+    "a": 0,
+    "why": "إنفاق."
+   },
+   {
+    "q": "الدين العام هو:",
+    "opts": [
+     "تراكم العجز",
+     "عجز سنة",
+     "إيراد حكومي",
+     "رصيد نقدي"
+    ],
+    "a": 0,
+    "why": "تراكم."
+   },
+   {
+    "q": "تحفيز مالي مع تشديد نقدي:",
+    "opts": [
+     "يتبادلان الأثر",
+     "يتضاعفان",
+     "لا تعارض",
+     "ممنوع"
+    ],
+    "a": 0,
+    "why": "تنسيق."
+   }
+  ]
+ },
+ "en": {
+  "title": "Fiscal policy",
+  "sub": "Level I, economics - fiscal tools and types, the multiplier, cyclical and structural deficits and public debt, automatic stabilizers and crowding out, and coordination constraints with monetary policy.",
+  "tree": [
+   {
+    "t": "Tools",
+    "kids": [
+     "Spending",
+     "Taxes",
+     "Transfers"
+    ]
+   },
+   {
+    "t": "Types",
+    "kids": [
+     "Expansionary",
+     "Contractionary"
+    ]
+   },
+   {
+    "t": "Deficit",
+    "kids": [
+     "Cyclical",
+     "Structural",
+     "Stabilizers"
+    ]
+   },
+   {
+    "t": "Constraints",
+    "kids": [
+     "Debt",
+     "Coordination",
+     "Crowding out"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Fiscal policy uses:",
+    "opts": [
+     "spending and taxes",
+     "money supply",
+     "interest rates only",
+     "reserves"
+    ],
+    "a": 0,
+    "why": "Fiscal tools."
+   },
+   {
+    "q": "The multiplier is larger when:",
+    "opts": [
+     "the economy is below capacity",
+     "inflation is high",
+     "at full employment",
+     "rates are zero"
+    ],
+    "a": 0,
+    "why": "Slack."
+   },
+   {
+    "q": "A structural deficit:",
+    "opts": [
+     "persists even at equilibrium",
+     "fades with recovery",
+     "is cyclical only",
+     "does not exist"
+    ],
+    "a": 0,
+    "why": "Structural."
+   },
+   {
+    "q": "Automatic stabilizers:",
+    "opts": [
+     "work without a legislative decision",
+     "need an annual vote",
+     "belong to the central bank",
+     "have no effect"
+    ],
+    "a": 0,
+    "why": "Automatic."
+   },
+   {
+    "q": "Crowding out is strongest:",
+    "opts": [
+     "near full capacity",
+     "with high unemployment",
+     "with low rates",
+     "at zero inflation"
+    ],
+    "a": 0,
+    "why": "Full employment."
+   },
+   {
+    "q": "Usually the fastest tool:",
+    "opts": [
+     "government spending",
+     "a tax cut",
+     "delayed transfers",
+     "announcement"
+    ],
+    "a": 0,
+    "why": "Spending."
+   },
+   {
+    "q": "Public debt is:",
+    "opts": [
+     "accumulated deficits",
+     "one year deficit",
+     "government revenue",
+     "a cash balance"
+    ],
+    "a": 0,
+    "why": "Accumulation."
+   },
+   {
+    "q": "Fiscal stimulus with monetary tightening:",
+    "opts": [
+     "offset each other",
+     "double up",
+     "never conflict",
+     "is banned"
+    ],
+    "a": 0,
+    "why": "Coordination."
+   }
+  ]
+ }
+}
