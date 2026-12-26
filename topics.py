@@ -2,23 +2,26 @@
 # خريطة مهارات CFA — الأجزاء الثلاثة، مكتوبة من الصفر وتصف المهارات لا نصوص معهد CFA.
 PARTS = [
  {'n':1,'ar':'المستوى الأول: الأدوات والأساسيات','en':'Level I: tools and foundations','sections':[
-   {'k':'A','ar':'الأخلاقيات والمعايير المهنية','en':'Ethics and professional standards','pct':'15–20','topics':[
+   {'k':'A','ar':'الأخلاقيات والمعايير المهنية','en':'Ethical and professional standards','pct':'15–20','topics':[
      ('cf1-01','الأخلاقيات والمعايير المهنية','Ethics and professional standards'),
      ('cf1-02','نزاهة الأسواق وحماية العميل','Market integrity and client protection')]},
-   {'k':'B','ar':'الأدوات الكمية','en':'Quantitative methods','pct':'8–12','topics':[
+   {'k':'B','ar':'الأدوات الكمية','en':'Quantitative methods','pct':'6–9','topics':[
      ('cf1-03','الإحصاء والاحتمالات وتحليل البيانات','Statistics, probability and data analysis')]},
-   {'k':'C','ar':'الاقتصاد','en':'Economics','pct':'8–12','topics':[
+   {'k':'C','ar':'الاقتصاد','en':'Economics','pct':'6–9','topics':[
      ('cf1-04','الاقتصاد الجزئي والكلي والأسعار','Microeconomics, macroeconomics and prices'),
      ('cf1-05','السياسة النقدية والمالية وأسعار الصرف','Monetary and fiscal policy and exchange rates')]},
-   {'k':'D','ar':'التقارير المالية','en':'Financial reporting and analysis','pct':'13–17','topics':[
+   {'k':'D','ar':'تحليل القوائم المالية','en':'Financial statement analysis','pct':'11–14','topics':[
      ('cf1-06','قراءة القوائم المالية وجودة الأرباح','Reading financial statements and earnings quality'),
      ('cf1-07','المخزون والأصول الثابتة والضرائب','Inventory, long-lived assets and taxes')]},
-   {'k':'E','ar':'أدوات الاستثمار','en':'Investment tools','pct':'—','topics':[
-     ('cf1-08','الشركات المُصدِرة وحوكمتها','Corporate issuers and governance'),
-     ('cf1-09','الأسهم: خصائص وأسواق ومؤشرات','Equity: features, markets and indexes'),
-     ('cf1-10','الدخل الثابت: خصائص وتسعير','Fixed income: features and pricing'),
+   {'k':'E','ar':'الشركات المُصدِرة','en':'Corporate issuers','pct':'6–9','topics':[
+     ('cf1-08','الشركات المُصدِرة وحوكمتها','Corporate issuers and governance')]},
+   {'k':'F','ar':'الأسهم','en':'Equity investments','pct':'11–14','topics':[
+     ('cf1-09','الأسهم: خصائص وأسواق ومؤشرات','Equity: features, markets and indexes')]},
+   {'k':'G','ar':'الدخل الثابت','en':'Fixed income','pct':'11–14','topics':[
+     ('cf1-10','الدخل الثابت: خصائص وتسعير','Fixed income: features and pricing')]},
+   {'k':'H','ar':'المشتقات والبدائل','en':'Derivatives and alternative investments','pct':'5–8 · 7–10','topics':[
      ('cf1-11','المشتقات والبدائل','Derivatives and alternative investments')]},
-   {'k':'F','ar':'إدارة المحافظ','en':'Portfolio management','pct':'5–8','topics':[
+   {'k':'I','ar':'إدارة المحافظ','en':'Portfolio management','pct':'8–12','topics':[
      ('cf1-12','أساسيات المحفظة والمخاطر','Portfolio and risk basics')]},
   ]},
  {'n':2,'ar':'المستوى الثاني: التحليل والتقييم','en':'Level II: analysis and valuation','sections':[
@@ -54,7 +57,7 @@ PARTS = [
    {'k':'E','ar':'التكامل والقرار','en':'Integration and decision','pct':'—','topics':[
      ('cf3-08','حالات متكاملة: من التحليل إلى التوصية','Integrated cases: from analysis to recommendation')]},
   ]},
- {'n':4,'ar':'FMVA: النمذجة المالية والتقييم','en':'FMVA: financial modeling and valuation','sections':[
+ {'n':4,'ar':'مسار FMVA: النمذجة المالية والتقييم (شهادة CFI، ليست جزءًا من منهج معهد CFA)','en':'FMVA track: financial modeling and valuation (a CFI credential, not part of the CFA Institute curriculum)','sections':[
    {'k':'A','ar':'إكسيل والنمذجة','en':'Excel and modeling','pct':'—','topics':[
      ('cf4-01','إكسيل للمحلل: المراجع والدوال والتحكم','Excel for analysts: references, functions and control'),
      ('cf4-02','أفضل ممارسات النمذجة: البنية والتنسيق والألوان','Modeling best practice: structure, formatting and colour code'),

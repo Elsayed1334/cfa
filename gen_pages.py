@@ -125,8 +125,9 @@ def gen_exams():
             '<tr><td><span class="ar">الأول: أساسيات المراجعة الداخلية</span><span class="en">Part 1: Internal Audit Fundamentals</span></td><td>١٢٥ / 125</td><td><span class="ar">١٥٠ دقيقة</span><span class="en">150 minutes</span></td></tr>'
             '<tr><td><span class="ar">الثاني: تنفيذ مهمة المراجعة</span><span class="en">Part 2: Internal Audit Engagement</span></td><td>١٠٠ / 100</td><td><span class="ar">١٢٠ دقيقة</span><span class="en">120 minutes</span></td></tr>'
             '<tr><td><span class="ar">الثالث: وظيفة المراجعة الداخلية</span><span class="en">Part 3: Internal Audit Function</span></td><td>١٠٠ / 100</td><td><span class="ar">١٢٠ دقيقة</span><span class="en">120 minutes</span></td></tr>'
-            '</tbody></table></div><p class="fine"><span class="ar">كل الأسئلة اختيار من متعدد، والنجاح ٦٠٠ من ٧٥٠ في كل جزء. المصدر: منهج CFA الرسمي الصادر عن CFA Institute، النسخة المعدّلة السارية من ٢٠٢٥.</span>'
-            '<span class="en">All questions are multiple choice, and the passing score is 600 out of 750 per part. Source: The CFA Institute exam syllabi, revised version effective 2025.</span></p></section>',
+            '</tbody></table></div><p class="fine"><span class="ar">الشكل الرسمي لكل مستوى: المستوى الأول ١٨٠ سؤال اختيار من متعدد في جلستين مدة كل منهما ١٣٥ دقيقة؛ المستوى الثاني ٢٢ مجموعة أسئلة (Item Sets) تحمل ٨٨ سؤال اختيار من متعدد، مدة الامتحان ٤ ساعات و٢٤ دقيقة؛ المستوى الثالث مجموعات أسئلة وأسئلة مقالية (Constructed Response) بنفس المدة. ولا توجد درجة نجاح ثابتة معلنة: معهد CFA يحدد حد النجاح لكل دورة، وتُعلن النتيجة ولا تُحسب من عدد الإجابات الصحيحة فقط. راجع صفحات المعهد الرسمية للأرقام والمواعيد السارية.</span>'
+            '<span class="en">Official format by level: Level I is 180 multiple-choice questions in two 135-minute sessions; Level II is 22 item sets carrying 88 multiple-choice questions over 4 hours 24 minutes; Level III combines item sets with constructed-response (essay) sets over the same duration. No fixed pass mark is published: CFA Institute sets the minimum passing score for each exam, and results are not derived from a raw correct-answer count. Check the Institute pages for current figures and dates.</span>'
+            '<span class="en"><a href="https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam" target="_blank" rel="noopener">Level I</a> · <a href="https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam" target="_blank" rel="noopener">Level II</a> · <a href="https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam" target="_blank" rel="noopener">Level III</a> · <a href="https://www.cfainstitute.org/programs/cfa-program/candidate-resources/cbok" target="_blank" rel="noopener">topic weights</a></span></p></section>',
             '<section class="sec"><h2><span class="ar">توزيع الوقت داخل الامتحان</span><span class="en">Budgeting time in the exam</span></h2><div class="ar"><ul>'
             '<li>الجزء الأول: ١٢٥ سؤالًا في ١٥٠ دقيقة = ٧٢ ثانية للسؤال.</li>'
             '<li>الجزء الثاني والثالث: ١٠٠ سؤال في ١٢٠ دقيقة = ٧٢ ثانية للسؤال.</li>'
@@ -152,7 +153,7 @@ def gen_misc():
     open(os.path.join(ROOT, 'assets', 'logo.svg'), 'w', encoding='utf-8').write(logo)
     open(os.path.join(ROOT, 'CNAME'), 'w').write('cfa.itqan-ifrs.com\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' % SITE)
-    urls = ['/', '/part1.html', '/part2.html', '/part3.html', '/part4.html', '/plan.html', '/exams.html', '/register.html', '/formulas.html', '/mock.html', '/progress.html', '/glossary.html', '/cards.html', '/faq.html']
+    urls = ['/', '/part1.html', '/part2.html', '/part3.html', '/part4.html', '/plan.html', '/exams.html']
     for p in PARTS:
         for s in p['sections']:
             for t in s['topics']:
