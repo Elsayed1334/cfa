@@ -16,7 +16,9 @@ PARTS = [
      ('cf1-14','دليل المعيار الأول: المهنية','Guidance for Standard I: Professionalism'),
      ('cf1-15','دليل المعيار الثالث: الواجبات تجاه العملاء','Guidance for Standard III: Duties to Clients'),
      ('cf1-16','دليل المعيار الرابع: الواجبات تجاه أصحاب العمل','Guidance for Standard IV: Duties to Employers'),
-     ('cf1-17','دليل المعيار الخامس: التحليل والتوصيات والإجراءات','Guidance for Standard V: Investment Analysis, Recommendations and Actions')
+     ('cf1-17','دليل المعيار الخامس: التحليل والتوصيات والإجراءات','Guidance for Standard V: Investment Analysis, Recommendations and Actions'),
+     ('cf1-18','دليل المعيار السادس: تعارض المصالح','Guidance for Standard VI: Conflicts of Interest'),
+     ('cf1-19','دليل المعيار السابع: مسؤوليات العضو والمرشح','Guidance for Standard VII: Responsibilities as a CFA Institute Member or Candidate')
    ]},
    {'k':'B','ar':'الأدوات الكمية','en':'Quantitative methods','pct':'11–14','topics':[
      ('cf1-21','عوائد الأدوات المالية وأنواع العوائد','Returns of financial assets and instruments; types of financial returns'),

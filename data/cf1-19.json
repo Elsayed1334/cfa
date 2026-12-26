@@ -1,0 +1,555 @@
+{
+ "slug": "cf1-19",
+ "crumb_ar": "المستوى الأول · الأخلاقيات",
+ "crumb_en": "Level I · Ethics",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "السلوك بصفة عضو",
+   "Conduct as a member"
+  ],
+  [
+   "الإشارة إلى المعهد والبرنامج",
+   "Referring to the institute and program"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المعيار السابع يحمي اسم المهنة: كيف يتصرف العضو بصفته عضوًا في المعهد، وكيف يشير إلى المعهد والبرنامج والشهادة بلا مبالغة ولا إيهام."
+    },
+    {
+     "type": "p",
+     "t": "وهو معيار قصير لكنه يُسأل عنه كثيرًا لأنه يتعلق بالثقة في اللقب نفسه."
+    },
+    {
+     "type": "note",
+     "t": "جزآن: السلوك بصفة عضو، والإشارة إلى المعهد والبرنامج."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Standard VII protects the profession name: conduct as a member, and accurate reference to the institute, the program and the designation."
+    },
+    {
+     "type": "note",
+     "t": "Conduct as a member; reference to the institute."
+    }
+   ]
+  },
+  {
+   "h_ar": "السلوك بصفة عضو",
+   "h_en": "Conduct as a member",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العضو لا يتصرف بما يضر بسمعة المعهد أو المهنة، ولا يستخدم موقعه في المعهد لتحقيق منفعة شخصية، ولا يتلاعب بإجراءات المعهد."
+    },
+    {
+     "type": "table",
+     "title": "الحالة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "الحكم",
+       "ملاحظة"
+      ],
+      [
+       "استخدام الموقع لمنفعة",
+       "مخالفة",
+       "تعارض"
+      ],
+      [
+       "إساءة في تصريح عام",
+       "مخالفة",
+       "سمعة"
+      ],
+      [
+       "تلاعب بإجراء",
+       "مخالفة",
+       "نزاهة"
+      ],
+      [
+       "عمل تطوعي في المعهد",
+       "جائز",
+       "خدمة"
+      ],
+      [
+       "رأي مهني مخالف",
+       "جائز",
+       "حرية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المخالفة هنا لا تحتاج ضررًا فعليًا: كفاية احتمال الضرر بالسمعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A member must not act in a way that harms the institute or profession reputation, use a position for personal benefit, or manipulate institute processes."
+    },
+    {
+     "type": "table",
+     "title": "Case",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Judgment",
+       "Note"
+      ],
+      [
+       "Using a position for benefit",
+       "A breach",
+       "Conflict"
+      ],
+      [
+       "A damaging public statement",
+       "A breach",
+       "Reputation"
+      ],
+      [
+       "Manipulating a process",
+       "A breach",
+       "Integrity"
+      ],
+      [
+       "Volunteer work",
+       "Allowed",
+       "Service"
+      ],
+      [
+       "A dissenting view",
+       "Allowed",
+       "Freedom"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "No actual harm is needed; likely harm suffices."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإشارة إلى المعهد والبرنامج",
+   "h_en": "Referring to the institute and program",
+   "ar": [
+    {
+     "type": "p",
+     "t": "لا يجوز الإيهام بأن العضو «معتمد» من المعهد في نشاط معين، ولا وصف البرنامج بما يزيد عن حقيقته، ولا استخدام الشهادة في ترويج يُوهم بضمان."
+    },
+    {
+     "type": "table",
+     "title": "الصورة",
+     "head": "",
+     "rows": [
+      [
+       "الصورة",
+       "الحكم",
+       "ملاحظة"
+      ],
+      [
+       "«معتمد من المعهد»",
+       "مخالفة",
+       "إيهام"
+      ],
+      [
+       "وصف البرنامج كمضمون كامل",
+       "مخالفة",
+       "مبالغة"
+      ],
+      [
+       "استخدام الشهادة في ترويج بضمان",
+       "مخالفة",
+       "تضليل"
+      ],
+      [
+       "ذكر العضوية بدقة",
+       "جائز",
+       "صحيح"
+      ],
+      [
+       "شرح المنهج كما هو",
+       "جائز",
+       "دقة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الصياغة الدقيقة هي الحد الفاصل: «عضو» أو «مرشح» أو «حاصل على» — كل لفظ له معنى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "No implying institute endorsement of a specific activity, no describing the program beyond what it is, and no using the designation in a way implying a guarantee."
+    },
+    {
+     "type": "table",
+     "title": "Form",
+     "head": "",
+     "rows": [
+      [
+       "Form",
+       "Judgment",
+       "Note"
+      ],
+      [
+       "Endorsed by the institute",
+       "A breach",
+       "Implication"
+      ],
+      [
+       "Describing the program as complete coverage",
+       "A breach",
+       "Exaggeration"
+      ],
+      [
+       "Using the designation to imply a guarantee",
+       "A breach",
+       "Misleading"
+      ],
+      [
+       "Stating membership accurately",
+       "Allowed",
+       "Accurate"
+      ],
+      [
+       "Describing the curriculum as it is",
+       "Allowed",
+       "Precision"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Precise wording is the line."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "الإيهام بالاعتماد مسموح تسويقيًا",
+       "مخالفة"
+      ],
+      [
+       "لا مخالفة بلا ضرر فعلي",
+       "كفاية احتمال الضرر"
+      ],
+      [
+       "الشهادة تعني ضمان أداء",
+       "لا تعني"
+      ],
+      [
+       "استخدام الموقع للمنفعة",
+       "مخالفة"
+      ],
+      [
+       "الرأي المخالف مخالفة",
+       "جائز"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Implying endorsement is marketing",
+       "It is a breach"
+      ],
+      [
+       "No harm means no breach",
+       "Likely harm suffices"
+      ],
+      [
+       "The designation guarantees performance",
+       "It does not"
+      ],
+      [
+       "Using a position for benefit",
+       "A breach"
+      ],
+      [
+       "A dissenting view",
+       "Allowed"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "دليل المعيار السابع: مسؤوليات العضو والمرشح",
+  "sub": "المستوى الأول · الأخلاقيات — المعيار السابع: السلوك بصفة عضو في المعهد، والإشارة الدقيقة إلى المعهد والبرنامج والشهادة بلا إيهام أو مبالغة.",
+  "tree": [
+   {
+    "t": "السلوك",
+    "kids": [
+     "سمعة",
+     "منفعة",
+     "نزاهة"
+    ]
+   },
+   {
+    "t": "الإشارة",
+    "kids": [
+     "اعتماد",
+     "وصف",
+     "شهادة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "قول «معتمد من المعهد» لنشاط معين:",
+    "opts": [
+     "إيهام ومخالفة",
+     "مسموح",
+     "تسويق مشروع",
+     "مطلوب"
+    ],
+    "a": 0,
+    "why": "إيهام."
+   },
+   {
+    "q": "استخدام موقع في المعهد لمنفعة شخصية:",
+    "opts": [
+     "مخالفة",
+     "مسموح",
+     "لا علاقة",
+     "مشروع"
+    ],
+    "a": 0,
+    "why": "تعارض."
+   },
+   {
+    "q": "المخالفة في هذا المعيار تحتاج:",
+    "opts": [
+     "احتمال ضرر بالسمعة",
+     "ضررًا فعليًا فقط",
+     "شكوى رسمية",
+     "حكمًا قضائيًا"
+    ],
+    "a": 0,
+    "why": "كفاية الاحتمال."
+   },
+   {
+    "q": "وصف البرنامج بما يزيد عن حقيقته:",
+    "opts": [
+     "مخالفة",
+     "مسموح",
+     "تسويق",
+     "خاص بالمعهد"
+    ],
+    "a": 0,
+    "why": "مبالغة."
+   },
+   {
+    "q": "استخدام الشهادة للإيهام بضمان:",
+    "opts": [
+     "مخالفة",
+     "مسموح",
+     "شائع",
+     "لا علاقة"
+    ],
+    "a": 0,
+    "why": "تضليل."
+   },
+   {
+    "q": "رأي مهني مخالف للإجماع:",
+    "opts": [
+     "جائز",
+     "مخالفة",
+     "يحتاج إذنًا",
+     "ممنوع"
+    ],
+    "a": 0,
+    "why": "حرية رأي."
+   },
+   {
+    "q": "ذكر العضوية بدقة:",
+    "opts": [
+     "جائز",
+     "مخالفة",
+     "ممنوع",
+     "يحتاج موافقة"
+    ],
+    "a": 0,
+    "why": "دقة."
+   },
+   {
+    "q": "التلاعب بإجراءات المعهد:",
+    "opts": [
+     "مخالفة",
+     "مسموح",
+     "لا علاقة",
+     "شكلي"
+    ],
+    "a": 0,
+    "why": "نزاهة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Guidance for Standard VII: Responsibilities as a CFA Institute Member or Candidate",
+  "sub": "Level I, ethics - Standard VII: conduct as a member and accurate reference to the institute, the program and the designation without implication or exaggeration.",
+  "tree": [
+   {
+    "t": "Conduct",
+    "kids": [
+     "Reputation",
+     "Benefit",
+     "Integrity"
+    ]
+   },
+   {
+    "t": "Reference",
+    "kids": [
+     "Endorsement",
+     "Description",
+     "Designation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Saying endorsed by the institute for a specific activity:",
+    "opts": [
+     "implies endorsement and is a breach",
+     "is allowed",
+     "is legitimate marketing",
+     "is required"
+    ],
+    "a": 0,
+    "why": "Implication."
+   },
+   {
+    "q": "Using an institute position for personal benefit:",
+    "opts": [
+     "is a breach",
+     "is allowed",
+     "unrelated",
+     "legitimate"
+    ],
+    "a": 0,
+    "why": "Conflict."
+   },
+   {
+    "q": "A breach under this standard needs:",
+    "opts": [
+     "likely harm to reputation",
+     "actual harm only",
+     "a formal complaint",
+     "a court ruling"
+    ],
+    "a": 0,
+    "why": "Likely harm."
+   },
+   {
+    "q": "Describing the program beyond what it is:",
+    "opts": [
+     "is a breach",
+     "is allowed",
+     "is marketing",
+     "is for the institute"
+    ],
+    "a": 0,
+    "why": "Exaggeration."
+   },
+   {
+    "q": "Using the designation to imply a guarantee:",
+    "opts": [
+     "is a breach",
+     "is allowed",
+     "is common",
+     "unrelated"
+    ],
+    "a": 0,
+    "why": "Misleading."
+   },
+   {
+    "q": "A dissenting professional view:",
+    "opts": [
+     "is allowed",
+     "is a breach",
+     "needs permission",
+     "is banned"
+    ],
+    "a": 0,
+    "why": "Freedom."
+   },
+   {
+    "q": "Stating membership accurately:",
+    "opts": [
+     "is allowed",
+     "is a breach",
+     "is banned",
+     "needs approval"
+    ],
+    "a": 0,
+    "why": "Accuracy."
+   },
+   {
+    "q": "Manipulating institute processes:",
+    "opts": [
+     "is a breach",
+     "is allowed",
+     "unrelated",
+     "a formality"
+    ],
+    "a": 0,
+    "why": "Integrity."
+   }
+  ]
+ }
+}

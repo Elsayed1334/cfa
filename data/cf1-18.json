@@ -1,0 +1,665 @@
+{
+ "slug": "cf1-18",
+ "crumb_ar": "المستوى الأول · الأخلاقيات",
+ "crumb_en": "Level I · Ethics",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الإفصاح عن التعارض",
+   "Disclosure of conflicts"
+  ],
+  [
+   "أولوية المعاملات",
+   "Priority of transactions"
+  ],
+  [
+   "أتعاب الإحالة",
+   "Referral fees"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المعيار السادس يعالج تعارض المصالح: يجب الإفصاح عنه، وإعطاء العميل وصاحب العمل أولوية في المعاملات، والشفافية في أتعاب الإحالة."
+    },
+    {
+     "type": "p",
+     "t": "والمبدأ: التعارض ليس مخالفة في ذاته، والإخفاء هو المخالفة."
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أجزاء: الإفصاح، أولوية المعاملات، أتعاب الإحالة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Standard VI addresses conflicts of interest: disclose them, put clients and employers first in transactions, and be transparent on referral fees."
+    },
+    {
+     "type": "note",
+     "t": "Disclosure, priority of transactions, referral fees."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإفصاح عن التعارض",
+   "h_en": "Disclosure of conflicts",
+   "ar": [
+    {
+     "type": "p",
+     "t": "يجب الإفصاح عن كل ما قد يضعف الموضوعية أو يبدو كذلك: ملكية شخصية في ورقة تُوصى، أو عضوية مجلس إدارة، أو علاقة عائلية، أو مكافأة مرتبطة بتوصية."
+    },
+    {
+     "type": "table",
+     "title": "التعارض",
+     "head": "",
+     "rows": [
+      [
+       "التعارض",
+       "الإفصاح المطلوب",
+       "ملاحظة"
+      ],
+      [
+       "ملكية في ورقة مُوصى بها",
+       "إفصاح للعميل وصاحب العمل",
+       "قد يُمنع"
+      ],
+      [
+       "عضو مجلس إدارة",
+       "إفصاح",
+       "تأثير محتمل"
+      ],
+      [
+       "علاقة عائلية",
+       "إفصاح",
+       "شفافية"
+      ],
+      [
+       "مكافأة على منتج",
+       "إفصاح",
+       "تحفيز"
+      ],
+      [
+       "سفر مدفوع",
+       "إفصاح أو رفض",
+       "بحسب الأثر"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والإفصاح يجب أن يكون واضحًا ومكتوبًا وباللغة التي يفهمها العميل، وألا يكون في حاشية لا تُقرأ."
+    },
+    {
+     "type": "note",
+     "t": "الإفصاح الغامض ليس إفصاحًا: الوضوح شرط."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Disclose anything that may impair objectivity or appear to: personal holdings, board seats, family ties or product-linked rewards."
+    },
+    {
+     "type": "table",
+     "title": "Conflict",
+     "head": "",
+     "rows": [
+      [
+       "Conflict",
+       "Required disclosure",
+       "Note"
+      ],
+      [
+       "A holding in a recommended stock",
+       "To client and employer",
+       "May be barred"
+      ],
+      [
+       "A board seat",
+       "Disclose",
+       "Possible influence"
+      ],
+      [
+       "A family tie",
+       "Disclose",
+       "Transparency"
+      ],
+      [
+       "A product-linked bonus",
+       "Disclose",
+       "Incentive"
+      ],
+      [
+       "A paid trip",
+       "Disclose or refuse",
+       "By effect"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A vague disclosure is not disclosure."
+    }
+   ]
+  },
+  {
+   "h_ar": "أولوية المعاملات",
+   "h_en": "Priority of transactions",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مصلحة العميل وصاحب العمل تسبق مصلحة العضو في المعاملات: لا يتداول العضو قبل العملاء على معلومة توصية، ولا يستفيد من تداولات أسرته أو من حساب شخصي بما يضر بالعميل."
+    },
+    {
+     "type": "table",
+     "title": "الحالة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "الحكم",
+       "ملاحظة"
+      ],
+      [
+       "تداول قبل تنفيذ أوامر العملاء",
+       "مخالفة",
+       "أولوية للعميل"
+      ],
+      [
+       "حساب شخصي موازٍ",
+       "قيود",
+       "سياسة"
+      ],
+      [
+       "تداول أفراد الأسرة",
+       "مسؤولية العضو",
+       "إفصاح"
+      ],
+      [
+       "صناديق مشتركة",
+       "لا تُفصّل بحسب العميل",
+       "عدالة"
+      ],
+      [
+       "إفصاح عن الملكية",
+       "واجب",
+       "شفافية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الأولوية ليست «بعد التنفيذ فقط»: تشمل عدم الاستفادة من المعلومة قبل الإفصاح."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Client and employer interests precede the member own in transactions: no trading ahead of clients on a recommendation, and no benefit through family or personal accounts at client expense."
+    },
+    {
+     "type": "table",
+     "title": "Case",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Judgment",
+       "Note"
+      ],
+      [
+       "Trading before client orders",
+       "A breach",
+       "Client priority"
+      ],
+      [
+       "A parallel personal account",
+       "Restricted",
+       "Policy"
+      ],
+      [
+       "Family trading",
+       "Member responsibility",
+       "Disclose"
+      ],
+      [
+       "Pooled funds",
+       "No client-level front running",
+       "Fairness"
+      ],
+      [
+       "Ownership disclosure",
+       "Required",
+       "Transparency"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Priority covers the information, not only execution."
+    }
+   ]
+  },
+  {
+   "h_ar": "أتعاب الإحالة",
+   "h_en": "Referral fees",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أي مقابل أو إحالة يجب الإفصاح عنها للعميل وصاحب العمل: من يدفع لمن، وبأي مقدار أو نسبة، وكيف تؤثر على التوصية."
+    },
+    {
+     "type": "table",
+     "title": "الصورة",
+     "head": "",
+     "rows": [
+      [
+       "الصورة",
+       "الحكم",
+       "ملاحظة"
+      ],
+      [
+       "أتعاب إحالة للعميل",
+       "إفصاح",
+       "شفافية"
+      ],
+      [
+       "مقابل من طرف ثالث",
+       "إفصاح",
+       "قد يكون تعارضًا"
+      ],
+      [
+       "عمولة على منتج",
+       "إفصاح",
+       "تحفيز"
+      ],
+      [
+       "إخفاء المقابل",
+       "مخالفة",
+       "إخفاء تعارض"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أتعاب الإحالة ليست ممنوعة: إخفاؤها هو المخالفة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Any referral compensation must be disclosed to the client and employer: who pays whom, how much, and how it affects the recommendation."
+    },
+    {
+     "type": "table",
+     "title": "Form",
+     "head": "",
+     "rows": [
+      [
+       "Form",
+       "Judgment",
+       "Note"
+      ],
+      [
+       "Referral fee to the client",
+       "Disclose",
+       "Transparency"
+      ],
+      [
+       "Payment from a third party",
+       "Disclose",
+       "May be a conflict"
+      ],
+      [
+       "Product commission",
+       "Disclose",
+       "Incentive"
+      ],
+      [
+       "Hiding compensation",
+       "A breach",
+       "Concealed conflict"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Referral fees are not banned; hiding them is."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "التعارض مخالفة",
+       "الإخفاء هو المخالفة"
+      ],
+      [
+       "الإفصاح في الحاشية يكفي",
+       "واضح ومكتوب"
+      ],
+      [
+       "التداول قبل العملاء مسموح بحذر",
+       "مخالفة"
+      ],
+      [
+       "أتعاب الإحالة ممنوعة",
+       "إخفاؤها هو الممنوع"
+      ],
+      [
+       "حساب الأسرة خارج المسؤولية",
+       "داخل المسؤولية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط تُختبر حرفيًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "A conflict is a breach",
+       "Concealment is the breach"
+      ],
+      [
+       "A footnote suffices",
+       "Clear and written"
+      ],
+      [
+       "Trading first carefully is fine",
+       "It is a breach"
+      ],
+      [
+       "Referral fees are banned",
+       "Hiding them is"
+      ],
+      [
+       "Family accounts are outside",
+       "They are inside"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "دليل المعيار السادس: تعارض المصالح",
+  "sub": "المستوى الأول · الأخلاقيات — المعيار السادس: الإفصاح عن تعارض المصالح، وأولوية معاملات العملاء وأصحاب العمل، والشفافية في أتعاب الإحالة.",
+  "tree": [
+   {
+    "t": "الإفصاح",
+    "kids": [
+     "ملكية",
+     "مجلس",
+     "عائلة"
+    ]
+   },
+   {
+    "t": "الأولوية",
+    "kids": [
+     "عميل",
+     "صاحب عمل",
+     "أسرة"
+    ]
+   },
+   {
+    "t": "الإحالة",
+    "kids": [
+     "مقابل",
+     "عمولة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "التعارض في ذاته:",
+    "opts": [
+     "ليس مخالفة والإخفاء هو المخالفة",
+     "مخالفة دائمًا",
+     "ممنوع الإفصاح عنه",
+     "خاص بالإدارة"
+    ],
+    "a": 0,
+    "why": "إخفاء."
+   },
+   {
+    "q": "التداول قبل تنفيذ أوامر العملاء على توصية:",
+    "opts": [
+     "مخالفة",
+     "مسموح",
+     "مسموح بحذر",
+     "لا علاقة"
+    ],
+    "a": 0,
+    "why": "أولوية."
+   },
+   {
+    "q": "أتعاب الإحالة:",
+    "opts": [
+     "يجب الإفصاح عنها",
+     "ممنوعة",
+     "لا تُذكر",
+     "للإدارة فقط"
+    ],
+    "a": 0,
+    "why": "شفافية."
+   },
+   {
+    "q": "الإفصاح المقبول:",
+    "opts": [
+     "واضح ومكتوب",
+     "في الحاشية",
+     "شفهي دائمًا",
+     "غير لازم"
+    ],
+    "a": 0,
+    "why": "وضوح."
+   },
+   {
+    "q": "تداولات أفراد أسرة العضو:",
+    "opts": [
+     "مسؤوليته وتحتاج إفصاحًا",
+     "خارج المسؤولية",
+     "مسموحة دائمًا",
+     "ممنوعة دائمًا"
+    ],
+    "a": 0,
+    "why": "مسؤولية."
+   },
+   {
+    "q": "عضوية مجلس إدارة شركة يُحللها العضو:",
+    "opts": [
+     "تعارض يحتاج إفصاحًا",
+     "لا تعارض",
+     "ممنوعة",
+     "سرية"
+    ],
+    "a": 0,
+    "why": "تعارض."
+   },
+   {
+    "q": "مكافأة مرتبطة بترويج منتج:",
+    "opts": [
+     "تعارض يحتاج إفصاحًا",
+     "لا تعارض",
+     "مسموحة بلا إفصاح",
+     "خاصة بالبنوك"
+    ],
+    "a": 0,
+    "why": "تحفيز."
+   },
+   {
+    "q": "حساب شخصي موازٍ:",
+    "opts": [
+     "يخضع لقيود وسياسة",
+     "حر تمامًا",
+     "ممنوع مطلقًا",
+     "لا يُفصح عنه"
+    ],
+    "a": 0,
+    "why": "قيود."
+   }
+  ]
+ },
+ "en": {
+  "title": "Guidance for Standard VI: Conflicts of Interest",
+  "sub": "Level I, ethics - Standard VI: disclosure of conflicts, priority of client and employer transactions, and transparency on referral fees.",
+  "tree": [
+   {
+    "t": "Disclosure",
+    "kids": [
+     "Holdings",
+     "Board",
+     "Family"
+    ]
+   },
+   {
+    "t": "Priority",
+    "kids": [
+     "Client",
+     "Employer",
+     "Family"
+    ]
+   },
+   {
+    "t": "Referral",
+    "kids": [
+     "Compensation",
+     "Commission"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A conflict in itself:",
+    "opts": [
+     "is not a breach; concealment is",
+     "is always a breach",
+     "must not be disclosed",
+     "is a management matter"
+    ],
+    "a": 0,
+    "why": "Concealment."
+   },
+   {
+    "q": "Trading ahead of client orders on a recommendation:",
+    "opts": [
+     "is a breach",
+     "is allowed",
+     "is allowed carefully",
+     "unrelated"
+    ],
+    "a": 0,
+    "why": "Priority."
+   },
+   {
+    "q": "Referral fees:",
+    "opts": [
+     "must be disclosed",
+     "are banned",
+     "are not mentioned",
+     "are for management"
+    ],
+    "a": 0,
+    "why": "Transparency."
+   },
+   {
+    "q": "Acceptable disclosure is:",
+    "opts": [
+     "clear and written",
+     "in a footnote",
+     "always oral",
+     "unnecessary"
+    ],
+    "a": 0,
+    "why": "Clarity."
+   },
+   {
+    "q": "Family trading:",
+    "opts": [
+     "is the member responsibility and needs disclosure",
+     "is outside",
+     "is always allowed",
+     "is always banned"
+    ],
+    "a": 0,
+    "why": "Responsibility."
+   },
+   {
+    "q": "A board seat at an analysed company:",
+    "opts": [
+     "is a conflict needing disclosure",
+     "no conflict",
+     "banned",
+     "secret"
+    ],
+    "a": 0,
+    "why": "Conflict."
+   },
+   {
+    "q": "A product-linked bonus:",
+    "opts": [
+     "is a conflict needing disclosure",
+     "no conflict",
+     "allowed without disclosure",
+     "for banks only"
+    ],
+    "a": 0,
+    "why": "Incentive."
+   },
+   {
+    "q": "A parallel personal account:",
+    "opts": [
+     "is subject to restrictions and policy",
+     "is entirely free",
+     "is absolutely banned",
+     "need not be disclosed"
+    ],
+    "a": 0,
+    "why": "Restrictions."
+   }
+  ]
+ }
+}
