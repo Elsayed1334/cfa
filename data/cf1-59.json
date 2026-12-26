@@ -1,0 +1,561 @@
+{
+ "slug": "cf1-59",
+ "crumb_ar": "المستوى الأول · المشتقات",
+ "crumb_en": "Level I · Derivatives",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "العوامل الخمسة",
+   "The five inputs"
+  ],
+  [
+   "الحساسيات (اليونانيون)",
+   "The Greeks"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "سعر الخيار يعتمد على: سعر الأصل، وسعر التنفيذ، ووقت الاستحقاق، وتقلب الأصل، وسعر الفائدة، والتوزيعات. والعامل الأهم هو التقلب."
+    },
+    {
+     "type": "p",
+     "t": "والنماذج تقدّر القيمة العادلة: النموذج ذو الحدين (binomial) خطوة بخطوة، وبلاك-شولز صيغة مغلقة بافتراضات محددة."
+    },
+    {
+     "type": "note",
+     "t": "التقلب هو المتغير الوحيد غير المرئي، ولهذا هو محور تسعير الخيارات."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Option price depends on the underlying, strike, time, volatility, rates and dividends; volatility matters most."
+    },
+    {
+     "type": "note",
+     "t": "Volatility is the only unobserved input."
+    }
+   ]
+  },
+  {
+   "h_ar": "العوامل الخمسة",
+   "h_en": "The five inputs",
+   "ar": [
+    {
+     "type": "table",
+     "title": "العامل",
+     "head": "",
+     "rows": [
+      [
+       "العامل",
+       "call",
+       "put"
+      ],
+      [
+       "سعر الأصل ↑",
+       "يرتفع",
+       "ينخفض"
+      ],
+      [
+       "سعر التنفيذ ↑",
+       "ينخفض",
+       "يرتفع"
+      ],
+      [
+       "الوقت ↑",
+       "يرتفع عادة",
+       "يرتفع عادة"
+      ],
+      [
+       "التقلب ↑",
+       "يرتفع",
+       "يرتفع"
+      ],
+      [
+       "الفائدة ↑",
+       "يرتفع",
+       "ينخفض"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التقلب يرفع قيمة النوعين: يزيد احتمال النتيجة الكبيرة في الاتجاهين."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Input",
+     "head": "",
+     "rows": [
+      [
+       "Input",
+       "Call",
+       "Put"
+      ],
+      [
+       "Underlying rises",
+       "Up",
+       "Down"
+      ],
+      [
+       "Strike rises",
+       "Down",
+       "Up"
+      ],
+      [
+       "Time rises",
+       "Usually up",
+       "Usually up"
+      ],
+      [
+       "Volatility rises",
+       "Up",
+       "Up"
+      ],
+      [
+       "Rates rise",
+       "Up",
+       "Down"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Volatility raises both types."
+    }
+   ]
+  },
+  {
+   "h_ar": "الحساسيات (اليونانيون)",
+   "h_en": "The Greeks",
+   "ar": [
+    {
+     "type": "table",
+     "title": "المقياس",
+     "head": "",
+     "rows": [
+      [
+       "المقياس",
+       "يقيس",
+       "الإشارة"
+      ],
+      [
+       "دلتا",
+       "تغير السعر مقابل الأصل",
+       "call موجب، put سالب"
+      ],
+      [
+       "جاما",
+       "تغير دلتا",
+       "موجب للمشتري"
+      ],
+      [
+       "ثيتا",
+       "تآكل الوقت",
+       "سالب للمشتري"
+      ],
+      [
+       "فيجا",
+       "الحساسية للتقلب",
+       "موجب"
+      ],
+      [
+       "رو",
+       "الحساسية للفائدة",
+       "call موجب"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثيتا سالب للمشتري: الوقت عدو من يدفع العلاوة وحليف من يقبضها."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Greek",
+     "head": "",
+     "rows": [
+      [
+       "Greek",
+       "Measures",
+       "Sign"
+      ],
+      [
+       "Delta",
+       "Price change versus the underlying",
+       "Positive for calls"
+      ],
+      [
+       "Gamma",
+       "Change in delta",
+       "Positive for buyers"
+      ],
+      [
+       "Theta",
+       "Time decay",
+       "Negative for buyers"
+      ],
+      [
+       "Vega",
+       "Sensitivity to volatility",
+       "Positive"
+      ],
+      [
+       "Rho",
+       "Sensitivity to rates",
+       "Positive for calls"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Theta is the buyer enemy."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "التقلب يرفع call فقط",
+       "يرفع النوعين"
+      ],
+      [
+       "بلاك-شولز بلا افتراضات",
+       "افتراضات صارمة"
+      ],
+      [
+       "دلتا = ١ دائمًا",
+       "بين ٠ و١ للـcall"
+      ],
+      [
+       "ثيتا موجب للمشتري",
+       "سالب"
+      ],
+      [
+       "الفائدة لا تؤثر",
+       "تؤثر في رو"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Volatility lifts calls only",
+       "It lifts both"
+      ],
+      [
+       "Black-Scholes has no assumptions",
+       "It has strict ones"
+      ],
+      [
+       "Delta is always 1",
+       "Between 0 and 1 for calls"
+      ],
+      [
+       "Theta is positive for buyers",
+       "Negative"
+      ],
+      [
+       "Rates do not matter",
+       "They show in rho"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تسعير الخيارات واليونانيون",
+  "sub": "المستوى الأول · المشتقات — مدخلات التسعير الخمسة، ونموذج الحدين وبلاك-شولز، والحساسيات (دلتا وجاما وثيتا وفيجا ورو).",
+  "tree": [
+   {
+    "t": "مدخلات",
+    "kids": [
+     "الأصل",
+     "التنفيذ",
+     "الوقت",
+     "التقلب",
+     "الفائدة"
+    ]
+   },
+   {
+    "t": "نماذج",
+    "kids": [
+     "حدين",
+     "بلاك-شولز"
+    ]
+   },
+   {
+    "t": "يونانيون",
+    "kids": [
+     "دلتا",
+     "جاما",
+     "ثيتا",
+     "فيجا",
+     "رو"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "العامل الأهم في تسعير الخيار:",
+    "opts": [
+     "التقلب",
+     "السعر الفوري",
+     "الفائدة",
+     "التوزيعات"
+    ],
+    "a": 0,
+    "why": "تقلب."
+   },
+   {
+    "q": "ارتفاع التقلب يؤثر على:",
+    "opts": [
+     "call وput بالارتفاع",
+     "call فقط",
+     "put فقط",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "النوعان."
+   },
+   {
+    "q": "ثيتا للمشتري:",
+    "opts": [
+     "سالبة",
+     "موجبة",
+     "صفر",
+     "تساوي دلتا"
+    ],
+    "a": 0,
+    "why": "تآكل."
+   },
+   {
+    "q": "دلتا الـcall:",
+    "opts": [
+     "بين ٠ و١",
+     "بين −١ و٠",
+     "تساوي ١",
+     "دائمًا صفر"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "ارتفاع الفائدة يؤثر على call:",
+    "opts": [
+     "يرتفع",
+     "ينخفض",
+     "لا أثر",
+     "يصبح صفرًا"
+    ],
+    "a": 0,
+    "why": "رو."
+   },
+   {
+    "q": "بلاك-شولز:",
+    "opts": [
+     "صيغة مغلقة بافتراضات",
+     "نموذج بلا افتراضات",
+     "تقدير تجريبي",
+     "لا يستخدم التقلب"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "فيجا يقيس:",
+    "opts": [
+     "الحساسية للتقلب",
+     "الحساسية للوقت",
+     "تغير دلتا",
+     "الحساسية للفائدة"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "جاما تقيس:",
+    "opts": [
+     "تغير دلتا",
+     "تغير السعر",
+     "تآكل الوقت",
+     "التقلب"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   }
+  ]
+ },
+ "en": {
+  "title": "Option pricing and the Greeks",
+  "sub": "Level I, derivatives - the five pricing inputs, binomial and Black-Scholes models, and the Greeks (delta, gamma, theta, vega, rho).",
+  "tree": [
+   {
+    "t": "Inputs",
+    "kids": [
+     "Underlying",
+     "Strike",
+     "Time",
+     "Volatility",
+     "Rates"
+    ]
+   },
+   {
+    "t": "Models",
+    "kids": [
+     "Binomial",
+     "Black-Scholes"
+    ]
+   },
+   {
+    "t": "Greeks",
+    "kids": [
+     "Delta",
+     "Gamma",
+     "Theta",
+     "Vega",
+     "Rho"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The most important option input is:",
+    "opts": [
+     "volatility",
+     "spot price",
+     "rates",
+     "dividends"
+    ],
+    "a": 0,
+    "why": "Volatility."
+   },
+   {
+    "q": "Rising volatility affects:",
+    "opts": [
+     "both calls and puts upward",
+     "calls only",
+     "puts only",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Both."
+   },
+   {
+    "q": "Theta for the buyer is:",
+    "opts": [
+     "negative",
+     "positive",
+     "zero",
+     "equal to delta"
+    ],
+    "a": 0,
+    "why": "Decay."
+   },
+   {
+    "q": "Call delta is:",
+    "opts": [
+     "between 0 and 1",
+     "between -1 and 0",
+     "always 1",
+     "always zero"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Rising rates make a call:",
+    "opts": [
+     "more valuable",
+     "less valuable",
+     "unchanged",
+     "zero"
+    ],
+    "a": 0,
+    "why": "Rho."
+   },
+   {
+    "q": "Black-Scholes is:",
+    "opts": [
+     "a closed form with assumptions",
+     "assumption-free",
+     "a heuristic",
+     "volatility-free"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Vega measures:",
+    "opts": [
+     "sensitivity to volatility",
+     "sensitivity to time",
+     "the change in delta",
+     "sensitivity to rates"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Gamma measures:",
+    "opts": [
+     "the change in delta",
+     "the change in price",
+     "time decay",
+     "volatility"
+    ],
+    "a": 0,
+    "why": "Definition."
+   }
+  ]
+ }
+}

@@ -1,0 +1,517 @@
+{
+ "slug": "cf1-58",
+ "crumb_ar": "المستوى الأول · المشتقات",
+ "crumb_en": "Level I · Derivatives",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الربح والخسارة",
+   "Payoffs and profit"
+  ],
+  [
+   "حالة الخيار والقيمة",
+   "Moneyness and value"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الخيار حق: خيار الشراء (call) يمنح حامله حق شراء الأصل بسعر التنفيذ، وخيار البيع (put) يمنحه حق البيع. والحق يُدفع مقابله علاوة."
+    },
+    {
+     "type": "p",
+     "t": "والمشتري يخسر أقصى ما يخسره = العلاوة. والبائع (كاتب الخيار) يلتزم عند الطلب ويتقاضى العلاوة."
+    },
+    {
+     "type": "note",
+     "t": "العلاوة هي سعر المخاطرة: محدودة الخسارة للمشتري، والتزام مفتوح للبائع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A call gives the right to buy at the strike; a put the right to sell. The buyer pays a premium."
+    },
+    {
+     "type": "note",
+     "t": "The premium is the price of the right."
+    }
+   ]
+  },
+  {
+   "h_ar": "الربح والخسارة",
+   "h_en": "Payoffs and profit",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الاستحقاق",
+     "lines": [
+      [
+       "call: الربح = max(0، السعر − التنفيذ) − العلاوة",
+       "مشتري"
+      ],
+      [
+       "put: الربح = max(0، التنفيذ − السعر) − العلاوة",
+       "مشتري"
+      ],
+      [
+       "مثال call: تنفيذ ٥٠، سعر ٦٠، علاوة ٤ ⇒ ٦",
+       "مثال"
+      ],
+      [
+       "مثال put: تنفيذ ٥٠، سعر ٤٠، علاوة ٣ ⇒ ٧",
+       "مثال"
+      ],
+      [
+       "أقصى خسارة للمشتري = العلاوة",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الأمثلة محسوبة: (٦٠−٥٠) − ٤ = ٦، و(٥٠−٤٠) − ٣ = ٧."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "At expiry",
+     "lines": [
+      [
+       "Call profit = max(0, price - strike) - premium",
+       "Buyer"
+      ],
+      [
+       "Put profit = max(0, strike - price) - premium",
+       "Buyer"
+      ],
+      [
+       "Call example: strike 50, price 60, premium 4 gives 6",
+       "Example"
+      ],
+      [
+       "Put example: strike 50, price 40, premium 3 gives 7",
+       "Example"
+      ],
+      [
+       "Maximum loss for the buyer is the premium",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "(60-50)-4 = 6 and (50-40)-3 = 7."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة الخيار والقيمة",
+   "h_en": "Moneyness and value",
+   "ar": [
+    {
+     "type": "table",
+     "title": "الحالة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "call",
+       "put"
+      ],
+      [
+       "في النقود (ITM)",
+       "السعر > التنفيذ",
+       "السعر < التنفيذ"
+      ],
+      [
+       "عند التنفيذ (ATM)",
+       "السعر = التنفيذ",
+       "السعر = التنفيذ"
+      ],
+      [
+       "خارج النقود (OTM)",
+       "السعر < التنفيذ",
+       "السعر > التنفيذ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وقيمة الخيار = قيمة جوهرية (الربح لو نُفذ الآن) + قيمة زمنية. والقيمة الزمنية تذوب مع اقتراب الاستحقاق."
+    },
+    {
+     "type": "note",
+     "t": "خيار خارج النقود قيمته جوهرية صفر لكن قد تكون له قيمة زمنية."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Moneyness",
+     "head": "",
+     "rows": [
+      [
+       "State",
+       "Call",
+       "Put"
+      ],
+      [
+       "In the money",
+       "Price above strike",
+       "Price below strike"
+      ],
+      [
+       "At the money",
+       "Price equals strike",
+       "Price equals strike"
+      ],
+      [
+       "Out of the money",
+       "Price below strike",
+       "Price above strike"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Option value = intrinsic value + time value, and time value decays toward expiry."
+    },
+    {
+     "type": "note",
+     "t": "An out-of-the-money option has zero intrinsic value but may have time value."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "الخيار التزام",
+       "حق للمشتري"
+      ],
+      [
+       "البائع بلا مخاطرة",
+       "التزام مفتوح"
+      ],
+      [
+       "OTM قيمته صفر",
+       "قد تكون له قيمة زمنية"
+      ],
+      [
+       "القيمة الزمنية تزيد مع الوقت",
+       "تذوب"
+      ],
+      [
+       "put يربح عند ارتفاع السعر",
+       "عند انخفاضه"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "An option is an obligation",
+       "A right for the buyer"
+      ],
+      [
+       "The writer has no risk",
+       "An open obligation"
+      ],
+      [
+       "OTM is worth zero",
+       "It may hold time value"
+      ],
+      [
+       "Time value grows with time",
+       "It decays"
+      ],
+      [
+       "A put gains when price rises",
+       "It gains when price falls"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الخيارات: الربح والخسارة والقيمة",
+  "sub": "المستوى الأول · المشتقات — خيار الشراء والبيع، والربح عند الاستحقاق، وحالة الخيار (ITM وATM وOTM)، والقيمة الجوهرية والزمنية.",
+  "tree": [
+   {
+    "t": "أنواع",
+    "kids": [
+     "call",
+     "put"
+    ]
+   },
+   {
+    "t": "حالة",
+    "kids": [
+     "ITM",
+     "ATM",
+     "OTM"
+    ]
+   },
+   {
+    "t": "قيمة",
+    "kids": [
+     "جوهرية",
+     "زمنية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "call تنفيذ ٥٠ وسعر ٦٠ وعلاوة ٤ ⇒ الربح:",
+    "opts": [
+     "٦",
+     "١٠",
+     "٤",
+     "٥٦"
+    ],
+    "a": 0,
+    "why": "١٠−٤."
+   },
+   {
+    "q": "put تنفيذ ٥٠ وسعر ٤٠ وعلاوة ٣ ⇒ الربح:",
+    "opts": [
+     "٧",
+     "١٠",
+     "٣",
+     "٤٧"
+    ],
+    "a": 0,
+    "why": "١٠−٣."
+   },
+   {
+    "q": "أقصى خسارة لمشتري الخيار:",
+    "opts": [
+     "العلاوة",
+     "التنفيذ",
+     "السعر",
+     "غير محدودة"
+    ],
+    "a": 0,
+    "why": "محدودة."
+   },
+   {
+    "q": "call في النقود عندما:",
+    "opts": [
+     "السعر > التنفيذ",
+     "السعر < التنفيذ",
+     "تساوٍ",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "القيمة الزمنية مع اقتراب الاستحقاق:",
+    "opts": [
+     "تذوب",
+     "تزيد",
+     "ثابتة",
+     "تصبح سالبة"
+    ],
+    "a": 0,
+    "why": "تآكل."
+   },
+   {
+    "q": "قيمة الخيار =",
+    "opts": [
+     "جوهرية + زمنية",
+     "جوهرية فقط",
+     "زمنية فقط",
+     "العلاوة"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "put يربح عند:",
+    "opts": [
+     "انخفاض السعر",
+     "ارتفاع السعر",
+     "ثبات السعر",
+     "لا يربح"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "كاتب الخيار:",
+    "opts": [
+     "ملتزم ويتقاضى علاوة",
+     "له حق فقط",
+     "بلا مخاطرة",
+     "لا يتقاضى شيئًا"
+    ],
+    "a": 0,
+    "why": "التزام."
+   }
+  ]
+ },
+ "en": {
+  "title": "Options basics: payoffs and value",
+  "sub": "Level I, derivatives - calls and puts, payoff at expiry, moneyness (ITM, ATM, OTM), and intrinsic versus time value.",
+  "tree": [
+   {
+    "t": "Types",
+    "kids": [
+     "Call",
+     "Put"
+    ]
+   },
+   {
+    "t": "Moneyness",
+    "kids": [
+     "ITM",
+     "ATM",
+     "OTM"
+    ]
+   },
+   {
+    "t": "Value",
+    "kids": [
+     "Intrinsic",
+     "Time"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Call strike 50, price 60, premium 4 gives a profit of:",
+    "opts": [
+     "6",
+     "10",
+     "4",
+     "56"
+    ],
+    "a": 0,
+    "why": "10-4."
+   },
+   {
+    "q": "Put strike 50, price 40, premium 3 gives a profit of:",
+    "opts": [
+     "7",
+     "10",
+     "3",
+     "47"
+    ],
+    "a": 0,
+    "why": "10-3."
+   },
+   {
+    "q": "The buyer maximum loss is:",
+    "opts": [
+     "the premium",
+     "the strike",
+     "the price",
+     "unlimited"
+    ],
+    "a": 0,
+    "why": "Limited."
+   },
+   {
+    "q": "A call is in the money when:",
+    "opts": [
+     "price exceeds strike",
+     "price is below strike",
+     "they are equal",
+     "never"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Time value near expiry:",
+    "opts": [
+     "decays",
+     "grows",
+     "is constant",
+     "turns negative"
+    ],
+    "a": 0,
+    "why": "Decay."
+   },
+   {
+    "q": "Option value equals:",
+    "opts": [
+     "intrinsic plus time value",
+     "intrinsic only",
+     "time only",
+     "the premium"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "A put gains when:",
+    "opts": [
+     "the price falls",
+     "the price rises",
+     "the price is flat",
+     "never"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "The writer:",
+    "opts": [
+     "is obligated and receives the premium",
+     "holds only a right",
+     "has no risk",
+     "receives nothing"
+    ],
+    "a": 0,
+    "why": "Obligation."
+   }
+  ]
+ }
+}
