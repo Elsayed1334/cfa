@@ -69,8 +69,9 @@ def gen_part(p):
     body = []
     body.append('<div class="crumb"><span class="ar">الجزء %d</span><span class="en">Part %d</span></div>' % (p['n'], p['n']))
     body.append('<h1><span class="ar">%s</span><span class="en">%s</span></h1>' % (esc(p['ar'].split(': ',1)[1]), esc(p['en'].split(': ',1)[1])))
-    body.append('<p class="sub"><span class="ar">أقسام الجزء بنسبها الرسمية، وكل موضوع بصفحة كاملة فيها شجرة الفهم والأقسام السبعة وأسئلة وPDF.</span><span class="en">The part’s sections with their official weights, each topic on its own page with the understanding tree, the seven sections, questions and a PDF.</span></p>')
-    body.append('<p><a class="chip" href="pdfs/cia-part%d.pdf" target="_blank" rel="noopener"><span class="ar">تحميل الجزء كاملًا PDF</span><span class="en">Download the whole part as one PDF</span></a></p>' % p['n'])
+    body.append('<p class="sub"><span class="ar">أقسام الجزء بنسبها الرسمية، وكل موضوع بصفحة كاملة فيها شجرة الفهم وأقسام الشرح وأسئلة وPDF.</span><span class="en">The part’s sections with their official weights, each topic on its own page with the understanding tree, the seven sections, questions and a PDF.</span></p>')
+    if os.path.exists(os.path.join(ROOT, 'pdfs', 'cia-part%d.pdf' % p['n'])):
+        body.append('<p><a class="chip" href="pdfs/cia-part%d.pdf" target="_blank" rel="noopener"><span class="ar">تحميل الجزء كاملًا PDF</span><span class="en">Download the whole part as one PDF</span></a></p>' % p['n'])
     for s in p['sections']:
         _pct = s.get('pct') or ''
         _suffix_ar = (' — ' + _pct + '%') if _pct and _pct != '—' else ''
@@ -80,72 +81,64 @@ def gen_part(p):
             if published(slug):
                 rows.append('<tr><td><a href="%s.html"><span class="ar">%s</span><span class="en">%s</span></a></td><td style="white-space:nowrap"><a class="chip" href="pdfs/%s.pdf" target="_blank" rel="noopener">PDF</a></td></tr>' % (slug, esc(ta), esc(te), slug))
             else:
-                rows.append('<tr><td><span class="ar">%s</span><span class="en">%s</span></td><td><span class="muted" style="font-size:13px"><span class="ar">قيد الإعداد</span><span class="en">In progress</span></span></td></tr>' % (esc(ta), esc(te)))
-        body.append('<div class="tw"><table><thead><tr><th><span class="ar">الموضوع</span><span class="en">Topic</span></th><th>PDF</th></tr></thead><tbody>%s</tbody></table></div></section>' % ''.join(rows))
+                continue
+        if rows:
+            body.append('<div class="tw"><table><thead><tr><th><span class="ar">الموضوع</span><span class="en">Topic</span></th><th>PDF</th></tr></thead><tbody>%s</tbody></table></div></section>' % ''.join(rows))
+        else:
+            body.append('<p class="fine"><span class="ar">شرح مواضيع هذا القسم قيد التأليف وسيُضاف إلى هذه الصفحة عند اكتماله.</span><span class="en">The explanations for this section are being written and will be added to this page when complete.</span></p></section>')
     open(os.path.join(ROOT, 'part%d.html' % p['n']), 'w', encoding='utf-8').write(
         B.page('%s — إتقان CFA · FMVA' % p['ar'], p['en'], '%s/part%d.html' % (SITE, p['n']), ''.join(body)))
     print('part%d.html' % p['n'])
 
 def gen_plan():
-    weeks = [
-        ('١', 'الجزء ١ · أ', 'طبيعة المراجعة الداخلية والميثاق وخدمات التأكيد', 'c1-01'),
-        ('٢', 'الجزء ١ · أ', 'الاستقلالية والموضوعية والخطوط الثلاثة', 'c1-03'),
-        ('٣', 'الجزء ١ · ب', 'النزاهة والموضوعية والعناية المهنية والسرية', 'c1-04'),
-        ('٤', 'الجزء ١ · ج', 'الحوكمة والثقافة والمخاطر', 'c1-06'),
-        ('٥', 'الجزء ١ · ج د', 'الضوابط الداخلية ومخاطر الغش', 'c1-08'),
-        ('٦', 'الجزء ٢ · أ', 'أهداف المهمة وتقييم المخاطر وبرنامج العمل', 'c2-01'),
-        ('٧', 'الجزء ٢ · ب', 'الأدلة والتحليلات والنتائج وأوراق العمل', 'c2-04'),
-        ('٨', 'الجزء ٢ · ج', 'الإشراف والتواصل', 'c2-08'),
-        ('٩', 'الجزء ٣ · أ ب ج', 'العمليات والخطة والجودة', 'c3-01'),
-        ('١٠', 'الجزء ٣ · د', 'توصيل النتائج والمتابعة + مراجعة نهائية', 'c3-06'),
-    ]
-    rows = ''.join('<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (w[0], w[1], esc(w[2]), ('<a href="%s.html">صفحة الموضوع</a>' % w[3]) if published(w[3]) else '—') for w in weeks)
-    body = ['<h1><span class="ar">خطة مذاكرة ١٠ أسابيع</span><span class="en">A 10-week study plan</span></h1>',
-            '<p class="sub"><span class="ar">الجزء الأول يأخذ خمسة أسابيع لأنه الأكبر وزنًا في الأساسيات، والجزءان الثاني والثالث يقرب من أسبوعين لكل منهما. عدّل الإيقاع حسب وقتك، لكن لا تنقل أسبوعًا كاملًا بدون حل أسئلة.</span>'
-            '<span class="en">Part 1 takes five weeks because it carries the foundations, and Parts 2 and 3 take about two weeks each. Adjust the pace, but never move a week without working questions.</span></p>',
-            '<section class="sec"><h2><span class="ar">الجدول</span><span class="en">The schedule</span></h2><div class="tw"><table><thead><tr><th><span class="ar">الأسبوع</span><span class="en">Week</span></th><th><span class="ar">النطاق</span><span class="en">Scope</span></th><th><span class="ar">الموضوع</span><span class="en">Topic</span></th><th><span class="ar">الرابط</span><span class="en">Link</span></th></tr></thead><tbody>%s</tbody></table></div></section>' % rows,
+    weeks = [('١', 'الأخلاقيات والمعايير (١٥–٢٠٪)', 'Ethics (15-20%)', 'المدونة والمعايير السبعة: المهنية، نزاهة أسواق المال، الواجبات تجاه العملاء، الواجبات تجاه أصحاب العمل، التحليل والتوصيات، تعارض المصالح، مسؤوليات العضو'), ('٢', 'الأخلاقيات + الأدوات الكمية (١١–١٤٪)', 'Ethics + Quant (11-14%)', 'تطبيق المعايير على حالات عملية، ثم العوائد وأنواعها وقياس أداء المؤشرات'), ('٣', 'الأدوات الكمية', 'Quantitative methods', 'القيمة الزمنية للنقود، الخصائص الإحصائية للعوائد، التقدير واختبار الفروض'), ('٤', 'الأدوات الكمية', 'Quantitative methods', 'عائد ومخاطر المحفظة، المحاكاة، الانحدار الخطي البسيط، مقدمة في علم بيانات التمويل'), ('٥', 'الاقتصاد (٦–٩٪)', 'Economics (6-9%)', 'المنشأة وهياكل السوق، الدورات الاقتصادية، السياسة المالية'), ('٦', 'الاقتصاد', 'Economics', 'السياسة النقدية، أسعار الصرف وتدفقات رأس المال، التجارة الدولية، الجيوسياسة'), ('٧', 'تحليل القوائم المالية (١١–١٤٪)', 'FSA (11-14%)', 'مقدمة التحليل، قائمة الدخل، الميزانية'), ('٨', 'تحليل القوائم المالية', 'FSA', 'قائمة التدفقات النقدية، المخزون، الأصول طويلة الأجل'), ('٩', 'تحليل القوائم المالية', 'FSA', 'الالتزامات، الضرائب، معاشات الموظفين، جودة الأرباح والتقارير المالية'), ('١٠', 'الشركات (٦–٩٪) والأسهم (١١–١٤٪)', 'Corporate issuers and Equity (6-9%, 11-14%)', 'حوكمة الشركات، ميزانية رأس المال، تكلفة رأس المال، رأس المال العامل، ثم الأسهم وأدواتها وتقييمها'), ('١١', 'الدخل الثابت (١١–١٤٪) والمشتقات (٥–٨٪)', 'Fixed income and Derivatives (11-14%, 5-8%)', 'تسعير السندات، العائد، مخاطر أسعار الفائدة، ثم المشتقات وأسواقها وتسعيرها'), ('١٢', 'البدائل (٧–١٠٪) والمحافظ (٨–١٢٪) + مراجعة', 'Alternatives and Portfolio (7-10%, 8-12%) + review', 'البدائل، إدارة المحافظ والتخطيط، ثم امتحان كامل بالوقت')]
+    tr = ''.join('<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (w[0], w[1], w[3], '<a href="part1.html">الجزء الأول</a>') for w in weeks)
+    body = ['<h1><span class="ar">خطة مذاكرة ١٢ أسبوعًا للمستوى الأول</span><span class="en">A 12-week Level I study plan</span></h1>',
+            '<p class="sub"><span class="ar">الخطة مبنية على أوزان الأقسام الرسمية للمستوى الأول، وبتبدأ بالأخلاقيات لأنها أكبر وزنًا وتُسأل في كل جلسة، وتنتهي بامتحان كامل بالوقت. عدّل الإيقاع حسب وقتك، لكن لا تنقل أسبوعًا كاملًا بدون حل أسئلة.</span>'
+            '<span class="en">The plan follows the official Level I section weights: it starts with ethics, the heaviest section and the one tested in every session, and ends with a full timed mock. Adjust the pace, but never move a week without working questions.</span></p>',
+            '<section class="sec"><h2><span class="ar">الجدول</span><span class="en">The schedule</span></h2><div class="tw"><table><thead><tr><th><span class="ar">الأسبوع</span><span class="en">Week</span></th><th><span class="ar">القسم والوزن</span><span class="en">Section and weight</span></th><th><span class="ar">ما تدرسه</span><span class="en">What you cover</span></th><th><span class="ar">الصفحة</span><span class="en">Page</span></th></tr></thead><tbody>%s</tbody></table></div></section>' % tr,
             '<section class="sec"><h2><span class="ar">قواعد تسريع الخطة</span><span class="en">Rules that make the plan work</span></h2><div class="ar"><ul>'
             '<li>كل أسبوع: اقرأ الموضوع ثم حل أسئلته قبل ما تفتح الإجابة.</li>'
             '<li>سجّل كل سؤال غلط في ورقة واحدة، وراجعها قبل الأسبوع الجديد.</li>'
-            '<li>الامتحان كله اختيار من متعدد: تدرّب على السرعة، ٧٢ ثانية للسؤال في الجزء الأول و٧٢ في الثاني والثالث.</li>'
-            '<li>في الأسبوع العاشر حل امتحانًا كاملًا بالوقت لكل جزء تقدم له.</li></ul></div>'
+            '<li>المستوى الأول كله اختيار من متعدد: ١٨٠ سؤالًا في ٢٧٠ دقيقة، أي ٩٠ ثانية للسؤال. تدرّب على هذا الإيقاع من الأسبوع الثالث.</li>'
+            '<li>الأوزان أعلاه نسب رسمية معلنة، والدرجة النهائية تُحسب على أساسها، فلا تترك قسمًا كاملًا.</li>'
+            '<li>في الأسبوع الثاني عشر حل امتحانًا كاملًا بالوقت، ثم راجع الأخطاء قبل أي شيء آخر.</li></ul></div>'
             '<div class="en"><ul><li>Each week: read the topic, then answer its questions before opening the answers.</li>'
             '<li>Keep one sheet of every question you got wrong and review it before the next week.</li>'
-            '<li>The exam is all multiple choice: practise speed, about 72 seconds per question.</li>'
-            '<li>In week 10 sit a full timed mock for each part you are sitting.</li></ul></div></section>']
+            '<li>Level I is all multiple choice: 180 questions in 270 minutes, about 90 seconds each. Practise that pace from week three.</li>'
+            '<li>The weights above are the published official ranges and the score follows them, so leave no section out.</li>'
+            '<li>In week twelve sit a full timed mock, then review the mistakes before anything else.</li></ul></div>'
+            '<p class="fine"><span class="ar">الأوزان من صفحة المعهد الرسمية: <a href="https://www.cfainstitute.org/programs/cfa-program/candidate-resources/cbok" target="_blank" rel="noopener">CFA Institute — candidate resources</a>.</span>'
+            '<span class="en">Weights from the Institute\'s official page: <a href="https://www.cfainstitute.org/programs/cfa-program/candidate-resources/cbok" target="_blank" rel="noopener">CFA Institute candidate resources</a>.</span></p></section>']
     open(os.path.join(ROOT, 'plan.html'), 'w', encoding='utf-8').write(
-        B.page('خطة مذاكرة CFA — ١٠ أسابيع', 'A 10-week CFA study plan covering the three parts, week by week.', SITE + '/plan.html', ''.join(body)))
+        B.page('خطة مذاكرة CFA — ١٢ أسبوعًا', 'A 12-week CFA Level I study plan, week by week, following the official section weights.', SITE + '/plan.html', ''.join(body)))
     print('plan.html')
 
 def gen_exams():
     body = ['<h1><span class="ar">بنية امتحان CFA والاستعداد له</span><span class="en">The CFA exam: structure and how to prepare</span></h1>',
-            '<p class="sub"><span class="ar">ما يقيسه الامتحان، وكيف توزّع وقتك، وكيف تتعامل مع الأسئلة السيناريوية.</span><span class="en">What the exam measures, how to budget time, and how to handle scenario questions.</span></p>',
-            '''<div class="note"><span class="ar"><b>تنبيه لمن يختبر بالعربية:</b> الاختبار بالعربية ما زال على مخطط ٢٠١٩ حتى ٢٧ ديسمبر ٢٠٢٦ (الجزء الأول Internal Audit Basics، والثاني Internal Audit Practice، والثالث Internal Audit Knowledge Elements)، وينتقل إلى مخطط ٢٠٢٥ المستخدم في هذا الموقع في ٢٨ ديسمبر ٢٠٢٦. راجع <a href="register.html">صفحة الرسوم والتسجيل</a> للتفصيل.</span><span class="en"><b>If you sit in Arabic:</b> the Arabic exam stays on the 2019 syllabus through 27 December 2026 (Part 1 Internal Audit Basics, Part 2 Internal Audit Practice, Part 3 Internal Audit Knowledge Elements) and moves to the 2025 syllabus used on this site on 28 December 2026. See the <a href="register.html">fees and registration page</a> for the detail.</span></div>''',
-            '<section class="sec"><h2><span class="ar">الشكل الرسمي</span><span class="en">The official format</span></h2><div class="tw"><table><thead><tr><th><span class="ar">الجزء</span><span class="en">Part</span></th><th><span class="ar">الأسئلة</span><span class="en">Questions</span></th><th><span class="ar">الوقت</span><span class="en">Time</span></th></tr></thead><tbody>'
-            '<tr><td><span class="ar">الأول: أساسيات المراجعة الداخلية</span><span class="en">Part 1: Internal Audit Fundamentals</span></td><td>١٢٥ / 125</td><td><span class="ar">١٥٠ دقيقة</span><span class="en">150 minutes</span></td></tr>'
-            '<tr><td><span class="ar">الثاني: تنفيذ مهمة المراجعة</span><span class="en">Part 2: Internal Audit Engagement</span></td><td>١٠٠ / 100</td><td><span class="ar">١٢٠ دقيقة</span><span class="en">120 minutes</span></td></tr>'
-            '<tr><td><span class="ar">الثالث: وظيفة المراجعة الداخلية</span><span class="en">Part 3: Internal Audit Function</span></td><td>١٠٠ / 100</td><td><span class="ar">١٢٠ دقيقة</span><span class="en">120 minutes</span></td></tr>'
-            '</tbody></table></div><p class="fine"><span class="ar">الشكل الرسمي لكل مستوى: المستوى الأول ١٨٠ سؤال اختيار من متعدد في جلستين مدة كل منهما ١٣٥ دقيقة؛ المستوى الثاني ٢٢ مجموعة أسئلة (Item Sets) تحمل ٨٨ سؤال اختيار من متعدد، مدة الامتحان ٤ ساعات و٢٤ دقيقة؛ المستوى الثالث مجموعات أسئلة وأسئلة مقالية (Constructed Response) بنفس المدة. ولا توجد درجة نجاح ثابتة معلنة: معهد CFA يحدد حد النجاح لكل دورة، وتُعلن النتيجة ولا تُحسب من عدد الإجابات الصحيحة فقط. راجع صفحات المعهد الرسمية للأرقام والمواعيد السارية.</span>'
-            '<span class="en">Official format by level: Level I is 180 multiple-choice questions in two 135-minute sessions; Level II is 22 item sets carrying 88 multiple-choice questions over 4 hours 24 minutes; Level III combines item sets with constructed-response (essay) sets over the same duration. No fixed pass mark is published: CFA Institute sets the minimum passing score for each exam, and results are not derived from a raw correct-answer count. Check the Institute pages for current figures and dates.</span>'
-            '<span class="en"><a href="https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam" target="_blank" rel="noopener">Level I</a> · <a href="https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam" target="_blank" rel="noopener">Level II</a> · <a href="https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam" target="_blank" rel="noopener">Level III</a> · <a href="https://www.cfainstitute.org/programs/cfa-program/candidate-resources/cbok" target="_blank" rel="noopener">topic weights</a></span></p></section>',
+            '<p class="sub"><span class="ar">ما يقيسه الامتحان في كل مستوى، وكيف توزّع وقتك، وكيف تتعامل مع الأسئلة السيناريوية.</span><span class="en">What each level measures, how to budget time, and how to handle scenario questions.</span></p>',
+            '<section class="sec"><h2><span class="ar">الشكل الرسمي لكل مستوى</span><span class="en">The official format by level</span></h2><div class="tw"><table><thead><tr><th><span class="ar">المستوى</span><span class="en">Level</span></th><th><span class="ar">الشكل</span><span class="en">Format</span></th><th><span class="ar">الوقت</span><span class="en">Time</span></th></tr></thead><tbody>'
+            '<tr><td><span class="ar">الأول</span><span class="en">Level I</span></td><td><span class="ar">١٨٠ سؤال اختيار من متعدد في جلستين</span><span class="en">180 multiple-choice questions in two sessions</span></td><td><span class="ar">٢٧٠ دقيقة (١٣٥ + ١٣٥)</span><span class="en">270 minutes (135 + 135)</span></td></tr>'
+            '<tr><td><span class="ar">الثاني</span><span class="en">Level II</span></td><td><span class="ar">٢٢ مجموعة بنود (Item Sets) تحمل ٨٨ سؤال اختيار من متعدد</span><span class="en">22 item sets carrying 88 multiple-choice questions</span></td><td><span class="ar">٤ ساعات و٢٤ دقيقة</span><span class="en">4 hours 24 minutes</span></td></tr>'
+            '<tr><td><span class="ar">الثالث</span><span class="en">Level III</span></td><td><span class="ar">مجموعات بنود وأسئلة مقالية (Constructed Response)</span><span class="en">Item sets combined with constructed-response questions</span></td><td><span class="ar">٤ ساعات و٢٤ دقيقة</span><span class="en">4 hours 24 minutes</span></td></tr>'
+            '</tbody></table></div><p class="fine"><span class="ar">الشكل الرسمي من صفحات المعهد، ولا توجد درجة نجاح ثابتة معلنة: المعهد يحدد حد النجاح لكل دورة، والنتيجة لا تُحسب من عدد الإجابات الصحيحة فقط. راجع صفحات المعهد للأرقام والمواعيد السارية.</span>'
+            '<span class="en">Format from the Institute pages. No fixed pass mark is published: CFA Institute sets the minimum passing score for each exam, and results are not a raw correct-answer count. Check the Institute pages for current figures and dates.</span>'
+            '<span class="en"><a href="https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam" target="_blank" rel="noopener">Level I</a> · <a href="https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam" target="_blank" rel="noopener">Level II</a> · <a href="https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam" target="_blank" rel="noopener">Level III</a> · <a href="https://www.cfainstitute.org/programs/cfa-program/dates-fees" target="_blank" rel="noopener">dates and fees</a></span></p></section>',
             '<section class="sec"><h2><span class="ar">توزيع الوقت داخل الامتحان</span><span class="en">Budgeting time in the exam</span></h2><div class="ar"><ul>'
-            '<li>الجزء الأول: ١٢٥ سؤالًا في ١٥٠ دقيقة = ٧٢ ثانية للسؤال.</li>'
-            '<li>الجزء الثاني والثالث: ١٠٠ سؤال في ١٢٠ دقيقة = ٧٢ ثانية للسؤال.</li>'
-            '<li>أي سؤال ياخد أكثر من دقيقتين يُعلَّم ويُرجع له في الآخر، ولا تترك سؤالًا فارغًا.</li>'
-            '<li>الأسئلة السيناريوية تُقرأ من الآخر: المطلوب أولًا، ثم الشرط الاستثنائي (أي عبارة فيها «الأفضل» أو «الأولى» أو «ما عدا»).</li>'
-            '<li>في أسئلة «أفضل إجراء» لا تختر الإجراء الصحيح فقط، بل الإجراء الذي يقع داخل دور المحلل المالي وحدود معاييره.</li></ul></div>'
-            '<div class="en"><ul><li>Part 1: 125 questions in 150 minutes is 72 seconds each.</li>'
-            '<li>Parts 2 and 3: 100 questions in 120 minutes is also 72 seconds each.</li>'
-            '<li>Flag anything over two minutes and return to it; never leave a blank.</li>'
-            '<li>For scenario questions read the requirement first, then the qualifier (“best”, “first”, “except”).</li>'
-            '<li>In “best action” questions, choose the action that sits inside the internal auditor’s role and standards, not merely the correct business fix.</li></ul></div></section>',
-            '<section class="sec"><h2><span class="ar">الامتحانات الكاملة</span><span class="en">Full mock exams</span></h2>'
-            '<p><span class="ar">بنك الأسئلة الكامل والامتحانات المحاكية للأجزاء الثلاثة بيتنزّلوا على دفعات بعد ما تخلص صفحات المواضيع، لأن كل امتحان يُبنى من المواضيع المنشورة فعلًا حتى لا يُسأل الدارس في موضوع لم يقرأه.</span>'
-            '<span class="en">The full question bank and mock exams for the three parts follow in batches once the topic pages are complete, because each mock is built only from topics already published.</span></p></section>']
+            '<li>المستوى الأول: ١٨٠ سؤالًا في ٢٧٠ دقيقة = ٩٠ ثانية للسؤال.</li>'
+            '<li>المستوى الثاني: ٨٨ سؤالًا في ٢٦٤ دقيقة = ٣ دقائق للسؤال، والسؤال يأتي داخل مجموعة بنود تُقرأ كاملة.</li>'
+            '<li>المستوى الثالث: وزّع ٢٦٤ دقيقة على مجموعات البنود والأسئلة المقالية، وابدأ بالمقالية لأنها تحتاج كتابة.</li>'
+            '<li>أي سؤال ياخد أكثر من ضعف وقته المعتاد يُعلَّم ويُرجع له في الآخر، ولا تترك سؤالًا فارغًا.</li>'
+            '<li>الأسئلة السيناريوية تُقرأ من الآخر: المطلوب أولًا، ثم الشرط الاستثنائي (أي عبارة فيها «الأفضل» أو «الأولى» أو «ما عدا»).</li></ul></div>'
+            '<div class="en"><ul><li>Level I: 180 questions in 270 minutes is 90 seconds each.</li>'
+            '<li>Level II: 88 questions in 264 minutes is three minutes each, and the question sits inside an item set you read as a whole.</li>'
+            '<li>Level III: split 264 minutes across the item sets and the constructed-response questions, and start with the written ones because they need writing time.</li>'
+            '<li>Flag anything that runs past twice its budget and return to it; never leave a blank.</li>'
+            '<li>For scenario questions read the requirement first, then the qualifier (“best”, “first”, “except”).</li></ul></div></section>',
+            '<section class="sec"><h2><span class="ar">الامتحانات الكاملة</span><span class="en">Full mock exams</span></h2><p><span class="ar">بنك الأسئلة الكامل والامتحانات المحاكية تُبنى من المواضيع المنشورة فعلًا وتنزل على دفعات، حتى لا يُسأل الدارس في موضوع لم يُكتب بعد.</span><span class="en">The full question bank and the mock exams are built only from topics already published and arrive in batches, so nobody is tested on a topic that is not written yet.</span></p></section>']
     open(os.path.join(ROOT, 'exams.html'), 'w', encoding='utf-8').write(
-        B.page('امتحان CFA: البنية والاستعداد — إتقان CFA · FMVA', 'CFA exam format, timing strategy and how to handle scenario questions.', SITE + '/exams.html', ''.join(body)))
+        B.page('بنية امتحان CFA — إتقان CFA · FMVA', 'CFA exam structure by level, with time budgeting and question strategy.', SITE + '/exams.html', ''.join(body)))
     print('exams.html')
-
 def gen_misc():
     logo = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0b3b5b"/>'
             '<path d="M32 12l14 6v12c0 10-6 18-14 22-8-4-14-12-14-22V18z" fill="#14b8a6"/>'

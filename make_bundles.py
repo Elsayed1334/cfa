@@ -35,9 +35,14 @@ def cover(part, topics):
 
 def build(part):
     ts = []
-    for f in sorted(glob.glob(os.path.join(ROOT, 'data', 'c%d-*.json' % part))):
+    for f in sorted(glob.glob(os.path.join(ROOT, 'data', 'cf%d-*.json' % part))):
         d = json.load(open(f, encoding='utf-8'))
         ts.append({'slug': d['slug'], 'ar': d['ar']['title'], 'en': d['en']['title']})
+    if not ts:
+        out = os.path.join(ROOT, 'pdfs', 'cia-part%d.pdf' % part)
+        if os.path.exists(out): os.remove(out)
+        print('bundle part%d skipped: no topics' % part)
+        return
     pdfs = [os.path.join(ROOT, 'pdfs', t['slug'] + '.pdf') for t in ts]
     missing = [p for p in pdfs if not os.path.exists(p)]
     if missing:
