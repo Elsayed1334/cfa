@@ -1,0 +1,547 @@
+{
+ "slug": "cf1-03",
+ "crumb_ar": "المستوى الأول · الأدوات الكمية",
+ "crumb_en": "Level I · Quantitative methods",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق المهني",
+   "In practice"
+  ],
+  [
+   "حالة عملية",
+   "Practice case"
+  ],
+  [
+   "نقاط للحفظ وأخطاء",
+   "Memory and mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأدوات الكمية تعطي المحلل طريقة لوصف المخاطر والعائد بالأرقام بدل الكلام العام. أهم ما تحتاجه في التحليل الاستثماري ثلاثة أشياء: قياس العائد المتوقع، قياس التشتت حوله، وفهم أن العائد الأعلى لا يُقبل إلا مقابل مخاطرة أعلى."
+    },
+    {
+     "type": "p",
+     "t": "المخاطرة في التمويل تُقاس بتشتت النتائج لا بالخسارة المتحققة فقط. ولذلك يُستخدم الانحراف المعياري مقياسًا أساسيًا، ويُستخدم التباين في الحسابات الوسيطة، ويُستخدم معامل الاختلاف عند مقارنة أصول بمتوسطات عائد مختلفة."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "العائد الحسابي مقابل العائد الهندسي: الأول لمتوسط سنة واحدة، والثاني للنمو المركب عبر الزمن.",
+      "التباين متوسط مربعات الانحرافات، والانحراف المعياري جذره التربيعي.",
+      "معامل الاختلاف = الانحراف المعياري ÷ متوسط العائد، ويُستخدم للمقارنة بين أصول مختلفة."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Quantitative tools give the analyst a way to describe risk and return in numbers rather than generalities. Three things matter most in investment analysis: measuring expected return, measuring dispersion around it, and recognising that a higher return is only acceptable for higher risk."
+    },
+    {
+     "type": "p",
+     "t": "In finance risk is measured by dispersion of outcomes rather than realized loss alone. Standard deviation is therefore the core measure, variance is the intermediate calculation, and the coefficient of variation is used to compare assets with different average returns."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Arithmetic versus geometric return: the first describes a typical period, the second compounding over time.",
+      "Variance is the average squared deviation; standard deviation is its square root.",
+      "Coefficient of variation = standard deviation ÷ mean return, used to compare different assets."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "التفاصيل بند بند",
+   "h_en": "Detail by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) العائد"
+    },
+    {
+     "type": "p",
+     "t": "العائد الحسابي = مجموع العوائد ÷ عدد الفترات. العائد الهندسي = الجذر النوني لحاصل ضرب (١ + العائد) ناقص واحد. الهندسي أقل من الحسابي عند التقلب، وهو الأصدق لوصف نمو الثروة الفعلي."
+    },
+    {
+     "type": "h",
+     "t": "٢) التشتت"
+    },
+    {
+     "type": "p",
+     "t": "التباين يُحسب بمتوسط مربعات الفروق عن المتوسط، والانحراف المعياري جذره. كلما زاد التشتت زاد عدم اليقين حول النتيجة، وهو جوهر المخاطرة."
+    },
+    {
+     "type": "h",
+     "t": "٣) معامل الاختلاف"
+    },
+    {
+     "type": "p",
+     "t": "عند مقارنة أصلين بمتوسطات مختلفة، الانحراف المعياري وحده مضلل. معامل الاختلاف يعبر عن المخاطرة لكل وحدة عائد، والأقل أفضل إذا كانت العوائد متقاربة في الجاذبية."
+    },
+    {
+     "type": "h",
+     "t": "٤) التوزيع الطبيعي"
+    },
+    {
+     "type": "p",
+     "t": "في توزيع متماثل، نحو ٦٨٪ من المشاهدات داخل ±١ انحراف معياري، ونحو ٩٥٪ داخل ±٢. تُستخدم هذه النسب لتقدير احتمالات النتائج، لكنها تفترض التماثل وهو لا يتحقق دائمًا في عوائد الأسواق."
+    },
+    {
+     "type": "h",
+     "t": "٥) الارتباط والتنويع"
+    },
+    {
+     "type": "p",
+     "t": "الارتباط يقيس اتجاه ودرجة تحرك متغيرين معًا بين -١ و+١. التنويع يخفض المخاطرة الكلية كلما كان الارتباط أقل من الواحد، وأقصى فائدة عند ارتباط سالب."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة القرار: قارن العوائد أولًا، ثم المخاطرة، ثم المخاطرة لكل وحدة عائد. لا تختَر أصلًا لأن عائده أعلى فقط، ولا لأن انحرافه أقل فقط."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Return"
+    },
+    {
+     "type": "p",
+     "t": "Arithmetic return = sum of returns ÷ number of periods. Geometric return = the nth root of the product of (1 + return) minus one. The geometric figure is lower under volatility and is the honest description of wealth growth."
+    },
+    {
+     "type": "h",
+     "t": "2) Dispersion"
+    },
+    {
+     "type": "p",
+     "t": "Variance is the average squared deviation from the mean and standard deviation is its square root. Greater dispersion means more uncertainty about the outcome, which is the essence of risk."
+    },
+    {
+     "type": "h",
+     "t": "3) Coefficient of variation"
+    },
+    {
+     "type": "p",
+     "t": "When comparing assets with different average returns, standard deviation alone misleads. The coefficient of variation expresses risk per unit of return, and lower is better where returns are comparably attractive."
+    },
+    {
+     "type": "h",
+     "t": "4) Normal distribution"
+    },
+    {
+     "type": "p",
+     "t": "In a symmetric distribution about 68% of observations lie within ±1 standard deviation and about 95% within ±2. These proportions help estimate outcome probabilities, but they assume symmetry that market returns do not always show."
+    },
+    {
+     "type": "h",
+     "t": "5) Correlation and diversification"
+    },
+    {
+     "type": "p",
+     "t": "Correlation measures the direction and strength of joint movement between -1 and +1. Diversification reduces total risk more as correlation falls below one, with the greatest benefit at negative correlation."
+    },
+    {
+     "type": "note",
+     "t": "Decision rule: compare returns, then risk, then risk per unit of return. Never pick an asset for its higher return alone, nor for its lower dispersion alone."
+    }
+   ]
+  },
+  {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عند مقارنة صندوقين لعرضهما على عميل، لا يكفي القول إن أحدهما «أكثر تقلبًا». يُحسب العائد السنوي والانحراف المعياري ومعامل الاختلاف، ويُعرض الفرق بلغة العميل: كم يتحمل من التذبذب مقابل العائد."
+    },
+    {
+     "type": "calc",
+     "title": "مثال مقارنة",
+     "lines": [
+      [
+       "الصندوق أ: عائد ١٢٪ وانحراف ١٨٪",
+       "معامل الاختلاف = ١.٥"
+      ],
+      [
+       "الصندوق ب: عائد ٨٪ وانحراف ٨٪",
+       "معامل الاختلاف = ١.٠"
+      ],
+      [
+       "القراءة",
+       "ب أقل مخاطرة لكل وحدة عائد"
+      ],
+      [
+       "القرار",
+       "يُعرض الفرق للعميل بحسب قدرته على تحمل الخسارة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الخطأ هنا أن يُعرض الصندوق الأعلى عائدًا كأنه «أفضل» بلا ذكر المخاطرة، أو أن يُرفض لأن انحرافه أعلى دون حساب العائد النسبي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Comparing two funds for a client is not a matter of saying one is 'more volatile'. Compute annual return, standard deviation and coefficient of variation, then present the trade-off in the client's language: how much movement for how much return."
+    },
+    {
+     "type": "calc",
+     "title": "Comparison example",
+     "lines": [
+      [
+       "Fund A: 12% return, 18% standard deviation",
+       "Coefficient of variation = 1.5"
+      ],
+      [
+       "Fund B: 8% return, 8% standard deviation",
+       "Coefficient of variation = 1.0"
+      ],
+      [
+       "Reading",
+       "B carries less risk per unit of return"
+      ],
+      [
+       "Decision",
+       "Present the trade-off against the client's capacity for loss"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The error is presenting the higher-return fund as simply 'better' without risk, or rejecting it for higher dispersion without computing relative return."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "محفظة حققت ٣٠٪ في السنة الأولى و-١٠٪ في الثانية. مدير العرض قال إن «متوسط العائد ١٠٪ سنويًا»."
+    },
+    {
+     "type": "calc",
+     "title": "الحساب",
+     "lines": [
+      [
+       "العائد الحسابي = (٣٠٪ − ١٠٪) ÷ ٢",
+       "١٠٪"
+      ],
+      [
+       "النمو الفعلي: ١.٣٠ × ٠.٩٠ = ١.١٧",
+       "١٧٪ على سنتين"
+      ],
+      [
+       "العائد الهندسي = جذر ١.١٧ − ١",
+       "٨.١٧٪ سنويًا"
+      ],
+      [
+       "الفرق",
+       "العرض بالغ في التقدير بنحو نقطتين سنويًا"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "هذه هي الفائدة العملية للعائد الهندسي: المتوسط الحسابي يصف سنة نموذجية، لكن ثروة العميل تنمو بالمركب، والتقلب يأكل جزءًا من العائد."
+    },
+    {
+     "type": "p",
+     "t": "الإجراء السليم في العرض: ذكر الاثنين معًا، وشرح أن العائد الهندسي هو ما يعيشه العميل فعليًا، وأن الفارق بينهما يكبر مع التقلب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A portfolio returned 30% in year one and -10% in year two. The presenter says the 'average return is 10% a year'."
+    },
+    {
+     "type": "calc",
+     "title": "The arithmetic",
+     "lines": [
+      [
+       "Arithmetic return = (30% − 10%) ÷ 2",
+       "10%"
+      ],
+      [
+       "Actual growth: 1.30 × 0.90 = 1.17",
+       "17% over two years"
+      ],
+      [
+       "Geometric return = √1.17 − 1",
+       "8.17% a year"
+      ],
+      [
+       "Difference",
+       "The presentation overstates by about two points a year"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "This is the practical value of the geometric return: the arithmetic average describes a typical year, but the client's wealth compounds, and volatility consumes part of the return."
+    },
+    {
+     "type": "p",
+     "t": "The proper presentation states both and explains that the geometric figure is what the client actually experiences, with the gap widening as volatility rises."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الهندسي ≤ الحسابي، والتساوي فقط عند عدم التقلب.",
+      "الانحراف المعياري = جذر التباين.",
+      "معامل الاختلاف للمقارنة بين متوسطات مختلفة.",
+      "٦٨٪ و٩٥٪ تفترض التوزيع الطبيعي.",
+      "الارتباط ١+ لا يضيف تنويعًا."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أكثر خطأ: استخدام المتوسط الحسابي لوصف نمو طويل الأجل، أو مقارنة انحرافين معياريين لعائدين مختلفين دون معامل الاختلاف."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Geometric ≤ arithmetic, equal only without volatility.",
+      "Standard deviation is the square root of variance.",
+      "The coefficient of variation compares different means.",
+      "68% and 95% assume a normal distribution.",
+      "Correlation of +1 adds no diversification."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Most common error: using the arithmetic mean for long-run growth, or comparing two standard deviations across different return levels without the coefficient of variation."
+    }
+   ]
+  },
+  {
+   "h_ar": "أسئلة الفصل",
+   "h_en": "Chapter questions",
+   "ar": [],
+   "en": []
+  },
+  {
+   "h_ar": "ملخص وقواعد",
+   "h_en": "Summary and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "احسب العائد الحسابي والهندسي واذكر أيهما تصف.",
+      "قِس المخاطرة بالتشتت.",
+      "قارن المخاطرة لكل وحدة عائد عند اختلاف المتوسطات.",
+      "استخدم الارتباط لفهم فائدة التنويع.",
+      "لا تفترض التماثل في العوائد الحقيقية بلا فحص."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الجامعة: الرقم بلا سياق مضلل؛ كل عائد يُقرأ مع مخاطرته، وكل مخاطرة تُقرأ مقابل العائد."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Compute both arithmetic and geometric returns and say which you quote.",
+      "Measure risk by dispersion.",
+      "Compare risk per unit of return across different means.",
+      "Use correlation to judge diversification benefit.",
+      "Do not assume symmetry in real returns without checking."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The unifying rule: a number without context misleads; every return is read with its risk, and every risk against its return."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الإحصاء والاحتمالات وتحليل البيانات",
+  "sub": "العائد الحسابي والهندسي، التشتت، معامل الاختلاف، والتنويع.",
+  "tree": [
+   {
+    "t": "العائد",
+    "kids": [
+     "حسابي",
+     "هندسي",
+     "مركب"
+    ]
+   },
+   {
+    "t": "المخاطرة",
+    "kids": [
+     "تباين",
+     "انحراف معياري",
+     "معامل اختلاف"
+    ]
+   },
+   {
+    "t": "العلاقات",
+    "kids": [
+     "ارتباط",
+     "تنويع",
+     "توزيع طبيعي"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "محفظة حققت ٢٠٪ ثم -٢٠٪. العائد الهندسي السنوي تقريبًا:",
+    "opts": [
+     "صفر",
+     "-٢٪",
+     "+٢٪",
+     "١٠٪"
+    ],
+    "a": 1,
+    "why": "١.٢٠ × ٠.٨٠ = ٠.٩٦، فالجذر التربيعي ٠.٩٨ أي -٢٪ سنويًا، بينما المتوسط الحسابي صفر."
+   },
+   {
+    "q": "أصلان: أ بعائد ١٥٪ وانحراف ٢٠٪، ب بعائد ١٠٪ وانحراف ١٢٪. الأقل مخاطرة لكل وحدة عائد:",
+    "opts": [
+     "أ لأن عائده أعلى",
+     "ب لأن معامل اختلافه ١.٢ مقابل ١.٣٣ لأ",
+     "متساويان",
+     "لا يمكن الحكم"
+    ],
+    "a": 1,
+    "why": "معامل الاختلاف لأ = ٢٠÷١٥ = ١.٣٣، ولب = ١٢÷١٠ = ١.٢، فب أقل مخاطرة نسبيًا."
+   },
+   {
+    "q": "الارتباط بين أصلين +١ يعني:",
+    "opts": [
+     "تنويع كامل",
+     "لا فائدة من التنويع بينهما",
+     "ارتباط سالب",
+     "تقلبًا أعلى دائمًا"
+    ],
+    "a": 1,
+    "why": "الارتباط التام الموجب يعني تحركهما معًا، فلا يخفض التنويع المخاطرة."
+   },
+   {
+    "q": "في توزيع طبيعي، نسبة المشاهدات داخل ±٢ انحراف معياري تقريبًا:",
+    "opts": [
+     "٥٠٪",
+     "٦٨٪",
+     "٩٥٪",
+     "٩٩.٧٪"
+    ],
+    "a": 2,
+    "why": "قاعدة التوزيع الطبيعي: نحو ٦٨٪ داخل ±١ ونحو ٩٥٪ داخل ±٢."
+   }
+  ]
+ },
+ "en": {
+  "title": "Statistics, probability and data analysis",
+  "sub": "Arithmetic and geometric return, dispersion, coefficient of variation and diversification.",
+  "tree": [
+   {
+    "t": "Return",
+    "kids": [
+     "Arithmetic",
+     "Geometric",
+     "Compounding"
+    ]
+   },
+   {
+    "t": "Risk",
+    "kids": [
+     "Variance",
+     "Standard deviation",
+     "Coefficient of variation"
+    ]
+   },
+   {
+    "t": "Relationships",
+    "kids": [
+     "Correlation",
+     "Diversification",
+     "Normal distribution"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A portfolio returns 20% then -20%. Approximate annual geometric return:",
+    "opts": [
+     "Zero",
+     "-2%",
+     "+2%",
+     "10%"
+    ],
+    "a": 1,
+    "why": "1.20 × 0.80 = 0.96, whose square root is 0.98, i.e. -2% a year, while the arithmetic mean is zero."
+   },
+   {
+    "q": "Asset A: 15% return, 20% standard deviation. Asset B: 10% and 12%. Lower risk per unit of return:",
+    "opts": [
+     "A for its higher return",
+     "B because its coefficient is 1.2 versus 1.33 for A",
+     "Equal",
+     "Cannot be judged"
+    ],
+    "a": 1,
+    "why": "A = 20÷15 = 1.33 and B = 12÷10 = 1.2, so B carries less relative risk."
+   },
+   {
+    "q": "Correlation of +1 between two assets means:",
+    "opts": [
+     "Full diversification",
+     "No diversification benefit between them",
+     "Negative correlation",
+     "Always higher volatility"
+    ],
+    "a": 1,
+    "why": "Perfect positive correlation means they move together, so diversification does not reduce risk."
+   },
+   {
+    "q": "In a normal distribution, observations within ±2 standard deviations are about:",
+    "opts": [
+     "50%",
+     "68%",
+     "95%",
+     "99.7%"
+    ],
+    "a": 2,
+    "why": "The normal rule gives roughly 68% within ±1 and about 95% within ±2."
+   }
+  ]
+ }
+}
