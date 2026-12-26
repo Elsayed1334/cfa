@@ -1,0 +1,565 @@
+{
+ "slug": "cf1-49",
+ "crumb_ar": "المستوى الأول · الأسهم",
+ "crumb_en": "Level I · Equity",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "هيكل الصناعة",
+   "Industry structure"
+  ],
+  [
+   "دورة حياة الصناعة والموقع",
+   "Life cycle and positioning"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تحليل الصناعة يحدد ما إذا كانت الأرباح في القطاع ممكنة أصلًا، وتحليل الشركة يحدد نصيبها منها. ولا معنى لتقييم شركة في صناعة خاسرة بلا فهم لذلك."
+    },
+    {
+     "type": "p",
+     "t": "والأدوات: هيكل الصناعة وقوتها التفاوضية، ومرحلة دورة حياتها، وتحديد موقع الشركة التنافسي."
+    },
+    {
+     "type": "note",
+     "t": "صناعة أولًا، ثم شركة: الترتيب يحمي من تحليل شركة في سياق خاطئ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Industry analysis decides whether profits are possible in the sector; company analysis decides its share of them."
+    },
+    {
+     "type": "note",
+     "t": "Industry first, then company."
+    }
+   ]
+  },
+  {
+   "h_ar": "هيكل الصناعة",
+   "h_en": "Industry structure",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قوة الصناعة تُقاس بقوى تفاوضية: قوة الموردين، وقوة العملاء، وتهديد الداخلين الجدد، وتهديد البدائل، وحدة المنافسة. وضعف أي قوة يرفع الربحية المحتملة."
+    },
+    {
+     "type": "table",
+     "title": "القوة",
+     "head": "",
+     "rows": [
+      [
+       "القوة",
+       "الارتفاع يعني",
+       "الأثر على الربح"
+      ],
+      [
+       "الموردون",
+       "قدرة على رفع السعر",
+       "خفض الهامش"
+      ],
+      [
+       "العملاء",
+       "قدرة على خفض السعر",
+       "خفض الهامش"
+      ],
+      [
+       "داخلون جدد",
+       "حاجز دخول منخفض",
+       "ضغط أسعار"
+      ],
+      [
+       "بدائل",
+       "توفر بديل",
+       "سقف سعري"
+      ],
+      [
+       "المنافسة",
+       "حدة",
+       "حرب أسعار"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "حاجز الدخول المنخفض هو أخطر ما يهدد ربحية الصناعة على المدى الطويل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Industry strength is measured by bargaining forces: suppliers, customers, new entrants, substitutes and rivalry."
+    },
+    {
+     "type": "table",
+     "title": "Force",
+     "head": "",
+     "rows": [
+      [
+       "Force",
+       "High means",
+       "Effect on profit"
+      ],
+      [
+       "Suppliers",
+       "Pricing power",
+       "Margin squeeze"
+      ],
+      [
+       "Customers",
+       "Price pressure",
+       "Margin squeeze"
+      ],
+      [
+       "Entrants",
+       "Low barriers",
+       "Price pressure"
+      ],
+      [
+       "Substitutes",
+       "Availability",
+       "A price cap"
+      ],
+      [
+       "Rivalry",
+       "Intensity",
+       "Price wars"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Low entry barriers are the biggest long-term threat."
+    }
+   ]
+  },
+  {
+   "h_ar": "دورة حياة الصناعة والموقع",
+   "h_en": "Life cycle and positioning",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الصناعة تمر بمراحل: نمو، ونضج، وتراجع. وفي النمو تنمو الأرباح مع السوق، وفي النضج تُحسم الحصة بالتكلفة والعلامة، وفي التراجع يُعاد توزيع رأس المال."
+    },
+    {
+     "type": "table",
+     "title": "المرحلة",
+     "head": "",
+     "rows": [
+      [
+       "المرحلة",
+       "خصائص",
+       "ملاحظة"
+      ],
+      [
+       "نمو",
+       "طلب متزايد",
+       "داخلون جدد"
+      ],
+      [
+       "نضج",
+       "منافسة سعرية",
+       "تكلفة وعلامة"
+      ],
+      [
+       "تراجع",
+       "طلب منخفض",
+       "إعادة توزيع رأس مال"
+      ],
+      [
+       "موقع الشركة",
+       "حصة وتكلفة",
+       "ميزة مستدامة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ميزة تنافسية مستدامة تُقاس بقدرتها على حماية العائد فوق تكلفة رأس المال عبر الزمن."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Industries move through growth, maturity and decline, and company position is judged by share, cost and a durable advantage."
+    },
+    {
+     "type": "table",
+     "title": "Stage",
+     "head": "",
+     "rows": [
+      [
+       "Stage",
+       "Features",
+       "Note"
+      ],
+      [
+       "Growth",
+       "Rising demand",
+       "New entrants"
+      ],
+      [
+       "Maturity",
+       "Price competition",
+       "Cost and brand"
+      ],
+      [
+       "Decline",
+       "Falling demand",
+       "Capital reallocation"
+      ],
+      [
+       "Position",
+       "Share and cost",
+       "Durable advantage"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A durable advantage protects returns above the cost of capital."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "ابدأ بالشركة",
+       "ابدأ بالصناعة"
+      ],
+      [
+       "النمو يعني ربحية",
+       "بحسب الحواجز"
+      ],
+      [
+       "المنافسة وحدها تكفي",
+       "خمس قوى"
+      ],
+      [
+       "الحصة تعني ميزة",
+       "قد تكون مكلفة"
+      ],
+      [
+       "كل الصناعات دورة واحدة",
+       "مراحل مختلفة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Start with the company",
+       "Start with the industry"
+      ],
+      [
+       "Growth means profit",
+       "Depends on barriers"
+      ],
+      [
+       "Rivalry is the only force",
+       "Five forces"
+      ],
+      [
+       "Share means advantage",
+       "It may be costly"
+      ],
+      [
+       "All industries are alike",
+       "Different stages"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تحليل الصناعة والمنافسة وتحليل الشركة",
+  "sub": "المستوى الأول · الأسهم — القوى الخمس وهيكل الصناعة، ومراحل دورة الحياة، وموقع الشركة التنافسي والميزة المستدامة.",
+  "tree": [
+   {
+    "t": "قوى",
+    "kids": [
+     "موردون",
+     "عملاء",
+     "داخلون",
+     "بدائل",
+     "منافسة"
+    ]
+   },
+   {
+    "t": "مراحل",
+    "kids": [
+     "نمو",
+     "نضج",
+     "تراجع"
+    ]
+   },
+   {
+    "t": "موقع",
+    "kids": [
+     "حصة",
+     "تكلفة",
+     "ميزة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "حاجز الدخول المنخفض:",
+    "opts": [
+     "يهدد ربحية الصناعة",
+     "يزيدها",
+     "لا أثر",
+     "ميزة للقائمين"
+    ],
+    "a": 0,
+    "why": "تهديد."
+   },
+   {
+    "q": "قوة الموردين المرتفعة تؤدي إلى:",
+    "opts": [
+     "خفض الهامش",
+     "زيادة الهامش",
+     "لا أثر",
+     "زيادة الطلب"
+    ],
+    "a": 0,
+    "why": "هامش."
+   },
+   {
+    "q": "في مرحلة النضج تُحسم الحصة بـ:",
+    "opts": [
+     "التكلفة والعلامة",
+     "الابتكار فقط",
+     "الدعم الحكومي",
+     "السعر المرتفع"
+    ],
+    "a": 0,
+    "why": "تكلفة."
+   },
+   {
+    "q": "تبدأ بـ:",
+    "opts": [
+     "تحليل الصناعة",
+     "تحليل الشركة",
+     "التقييم",
+     "المضاعف"
+    ],
+    "a": 0,
+    "why": "ترتيب."
+   },
+   {
+    "q": "الميزة المستدامة تحمي:",
+    "opts": [
+     "عائدًا فوق تكلفة رأس المال",
+     "السعر فقط",
+     "الحصة فقط",
+     "التوزيعات"
+    ],
+    "a": 0,
+    "why": "عائد."
+   },
+   {
+    "q": "البدائل تضع:",
+    "opts": [
+     "سقفًا سعريًا",
+     "أرضية سعرية",
+     "لا أثر",
+     "حافزًا للابتكار فقط"
+    ],
+    "a": 0,
+    "why": "سقف."
+   },
+   {
+    "q": "النمو المرتفع في الصناعة:",
+    "opts": [
+     "يجذب داخلين جدد",
+     "يمنع المنافسة",
+     "يخفض الأرباح دائمًا",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "داخلون."
+   },
+   {
+    "q": "المنافسة الحادة تؤدي إلى:",
+    "opts": [
+     "حرب أسعار",
+     "هامش أعلى",
+     "دخول أقل",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "منافسة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Industry and competitive analysis; company analysis",
+  "sub": "Level I, equity - the five forces and industry structure, life cycle stages, and company competitive position and durable advantage.",
+  "tree": [
+   {
+    "t": "Forces",
+    "kids": [
+     "Suppliers",
+     "Customers",
+     "Entrants",
+     "Substitutes",
+     "Rivalry"
+    ]
+   },
+   {
+    "t": "Stages",
+    "kids": [
+     "Growth",
+     "Maturity",
+     "Decline"
+    ]
+   },
+   {
+    "t": "Position",
+    "kids": [
+     "Share",
+     "Cost",
+     "Advantage"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Low entry barriers:",
+    "opts": [
+     "threaten industry profitability",
+     "raise it",
+     "have no effect",
+     "help incumbents"
+    ],
+    "a": 0,
+    "why": "Threat."
+   },
+   {
+    "q": "High supplier power leads to:",
+    "opts": [
+     "a margin squeeze",
+     "higher margins",
+     "no effect",
+     "more demand"
+    ],
+    "a": 0,
+    "why": "Margin."
+   },
+   {
+    "q": "In maturity, share is settled by:",
+    "opts": [
+     "cost and brand",
+     "innovation only",
+     "government support",
+     "high price"
+    ],
+    "a": 0,
+    "why": "Cost."
+   },
+   {
+    "q": "You start with:",
+    "opts": [
+     "industry analysis",
+     "company analysis",
+     "valuation",
+     "the multiple"
+    ],
+    "a": 0,
+    "why": "Order."
+   },
+   {
+    "q": "A durable advantage protects:",
+    "opts": [
+     "returns above the cost of capital",
+     "price only",
+     "share only",
+     "dividends"
+    ],
+    "a": 0,
+    "why": "Return."
+   },
+   {
+    "q": "Substitutes set:",
+    "opts": [
+     "a price ceiling",
+     "a price floor",
+     "no effect",
+     "only an innovation incentive"
+    ],
+    "a": 0,
+    "why": "Ceiling."
+   },
+   {
+    "q": "High industry growth:",
+    "opts": [
+     "attracts new entrants",
+     "prevents competition",
+     "always cuts profit",
+     "has no effect"
+    ],
+    "a": 0,
+    "why": "Entrants."
+   },
+   {
+    "q": "Intense rivalry leads to:",
+    "opts": [
+     "price wars",
+     "higher margins",
+     "fewer entrants",
+     "no effect"
+    ],
+    "a": 0,
+    "why": "Rivalry."
+   }
+  ]
+ }
+}

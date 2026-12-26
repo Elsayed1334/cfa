@@ -1,0 +1,637 @@
+{
+ "slug": "cf1-48",
+ "crumb_ar": "المستوى الأول · الأسهم",
+ "crumb_en": "Level I · Equity",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المضاعفات الشائعة",
+   "Common multiples"
+  ],
+  [
+   "قيود المقارنة",
+   "Comparison limits"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقييم النسبي يقارن سعر السهم بمقياس (ربح، قيمة دفترية، مبيعات) أو بمضاعف شركات مشابهة. والسؤال: هل السهم أرخص أم أغلى من نظائره؟"
+    },
+    {
+     "type": "p",
+     "t": "والخطر: مضاعف رخيص قد يعكس مشكلة حقيقية، ومضاعف مرتفع قد يعكس نموًا أعلى. الرخص ليس قيمة بذاته."
+    },
+    {
+     "type": "note",
+     "t": "المضاعف أداة مقارنة لا حكم قيمة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Relative valuation compares price to a metric or to peer multiples; cheap can reflect a real problem."
+    },
+    {
+     "type": "note",
+     "t": "A multiple compares; it does not judge."
+    }
+   ]
+  },
+  {
+   "h_ar": "المضاعفات الشائعة",
+   "h_en": "Common multiples",
+   "ar": [
+    {
+     "type": "p",
+     "t": "P/E للربحية، وP/BV للقيمة الدفترية (مناسب للبنوك)، وP/S للمبيعات (عند غياب الربح)، وEV/EBITDA للمقارنة عبر هياكل تمويل مختلفة."
+    },
+    {
+     "type": "table",
+     "title": "المضاعف",
+     "head": "",
+     "rows": [
+      [
+       "المضاعف",
+       "المعادلة",
+       "الاستخدام"
+      ],
+      [
+       "P/E",
+       "السعر ÷ ربحية السهم",
+       "الشركات الرابحة"
+      ],
+      [
+       "P/BV",
+       "السعر ÷ القيمة الدفترية",
+       "البنوك والأصول"
+      ],
+      [
+       "P/S",
+       "السعر ÷ المبيعات",
+       "شركات بلا ربح"
+      ],
+      [
+       "EV/EBITDA",
+       "قيمة المنشأة ÷ EBITDA",
+       "مقارنة عبر الرفع"
+      ],
+      [
+       "عائد التوزيع",
+       "التوزيع ÷ السعر",
+       "الدخل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "EV يشمل الدين ويستبعد النقد: لهذا يقارن شركات بهياكل تمويل مختلفة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "P/E for earnings, P/BV for book (banks), P/S for sales (loss makers) and EV/EBITDA across capital structures."
+    },
+    {
+     "type": "table",
+     "title": "Multiple",
+     "head": "",
+     "rows": [
+      [
+       "Multiple",
+       "Formula",
+       "Use"
+      ],
+      [
+       "P/E",
+       "Price / EPS",
+       "Profitable firms"
+      ],
+      [
+       "P/BV",
+       "Price / book",
+       "Banks and assets"
+      ],
+      [
+       "P/S",
+       "Price / sales",
+       "Loss makers"
+      ],
+      [
+       "EV/EBITDA",
+       "Enterprise value / EBITDA",
+       "Across leverage"
+      ],
+      [
+       "Dividend yield",
+       "Dividend / price",
+       "Income"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "EV includes debt and excludes cash."
+    }
+   ]
+  },
+  {
+   "h_ar": "قيود المقارنة",
+   "h_en": "Comparison limits",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المقارنة تحتاج تشابه النشاط والحجم والنمو والمخاطرة والسياسات المحاسبية. وإلا احتاج المضاعف تعديلًا أو استُخدم مع طريقة خصم للتأكيد."
+    },
+    {
+     "type": "table",
+     "title": "الفرق",
+     "head": "",
+     "rows": [
+      [
+       "الفرق",
+       "الأثر",
+       "العلاج"
+      ],
+      [
+       "نمو مختلف",
+       "مضاعف أعلى مبرر",
+       "تعديل بالنمو"
+      ],
+      [
+       "مخاطرة مختلفة",
+       "خصم مختلف",
+       "تعديل"
+      ],
+      [
+       "سياسات محاسبية",
+       "ربح مختلف",
+       "توحيد"
+      ],
+      [
+       "هيكل تمويل",
+       "EV أنسب",
+       "استخدام EV"
+      ],
+      [
+       "حجم",
+       "سيولة أقل",
+       "خصم سيولة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مضاعف شركة صغيرة أقل من كبيرة قد يعكس خصم سيولة لا رخصًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Comparison needs similar activity, size, growth, risk and policies; otherwise adjust the multiple or confirm with a discounted method."
+    },
+    {
+     "type": "table",
+     "title": "Difference",
+     "head": "",
+     "rows": [
+      [
+       "Difference",
+       "Effect",
+       "Remedy"
+      ],
+      [
+       "Growth",
+       "Higher multiple justified",
+       "Adjust for growth"
+      ],
+      [
+       "Risk",
+       "Different discount",
+       "Adjust"
+      ],
+      [
+       "Policies",
+       "Different profit",
+       "Align"
+      ],
+      [
+       "Leverage",
+       "EV is better",
+       "Use EV"
+      ],
+      [
+       "Size",
+       "Less liquidity",
+       "Liquidity discount"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A small-cap discount can look like cheapness."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "P/E = السعر ÷ ربحية السهم",
+       "مضاعف"
+      ],
+      [
+       "قيمة المنشأة EV = القيمة السوقية + الدين − النقد",
+       "EV"
+      ],
+      [
+       "السعر المستهدف = ربحية السهم × مضاعف نظير",
+       "تقدير"
+      ],
+      [
+       "مثال: ربحية ٤ ومضاعف ١٢ ⇒ ٤٨",
+       "مثال"
+      ],
+      [
+       "P/BV = السعر ÷ القيمة الدفترية للسهم",
+       "مضاعف"
+      ],
+      [
+       "المقارنة تحتاج تشابهًا",
+       "قيد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مثال السعر المستهدف محسوب: ٤ × ١٢ = ٤٨."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "P/E = price / EPS",
+       "Multiple"
+      ],
+      [
+       "EV = market cap + debt - cash",
+       "EV"
+      ],
+      [
+       "Target price = EPS x peer multiple",
+       "Estimate"
+      ],
+      [
+       "Example: EPS 4 with a multiple of 12 gives 48",
+       "Example"
+      ],
+      [
+       "P/BV = price / book value per share",
+       "Multiple"
+      ],
+      [
+       "Comparison needs similarity",
+       "Condition"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The target price example is 48."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "الرخص = قيمة",
+       "قد يعكس مشكلة"
+      ],
+      [
+       "أي نظير صالح",
+       "تشابه النشاط"
+      ],
+      [
+       "P/E لكل الشركات",
+       "لا للخاسرة"
+      ],
+      [
+       "EV = القيمة السوقية",
+       "يشمل الدين ويستبعد النقد"
+      ],
+      [
+       "المضاعف يكفي",
+       "يُؤكد بطريقة خصم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Cheap means value",
+       "May reflect a problem"
+      ],
+      [
+       "Any peer works",
+       "Similar activity"
+      ],
+      [
+       "P/E for all",
+       "Not for loss makers"
+      ],
+      [
+       "EV equals market cap",
+       "Includes debt, excludes cash"
+      ],
+      [
+       "A multiple suffices",
+       "Confirm with discounting"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التقييم النسبي",
+  "sub": "المستوى الأول · الأسهم — المضاعفات الشائعة (P/E وP/BV وP/S وEV/EBITDA وعائد التوزيع)، وقيمة المنشأة، وقيود المقارنة بين الشركات.",
+  "tree": [
+   {
+    "t": "مضاعفات",
+    "kids": [
+     "P/E",
+     "P/BV",
+     "P/S",
+     "EV/EBITDA"
+    ]
+   },
+   {
+    "t": "قيود",
+    "kids": [
+     "نمو",
+     "مخاطرة",
+     "سياسات"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "P/E =",
+    "opts": [
+     "السعر ÷ ربحية السهم",
+     "الربح ÷ السعر",
+     "السعر ÷ المبيعات",
+     "القيمة الدفترية ÷ السعر"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "EV =",
+    "opts": [
+     "القيمة السوقية + الدين − النقد",
+     "القيمة السوقية",
+     "الأصول − الالتزامات",
+     "السعر × الأسهم"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "ربحية ٤ ومضاعف ١٢ ⇒ السعر المستهدف:",
+    "opts": [
+     "٤٨",
+     "٣",
+     "١٦",
+     "١٢٠"
+    ],
+    "a": 0,
+    "why": "٤×١٢."
+   },
+   {
+    "q": "P/BV أنسب لـ:",
+    "opts": [
+     "البنوك",
+     "شركات الخسارة",
+     "الشركات الناشئة",
+     "لا أحد"
+    ],
+    "a": 0,
+    "why": "أصول."
+   },
+   {
+    "q": "مضاعف منخفض قد يعكس:",
+    "opts": [
+     "مشكلة حقيقية",
+     "قيمة مؤكدة",
+     "خطأ حسابيًا",
+     "سيولة أعلى"
+    ],
+    "a": 0,
+    "why": "حذر."
+   },
+   {
+    "q": "EV/EBITDA يُستخدم لـ:",
+    "opts": [
+     "المقارنة عبر هياكل تمويل",
+     "الشركات بلا دين فقط",
+     "البنوك فقط",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "هيكل."
+   },
+   {
+    "q": "خصم السيولة يظهر في:",
+    "opts": [
+     "مضاعف أقل للشركات الصغيرة",
+     "مضاعف أعلى",
+     "لا يظهر",
+     "P/E فقط"
+    ],
+    "a": 0,
+    "why": "سيولة."
+   },
+   {
+    "q": "المضاعف يُؤكد عادة بـ:",
+    "opts": [
+     "طريقة خصم",
+     "مضاعف آخر",
+     "رأي الإدارة",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "تأكيد."
+   }
+  ]
+ },
+ "en": {
+  "title": "Relative value equity valuation approaches",
+  "sub": "Level I, equity - the common multiples (P/E, P/BV, P/S, EV/EBITDA and dividend yield), enterprise value, and the limits of comparing firms.",
+  "tree": [
+   {
+    "t": "Multiples",
+    "kids": [
+     "P/E",
+     "P/BV",
+     "P/S",
+     "EV/EBITDA"
+    ]
+   },
+   {
+    "t": "Limits",
+    "kids": [
+     "Growth",
+     "Risk",
+     "Policies"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "P/E =",
+    "opts": [
+     "price / EPS",
+     "profit / price",
+     "price / sales",
+     "book / price"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "EV =",
+    "opts": [
+     "market cap + debt - cash",
+     "market cap",
+     "assets - liabilities",
+     "price x shares"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "EPS 4 with a multiple of 12 gives a target price of:",
+    "opts": [
+     "48",
+     "3",
+     "16",
+     "120"
+    ],
+    "a": 0,
+    "why": "4x12."
+   },
+   {
+    "q": "P/BV fits best:",
+    "opts": [
+     "banks",
+     "loss makers",
+     "startups",
+     "nobody"
+    ],
+    "a": 0,
+    "why": "Assets."
+   },
+   {
+    "q": "A low multiple may reflect:",
+    "opts": [
+     "a real problem",
+     "confirmed value",
+     "an arithmetic error",
+     "more liquidity"
+    ],
+    "a": 0,
+    "why": "Caution."
+   },
+   {
+    "q": "EV/EBITDA is used for:",
+    "opts": [
+     "comparison across capital structures",
+     "debt-free firms only",
+     "banks only",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Structure."
+   },
+   {
+    "q": "A liquidity discount appears as:",
+    "opts": [
+     "a lower multiple for small firms",
+     "a higher multiple",
+     "it does not appear",
+     "P/E only"
+    ],
+    "a": 0,
+    "why": "Liquidity."
+   },
+   {
+    "q": "A multiple is usually confirmed by:",
+    "opts": [
+     "a discounted method",
+     "another multiple",
+     "management view",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Confirmation."
+   }
+  ]
+ }
+}
