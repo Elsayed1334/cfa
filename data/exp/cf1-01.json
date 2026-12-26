@@ -1,0 +1,516 @@
+{
+ "sections": [
+  {
+   "h_ar": "خريطة المعايير: أي معيار يحكم أي حالة",
+   "h_en": "The standards map: which standard governs which case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأسئلة الأخلاقية في الامتحان تُصاغ كموقف، والمطلوب غالبًا: أي معيار؟ وما الإجراء الصحيح؟ والخريطة تُختصر في سبعة أبواب، كل باب يجيب على سؤال واحد."
+    },
+    {
+     "type": "table",
+     "title": "الأبواب السبعة",
+     "head": [
+      "الباب",
+      "السؤال الذي يجيب عنه",
+      "مثال على المخالفة"
+     ],
+     "rows": [
+      [
+       "المهنية",
+       "هل تصرفي يليق بالمهنة ويحترم القانون؟",
+       "إغفال قانون سوق محلي، أو إساءة سلوك"
+      ],
+      [
+       "نزاهة الأسواق",
+       "هل استخدمت معلومة لا يملكها السوق؟",
+       "تداول على معلومة جوهرية غير معلنة"
+      ],
+      [
+       "الواجبات للعملاء",
+       "هل وضعت مصلحة العميل قبل مصلحتي؟",
+       "توزيع صفقة على حساب تفضيلي"
+      ],
+      [
+       "الواجبات لصاحب العمل",
+       "هل التزمت بواجبي التعاقدي؟",
+       "منافسة صاحب العمل أثناء العمل"
+      ],
+      [
+       "التحليل والتوصية",
+       "هل توصيتي مبنية على جهد كافٍ وصادقة؟",
+       "توصية بلا أساس أو إخفاء تعارض"
+      ],
+      [
+       "تعارض المصالح",
+       "هل أفصحت عن كل ما قد يؤثر في حكمي؟",
+       "عمولة غير مفصح عنها"
+      ],
+      [
+       "اللقب المهني",
+       "هل استخدمت اللقب بما يليق؟",
+       "تهويل في وصف المؤهل"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "كيف تُقرأ الحالة في ثلاث خطوات"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "حدد الواجب أولًا: لمن تدين بالواجب (عميل، صاحب عمل، سوق، مهنة)؟",
+      "حدد المعلومة: هل كانت جوهرية؟ وهل كانت معلنة؟ ومن يملكها؟",
+      "حدد الإجراء: الإفصاح، أو الرفض، أو الانسحاب، أو الإبلاغ الداخلي ثم الخارجي بحسب الحالة.",
+      "الاختبار الأخير: هل تستطيع الدفاع عن القرار أمام لجنة أخلاقيات؟ إن كان الجواب مترددًا فالقرار خاطئ.",
+      "السياق المحلي لا يبرر مخالفة معيار أعلى: الأشد يُطبَّق."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: تعارض بين قانون محلي ومعيار",
+     "lines": [
+      [
+       "قانون محلي يسمح بإخفاء عمولة، والمعيار يوجب الإفصاح",
+       "تعارض"
+      ],
+      [
+       "القاعدة: يُطبَّق الأشد، فالإفصاح مطلوب",
+       "حكم"
+      ],
+      [
+       "إن منع القانون الإفصاح: لا تُقبل المهمة أو يُنسحب",
+       "بديل"
+      ],
+      [
+       "التوثيق: سبب القرار والمرجع",
+       "ملف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الأخلاقيات ليست ذوقًا شخصيًا، بل خريطة واجبات. من عرف لمن يدين بالواجب عرف الإجراء."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Ethics questions arrive as a situation, and the exam usually asks: which standard, and what is the right action? The map condenses into seven doors, each answering one question."
+    },
+    {
+     "type": "table",
+     "title": "The seven doors",
+     "head": [
+      "Door",
+      "Question it answers",
+      "Example breach"
+     ],
+     "rows": [
+      [
+       "Professionalism",
+       "Does my conduct befit the profession and respect the law?",
+       "Ignoring a local market rule, or misconduct"
+      ],
+      [
+       "Capital markets integrity",
+       "Did I use information the market does not have?",
+       "Trading on material non-public information"
+      ],
+      [
+       "Duties to clients",
+       "Did I put the client's interest before mine?",
+       "Allocating a trade to a favoured account"
+      ],
+      [
+       "Duties to employers",
+       "Did I honour my contractual duty?",
+       "Competing with the employer while employed"
+      ],
+      [
+       "Analysis and recommendations",
+       "Is my recommendation diligent and honest?",
+       "A recommendation with no basis, or a hidden conflict"
+      ],
+      [
+       "Conflicts of interest",
+       "Did I disclose everything that could affect my judgement?",
+       "An undisclosed commission"
+      ],
+      [
+       "Professional designation",
+       "Do I use the designation properly?",
+       "Overstating a qualification"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Reading a case in three steps"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Identify the duty first: to whom is the duty owed (client, employer, market, profession)?",
+      "Identify the information: was it material, was it public, and who owns it?",
+      "Identify the action: disclose, decline, withdraw, or escalate internally then externally as the case requires.",
+      "Final test: could you defend the decision before an ethics committee? Hesitation means the decision is wrong.",
+      "Local context never justifies breaching a higher standard: the stricter rule applies."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a local law against the standard",
+     "lines": [
+      [
+       "A local law permits hiding a commission while the standard requires disclosure",
+       "Conflict"
+      ],
+      [
+       "Rule: the stricter applies, so disclosure is required",
+       "Judgement"
+      ],
+      [
+       "If the law forbids disclosure: decline the engagement or withdraw",
+       "Alternative"
+      ],
+      [
+       "Documentation: the reason for the decision and its reference",
+       "File"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: ethics is not personal taste but a map of duties. Knowing to whom the duty is owed reveals the action."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاستقلالية والموضوعية: الهدية والسفر والمقابل",
+   "h_en": "Independence and objectivity: gifts, travel and inducements",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الهدية ليست ممنوعة لمجرد أنها هدية، بل بحسب أثرها: هل يمكن أن تؤثر في حكمك أو تظهر كذلك؟ والاختبار العملي ثلاثة أسئلة: القيمة، والتوقيت، والنية المعلنة. والهدية الكبيرة قبل قرار استثماري تُقرأ كإغراء ولو كانت «تقليدية»."
+    },
+    {
+     "type": "table",
+     "title": "حالات وحكمها",
+     "head": [
+      "الحالة",
+      "الحكم",
+      "السبب"
+     ],
+     "rows": [
+      [
+       "هدية رمزية في مناسبة عامة",
+       "مقبولة",
+       "لا تؤثر في الحكم"
+      ],
+      [
+       "سفر مدفوع لحضور مؤتمر يخص العمل",
+       "يُقيَّم",
+       "مقبول إن كان لغرض مهني وشفاف"
+      ],
+      [
+       "سفر ترفيهي من وسيط",
+       "مرفوض",
+       "لا غرض مهني ولا شفافية"
+      ],
+      [
+       "وجبة عمل عادية",
+       "مقبولة",
+       "ضمن العرف المهني"
+      ],
+      [
+       "مقابل مقابل توصية بمنتج معين",
+       "مرفوض إن لم يُفصح",
+       "تعارض مصلحة جوهري"
+      ],
+      [
+       "دعوة لحضور حدث مع عائلة",
+       "يُقيَّم بحذر",
+       "قد تُقرأ كإغراء"
+      ],
+      [
+       "هدية نقدية",
+       "مرفوضة",
+       "لا تُفسَّر إلا كإغراء"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "الموضوعية في التوصية"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "التوصية يجب أن تكون مبنية على جهد كافٍ ومسجلة الأساس، لا على انطباع.",
+      "من يملك مركزًا في ورقة لا يوصي بها دون إفصاح واضح.",
+      "الضغط من صاحب العمل لا يبرر توصية غير أمينة: الولاء لا يتقدم على النزاهة.",
+      "إذا تغيّر رأيك بعد التوصية، يُحدَّث العميل بسبب التغيّر، لا يُترك الرأي القديم قائمًا.",
+      "الاحتفاظ بسجلات الأساس والمراسلات جزء من الواجب لا إجراء إداري."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: قرار في حالة حدّية",
+     "lines": [
+      [
+       "وسيط يعرض تذاكر مؤتمر في مدينة سياحية بقيمة ٤ آلاف دولار",
+       "بيانات"
+      ],
+      [
+       "الغرض المعلن: مؤتمر استثماري، والبرنامج يشمل يوم عمل واحدًا فقط",
+       "تحليل"
+      ],
+      [
+       "الاختبار: القيمة مرتفعة، والغرض المهني ضعيف، والتوقيت قبل مراجعة أداء الوسيط",
+       "حكم"
+      ],
+      [
+       "القرار: الرفض أو دفع القيمة من ميزانية الشركة",
+       "إجراء"
+      ],
+      [
+       "التوثيق: العرض، والتقييم، والقرار، والمرجع",
+       "ملف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا تسأل «هل هذا مسموح؟» بل «هل يمكن أن يُقرأ كإغراء؟». المظهر جزء من الاستقلالية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A gift is not prohibited merely because it is a gift but because of its effect: could it influence your judgement, or appear to? The practical test is three questions: value, timing and stated purpose. A large gift before an investment decision reads as an inducement even when called customary."
+    },
+    {
+     "type": "table",
+     "title": "Cases and conclusions",
+     "head": [
+      "Case",
+      "Verdict",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "A token gift on a public occasion",
+       "Acceptable",
+       "No effect on judgement"
+      ],
+      [
+       "Paid travel to a work-related conference",
+       "Assess",
+       "Acceptable if for a professional purpose and transparent"
+      ],
+      [
+       "Leisure travel from a broker",
+       "Decline",
+       "No professional purpose and no transparency"
+      ],
+      [
+       "An ordinary business meal",
+       "Acceptable",
+       "Within professional custom"
+      ],
+      [
+       "Payment for recommending a product",
+       "Decline unless disclosed",
+       "A material conflict of interest"
+      ],
+      [
+       "An invitation including family",
+       "Assess with care",
+       "May read as an inducement"
+      ],
+      [
+       "A cash gift",
+       "Decline",
+       "Can only be read as an inducement"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "t": "Objectivity in a recommendation"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A recommendation rests on sufficient diligence with its basis recorded, not on impression.",
+      "Anyone holding a position in a security does not recommend it without clear disclosure.",
+      "Pressure from an employer does not justify a dishonest recommendation: loyalty does not outrank integrity.",
+      "If your view changes after the recommendation, the client is told why rather than left with the old view.",
+      "Keeping records of the basis and the correspondence is part of the duty, not administration."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a borderline decision",
+     "lines": [
+      [
+       "A broker offers conference tickets in a resort city worth 4,000 dollars",
+       "Data"
+      ],
+      [
+       "Stated purpose: an investment conference whose agenda has one working day",
+       "Analysis"
+      ],
+      [
+       "The test: high value, weak professional purpose, timing just before reviewing the broker's performance",
+       "Judgement"
+      ],
+      [
+       "Decision: decline, or pay for it from the firm's budget",
+       "Action"
+      ],
+      [
+       "Documentation: the offer, the assessment, the decision and the reference",
+       "File"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: do not ask 'is this allowed?' but 'could this read as an inducement?'. Appearance is part of independence."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "اختبارات عملية",
+     "lines": [
+      [
+       "اختبار الجوهرية = هل تغيّر المعلومة قرار المستثمر؟",
+       "معلومة"
+      ],
+      [
+       "اختبار الاستقلالية = هل يمكن أن تُقرأ الهدية كإغراء؟",
+       "موضوعية"
+      ],
+      [
+       "اختبار الواجب = لمن أدين بالواجب في هذه الحالة؟",
+       "حكم"
+      ],
+      [
+       "اختبار الأشد = عند تعارض القوانين يُطبَّق الأشد",
+       "قاعدة"
+      ],
+      [
+       "اختبار الدفاع = هل أستطيع الدفاع عنه أمام لجنة أخلاقيات؟",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "مصلحة العميل قبل مصلحة Firm في التعارض",
+       "قاعدة"
+      ],
+      [
+       "لا تداول على معلومة جوهرية غير معلنة",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح قبل التوصية لا بعدها",
+       "قاعدة"
+      ],
+      [
+       "الولاء لصاحب العمل لا يتقدم على النزاهة",
+       "قاعدة"
+      ],
+      [
+       "السجلات تُحفظ لا تُتلف",
+       "قاعدة"
+      ],
+      [
+       "اللقب يُستخدم بدقة لا تهويل",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمسة اختبارات تحل معظم حالات الأخلاقيات: جوهرية، استقلالية، واجب، أشد، دفاع."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Practical tests",
+     "lines": [
+      [
+       "Materiality test = would the information change an investor's decision?",
+       "Information"
+      ],
+      [
+       "Independence test = could the gift read as an inducement?",
+       "Objectivity"
+      ],
+      [
+       "Duty test = to whom is the duty owed in this case?",
+       "Judgement"
+      ],
+      [
+       "Stricter-rule test = where laws conflict, the stricter applies",
+       "Rule"
+      ],
+      [
+       "Defence test = could I defend it before an ethics committee?",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Client interest before the firm's in a conflict",
+       "Rule"
+      ],
+      [
+       "No trading on material non-public information",
+       "Rule"
+      ],
+      [
+       "Disclosure before the recommendation, not after",
+       "Rule"
+      ],
+      [
+       "Loyalty to the employer does not outrank integrity",
+       "Rule"
+      ],
+      [
+       "Records are kept, not destroyed",
+       "Rule"
+      ],
+      [
+       "The designation is used accurately, not inflated",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five tests solve most ethics cases: materiality, independence, duty, stricter rule, defence."
+    }
+   ]
+  }
+ ]
+}
