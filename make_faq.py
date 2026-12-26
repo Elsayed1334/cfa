@@ -125,7 +125,7 @@ def gen_faq():
         } for (qa, qe, aa, ae) in Q]
     }
     body.append('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>')
-    out = B.page('الأسئلة الشائعة عن شهادة CIA — إتقان CFA',
+    out = B.page('الأسئلة الشائعة عن شهادة CIA — إتقان CFA · FMVA',
                  'أجوبة عن أشهر أسئلة شهادة المراجع الداخلي المعتمد CIA: الأهلية، الرسوم، المواعيد، درجة النجاح، الاختبار بالعربية، وإعادة الاختبار.',
                  SITE + '/faq.html', ''.join(body))
     p = os.path.join(ROOT, 'faq.html')

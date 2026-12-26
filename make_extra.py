@@ -166,7 +166,7 @@ def gen_register():
     body.append(sec('٨) المصادر الرسمية', '8) Official sources', src, src_en))
 
     open(os.path.join(ROOT, 'register.html'), 'w', encoding='utf-8').write(
-        B.page('تسجيل CIA والرسوم والمواعيد — إتقان CFA',
+        B.page('تسجيل CIA والرسوم والمواعيد — إتقان CFA · FMVA',
                'رسوم CIA الرسمية وشروط الأهلية ومدد الصلاحية وإعادة الجدولة وسياسة الإعادة، مع تنبيه مخطط ٢٠١٩ للعربية.',
                SITE + '/register.html', ''.join(body)))
     print('register.html')
@@ -297,7 +297,7 @@ def gen_formulas():
     body.append('<p class="fine"><span class="ar">ملاحظة: نسب الأهمية النسبية وأهمية الأداء هي ممارسة مهنية شائعة وليست نصًا في المعايير، ويجب أن تُوثّق وتُبرَّر لكل مهمة. المعايير تحدد المبدأ لا النسبة.</span>'
                 '<span class="en">Note: materiality and performance materiality percentages are common professional practice, not text in the Standards; each engagement documents and justifies its own judgment. The Standards set the principle, not the percentage.</span></p>')
     open(os.path.join(ROOT, 'formulas.html'), 'w', encoding='utf-8').write(
-        B.page('الصيغ والمعادلات الشاملة — إتقان CFA',
+        B.page('الصيغ والمعادلات الشاملة — إتقان CFA · FMVA',
                'كل معادلات CIA في صفحة واحدة: مخاطر التدقيق، الأهمية النسبية، العينات، الإسقاط، الموارد، المتابعة، القيمة، والمالية.',
                SITE + '/formulas.html', ''.join(body)))
     print('formulas.html')

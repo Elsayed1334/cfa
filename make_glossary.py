@@ -82,7 +82,7 @@ def gen_glossary():
                         % (c['k'], esc(t['a']), esc(t['e']), esc(t['da']), esc(t['de'])))
         body.append('</tbody></table></div>')
     body.append(JS)
-    out = B.page('قاموس مصطلحات CIA عربي وإنجليزي — إتقان CFA',
+    out = B.page('قاموس مصطلحات CIA عربي وإنجليزي — إتقان CFA · FMVA',
                  'قاموس مصطلحات المراجعة الداخلية لشهادة CIA: تعريف عربي وإنجليزي لأكثر من ٨٠ مصطلحًا في الحوكمة والمخاطر والضوابط والغش والتقنية.',
                  SITE + '/glossary.html', ''.join(body))
     p = os.path.join(ROOT, 'glossary.html')

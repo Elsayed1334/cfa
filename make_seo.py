@@ -24,7 +24,7 @@ def ld(obj):
 
 def breadcrumb(t):
     items = [
-        {"@type": "ListItem", "position": 1, "name": "Itqan CFA", "item": SITE + "/"},
+        {"@type": "ListItem", "position": 1, "name": "Itqan CFA · FMVA", "item": SITE + "/"},
         {"@type": "ListItem", "position": 2, "name": PARTS[t['part']][1], "item": SITE + "/part%d.html" % t['part']},
         {"@type": "ListItem", "position": 3, "name": t['en'], "item": SITE + "/" + t['slug'] + ".html"},
     ]
@@ -36,7 +36,7 @@ def learning(t):
         "name": t['en'], "description": t['sub_en'],
         "url": SITE + "/" + t['slug'] + ".html",
         "inLanguage": ["ar", "en"], "learningResourceType": "Topic explanation",
-        "isPartOf": {"@type": "Course", "name": "Itqan CFA", "url": SITE + "/"},
+        "isPartOf": {"@type": "Course", "name": "Itqan CFA · FMVA", "url": SITE + "/"},
         "educationalLevel": "Professional certification",
         "about": {"@type": "Thing", "name": "Certified Internal Auditor (CIA)"},
         "provider": {"@type": "Organization", "name": "Itqan Network", "url": "https://sites.itqan-ifrs.com"}
@@ -90,7 +90,7 @@ def patch_index():
         return
     org = ld({
         "@context": "https://schema.org", "@type": "Organization",
-        "name": "Itqan CFA", "alternateName": "إتقان CFA",
+        "name": "Itqan CFA · FMVA", "alternateName": "إتقان CFA · FMVA",
         "url": SITE + "/", "logo": SITE + "/assets/logo.svg",
         "sameAs": ["https://sites.itqan-ifrs.com"],
         "founder": {"@type": "Person", "name": "Elsayed Ibrahim"},
@@ -98,7 +98,7 @@ def patch_index():
     })
     site = ld({
         "@context": "https://schema.org", "@type": "WebSite",
-        "name": "Itqan CFA", "url": SITE + "/", "inLanguage": ["ar", "en"]
+        "name": "Itqan CFA · FMVA", "url": SITE + "/", "inLanguage": ["ar", "en"]
     })
     course = ld({
         "@context": "https://schema.org", "@type": "Course",
@@ -135,7 +135,7 @@ def patch_faq_quiz():
             "name": title, "description": desc, "url": SITE + "/" + name,
             "inLanguage": ["ar", "en"], "learningResourceType": "Quiz",
             "isAccessibleForFree": True,
-            "isPartOf": {"@type": "Course", "name": "Itqan CFA", "url": SITE + "/"}
+            "isPartOf": {"@type": "Course", "name": "Itqan CFA · FMVA", "url": SITE + "/"}
         })
         if '</main>' in s:
             s = s.replace('</main>', block + '</main>', 1)

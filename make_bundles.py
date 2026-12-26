@@ -13,7 +13,7 @@ def ad(n):
 
 def cover(part, topics):
     ar_t, en_t = PARTS[part]
-    body = ['<h1><span class="ar">حزمة %s — إتقان CFA</span><span class="en">%s bundle — Itqan CFA</span></h1>' % (ar_t, en_t)]
+    body = ['<h1><span class="ar">حزمة %s — إتقان CFA · FMVA</span><span class="en">%s bundle — Itqan CFA · FMVA</span></h1>' % (ar_t, en_t)]
     body.append('<p class="sub"><span class="ar">كل موضوعات %s في ملف واحد: %s موضوعًا، كل موضوع بشرحه وحالته العملية وأسئلته وملخصه.</span>'
                 '<span class="en">Every %s topic in one file: %d topics, each with its explanation, practice case, questions and summary.</span></p>'
                 % (ar_t, ad(len(topics)), en_t, len(topics)))
@@ -21,9 +21,9 @@ def cover(part, topics):
     for t in topics:
         body.append('<li>%s — <span class="en">%s</span></li>' % (t['ar'], t['en']))
     body.append('</ol></section>')
-    body.append('<p class="fine"><span class="ar">إتقان CFA — من إعداد شبكة إتقان — المحاسب: السيد إبراهيم. المحتوى من تأليفنا ومبني على منهج CIA الرسمي الصادر عن IIA.</span>'
-                '<span class="en">Itqan CFA — prepared by Itqan Network — Accountant: Elsayed Ibrahim. Original content built on the official IIA CIA syllabi.</span></p>')
-    html_doc = B.page('%s — إتقان CFA' % ar_t, 'حزمة PDF لموضوعات %s' % en_t, SITE + '/part%d.html' % part, ''.join(body))
+    body.append('<p class="fine"><span class="ar">إتقان CFA · FMVA — من إعداد شبكة إتقان — المحاسب: السيد إبراهيم. المحتوى من تأليفنا ومبني على منهج CIA الرسمي الصادر عن IIA.</span>'
+                '<span class="en">Itqan CFA · FMVA — prepared by Itqan Network — Accountant: Elsayed Ibrahim. Original content built on the official IIA CIA syllabi.</span></p>')
+    html_doc = B.page('%s — إتقان CFA · FMVA' % ar_t, 'حزمة PDF لموضوعات %s' % en_t, SITE + '/part%d.html' % part, ''.join(body))
     src = os.path.join(ROOT, '_bundle_cover_%d.html' % part)
     open(src, 'w', encoding='utf-8').write(html_doc)
     dst = os.path.join(ROOT, 'pdfs', '_cover_part%d.pdf' % part)

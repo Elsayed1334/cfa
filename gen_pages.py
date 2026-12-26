@@ -21,7 +21,7 @@ def gen_index():
     total = sum(len(s['topics']) for p in PARTS for s in p['sections'])
     pub = sum(1 for p in PARTS for s in p['sections'] for t in s['topics'] if published(t[0]))
     body = []
-    body.append('<h1><span class="ar">إتقان CFA — شهادة المراجع الداخلي المعتمد بالعربي</span><span class="en">Itqan CFA — the Certified Internal Auditor credential, explained properly</span></h1>')
+    body.append('<h1><span class="ar">إتقان CFA · FMVA — شهادة المراجع الداخلي المعتمد بالعربي</span><span class="en">Itqan CFA · FMVA — the Certified Internal Auditor credential, explained properly</span></h1>')
     body.append('<p class="sub"><span class="ar">شرح مفصّل لكل موضوع في الأجزاء الثلاثة، حالات عملية بالأرقام، أسئلة بإجابات مشروحة، قواعد القرار، وملخص لكل موضوع، وملف PDF للتحميل. مبني على المنهج الرسمي لامتحان CIA الصادر عن IIA، وليس منقولًا من مواد محمية الحقوق.</span>'
                 '<span class="en">Detailed coverage of every topic in the three parts, numeric practice cases, questions with explained answers, decision rules, a summary per topic and a downloadable PDF. Built on the official IIA CIA syllabi; no copyrighted materials reproduced.</span></p>')
     body.append('<div class="chips"><a class="chip" href="part1.html"><span class="ar">ابدأ الجزء الأول</span><span class="en">Start Part 1</span></a>'
@@ -63,7 +63,7 @@ def gen_index():
                 '<div class="ar"><p>كل موضوع مكتوب من الصفر: الشرح والحالات والأسئلة من تأليفنا، مبنية على بنود المنهج الرسمي وعلى المعايير العالمية للمراجعة الداخلية (GIAS) وعلى المعرفة المهنية المتعارف عليها. لا ننسخ نصوصًا من مواد IIA أو Gleim أو Wiley أو Becker، ولا نعيد نشر أسئلة امتحانات سابقة.</p></div>'
                 '<div class="en"><p>Every topic is written from scratch: explanations, cases and questions are ours, built on the official syllabus items, the Global Internal Audit Standards (GIAS) and standard professional knowledge. We do not reproduce text from IIA, Gleim, Wiley or Becker materials, and we do not republish past exam questions.</p></div></section>')
     open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(
-        B.page('إتقان CFA — شرح شهادة المراجع الداخلي المعتمد بالعربي', 'شرح مفصّل لكل مواضيع CIA في الأجزاء الثلاثة: حالات عملية، أسئلة مشروحة، قواعد وملخصات وPDF. Free CIA study site.', SITE + '/', ''.join(body)))
+        B.page('إتقان CFA · FMVA — شرح شهادة المراجع الداخلي المعتمد بالعربي', 'شرح مفصّل لكل مواضيع CIA في الأجزاء الثلاثة: حالات عملية، أسئلة مشروحة، قواعد وملخصات وPDF. Free CIA study site.', SITE + '/', ''.join(body)))
     print('index.html')
 
 def gen_part(p):
@@ -84,7 +84,7 @@ def gen_part(p):
                 rows.append('<tr><td><span class="ar">%s</span><span class="en">%s</span></td><td><span class="muted" style="font-size:13px"><span class="ar">قيد الإعداد</span><span class="en">In progress</span></span></td></tr>' % (esc(ta), esc(te)))
         body.append('<div class="tw"><table><thead><tr><th><span class="ar">الموضوع</span><span class="en">Topic</span></th><th>PDF</th></tr></thead><tbody>%s</tbody></table></div></section>' % ''.join(rows))
     open(os.path.join(ROOT, 'part%d.html' % p['n']), 'w', encoding='utf-8').write(
-        B.page('%s — إتقان CFA' % p['ar'], p['en'], '%s/part%d.html' % (SITE, p['n']), ''.join(body)))
+        B.page('%s — إتقان CFA · FMVA' % p['ar'], p['en'], '%s/part%d.html' % (SITE, p['n']), ''.join(body)))
     print('part%d.html' % p['n'])
 
 def gen_plan():
@@ -143,7 +143,7 @@ def gen_exams():
             '<p><span class="ar">بنك الأسئلة الكامل والامتحانات المحاكية للأجزاء الثلاثة بيتنزّلوا على دفعات بعد ما تخلص صفحات المواضيع، لأن كل امتحان يُبنى من المواضيع المنشورة فعلًا حتى لا يُسأل الدارس في موضوع لم يقرأه.</span>'
             '<span class="en">The full question bank and mock exams for the three parts follow in batches once the topic pages are complete, because each mock is built only from topics already published.</span></p></section>']
     open(os.path.join(ROOT, 'exams.html'), 'w', encoding='utf-8').write(
-        B.page('امتحان CIA: البنية والاستعداد — إتقان CFA', 'CIA exam format, timing strategy and how to handle scenario questions.', SITE + '/exams.html', ''.join(body)))
+        B.page('امتحان CIA: البنية والاستعداد — إتقان CFA · FMVA', 'CIA exam format, timing strategy and how to handle scenario questions.', SITE + '/exams.html', ''.join(body)))
     print('exams.html')
 
 def gen_misc():
@@ -166,7 +166,7 @@ def gen_misc():
     b404 = ['<h1><span class="ar">الصفحة غير موجودة</span><span class="en">Page not found</span></h1>',
             '<p><a href="index.html"><span class="ar">ارجع للصفحة الرئيسية</span><span class="en">Back to the home page</span></a></p>']
     open(os.path.join(ROOT, '404.html'), 'w', encoding='utf-8').write(
-        B.page('404 — إتقان CFA', 'Page not found', SITE + '/', ''.join(b404)))
+        B.page('404 — إتقان CFA · FMVA', 'Page not found', SITE + '/', ''.join(b404)))
     print('misc ok')
 
 if __name__ == '__main__':

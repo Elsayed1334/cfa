@@ -247,7 +247,7 @@ def gen_mock():
     body.append('<script src="assets/bank-meta.js"></script>')
     body.append('<script>' + JS + '</script>')
     open(os.path.join(ROOT, 'mock.html'), 'w', encoding='utf-8').write(
-        B.page('محاكي امتحان CIA بالوقت — إتقان CFA',
+        B.page('محاكي امتحان CIA بالوقت — إتقان CFA · FMVA',
                'محاكي امتحان CIA تدريبي بالوقت مع تحليل النتيجة بحسب المجالات ومراجعة كل إجابة.',
                SITE + '/mock.html', ''.join(body)))
     print('mock.html')
