@@ -1,0 +1,685 @@
+{
+ "slug": "cf1-17",
+ "crumb_ar": "المستوى الأول · الأخلاقيات",
+ "crumb_en": "Level I · Ethics",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأساس المعقول والعناية",
+   "Diligence and a reasonable basis"
+  ],
+  [
+   "التواصل مع العملاء وحفظ السجلات",
+   "Communication and records"
+  ],
+  [
+   "استقلال الرأي",
+   "Independence of opinion"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المعيار الخامس يحكم جودة العمل نفسه: أساس معقول، وتواصل أمين مع العميل، وحفظ للسجلات، واستقلال في الرأي لا يخضع لمراجعة تُغيِّر النتيجة."
+    },
+    {
+     "type": "p",
+     "t": "والفكرة الجامعة: الرأي المهني لا يُصدر بلا أساس، ولا يُغيَّر بلا سبب موثق، ولا يُقدَّم للعميل مزيجًا من الحقيقة والرأي بلا تمييز."
+    },
+    {
+     "type": "note",
+     "t": "أربعة أجزاء: الأساس المعقول، التواصل، حفظ السجلات، استقلال الرأي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Standard V governs the quality of the work: a reasonable basis, honest client communication, record retention and independent opinion."
+    },
+    {
+     "type": "note",
+     "t": "Basis, communication, records, independence."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأساس المعقول والعناية",
+   "h_en": "Diligence and a reasonable basis",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أي توصية أو إجراء استثماري يجب أن يقوم على بحث وعناية كافيين، مع فهم طبيعة الورقة والسوق والعميل. والاعتماد على رأي طرف ثالث لا يعفي من المسؤولية."
+    },
+    {
+     "type": "table",
+     "title": "المصدر",
+     "head": "",
+     "rows": [
+      [
+       "المصدر",
+       "المسؤولية",
+       "ملاحظة"
+      ],
+      [
+       "بحث ذاتي",
+       "كامل",
+       "الأصل"
+      ],
+      [
+       "تقرير باحث آخر",
+       "تحقق من الأساس",
+       "لا نقل أعمى"
+      ],
+      [
+       "نموذج جاهز",
+       "فهم افتراضاته",
+       "مسؤولية"
+      ],
+      [
+       "بيانات طرف ثالث",
+       "فحص الموثوقية",
+       "مصدر"
+      ],
+      [
+       "رأي خبير",
+       "تقييم معقوليته",
+       "لا تفويض للمسؤولية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الاعتماد على آخرين مسموح، لكن تفويض المسؤولية غير مسموح."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Any recommendation needs sufficient research and care, understanding the security, the market and the client; relying on a third party does not remove responsibility."
+    },
+    {
+     "type": "table",
+     "title": "Source",
+     "head": "",
+     "rows": [
+      [
+       "Source",
+       "Responsibility",
+       "Note"
+      ],
+      [
+       "Own research",
+       "Full",
+       "The base"
+      ],
+      [
+       "Another analyst report",
+       "Verify the basis",
+       "No blind copying"
+      ],
+      [
+       "A ready model",
+       "Understand its assumptions",
+       "Duty"
+      ],
+      [
+       "Third party data",
+       "Check reliability",
+       "Source"
+      ],
+      [
+       "Expert opinion",
+       "Assess reasonableness",
+       "No delegation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Relying is allowed; delegating responsibility is not."
+    }
+   ]
+  },
+  {
+   "h_ar": "التواصل مع العملاء وحفظ السجلات",
+   "h_en": "Communication and records",
+   "ar": [
+    {
+     "type": "p",
+     "t": "يجب تمييز الحقيقة عن الرأي في كل تواصل، وتوضيح القيود والمخاطر والرسوم، وعدم إخفاء ما يغيّر القرار. ويُحفظ سجل يسمح بتقييم الأساس الذي بُني عليه الرأي."
+    },
+    {
+     "type": "table",
+     "title": "العنصر",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "المطلوب",
+       "ملاحظة"
+      ],
+      [
+       "حقيقة أم رأي",
+       "تمييز صريح",
+       "وضوح"
+      ],
+      [
+       "القيود",
+       "ذكرها",
+       "شفافية"
+      ],
+      [
+       "الرسوم",
+       "إفصاح",
+       "أثر جوهري"
+      ],
+      [
+       "السجل",
+       "منطق التحليل",
+       "قابلية المراجعة"
+      ],
+      [
+       "مدة الحفظ",
+       "بحسب القواعد",
+       "احتفاظ"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "السجل ليس أرشيفًا: هو دليل أن الرأي كان له أساس وقت إصداره."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Distinguish fact from opinion in every communication, state limits, risks and fees, and keep a record showing the basis of the view."
+    },
+    {
+     "type": "table",
+     "title": "Element",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "Required",
+       "Note"
+      ],
+      [
+       "Fact or opinion",
+       "Explicit",
+       "Clarity"
+      ],
+      [
+       "Limits",
+       "Stated",
+       "Transparency"
+      ],
+      [
+       "Fees",
+       "Disclosed",
+       "Material"
+      ],
+      [
+       "Record",
+       "The analysis logic",
+       "Reviewable"
+      ],
+      [
+       "Retention",
+       "Per the rules",
+       "Kept"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The record is evidence of the basis at the time."
+    }
+   ]
+  },
+  {
+   "h_ar": "استقلال الرأي",
+   "h_en": "Independence of opinion",
+   "ar": [
+    {
+     "type": "p",
+     "t": "لا يجوز أن يخضع الرأي المهني لمراجعة تُغيِّر نتيجته بلا مبرر، ولا أن يُنسب للعضو رأي لم يقبله. والمراجعة المشروعة تهدف للجودة لا لتغيير النتيجة."
+    },
+    {
+     "type": "table",
+     "title": "الحالة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "الحكم",
+       "ملاحظة"
+      ],
+      [
+       "مراجعة جودة",
+       "مشروعة",
+       "تحسين"
+      ],
+      [
+       "طلب تغيير النتيجة بلا سبب",
+       "غير مشروع",
+       "مقاومة"
+      ],
+      [
+       "نشر رأي باسم العضو دون موافقته",
+       "مخالفة",
+       "نسبة"
+      ],
+      [
+       "ضغط تجاري",
+       "مقاومة وتوثيق",
+       "استقلال"
+      ],
+      [
+       "رأي مخالف مبرر",
+       "مسموح",
+       "توثيق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "من حق المنشأة أن تراجع، وليس من حقها أن تُغيِّر النتيجة بلا سبب مهني."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A professional opinion must not be changed without justification, and a view the member did not accept must not be attributed to him."
+    },
+    {
+     "type": "table",
+     "title": "Case",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Judgment",
+       "Note"
+      ],
+      [
+       "Quality review",
+       "Legitimate",
+       "Improvement"
+      ],
+      [
+       "Unjustified change",
+       "Not legitimate",
+       "Resist"
+      ],
+      [
+       "Publishing under his name unapproved",
+       "A breach",
+       "Attribution"
+      ],
+      [
+       "Commercial pressure",
+       "Resist and document",
+       "Independence"
+      ],
+      [
+       "A reasoned dissent",
+       "Allowed",
+       "Documented"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Review is a right; changing the conclusion without reason is not."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "الاعتماد على تقرير آخر يعفي من المسؤولية",
+       "لا يعفي"
+      ],
+      [
+       "المراجعة ممنوعة",
+       "مسموحة للجودة"
+      ],
+      [
+       "الرأي يمكن تعديله بطلب إداري",
+       "لا بلا سبب مهني"
+      ],
+      [
+       "السجل اختياري",
+       "دليل الأساس"
+      ],
+      [
+       "الحقيقة والرأي شيء واحد",
+       "يجب التمييز"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط متكررة."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Relying on another report removes responsibility",
+       "It does not"
+      ],
+      [
+       "Review is prohibited",
+       "Allowed for quality"
+      ],
+      [
+       "A view can be changed on request",
+       "Not without professional reason"
+      ],
+      [
+       "Records are optional",
+       "They prove the basis"
+      ],
+      [
+       "Fact and opinion are the same",
+       "They must be separated"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "دليل المعيار الخامس: التحليل والتوصيات والإجراءات",
+  "sub": "المستوى الأول · الأخلاقيات — المعيار الخامس: العناية والأساس المعقول، والتواصل مع العملاء وحفظ السجلات، واستقلال الرأي وحدود المراجعة المشروعة.",
+  "tree": [
+   {
+    "t": "الأساس",
+    "kids": [
+     "بحث",
+     "تحقق",
+     "نموذج"
+    ]
+   },
+   {
+    "t": "التواصل",
+    "kids": [
+     "حقيقة/رأي",
+     "قيود",
+     "رسوم"
+    ]
+   },
+   {
+    "t": "السجلات",
+    "kids": [
+     "منطق",
+     "حفظ"
+    ]
+   },
+   {
+    "t": "الاستقلال",
+    "kids": [
+     "مراجعة",
+     "ضغط"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الاعتماد على تقرير باحث آخر:",
+    "opts": [
+     "لا يعفي من المسؤولية ويحتاج تحققًا",
+     "يعفي",
+     "ممنوع",
+     "كافٍ دائمًا"
+    ],
+    "a": 0,
+    "why": "مسؤولية."
+   },
+   {
+    "q": "في التواصل مع العميل:",
+    "opts": [
+     "يجب تمييز الحقيقة عن الرأي",
+     "لا حاجة للتمييز",
+     "الرأي يكفي",
+     "الحقيقة فقط"
+    ],
+    "a": 0,
+    "why": "تمييز."
+   },
+   {
+    "q": "مراجعة الرأي المهني بهدف الجودة:",
+    "opts": [
+     "مشروعة",
+     "ممنوعة",
+     "مخالفة",
+     "خاصة بالإدارة"
+    ],
+    "a": 0,
+    "why": "جودة."
+   },
+   {
+    "q": "تغيير نتيجة الرأي بلا سبب مهني:",
+    "opts": [
+     "غير مشروع",
+     "مشروع",
+     "مطلوب",
+     "لا علاقة"
+    ],
+    "a": 0,
+    "why": "استقلال."
+   },
+   {
+    "q": "السجل الغرض منه:",
+    "opts": [
+     "إثبات أساس الرأي",
+     "الأرشفة فقط",
+     "المحاسبة",
+     "التسويق"
+    ],
+    "a": 0,
+    "why": "دليل."
+   },
+   {
+    "q": "نشر رأي باسم العضو دون موافقته:",
+    "opts": [
+     "مخالفة",
+     "مسموح",
+     "واجب",
+     "لا يهم"
+    ],
+    "a": 0,
+    "why": "نسبة."
+   },
+   {
+    "q": "إخفاء القيود والرسوم:",
+    "opts": [
+     "مخالفة للتواصل",
+     "مسموح",
+     "تفصيل",
+     "ممنوع فقط للبنوك"
+    ],
+    "a": 0,
+    "why": "إفصاح."
+   },
+   {
+    "q": "بيانات طرف ثالث:",
+    "opts": [
+     "تُفحص موثوقيتها",
+     "تُقبل كما هي",
+     "تُهمل",
+     "تُنشر بلا إسناد"
+    ],
+    "a": 0,
+    "why": "موثوقية."
+   }
+  ]
+ },
+ "en": {
+  "title": "Guidance for Standard V: Investment Analysis, Recommendations and Actions",
+  "sub": "Level I, ethics - Standard V: diligence and a reasonable basis, communication with clients and record retention, and independence of opinion with the limits of legitimate review.",
+  "tree": [
+   {
+    "t": "Basis",
+    "kids": [
+     "Research",
+     "Verify",
+     "Model"
+    ]
+   },
+   {
+    "t": "Communication",
+    "kids": [
+     "Fact/opinion",
+     "Limits",
+     "Fees"
+    ]
+   },
+   {
+    "t": "Records",
+    "kids": [
+     "Logic",
+     "Retention"
+    ]
+   },
+   {
+    "t": "Independence",
+    "kids": [
+     "Review",
+     "Pressure"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Relying on another analyst report:",
+    "opts": [
+     "does not remove responsibility and needs verification",
+     "removes it",
+     "is banned",
+     "always suffices"
+    ],
+    "a": 0,
+    "why": "Responsibility."
+   },
+   {
+    "q": "Client communication must:",
+    "opts": [
+     "separate fact from opinion",
+     "need no separation",
+     "be opinion only",
+     "be fact only"
+    ],
+    "a": 0,
+    "why": "Separation."
+   },
+   {
+    "q": "A quality review of an opinion is:",
+    "opts": [
+     "legitimate",
+     "banned",
+     "a breach",
+     "for management"
+    ],
+    "a": 0,
+    "why": "Quality."
+   },
+   {
+    "q": "Changing the conclusion without professional reason:",
+    "opts": [
+     "is not legitimate",
+     "is legitimate",
+     "is required",
+     "unrelated"
+    ],
+    "a": 0,
+    "why": "Independence."
+   },
+   {
+    "q": "Records exist to:",
+    "opts": [
+     "evidence the basis of the view",
+     "archive only",
+     "account",
+     "market"
+    ],
+    "a": 0,
+    "why": "Evidence."
+   },
+   {
+    "q": "Publishing a view in the member name unapproved:",
+    "opts": [
+     "is a breach",
+     "is allowed",
+     "is required",
+     "does not matter"
+    ],
+    "a": 0,
+    "why": "Attribution."
+   },
+   {
+    "q": "Hiding limits and fees:",
+    "opts": [
+     "breaches communication duties",
+     "is allowed",
+     "is a detail",
+     "banned only for banks"
+    ],
+    "a": 0,
+    "why": "Disclosure."
+   },
+   {
+    "q": "Third party data:",
+    "opts": [
+     "reliability is checked",
+     "is accepted as is",
+     "is ignored",
+     "is published without credit"
+    ],
+    "a": 0,
+    "why": "Reliability."
+   }
+  ]
+ }
+}

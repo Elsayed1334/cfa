@@ -1,0 +1,685 @@
+{
+ "slug": "cf1-16",
+ "crumb_ar": "المستوى الأول · الأخلاقيات",
+ "crumb_en": "Level I · Ethics",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الولاء وعدم المنافسة",
+   "Loyalty and non-competition"
+  ],
+  [
+   "موارد صاحب العمل والانتقال",
+   "Employer resources and leaving"
+  ],
+  [
+   "الإبلاغ عن المخالفات",
+   "Reporting breaches"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المعيار الرابع يحكم العلاقة مع صاحب العمل: الولاء، وعدم منافسته، والاستخدام المشروع لموارده، والتصرف عند مغادرته، وما يجب فعله عند وجود مخالفة داخلية."
+    },
+    {
+     "type": "p",
+     "t": "والتوتر الجوهري: ولاء العضو لصاحب العمل ليس مطلقًا، ولا يجوز أن يغطي مخالفة قانون أو معيار."
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة مواضع تُسأل دائمًا: العمل المستقل، والانتقال لصاحب عمل آخر، والإبلاغ عن مخالفة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Standard IV governs the employer relationship: loyalty, no competition, lawful use of resources, conduct when leaving, and what to do about an internal breach."
+    },
+    {
+     "type": "note",
+     "t": "Independent practice, moving employer, reporting a breach."
+    }
+   ]
+  },
+  {
+   "h_ar": "الولاء وعدم المنافسة",
+   "h_en": "Loyalty and non-competition",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العضو مدين بالولاء لصاحب العمل، وأي عمل مستقل أو استعداد لمنافسة يتطلب موافقة صاحب العمل كتابةً قبل الشروع، ويشمل ذلك الاستعداد للعمل المستقل أثناء ساعات العمل أو بموارده."
+    },
+    {
+     "type": "table",
+     "title": "الحالة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "الحكم",
+       "ملاحظة"
+      ],
+      [
+       "عمل مستقل بموافقة",
+       "جائز",
+       "كتابيًا"
+      ],
+      [
+       "إعداد عمل مستقل بلا موافقة",
+       "مخالفة",
+       "ولو خارج الدوام بموارد صاحب العمل"
+      ],
+      [
+       "استخدام بيانات صاحب العمل",
+       "مخالفة",
+       "ملكية"
+      ],
+      [
+       "إعداد لامتحان مهني",
+       "جائز",
+       "ليس منافسة"
+      ],
+      [
+       "خدمة عميل لصاحب العمل سابقًا",
+       "محظورة بشروط",
+       "قبل الانفصال"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والمعيار لا يمنع التخطيط لمستقبلك، بل يمنع أن يكون ذلك على حساب صاحب العمل أو بموارده أو عملائه."
+    },
+    {
+     "type": "note",
+     "t": "الموافقة المكتوبة قبل الشروع هي الفيصل في العمل المستقل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A member owes loyalty to the employer; independent practice needs written consent before starting, including preparations made on work time or with employer resources."
+    },
+    {
+     "type": "table",
+     "title": "Case",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Judgment",
+       "Note"
+      ],
+      [
+       "Independent work with consent",
+       "Allowed",
+       "In writing"
+      ],
+      [
+       "Preparing without consent",
+       "A breach",
+       "Even off hours if using resources"
+      ],
+      [
+       "Using employer data",
+       "A breach",
+       "Property"
+      ],
+      [
+       "Professional exam prep",
+       "Allowed",
+       "Not competition"
+      ],
+      [
+       "Serving a former employer client",
+       "Restricted on conditions",
+       "Before leaving"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Written consent before starting is the test."
+    }
+   ]
+  },
+  {
+   "h_ar": "موارد صاحب العمل والانتقال",
+   "h_en": "Employer resources and leaving",
+   "ar": [
+    {
+     "type": "p",
+     "t": "لا يجوز استخدام موارد صاحب العمل في نشاط غير مصرح به، ولا أخذ قوائم عملاء أو ملفات عند المغادرة. وبعد الانفصال يمكن استخدام الخبرة والمعرفة العامة، لا المعلومات السرية ولا قائمة العملاء."
+    },
+    {
+     "type": "table",
+     "title": "العنصر",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "عند المغادرة",
+       "ملاحظة"
+      ],
+      [
+       "قائمة العملاء",
+       "لا تُؤخذ",
+       "سر"
+      ],
+      [
+       "الملفات والنماذج",
+       "لا تُؤخذ",
+       "ملكية"
+      ],
+      [
+       "المعرفة العامة",
+       "مسموحة",
+       "خبرة"
+      ],
+      [
+       "مهاراتك",
+       "مسموحة",
+       "لا تُصادر"
+      ],
+      [
+       "التواصل قبل الانفصال",
+       "محظور للاستقطاب",
+       "تعارض"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الخبرة تبقى معك، وقائمة العملاء تبقى مع صاحب العمل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Do not use employer resources for unauthorised work or take client lists and files on leaving; general skill and knowledge remain yours."
+    },
+    {
+     "type": "table",
+     "title": "Element",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "On leaving",
+       "Note"
+      ],
+      [
+       "Client list",
+       "Not taken",
+       "Secret"
+      ],
+      [
+       "Files and models",
+       "Not taken",
+       "Property"
+      ],
+      [
+       "General knowledge",
+       "Allowed",
+       "Experience"
+      ],
+      [
+       "Your skills",
+       "Allowed",
+       "Not confiscated"
+      ],
+      [
+       "Contact before leaving",
+       "No soliciting",
+       "Conflict"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Experience stays; the client list does not."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإبلاغ عن المخالفات",
+   "h_en": "Reporting breaches",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عند علم العضو بمخالفة داخل المنشأة، يبدأ بالرفع إلى المسؤول المباشر أو لجنة الالتزام، ويصعد تدريجيًا حتى الإبلاغ للجهة المختصة إذا لزم، وقد يصل الأمر إلى الانفصال عن النشاط."
+    },
+    {
+     "type": "table",
+     "title": "الخطوة",
+     "head": "",
+     "rows": [
+      [
+       "الخطوة",
+       "الإجراء",
+       "ملاحظة"
+      ],
+      [
+       "أولًا",
+       "الرفع الداخلي",
+       "الالتزام"
+      ],
+      [
+       "ثانيًا",
+       "التصعيد",
+       "الإدارة العليا"
+      ],
+      [
+       "ثالثًا",
+       "الجهة المختصة",
+       "عند الحاجة"
+      ],
+      [
+       "رابعًا",
+       "الانفصال",
+       "حالات قصوى"
+      ],
+      [
+       "طوال الوقت",
+       "توثيق",
+       "حماية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التدرج مطلوب: لا تبدأ بالإبلاغ الخارجي ولا تنتهِ بالصمت."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "On learning of an internal breach, escalate to the supervisor or compliance, then upward, and to the regulator if needed, possibly dissociating."
+    },
+    {
+     "type": "table",
+     "title": "Step",
+     "head": "",
+     "rows": [
+      [
+       "Step",
+       "Action",
+       "Note"
+      ],
+      [
+       "First",
+       "Internal escalation",
+       "Compliance"
+      ],
+      [
+       "Second",
+       "Escalate up",
+       "Senior management"
+      ],
+      [
+       "Third",
+       "Regulator",
+       "If needed"
+      ],
+      [
+       "Fourth",
+       "Dissociation",
+       "Extreme cases"
+      ],
+      [
+       "Throughout",
+       "Document",
+       "Protection"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Graduated escalation is required."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "العمل المستقل خارج الدوام مسموح",
+       "يحتاج موافقة مكتوبة"
+      ],
+      [
+       "قائمة العملاء خبرة شخصية",
+       "سر لا يُؤخذ"
+      ],
+      [
+       "الإبلاغ الخارجي أولًا",
+       "التدرج الداخلي"
+      ],
+      [
+       "الولاء يغطي المخالفة",
+       "لا يغطيها"
+      ],
+      [
+       "الاستعداد للامتحان منافسة",
+       "ليس منافسة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط تُختبر حرفيًا في المستوى الأول."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Independent work off hours is fine",
+       "Written consent required"
+      ],
+      [
+       "The client list is personal experience",
+       "A secret not to be taken"
+      ],
+      [
+       "Go public first",
+       "Escalate internally first"
+      ],
+      [
+       "Loyalty covers a breach",
+       "It does not"
+      ],
+      [
+       "Exam prep is competition",
+       "It is not"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five exam staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "دليل المعيار الرابع: الواجبات تجاه أصحاب العمل",
+  "sub": "المستوى الأول · الأخلاقيات — المعيار الرابع: الولاء لصاحب العمل، والعمل المستقل والموافقة، واستخدام الموارد، والتصرف عند المغادرة، والإبلاغ عن المخالفات بالتدرج.",
+  "tree": [
+   {
+    "t": "الولاء",
+    "kids": [
+     "عمل مستقل",
+     "موافقة"
+    ]
+   },
+   {
+    "t": "الموارد",
+    "kids": [
+     "بيانات",
+     "ملفات"
+    ]
+   },
+   {
+    "t": "المغادرة",
+    "kids": [
+     "قائمة عملاء",
+     "خبرة"
+    ]
+   },
+   {
+    "t": "الإبلاغ",
+    "kids": [
+     "تدرج",
+     "انفصال"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "العمل المستقل أثناء العمل لدى صاحب عمل:",
+    "opts": [
+     "يحتاج موافقة مكتوبة قبل الشروع",
+     "مسموح دائمًا",
+     "ممنوع دائمًا",
+     "بحسب الأتعاب"
+    ],
+    "a": 0,
+    "why": "موافقة."
+   },
+   {
+    "q": "قائمة العملاء عند المغادرة:",
+    "opts": [
+     "لا تُؤخذ",
+     "خبرة شخصية",
+     "مسموحة",
+     "تُنسخ جزئيًا"
+    ],
+    "a": 0,
+    "why": "سر."
+   },
+   {
+    "q": "الإبلاغ عن مخالفة داخلية يبدأ:",
+    "opts": [
+     "بالرفع الداخلي",
+     "بالجهة المختصة",
+     "بالصحافة",
+     "بالانفصال"
+    ],
+    "a": 0,
+    "why": "تدرج."
+   },
+   {
+    "q": "الولاء لصاحب العمل:",
+    "opts": [
+     "لا يغطي مخالفة قانون أو معيار",
+     "مطلق",
+     "يسبق القانون",
+     "يُسقط الأخلاقيات"
+    ],
+    "a": 0,
+    "why": "حدود."
+   },
+   {
+    "q": "الاستعداد لامتحان مهني:",
+    "opts": [
+     "ليس منافسة",
+     "منافسة",
+     "يحتاج موافقة",
+     "ممنوع"
+    ],
+    "a": 0,
+    "why": "ليس منافسة."
+   },
+   {
+    "q": "استخدام موارد صاحب العمل في نشاط غير مصرح:",
+    "opts": [
+     "مخالفة",
+     "مسموح خارج الدوام",
+     "مسموح بلا إفصاح",
+     "لا علاقة"
+    ],
+    "a": 0,
+    "why": "مخالفة."
+   },
+   {
+    "q": "المعرفة العامة بعد الانفصال:",
+    "opts": [
+     "مسموحة",
+     "ممنوعة",
+     "ملك صاحب العمل",
+     "تُنسى"
+    ],
+    "a": 0,
+    "why": "خبرة."
+   },
+   {
+    "q": "التصعيد عند عدم استجابة الإدارة:",
+    "opts": [
+     "إلى الجهة المختصة",
+     "إلى الصمت",
+     "إلى العميل أولًا",
+     "إلى المنافس"
+    ],
+    "a": 0,
+    "why": "تصعيد."
+   }
+  ]
+ },
+ "en": {
+  "title": "Guidance for Standard IV: Duties to Employers",
+  "sub": "Level I, ethics - Standard IV: loyalty to the employer, independent practice and consent, use of resources, conduct on leaving, and graduated reporting of breaches.",
+  "tree": [
+   {
+    "t": "Loyalty",
+    "kids": [
+     "Independent work",
+     "Consent"
+    ]
+   },
+   {
+    "t": "Resources",
+    "kids": [
+     "Data",
+     "Files"
+    ]
+   },
+   {
+    "t": "Leaving",
+    "kids": [
+     "Client list",
+     "Experience"
+    ]
+   },
+   {
+    "t": "Reporting",
+    "kids": [
+     "Escalation",
+     "Dissociation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Independent work while employed:",
+    "opts": [
+     "needs written consent before starting",
+     "always allowed",
+     "always banned",
+     "depends on fees"
+    ],
+    "a": 0,
+    "why": "Consent."
+   },
+   {
+    "q": "The client list on leaving:",
+    "opts": [
+     "is not taken",
+     "is personal experience",
+     "is allowed",
+     "may be partly copied"
+    ],
+    "a": 0,
+    "why": "Secret."
+   },
+   {
+    "q": "Reporting an internal breach starts:",
+    "opts": [
+     "with internal escalation",
+     "with the regulator",
+     "with the press",
+     "with dissociation"
+    ],
+    "a": 0,
+    "why": "Graduated."
+   },
+   {
+    "q": "Loyalty to the employer:",
+    "opts": [
+     "does not cover a legal or standards breach",
+     "is absolute",
+     "outranks the law",
+     "removes ethics"
+    ],
+    "a": 0,
+    "why": "Limits."
+   },
+   {
+    "q": "Preparing for a professional exam:",
+    "opts": [
+     "is not competition",
+     "is competition",
+     "needs consent",
+     "is banned"
+    ],
+    "a": 0,
+    "why": "Not competition."
+   },
+   {
+    "q": "Using employer resources for unauthorised work:",
+    "opts": [
+     "is a breach",
+     "is fine off hours",
+     "is fine without disclosure",
+     "unrelated"
+    ],
+    "a": 0,
+    "why": "A breach."
+   },
+   {
+    "q": "General knowledge after leaving:",
+    "opts": [
+     "is allowed",
+     "is banned",
+     "belongs to the employer",
+     "must be forgotten"
+    ],
+    "a": 0,
+    "why": "Experience."
+   },
+   {
+    "q": "If management does not act:",
+    "opts": [
+     "escalate to the regulator",
+     "stay silent",
+     "tell the client first",
+     "tell a competitor"
+    ],
+    "a": 0,
+    "why": "Escalation."
+   }
+  ]
+ }
+}
