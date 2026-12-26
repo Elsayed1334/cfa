@@ -1,0 +1,845 @@
+{
+ "slug": "cf1-27",
+ "crumb_ar": "المستوى الأول · القسم ب · الموضوع ٨",
+ "crumb_en": "Level I · Section B · Topic 8",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المعادلة وتقدير الميل",
+   "The equation and estimating the slope"
+  ],
+  [
+   "جودة التفسير وR²",
+   "Goodness of fit and R-squared"
+  ],
+  [
+   "افتراضات النموذج وانتهاكها",
+   "The assumptions and their violations"
+  ],
+  [
+   "الاختبارات والتوقع",
+   "Testing and prediction"
+  ],
+  [
+   "ملخص وقواعد",
+   "Summary and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الانحدار الخطي البسيط يجيب عن سؤال واحد: عندما يتحرك متغير مستقل بمقدار وحدة، كم يتحرك المتغير التابع؟ ويُعبَّر عن الجواب بخط مستقيم له ميل وحد ثابت، والباقي (ما لا يفسره الخط) يُسمى الخطأ."
+    },
+    {
+     "type": "p",
+     "t": "وفي التمويل أشهر تطبيق هو «بيتا»: عائد السهم على عائد السوق. الميل هنا هو الحساسية، والحد الثابت هو العائد الذي لا يعتمد على السوق، والخطأ هو الجزء الخاص بالشركة."
+    },
+    {
+     "type": "note",
+     "t": "سطر واحد يفصل الموضوع: التابع يتغير، والمستقل يفسر، والميل يقول كم، وR² يقول كم من التغير فُسِّر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Simple linear regression answers one question: when the independent variable moves by one unit, how far does the dependent variable move? The answer is a straight line with a slope and an intercept, and whatever the line does not explain is the error."
+    },
+    {
+     "type": "p",
+     "t": "The best-known finance application is beta: a share's return on the market's return. The slope is the sensitivity, the intercept is the return that does not depend on the market, and the error is the company-specific part."
+    },
+    {
+     "type": "note",
+     "t": "One line frames the module: the dependent variable moves, the independent explains, the slope says how much, and R-squared says how much was explained."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلة وتقدير الميل",
+   "h_en": "The equation and estimating the slope",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المعادلة هي: التابع = الحد الثابت + (الميل × المستقل) + الخطأ. والميل يُقدَّر بطريقتين متكافئتين: التباين المشترك بين المتغيرين مقسومًا على تباين المستقل، أو الارتباط مضروبًا في نسبة الانحرافين."
+    },
+    {
+     "type": "calc",
+     "title": "حساب الميل",
+     "lines": [
+      [
+       "الميل = التباين المشترك(x, y) ÷ تباين(x)",
+       "طريقة أولى"
+      ],
+      [
+       "الميل = الارتباط × (انحراف y ÷ انحراف x)",
+       "طريقة ثانية"
+      ],
+      [
+       "ارتباط ٠٫٦، انحراف السهم ٢٤٪، انحراف السوق ١٦٪",
+       "بيانات"
+      ],
+      [
+       "الميل = ٠٫٦ × (٢٤ ÷ ١٦) = ٠٫٦ × ١٫٥ = ٠٫٩",
+       "نتيجة"
+      ],
+      [
+       "تفسير: السوق يتحرك ١٪ فيتحرك السهم ٠٫٩٪",
+       "قراءة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والحد الثابت هو قيمة التابع عندما يكون المستقل صفرًا. وفي الانحدار على السوق يعني العائد المتوقع للسهم في سوق عائده صفر، وهو ذو معنى اقتصادي محدود لكنه ضروري لبناء الخط."
+    },
+    {
+     "type": "note",
+     "t": "الميل ليس الارتباط: الارتباط بلا وحدة ومحصور بين −١ و+١، والميل له وحدة وقد يكون أكبر من واحد بكثير. الخلط بينهما يسقط أسئلة كثيرة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The equation is: dependent = intercept + (slope x independent) + error. The slope is estimated in two equivalent ways: the covariance of the two variables divided by the variance of the independent, or the correlation multiplied by the ratio of the deviations."
+    },
+    {
+     "type": "calc",
+     "title": "Estimating the slope",
+     "lines": [
+      [
+       "Slope = covariance(x, y) / variance(x)",
+       "First route"
+      ],
+      [
+       "Slope = correlation x (deviation of y / deviation of x)",
+       "Second route"
+      ],
+      [
+       "Correlation 0.6, share deviation 24%, market deviation 16%",
+       "Data"
+      ],
+      [
+       "Slope = 0.6 x (24 / 16) = 0.6 x 1.5 = 0.9",
+       "Result"
+      ],
+      [
+       "Reading: the market moves 1% and the share moves 0.9%",
+       "Interpretation"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The intercept is the dependent variable when the independent is zero. Regressed on the market it is the share's expected return in a market returning zero, which has limited economic meaning but is needed to place the line."
+    },
+    {
+     "type": "note",
+     "t": "The slope is not the correlation: correlation is unit-free and bounded by -1 and +1, while the slope carries units and can far exceed one. Confusing them loses many marks."
+    }
+   ]
+  },
+  {
+   "h_ar": "جودة التفسير وR²",
+   "h_en": "Goodness of fit and R-squared",
+   "ar": [
+    {
+     "type": "p",
+     "t": "R² هو نسبة التغير في التابع التي يفسرها المستقل، ويتراوح بين صفر وواحد. وفي الانحدار البسيط يساوي مربع معامل الارتباط، وهذا الربط هو أكثر ما يُسأل عنه."
+    },
+    {
+     "type": "calc",
+     "title": "مثال",
+     "lines": [
+      [
+       "R² = ٠٫٣٦ يعني أن ٣٦٪ من تقلب السهم يفسره السوق",
+       "تفسير"
+      ],
+      [
+       "والباقي ٦٤٪ خاص بالشركة (الخطأ)",
+       "تكملة"
+      ],
+      [
+       "الارتباط = جذر ٠٫٣٦ = ٠٫٦",
+       "ربط"
+      ],
+      [
+       "R² مرتفع لا يعني سببية",
+       "تحذير"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وR² المرتفع يعني قدرة تفسيرية لا علاقة سببية: متغيران يتجهان معًا مع الزمن يعطيان R² مرتفعًا بلا أي سبب حقيقي. ولذلك يُقرأ R² مع منطق اقتصادي ومع اختبارات المعنوية."
+    },
+    {
+     "type": "note",
+     "t": "R² = مربع الارتباط في الانحدار البسيط فقط. وفي الانحدار المتعدد لا يساوي مربع أي ارتباط، ويُقرأ مع R² المعدل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "R-squared is the share of the dependent variable's variation the independent explains, running from zero to one. In simple regression it equals the squared correlation coefficient, and that link is the most examined point here."
+    },
+    {
+     "type": "calc",
+     "title": "An example",
+     "lines": [
+      [
+       "An R-squared of 0.36 means the market explains 36% of the share's movement",
+       "Reading"
+      ],
+      [
+       "The other 64% is company-specific, the error",
+       "The rest"
+      ],
+      [
+       "Correlation = root 0.36 = 0.6",
+       "The link"
+      ],
+      [
+       "A high R-squared does not prove causation",
+       "Caveat"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A high R-squared means explanatory power, not causation: two variables that trend together over time give a high R-squared with no real cause. So it is read with economic logic and with tests of significance."
+    },
+    {
+     "type": "note",
+     "t": "R-squared equals the squared correlation in simple regression only. In multiple regression it is not the square of any single correlation and is read alongside adjusted R-squared."
+    }
+   ]
+  },
+  {
+   "h_ar": "افتراضات النموذج وانتهاكها",
+   "h_en": "The assumptions and their violations",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الانحدار الخطي يقوم على أربعة افتراضات. ومعرفة الافتراض وأثر انتهاكه أهم من حفظ اسم الاختبار، لأن الامتحان يسأل عن التفسير لا عن الحساب."
+    },
+    {
+     "type": "table",
+     "title": "الافتراض والانتهاك",
+     "head": [
+      "الافتراض",
+      "معناه",
+      "الانتهاك وأثره"
+     ],
+     "rows": [
+      [
+       "الخطية",
+       "العلاقة خطية في المعاملات",
+       "الميل غير ثابت عبر المدى، والتوقع مضلل"
+      ],
+      [
+       "تماثل التباين",
+       "تباين الأخطاء ثابت",
+       "عدم تماثل التباين يضخم أخطاء المعاملات"
+      ],
+      [
+       "استقلال الأخطاء",
+       "لا ارتباط بين الأخطاء المتتابعة",
+       "الارتباط الذاتي يبالغ في المعنوية"
+      ],
+      [
+       "طبيعية الأخطاء",
+       "الأخطاء موزعة طبيعيًا",
+       "يُضعف اختبارات t وF في العينات الصغيرة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والانتهاك لا يُلغي النموذج، بل يُلغي الثقة في اختباراته. والحل العملي: رسم البواقي، وفحص الارتباط الذاتي، واستخدام أخطاء معيارية مصححة عند الحاجة."
+    },
+    {
+     "type": "note",
+     "t": "الافتراض يتعلق بالأخطاء لا بالمتغيرات. لذلك «أن يكون المتغير المستقل موزعًا طبيعيًا» ليس افتراضًا في هذا النموذج."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Linear regression rests on four assumptions. Knowing each assumption and what its violation does matters more than memorising test names, because the exam asks for the interpretation rather than the arithmetic."
+    },
+    {
+     "type": "table",
+     "title": "Assumption and violation",
+     "head": [
+      "Assumption",
+      "Meaning",
+      "Violation and effect"
+     ],
+     "rows": [
+      [
+       "Linearity",
+       "The relation is linear in the parameters",
+       "The slope is not stable across the range and predictions mislead"
+      ],
+      [
+       "Homoscedasticity",
+       "The error variance is constant",
+       "Heteroscedasticity inflates the coefficient standard errors"
+      ],
+      [
+       "Independence",
+       "No correlation between successive errors",
+       "Serial correlation overstates significance"
+      ],
+      [
+       "Normality of errors",
+       "Errors are normally distributed",
+       "Weakens t and F tests in small samples"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A violation does not destroy the model, it destroys trust in its tests. The practical response: plot the residuals, test for serial correlation, and use corrected standard errors where needed."
+    },
+    {
+     "type": "note",
+     "t": "The assumption is about the errors, not the variables. So 'the independent variable must be normally distributed' is not an assumption of this model."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاختبارات والتوقع",
+   "h_en": "Testing and prediction",
+   "ar": [
+    {
+     "type": "p",
+     "t": "بعد تقدير الميل يُسأل: هل هو مختلف عن الصفر فعلًا؟ اختبار t على الميل يجيب، واختبار F على الانحدار كله يعطي نفس النتيجة في الانحدار البسيط لأن F = t²."
+    },
+    {
+     "type": "calc",
+     "title": "اختبار الميل والتوقع",
+     "lines": [
+      [
+       "إحصاءة t للميل = الميل ÷ خطأه المعياري",
+       "اختبار"
+      ],
+      [
+       "في الانحدار البسيط F = t²",
+       "ربط"
+      ],
+      [
+       "توقع: الحد الثابت ٢٪، الميل ٠٫٩، السوق ١٠٪",
+       "بيانات"
+      ],
+      [
+       "التوقع = ٢ + (٠٫٩ × ١٠) = ١١٪",
+       "نتيجة"
+      ],
+      [
+       "الخطأ المعياري للتقدير يقيس تشتت البواقي حول الخط",
+       "دقة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفترة التوقع أوسع من فترة الثقة للمتوسط، لأن التوقع الفردي يحمل خطأين: عدم دقة الخط وعدم ثبات الحالة الفردية حوله. وهذا الفرق يُسأل عنه في المنهج."
+    },
+    {
+     "type": "note",
+     "t": "ثلاث درجات حرية تُذكر دائمًا: n − 2 في الانحدار البسيط، لأن معاملين (ثابت وميل) قُدِّرا من العينة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Once the slope is estimated the question is whether it truly differs from zero. A t test on the slope answers it, and an F test on the whole regression gives the same answer in simple regression, because F equals t squared."
+    },
+    {
+     "type": "calc",
+     "title": "Testing the slope and predicting",
+     "lines": [
+      [
+       "t for the slope = slope / its standard error",
+       "Test"
+      ],
+      [
+       "In simple regression F = t squared",
+       "Link"
+      ],
+      [
+       "Prediction: intercept 2%, slope 0.9, market 10%",
+       "Data"
+      ],
+      [
+       "Prediction = 2 + (0.9 x 10) = 11%",
+       "Result"
+      ],
+      [
+       "The standard error of the estimate measures the residuals' spread around the line",
+       "Precision"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A prediction interval is wider than a confidence interval for the mean, because a single forecast carries two errors: the line's imprecision and the individual case's own variation around it. The curriculum asks about that difference."
+    },
+    {
+     "type": "note",
+     "t": "Degrees of freedom are always stated: n - 2 in simple regression, because two parameters, the intercept and the slope, were estimated from the sample."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص وقواعد",
+   "h_en": "Summary and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "y = ب٠ + ب١x + الخطأ",
+       "النموذج"
+      ],
+      [
+       "ب١ = التباين المشترك ÷ تباين x = الارتباط × (ع y ÷ ع x)",
+       "الميل"
+      ],
+      [
+       "R² = مربع الارتباط = التباين المفسر ÷ التباين الكلي",
+       "جودة"
+      ],
+      [
+       "t للميل = ب١ ÷ خطأه المعياري، بدرجات حرية n − 2",
+       "اختبار"
+      ],
+      [
+       "F = t² في الانحدار البسيط",
+       "ربط"
+      ],
+      [
+       "التوقع = ب٠ + ب١ × قيمة x",
+       "توقع"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الميل حساسية، والارتباط قوة علاقة",
+       "قاعدة"
+      ],
+      [
+       "R² تفسير لا سببية",
+       "قاعدة"
+      ],
+      [
+       "الافتراضات عن الأخطاء لا عن المتغيرات",
+       "قاعدة"
+      ],
+      [
+       "درجات الحرية n − 2",
+       "قاعدة"
+      ],
+      [
+       "فترة التوقع أوسع من فترة الثقة",
+       "قاعدة"
+      ],
+      [
+       "البواقي تُرسم دائمًا قبل الوثوق بالنموذج",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست معادلات وست قواعد تغطي الانحدار البسيط. وأكثر ما يُسأل: الميل من الارتباط، وR²، وتفسير الميل."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "y = b0 + b1 x + error",
+       "Model"
+      ],
+      [
+       "b1 = covariance / variance of x = correlation x (sd y / sd x)",
+       "Slope"
+      ],
+      [
+       "R-squared = squared correlation = explained variance / total variance",
+       "Fit"
+      ],
+      [
+       "t for the slope = b1 / its standard error, with n - 2 degrees of freedom",
+       "Test"
+      ],
+      [
+       "F = t squared in simple regression",
+       "Link"
+      ],
+      [
+       "Prediction = b0 + b1 x",
+       "Forecast"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "The slope is sensitivity, the correlation is strength",
+       "Rule"
+      ],
+      [
+       "R-squared is explanation, not causation",
+       "Rule"
+      ],
+      [
+       "Assumptions concern the errors, not the variables",
+       "Rule"
+      ],
+      [
+       "Degrees of freedom are n - 2",
+       "Rule"
+      ],
+      [
+       "A prediction interval is wider than a confidence interval",
+       "Rule"
+      ],
+      [
+       "Always plot the residuals before trusting the model",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six formulas and six rules cover simple regression, and the questions turn on the slope from correlation, R-squared, and interpreting the slope."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الانحدار الخطي البسيط في التمويل",
+  "sub": "الجزء الأول · القسم ب — معادلة الانحدار وتقدير الميل، وR² وجودة التفسير، وافتراضات النموذج وانتهاكها، واختبارات t وF والتوقع (وفق وحدة Simple Linear Regression في منهج المستوى الأول).",
+  "tree": [
+   {
+    "t": "النموذج",
+    "kids": [
+     "الميل",
+     "الحد الثابت",
+     "الخطأ"
+    ]
+   },
+   {
+    "t": "التقدير",
+    "kids": [
+     "التباين المشترك",
+     "الارتباط",
+     "الانحرافات"
+    ]
+   },
+   {
+    "t": "الجودة",
+    "kids": [
+     "R²",
+     "الارتباط",
+     "البواقي"
+    ]
+   },
+   {
+    "t": "الاستخدام",
+    "kids": [
+     "اختبار t",
+     "F",
+     "التوقع",
+     "الافتراضات"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "ارتباط ٠٫٥، انحراف التابع ١٨٪ والمستقل ١٢٪. الميل:",
+    "opts": [
+     "٠٫٧٥",
+     "٠٫٥",
+     "١٫٥",
+     "٠٫٣٣"
+    ],
+    "a": 0,
+    "why": "٠٫٥ × (١٨ ÷ ١٢) = ٠٫٧٥."
+   },
+   {
+    "q": "R² = ٠٫٤٩ يعني:",
+    "opts": [
+     "٤٩٪ من تغير التابع يفسره المستقل",
+     "الارتباط ٠٫٤٩",
+     "الميل ٠٫٤٩",
+     "٤٩٪ احتمال خطأ"
+    ],
+    "a": 0,
+    "why": "R² نسبة التباين المفسر، والارتباط جذرها ٠٫٧."
+   },
+   {
+    "q": "ميل ١٫٢ بين عائد السهم وعائد السوق يعني:",
+    "opts": [
+     "السوق ١٪ يحرك السهم ١٫٢٪",
+     "السهم ١٪ يحرك السوق ١٫٢٪",
+     "الارتباط ١٫٢",
+     "R² ١٫٢"
+    ],
+    "a": 0,
+    "why": "الميل حساسية التابع لتغير المستقل بوحدة."
+   },
+   {
+    "q": "الحد الثابت ١٪ والميل ٠٫٨ والسوق ١٥٪. التوقع:",
+    "opts": [
+     "١٣٪",
+     "١٢٪",
+     "١٤٪",
+     "١١٪"
+    ],
+    "a": 0,
+    "why": "١ + (٠٫٨ × ١٥) = ١٣٪."
+   },
+   {
+    "q": "ليست من افتراضات الانحدار الخطي:",
+    "opts": [
+     "أن يكون المتغير المستقل موزعًا طبيعيًا",
+     "خطية العلاقة",
+     "ثبات تباين الأخطاء",
+     "استقلال الأخطاء"
+    ],
+    "a": 0,
+    "why": "الافتراضات تخص الأخطاء، لا توزيع المتغير المستقل."
+   },
+   {
+    "q": "عدم ثبات تباين الأخطاء يُسمى:",
+    "opts": [
+     "عدم تماثل التباين",
+     "ارتباطًا ذاتيًا",
+     "خطية",
+     "طبيعية"
+    ],
+    "a": 0,
+    "why": "Heteroscedasticity، وأثره تضخيم أخطاء المعاملات."
+   },
+   {
+    "q": "اختبار t على الميل يختبر:",
+    "opts": [
+     "هل الميل مختلف عن الصفر",
+     "هل R² أكبر من واحد",
+     "هل الثابت صفر",
+     "هل العينة طبيعية"
+    ],
+    "a": 0,
+    "why": "الفرضية الصفرية أن الميل صفر، أي لا علاقة خطية."
+   },
+   {
+    "q": "في الانحدار البسيط F يساوي:",
+    "opts": [
+     "t²",
+     "t",
+     "٢t",
+     "الجذر التربيعي لـ t"
+    ],
+    "a": 0,
+    "why": "اختبار الانحدار كله يكافئ مربع اختبار الميل في الانحدار البسيط."
+   },
+   {
+    "q": "R² المرتفع بين متغيرين يتجهان مع الزمن:",
+    "opts": [
+     "لا يثبت سببية",
+     "يثبت سببية",
+     "يثبت عشوائية",
+     "يثبت خطية"
+    ],
+    "a": 0,
+    "why": "الاتجاه الزمني المشترك يُنتج ارتباطًا وهميًا."
+   },
+   {
+    "q": "درجات الحرية في الانحدار البسيط:",
+    "opts": [
+     "n − 2",
+     "n − 1",
+     "n",
+     "n + 1"
+    ],
+    "a": 0,
+    "why": "معاملان (الثابت والميل) قُدِّرا، فتُفقد درجتان."
+   }
+  ]
+ },
+ "en": {
+  "title": "Applications of simple linear regression in finance",
+  "sub": "Level I · Section B - the regression equation and estimating the slope, R-squared and goodness of fit, the model's assumptions and their violations, and the t and F tests with prediction (following the Simple Linear Regression module of the Level I curriculum).",
+  "tree": [
+   {
+    "t": "The model",
+    "kids": [
+     "Slope",
+     "Intercept",
+     "Error"
+    ]
+   },
+   {
+    "t": "Estimation",
+    "kids": [
+     "Covariance",
+     "Correlation",
+     "Deviations"
+    ]
+   },
+   {
+    "t": "Fit",
+    "kids": [
+     "R-squared",
+     "Correlation",
+     "Residuals"
+    ]
+   },
+   {
+    "t": "Use",
+    "kids": [
+     "t test",
+     "F",
+     "Prediction",
+     "Assumptions"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Correlation 0.5 with a dependent deviation of 18% and an independent deviation of 12%. The slope:",
+    "opts": [
+     "0.75",
+     "0.5",
+     "1.5",
+     "0.33"
+    ],
+    "a": 0,
+    "why": "0.5 x (18 / 12) = 0.75."
+   },
+   {
+    "q": "An R-squared of 0.49 means:",
+    "opts": [
+     "49% of the dependent's variation is explained",
+     "the correlation is 0.49",
+     "the slope is 0.49",
+     "a 49% chance of error"
+    ],
+    "a": 0,
+    "why": "R-squared is the explained share, and the correlation is its root, 0.7."
+   },
+   {
+    "q": "A slope of 1.2 between a share's return and the market's means:",
+    "opts": [
+     "a 1% market move moves the share 1.2%",
+     "a 1% share move moves the market 1.2%",
+     "the correlation is 1.2",
+     "R-squared is 1.2"
+    ],
+    "a": 0,
+    "why": "The slope is the dependent's sensitivity to a one-unit move in the independent."
+   },
+   {
+    "q": "Intercept 1%, slope 0.8, market 15%. The prediction:",
+    "opts": [
+     "13%",
+     "12%",
+     "14%",
+     "11%"
+    ],
+    "a": 0,
+    "why": "1 + (0.8 x 15) = 13%."
+   },
+   {
+    "q": "Which is not an assumption of linear regression:",
+    "opts": [
+     "the independent variable is normally distributed",
+     "the relation is linear",
+     "the error variance is constant",
+     "the errors are independent"
+    ],
+    "a": 0,
+    "why": "The assumptions concern the errors, not the independent variable's distribution."
+   },
+   {
+    "q": "A non-constant error variance is called:",
+    "opts": [
+     "heteroscedasticity",
+     "serial correlation",
+     "linearity",
+     "normality"
+    ],
+    "a": 0,
+    "why": "Heteroscedasticity, and it inflates coefficient standard errors."
+   },
+   {
+    "q": "A t test on the slope asks:",
+    "opts": [
+     "whether the slope differs from zero",
+     "whether R-squared exceeds one",
+     "whether the intercept is zero",
+     "whether the sample is normal"
+    ],
+    "a": 0,
+    "why": "The null is a zero slope, meaning no linear relation."
+   },
+   {
+    "q": "In simple regression F equals:",
+    "opts": [
+     "t squared",
+     "t",
+     "2t",
+     "the square root of t"
+    ],
+    "a": 0,
+    "why": "The overall regression test matches the squared slope test in simple regression."
+   },
+   {
+    "q": "A high R-squared between two variables that trend together:",
+    "opts": [
+     "does not establish causation",
+     "establishes causation",
+     "establishes randomness",
+     "establishes linearity"
+    ],
+    "a": 0,
+    "why": "A shared time trend produces spurious correlation."
+   },
+   {
+    "q": "Degrees of freedom in simple regression:",
+    "opts": [
+     "n - 2",
+     "n - 1",
+     "n",
+     "n + 1"
+    ],
+    "a": 0,
+    "why": "Two parameters were estimated, so two degrees are lost."
+   }
+  ]
+ }
+}

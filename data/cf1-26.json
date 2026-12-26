@@ -1,0 +1,721 @@
+{
+ "slug": "cf1-26",
+ "crumb_ar": "المستوى الأول · القسم ب · الموضوع ٧",
+ "crumb_en": "Level I · Section B · Topic 7",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الخطوات والاختيارات",
+   "The steps and the choices"
+  ],
+  [
+   "المحاكاة التاريخية والسيناريوهات",
+   "Historical simulation and scenarios"
+  ],
+  [
+   "الحدود والمخاطر",
+   "Limits and pitfalls"
+  ],
+  [
+   "ملخص وقواعد",
+   "Summary and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المحاكاة طريقة للإجابة عن سؤال «ماذا لو» بلا انتظار السنوات: نفترض توزيعًا للعائد، ونسحب منه آلاف السيناريوهات العشوائية، ونحسب النتيجة في كل سيناريو، ثم نقرأ توزيع النتائج."
+    },
+    {
+     "type": "p",
+     "t": "ووظيفتها الحقيقية ليست التنبؤ برقم واحد، بل رسم مدى: أسوأ ٥٪ من الحالات، وأفضل ٥٪، والشكل العام. ولهذا تُستخدم في تسعير الأدوات المعقدة، وقياس قيمة المعرض للخطر، وتخطيط الالتزامات طويلة الأجل."
+    },
+    {
+     "type": "note",
+     "t": "المحاكاة لا تعطي حقيقة، بل توزيعًا. والفرق بينها وبين الحساب المباشر أنها تحل ما لا صيغة مغلقة له."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Simulation answers what-if questions without waiting years: assume a distribution for the return, draw thousands of random scenarios from it, compute the outcome in each, then read the distribution of the outcomes."
+    },
+    {
+     "type": "p",
+     "t": "Its real job is not to forecast one number but to draw a range: the worst 5% of cases, the best 5%, and the overall shape. That is why it prices complex instruments, measures value at risk and plans long-term obligations."
+    },
+    {
+     "type": "note",
+     "t": "Simulation gives a distribution, not a truth. What separates it from a closed-form calculation is that it solves problems with no formula."
+    }
+   ]
+  },
+  {
+   "h_ar": "الخطوات والاختيارات",
+   "h_en": "The steps and the choices",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أربع خطوات لا تتغير: حدد المتغير وتوزيعه، اسحب أرقامًا عشوائية، احسب النتيجة في كل سيناريو، ثم لخّص التوزيع الناتج. والاختيار الحقيقي في الخطوة الأولى: أي توزيع ولماذا."
+    },
+    {
+     "type": "calc",
+     "title": "الخطوات",
+     "lines": [
+      [
+       "١) اختر التوزيع ومعلماته (متوسط، انحراف)",
+       "تحديد"
+      ],
+      [
+       "٢) اسحب عددًا كبيرًا من السيناريوهات",
+       "سحب"
+      ],
+      [
+       "٣) احسب قيمة المحفظة أو الأداة في كل سيناريو",
+       "حساب"
+      ],
+      [
+       "٤) رتّب النتائج واقرأ المئينات",
+       "تلخيص"
+      ],
+      [
+       "قيمة المعرض للخطر عند ٥٪ = المئين الخامس للخسائر",
+       "تطبيق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والاختيار الشائع: التوزيع الطبيعي للعوائد، والتوزيع اللوغاريتمي الطبيعي للأسعار، لأن السعر لا يصبح سالبًا. واستخدام الطبيعي للأسعار ينتج أسعارًا سالبة ويُفسد النتيجة."
+    },
+    {
+     "type": "note",
+     "t": "التوزيع الطبيعي للعائد واللوغاريتمي للثمن. الخلط بينهما هو أشهر خطأ في بناء المحاكاة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Four steps never change: define the variable and its distribution, draw random numbers, compute the outcome in each scenario, then summarise the resulting distribution. The real choice sits in step one: which distribution, and why."
+    },
+    {
+     "type": "calc",
+     "title": "The steps",
+     "lines": [
+      [
+       "1) Choose the distribution and its parameters",
+       "Define"
+      ],
+      [
+       "2) Draw a large number of scenarios",
+       "Draw"
+      ],
+      [
+       "3) Value the portfolio or instrument in each",
+       "Compute"
+      ],
+      [
+       "4) Sort the results and read the percentiles",
+       "Summarise"
+      ],
+      [
+       "Value at risk at 5% is the fifth percentile of the losses",
+       "Application"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The common choice is the normal distribution for returns and the lognormal for prices, because a price cannot go negative. Using the normal for prices produces negative prices and ruins the result."
+    },
+    {
+     "type": "note",
+     "t": "Normal for the return, lognormal for the price. Mixing them is the classic error in building a simulation."
+    }
+   ]
+  },
+  {
+   "h_ar": "المحاكاة التاريخية والسيناريوهات",
+   "h_en": "Historical simulation and scenarios",
+   "ar": [
+    {
+     "type": "p",
+     "t": "بدل افتراض توزيع، يمكن السحب من العوائد التاريخية نفسها: هذه محاكاة تاريخية. ميزتها أنها تحفظ شكل التوزيع الفعلي بما فيه من ذيول سميكة، وعيبها أنها لا ترى ما لم يحدث بعد."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث طرق",
+     "head": [
+      "الطريقة",
+      "المصدر",
+      "الميزة",
+      "العيب"
+     ],
+     "rows": [
+      [
+       "مونت كارلو",
+       "توزيع مفترض",
+       "تغطي حالات لم تحدث",
+       "نتيجة تعتمد على افتراض التوزيع"
+      ],
+      [
+       "تاريخية",
+       "العوائد الفعلية",
+       "تحفظ شكل التوزيع والارتباطات",
+       "لا ترى إلا ما حدث"
+      ],
+      [
+       "سيناريوهات",
+       "صدمات محددة",
+       "تختبر حدثًا معينًا",
+       "لا تعطي توزيعًا كاملًا"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وتُستخدم السيناريوهات الصدمية عندما يكون السؤال «ماذا لو تكرر حدث ٢٠٠٨؟» لا «ما توزيع الخسائر؟». والاثنان مكملان: الأول يختبر حدًّا معروفًا، والثاني يرسم الاحتمالات."
+    },
+    {
+     "type": "note",
+     "t": "لا محاكاة بلا افتراضات مكتوبة. ومحاكاة بلا افتراضاتها رقم بلا معنى، تمامًا كأي تقييم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Instead of assuming a distribution you can draw from the historical returns themselves, which is historical simulation. Its strength is preserving the real shape including fat tails, and its weakness is that it cannot see what has not happened yet."
+    },
+    {
+     "type": "table",
+     "title": "Three approaches",
+     "head": [
+      "Approach",
+      "Source",
+      "Strength",
+      "Weakness"
+     ],
+     "rows": [
+      [
+       "Monte Carlo",
+       "An assumed distribution",
+       "Covers cases that never happened",
+       "The answer depends on the assumption"
+      ],
+      [
+       "Historical",
+       "Actual returns",
+       "Keeps the real shape and correlations",
+       "Only sees what happened"
+      ],
+      [
+       "Scenario",
+       "Specified shocks",
+       "Tests one named event",
+       "Gives no full distribution"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Scenario analysis answers what if 2008 repeated, rather than what is the distribution of losses. The two complement each other: one tests a known boundary, the other maps the probabilities."
+    },
+    {
+     "type": "note",
+     "t": "No simulation without written assumptions, and a simulation without its assumptions is a number without meaning, exactly like any valuation."
+    }
+   ]
+  },
+  {
+   "h_ar": "الحدود والمخاطر",
+   "h_en": "Limits and pitfalls",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المحاكاة تعمل بالمعطيات التي تُدخلها: توزيع خاطئ يعطي نتيجة خاطئة بثقة عالية. وهذا أخطر ما فيها، لأن المخرجات تبدو دقيقة رقميًا فتُقبل بلا فحص."
+    },
+    {
+     "type": "table",
+     "title": "مصادر الخطأ",
+     "head": [
+      "المصدر",
+      "أثره",
+      "التخفيف"
+     ],
+     "rows": [
+      [
+       "توزيع خاطئ",
+       "ذيول مقدرة بأقل من الحقيقة",
+       "اختبار التوزيع على بيانات تاريخية"
+      ],
+      [
+       "ارتباطات ثابتة",
+       "تنويع مبالغ فيه في الأزمات",
+       "نماذج ارتباط تتغير مع الظروف"
+      ],
+      [
+       "بيانات قديمة",
+       "نتيجة لا تصلح للمستقبل",
+       "نوافذ زمنية متعددة"
+      ],
+      [
+       "عدد سيناريوهات صغير",
+       "تقدير غير مستقر للمئينات",
+       "زيادة السيناريوهات"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والقاعدة المهنية: اعرض النتيجة كمدى مع افتراضاتها، واذكر أن المئين الخامس ليس حدًّا أقصى للخسارة، بل خسارة تُتجاوز في ٥٪ من الحالات."
+    },
+    {
+     "type": "note",
+     "t": "قيمة المعرض للخطر ليست أقصى خسارة. هي خسارة يُتوقع تجاوزها باحتمال معين، وما بعدها قد يكون أكبر بكثير."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A simulation works with what you feed it: a wrong distribution gives a wrong answer with high confidence. That is its real danger, because the output looks numerically precise and gets accepted unchecked."
+    },
+    {
+     "type": "table",
+     "title": "Sources of error",
+     "head": [
+      "Source",
+      "Effect",
+      "Mitigation"
+     ],
+     "rows": [
+      [
+       "Wrong distribution",
+       "Tails understated",
+       "Test the distribution against history"
+      ],
+      [
+       "Constant correlations",
+       "Diversification overstated in a crisis",
+       "Correlations that move with conditions"
+      ],
+      [
+       "Stale data",
+       "A result that does not fit the future",
+       "Several time windows"
+      ],
+      [
+       "Too few scenarios",
+       "Unstable percentile estimates",
+       "More scenarios"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The professional rule: present the result as a range with its assumptions, and state that the fifth percentile is not a maximum loss but one that is exceeded in 5% of cases."
+    },
+    {
+     "type": "note",
+     "t": "Value at risk is not the worst loss. It is a loss expected to be exceeded with some probability, and what lies beyond can be far larger."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص وقواعد",
+   "h_en": "Summary and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "ما يجب أن يُحفظ",
+     "lines": [
+      [
+       "المحاكاة = توزيع مفترض + سحب عشوائي + تقييم + تلخيص",
+       "المنهج"
+      ],
+      [
+       "طبيعي للعائد، لوغاريتمي للثمن",
+       "توزيعات"
+      ],
+      [
+       "قيمة المعرض للخطر = مئين من توزيع الخسائر",
+       "تطبيق"
+      ],
+      [
+       "المحاكاة التاريخية تحفظ شكل التوزيع الفعلي",
+       "مقارنة"
+      ],
+      [
+       "السيناريو يختبر حدثًا محددًا",
+       "مقارنة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "اكتب الافتراضات قبل النتيجة",
+       "قاعدة"
+      ],
+      [
+       "لا تستخدم الطبيعي للأسعار",
+       "قاعدة"
+      ],
+      [
+       "المئين ليس حدًّا أقصى",
+       "قاعدة"
+      ],
+      [
+       "ارتباط ثابت = تنويع مبالغ فيه",
+       "قاعدة"
+      ],
+      [
+       "زد السيناريوهات عند تقدير الذيول",
+       "قاعدة"
+      ],
+      [
+       "المحاكاة لا تعوّض بيانات سيئة",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الوحدة نظرية في جوهرها: خمس معادلات بلا حساب، والأسئلة عن الاختيار والحدود لا عن الأرقام."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "What must be known",
+     "lines": [
+      [
+       "Simulation = assumed distribution + random draws + valuation + summary",
+       "Method"
+      ],
+      [
+       "Normal for returns, lognormal for prices",
+       "Distributions"
+      ],
+      [
+       "Value at risk is a percentile of the loss distribution",
+       "Application"
+      ],
+      [
+       "Historical simulation keeps the real shape",
+       "Comparison"
+      ],
+      [
+       "A scenario tests one named event",
+       "Comparison"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Write the assumptions before the result",
+       "Rule"
+      ],
+      [
+       "Never use the normal for prices",
+       "Rule"
+      ],
+      [
+       "A percentile is not a maximum",
+       "Rule"
+      ],
+      [
+       "Constant correlation means overstated diversification",
+       "Rule"
+      ],
+      [
+       "More scenarios when estimating tails",
+       "Rule"
+      ],
+      [
+       "Simulation does not fix bad data",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The module is conceptual: five statements and no arithmetic, with questions on choices and limits rather than numbers."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "محاكاة أسعار وعوائد الأصول",
+  "sub": "الجزء الأول · القسم ب — خطوات المحاكاة واختيار التوزيع، والمحاكاة التاريخية وتحليل السيناريوهات، وحدود المحاكاة ومصادر الخطأ فيها (وفق وحدة Simulation of Financial Asset Prices and Returns في منهج المستوى الأول).",
+  "tree": [
+   {
+    "t": "المنهج",
+    "kids": [
+     "التوزيع",
+     "السحب",
+     "التقييم",
+     "التلخيص"
+    ]
+   },
+   {
+    "t": "الطرق",
+    "kids": [
+     "مونت كارلو",
+     "تاريخية",
+     "سيناريو"
+    ]
+   },
+   {
+    "t": "التطبيقات",
+    "kids": [
+     "تسعير",
+     "قيمة المعرض للخطر",
+     "التخطيط"
+    ]
+   },
+   {
+    "t": "الحدود",
+    "kids": [
+     "التوزيع",
+     "الارتباط",
+     "البيانات"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "لماذا يُستخدم التوزيع اللوغاريتمي الطبيعي للأسعار؟",
+    "opts": [
+     "لأن السعر لا يصبح سالبًا",
+     "لأن العائد سالب دائمًا",
+     "لأنه أبسط حسابًا",
+     "لأنه يعطي ذيولًا أقل"
+    ],
+    "a": 0,
+    "why": "اللوغاريتمي يحصر السعر فوق الصفر، بخلاف الطبيعي."
+   },
+   {
+    "q": "قيمة المعرض للخطر عند ٥٪ تعني:",
+    "opts": [
+     "خسارة يُتوقع تجاوزها في ٥٪ من الحالات",
+     "أقصى خسارة ممكنة",
+     "متوسط الخسائر",
+     "أدنى خسارة"
+    ],
+    "a": 0,
+    "why": "هي مئين من التوزيع لا حدًّا أقصى."
+   },
+   {
+    "q": "ميزة المحاكاة التاريخية:",
+    "opts": [
+     "تحفظ شكل التوزيع الفعلي والارتباطات",
+     "تغطي أحداثًا لم تحدث",
+     "لا تحتاج بيانات",
+     "تعطي نتيجة مؤكدة"
+    ],
+    "a": 0,
+    "why": "تستخدم العوائد الفعلية، فتحفظ الذيول والارتباطات الواقعية."
+   },
+   {
+    "q": "عيبها الأساسي:",
+    "opts": [
+     "لا ترى إلا ما حدث",
+     "تحتاج حاسوبًا قويًا",
+     "تتجاهل الارتباط",
+     "تعطي أسعارًا سالبة"
+    ],
+    "a": 0,
+    "why": "ما لم يحدث تاريخيًا لا يظهر في المحاكاة التاريخية."
+   },
+   {
+    "q": "استخدام ارتباط ثابت بين الأصول في المحاكاة يُنتج:",
+    "opts": [
+     "تنويعًا مبالغًا فيه في الأزمات",
+     "خسائر أقل من الحقيقة",
+     "نتيجة مؤكدة",
+     "ذيولًا سميكة"
+    ],
+    "a": 0,
+    "why": "الارتباطات ترتفع في الأزمات، فالثبات يقلل المخاطرة المقدرة."
+   },
+   {
+    "q": "زيادة عدد السيناريوهات تؤدي إلى:",
+    "opts": [
+     "تقدير أكثر استقرارًا للمئينات",
+     "نتيجة مختلفة تمامًا",
+     "إلغاء افتراض التوزيع",
+     "إزالة مخاطر النموذج"
+    ],
+    "a": 0,
+    "why": "العينة الأكبر تثبت التقدير، لكنها لا تصحح التوزيع المفترض."
+   },
+   {
+    "q": "المحاكاة لا تعوّض:",
+    "opts": [
+     "بيانات سيئة أو افتراضات خاطئة",
+     "قوة الحاسوب",
+     "غياب النموذج",
+     "غياب المستثمر"
+    ],
+    "a": 0,
+    "why": "المخرجات تعتمد كليًا على المدخلات."
+   },
+   {
+    "q": "لمحاكاة حدث محدد مثل تكرار أزمة ٢٠٠٨ يُستخدم:",
+    "opts": [
+     "تحليل السيناريوهات",
+     "التوزيع الطبيعي",
+     "المتوسط الحسابي",
+     "الانحدار"
+    ],
+    "a": 0,
+    "why": "السيناريو يختبر صدمة محددة بدل رسم توزيع كامل."
+   }
+  ]
+ },
+ "en": {
+  "title": "Simulation of financial asset prices and returns",
+  "sub": "Level I · Section B - the steps of a simulation and choosing a distribution, historical simulation and scenario analysis, and the limits and error sources of simulation (following the Simulation of Financial Asset Prices and Returns module of the Level I curriculum).",
+  "tree": [
+   {
+    "t": "Method",
+    "kids": [
+     "Distribution",
+     "Draws",
+     "Valuation",
+     "Summary"
+    ]
+   },
+   {
+    "t": "Approaches",
+    "kids": [
+     "Monte Carlo",
+     "Historical",
+     "Scenario"
+    ]
+   },
+   {
+    "t": "Uses",
+    "kids": [
+     "Pricing",
+     "Value at risk",
+     "Planning"
+    ]
+   },
+   {
+    "t": "Limits",
+    "kids": [
+     "Distribution",
+     "Correlation",
+     "Data"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Why is the lognormal distribution used for prices?",
+    "opts": [
+     "A price cannot go negative",
+     "Returns are always negative",
+     "It is easier to compute",
+     "It gives thinner tails"
+    ],
+    "a": 0,
+    "why": "The lognormal keeps the price above zero, unlike the normal."
+   },
+   {
+    "q": "Value at risk at 5% means:",
+    "opts": [
+     "a loss expected to be exceeded in 5% of cases",
+     "the maximum possible loss",
+     "the average loss",
+     "the minimum loss"
+    ],
+    "a": 0,
+    "why": "It is a percentile of the distribution, not a maximum."
+   },
+   {
+    "q": "The strength of historical simulation:",
+    "opts": [
+     "it keeps the real shape and correlations",
+     "it covers events that never happened",
+     "it needs no data",
+     "it gives a certain answer"
+    ],
+    "a": 0,
+    "why": "Using actual returns preserves real tails and correlations."
+   },
+   {
+    "q": "Its main weakness:",
+    "opts": [
+     "it only sees what has happened",
+     "it needs a powerful computer",
+     "it ignores correlation",
+     "it produces negative prices"
+    ],
+    "a": 0,
+    "why": "What never happened historically cannot appear in a historical simulation."
+   },
+   {
+    "q": "Assuming a constant correlation between assets produces:",
+    "opts": [
+     "overstated diversification in a crisis",
+     "losses below the truth",
+     "a certain answer",
+     "fat tails"
+    ],
+    "a": 0,
+    "why": "Correlations rise in a crisis, so holding them fixed understates the risk."
+   },
+   {
+    "q": "More scenarios lead to:",
+    "opts": [
+     "a more stable percentile estimate",
+     "a completely different answer",
+     "the end of the distribution assumption",
+     "the removal of model risk"
+    ],
+    "a": 0,
+    "why": "A larger sample stabilises the estimate but does not fix the assumed distribution."
+   },
+   {
+    "q": "Simulation cannot compensate for:",
+    "opts": [
+     "bad data or wrong assumptions",
+     "computer power",
+     "a missing model",
+     "a missing investor"
+    ],
+    "a": 0,
+    "why": "The output depends entirely on the input."
+   },
+   {
+    "q": "Simulating one named event such as a repeat of 2008 uses:",
+    "opts": [
+     "scenario analysis",
+     "the normal distribution",
+     "the arithmetic mean",
+     "regression"
+    ],
+    "a": 0,
+    "why": "A scenario tests one specified shock instead of mapping a full distribution."
+   }
+  ]
+ }
+}

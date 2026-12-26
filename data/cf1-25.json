@@ -1,0 +1,845 @@
+{
+ "slug": "cf1-25",
+ "crumb_ar": "المستوى الأول · القسم ب · الموضوع ٦",
+ "crumb_en": "Level I · Section B · Topic 6",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "عائد المحفظة المتوقع",
+   "The expected portfolio return"
+  ],
+  [
+   "مخاطر المحفظة والتباين المشترك",
+   "Portfolio risk and covariance"
+  ],
+  [
+   "التنويع والمخاطر المنتظمة",
+   "Diversification and systematic risk"
+  ],
+  [
+   "العائد المعدل بالمخاطرة",
+   "Return adjusted for risk"
+  ],
+  [
+   "ملخص وقواعد",
+   "Summary and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المحفظة ليست مجموع أصول، بل نظام: عائدها متوسط موزون لعوائد أصولها، ومخاطرها ليست متوسطًا موزونًا لمخاطرها. هذا الفرق هو أصل كل فكرة التنويع، وهو أهم ما يسأل عنه المنهج."
+    },
+    {
+     "type": "p",
+     "t": "والسبب أن الأصول لا تتحرك معًا. جزء من تقلب كل أصل يذهب مع الآخر، وجزء يذهب عكسه، فيتلاشى بعض التقلب عند الجمع. ومقدار ما يبقى يحدده معامل الارتباط."
+    },
+    {
+     "type": "note",
+     "t": "العائد يُجمع خطيًا، والمخاطر تُجمع تربيعيًا. أي محاولة لجمع المخاطر بالجمع العادي تُنتج رقمًا أكبر من الحقيقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A portfolio is not a sum of assets but a system: its return is the weighted average of the asset returns, while its risk is not the weighted average of their risks. That gap is the whole idea of diversification, and it is the heart of this module."
+    },
+    {
+     "type": "p",
+     "t": "The reason is that assets do not move together. Part of each asset's movement goes with the other and part goes against it, so some volatility cancels when they are held together. The correlation coefficient decides how much survives."
+    },
+    {
+     "type": "note",
+     "t": "Returns add linearly; risk adds in squares. Adding risks the plain way produces a number larger than the truth."
+    }
+   ]
+  },
+  {
+   "h_ar": "عائد المحفظة المتوقع",
+   "h_en": "The expected portfolio return",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العائد المتوقع للمحفظة هو متوسط موزون للعوائد المتوقعة للأصول، بأوزان قيمتها السوقية في المحفظة. لا شيء غير خطي هنا، ولا يدخل الارتباط في هذا الحساب إطلاقًا."
+    },
+    {
+     "type": "calc",
+     "title": "محفظة من أصلين",
+     "lines": [
+      [
+       "الوزن ٦٠٪ في أصل عائده المتوقع ١٢٪، و٤٠٪ في أصل عائده ٧٪",
+       "بيانات"
+      ],
+      [
+       "العائد المتوقع = (٠٫٦ × ١٢) + (٠٫٤ × ٧) = ٧٫٢ + ٢٫٨",
+       "حساب"
+      ],
+      [
+       "العائد المتوقع = ١٠٪",
+       "نتيجة"
+      ],
+      [
+       "مجموع الأوزان يجب أن يساوي ١ (١٠٠٪)",
+       "تحقق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والأوزان تتغير وحدها مع تغير الأسعار، فمحفظة ٦٠/٤٠ تصبح ٧٠/٣٠ بعد ارتفاع الأصل الأول. وإعادة التوازن تعيدها إلى الأوزان المستهدفة، وهي قرار استثماري لا تفصيل إداري."
+    },
+    {
+     "type": "note",
+     "t": "إن لم يساوِ مجموع الأوزان واحدًا فالحساب خطأ قبل أن يبدأ. تحقق من الأوزان أولًا، ثم اضرب واجمع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The expected portfolio return is the weighted average of the assets' expected returns, weighted by their market value in the portfolio. Nothing here is non-linear, and correlation plays no part in this calculation at all."
+    },
+    {
+     "type": "calc",
+     "title": "A two-asset portfolio",
+     "lines": [
+      [
+       "60% in an asset expected to return 12% and 40% in one expected to return 7%",
+       "Data"
+      ],
+      [
+       "Expected return = (0.6 x 12) + (0.4 x 7) = 7.2 + 2.8",
+       "Computation"
+      ],
+      [
+       "Expected return = 10%",
+       "Result"
+      ],
+      [
+       "The weights must sum to one",
+       "Check"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Weights drift with prices, so a 60/40 portfolio becomes 70/30 after the first asset rises. Rebalancing restores the target weights, and that is an investment decision rather than an administrative detail."
+    },
+    {
+     "type": "note",
+     "t": "If the weights do not sum to one the calculation is wrong before it starts. Check the weights, then multiply and add."
+    }
+   ]
+  },
+  {
+   "h_ar": "مخاطر المحفظة والتباين المشترك",
+   "h_en": "Portfolio risk and covariance",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مخاطر المحفظة تُبنى من ثلاثة عناصر: أوزان الأصول، وتقلب كل أصل، والعلاقة بينها. العلاقة تُقاس بالتباين المشترك، أو بمعامل الارتباط الذي يساوي التباين المشترك مقسومًا على حاصل ضرب الانحرافين."
+    },
+    {
+     "type": "calc",
+     "title": "معادلة المحفظة ذات الأصلين",
+     "lines": [
+      [
+       "تباين المحفظة = (و١² × ع١²) + (و٢² × ع٢²) + (٢ × و١ × و٢ × ار١٢ × ع١ × ع٢)",
+       "المعادلة"
+      ],
+      [
+       "التباين المشترك = الارتباط × ع١ × ع٢",
+       "تعريف"
+      ],
+      [
+       "مثال: ٠٫٣ × ٢٠٪ × ١٠٪ = ٦٠ (٪ مربعة) = ٠٫٠٠٦",
+       "حساب"
+      ],
+      [
+       "والمخاطرة = الجذر التربيعي للتباين",
+       "تحويل"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الأثر بالأرقام: ع١ = ٢٠٪، ع٢ = ١٠٪، الأوزان ٦٠/٤٠",
+     "lines": [
+      [
+       "ارتباط ١٫٠ → المخاطرة ١٦٪ (متوسط موزون بلا فائدة)",
+       "تام"
+      ],
+      [
+       "ارتباط ٠٫٣ → التباين ٠٫٠١٨٩ → المخاطرة ١٣٫٧٤٪",
+       "واقعي"
+      ],
+      [
+       "ارتباط ٠ → التباين ٠٫٠١٦ → المخاطرة ١٢٫٦٥٪",
+       "مستقل"
+      ],
+      [
+       "ارتباط −١ → المخاطرة ٨٪ (أدنى حد ممكن)",
+       "عكسي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الارتباط لا يغيّر العائد المتوقع، بل يغيّر المخاطرة فقط. وهذا هو معنى «التنويع مجاني»: تحصل على نفس العائد بمخاطرة أقل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Portfolio risk is built from three elements: the asset weights, each asset's volatility, and the relation between them. That relation is the covariance, or the correlation coefficient, which is the covariance divided by the product of the two deviations."
+    },
+    {
+     "type": "calc",
+     "title": "The two-asset formula",
+     "lines": [
+      [
+       "Portfolio variance = (w1 squared x s1 squared) + (w2 squared x s2 squared) + (2 x w1 x w2 x rho12 x s1 x s2)",
+       "Formula"
+      ],
+      [
+       "Covariance = correlation x s1 x s2",
+       "Definition"
+      ],
+      [
+       "Example: 0.3 x 20% x 10% = 60 in squared percent, or 0.006",
+       "Computation"
+      ],
+      [
+       "Risk is the square root of the variance",
+       "Conversion"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "What the numbers do: s1 20%, s2 10%, weights 60/40",
+     "lines": [
+      [
+       "Correlation 1.0 gives 16%, the weighted average with no benefit",
+       "Perfect"
+      ],
+      [
+       "Correlation 0.3 gives variance 0.0189, so risk is 13.74%",
+       "Realistic"
+      ],
+      [
+       "Correlation 0 gives variance 0.016, so risk is 12.65%",
+       "Independent"
+      ],
+      [
+       "Correlation -1 gives 8%, the lowest possible",
+       "Opposite"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Correlation does not touch the expected return, only the risk. That is what free diversification means: the same expected return at lower risk."
+    }
+   ]
+  },
+  {
+   "h_ar": "التنويع والمخاطر المنتظمة",
+   "h_en": "Diversification and systematic risk",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التنويع يمحو المخاطر غير المنتظمة (الخاصة بالشركة أو القطاع) لأنها لا تتحرك مع غيرها، ولا يمحو المخاطر المنتظمة (مخاطر السوق) لأنها تصيب كل الأصول معًا."
+    },
+    {
+     "type": "p",
+     "t": "ولهذا لا يمكن لمحفظة متنوعة أن تصل بمخاطرها إلى الصفر، ويبقى عائدها مرتبطًا بالسوق. والعدد الأمثل للأوراق ليس رقمًا سحريًا: الفائدة الكبرى تُحصَّل عند ٢٠ إلى ٣٠ ورقة، وما بعده يقل الأثر."
+    },
+    {
+     "type": "calc",
+     "title": "حدود التنويع",
+     "lines": [
+      [
+       "مخاطرة أصل واحد = مخاطرة منتظمة + مخاطرة غير منتظمة",
+       "تفكيك"
+      ],
+      [
+       "محفظة متنوعة = مخاطرة منتظمة تقريبًا",
+       "بعد التنويع"
+      ],
+      [
+       "زيادة عدد الأوراق تقلل الجزء غير المنتظم",
+       "أثر"
+      ],
+      [
+       "الجزء المنتظم لا يُزال بأي عدد من الأوراق",
+       "حد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سؤال الامتحان المتكرر: التنويع يقلل المخاطر غير المنتظمة فقط. وأي خيار يقول «يقلل المخاطر المنتظمة» خطأ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Diversification removes unsystematic risk, the risk specific to a company or a sector, because it does not move with the rest. It cannot remove systematic risk, the market risk, because that hits every asset at once."
+    },
+    {
+     "type": "p",
+     "t": "That is why no diversified portfolio reaches zero risk and its return stays tied to the market. The optimal number of holdings is not a magic figure: most of the benefit is captured by 20 to 30 names, and beyond that the effect fades."
+    },
+    {
+     "type": "calc",
+     "title": "The limits of diversification",
+     "lines": [
+      [
+       "One asset's risk = systematic risk + unsystematic risk",
+       "Decomposition"
+      ],
+      [
+       "A diversified portfolio carries systematic risk almost alone",
+       "After diversifying"
+      ],
+      [
+       "More holdings cut the unsystematic part",
+       "Effect"
+      ],
+      [
+       "The systematic part is untouched by any number of holdings",
+       "Limit"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The repeated exam question: diversification cuts unsystematic risk only. Any option saying it cuts systematic risk is wrong."
+    }
+   ]
+  },
+  {
+   "h_ar": "العائد المعدل بالمخاطرة",
+   "h_en": "Return adjusted for risk",
+   "ar": [
+    {
+     "type": "p",
+     "t": "لا تُقارن محفظتان بالعائد وحده: الأعلى عائدًا قد يكون أعلى مخاطرة. والعائد المعدل بالمخاطرة يقسم العائد الزائد على السوق على المخاطرة، وأشهر مقاييسه نسبة شارب."
+    },
+    {
+     "type": "calc",
+     "title": "نسبة شارب",
+     "lines": [
+      [
+       "نسبة شارب = (عائد المحفظة − العائد الخالي من المخاطرة) ÷ الانحراف المعياري للمحفظة",
+       "المعادلة"
+      ],
+      [
+       "عائد ١٢٪، خالي من المخاطرة ٤٪، مخاطرة ١٣٫٧٤٪",
+       "بيانات"
+      ],
+      [
+       "(١٢ − ٤) ÷ ١٣٫٧٤ = ٠٫٥٨",
+       "نتيجة"
+      ],
+      [
+       "كلما ارتفعت النسبة زاد العائد لكل وحدة مخاطرة",
+       "قراءة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والنسبة تُقارن بين محافظ متشابهة الأسلوب والسوق، لأن مقارنة محفظة أسهم بمحفظة سندات بنسبة شارب تُنتج حكمًا مضللًا. وتُحسب على أساس عوائد تاريخية أو متوقعة، ولا تصلح للتنبؤ وحده."
+    },
+    {
+     "type": "note",
+     "t": "الزيادة في العائد بلا زيادة في المخاطرة ترفع النسبة، والزيادة في المخاطرة بلا عائد تخفضها. والنسبة السالبة تعني أن المحفظة أقل من العائد الخالي من المخاطرة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Two portfolios are never compared on return alone: the higher return may simply carry more risk. A risk-adjusted measure divides the excess return over the risk-free rate by the risk, and the best known is the Sharpe ratio."
+    },
+    {
+     "type": "calc",
+     "title": "The Sharpe ratio",
+     "lines": [
+      [
+       "Sharpe = (portfolio return - risk-free rate) / portfolio standard deviation",
+       "Formula"
+      ],
+      [
+       "Return 12%, risk-free 4%, risk 13.74%",
+       "Data"
+      ],
+      [
+       "(12 - 4) / 13.74 = 0.58",
+       "Result"
+      ],
+      [
+       "A higher ratio is more return per unit of risk",
+       "Reading"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The ratio compares portfolios in the same style and market, since comparing an equity portfolio with a bond portfolio produces a misleading verdict. It is computed on historical or expected returns and cannot forecast on its own."
+    },
+    {
+     "type": "note",
+     "t": "More return with no more risk lifts the ratio; more risk with no return cuts it. A negative ratio means the portfolio did worse than the risk-free rate."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص وقواعد",
+   "h_en": "Summary and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "عائد المحفظة = Σ (الوزن × العائد المتوقع)",
+       "عائد"
+      ],
+      [
+       "تباين المحفظة (أصلان) = و١²ع١² + و٢²ع٢² + ٢و١و٢ ار ع١ ع٢",
+       "مخاطرة"
+      ],
+      [
+       "التباين المشترك = الارتباط × ع١ × ع٢",
+       "علاقة"
+      ],
+      [
+       "المخاطرة = جذر التباين",
+       "تحويل"
+      ],
+      [
+       "نسبة شارب = (العائد − الخالي من المخاطرة) ÷ الانحراف المعياري",
+       "أداء"
+      ],
+      [
+       "الارتباط بين −١ و+١",
+       "حدود"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "العائد خطي والمخاطرة تربيعية",
+       "قاعدة"
+      ],
+      [
+       "الارتباط يغيّر المخاطرة لا العائد",
+       "قاعدة"
+      ],
+      [
+       "ارتباط ١ يعني لا فائدة من التنويع",
+       "قاعدة"
+      ],
+      [
+       "التنويع يزيل المخاطر غير المنتظمة فقط",
+       "قاعدة"
+      ],
+      [
+       "الأوزان تُراجع دوريًا لأنها تنحرف",
+       "قاعدة"
+      ],
+      [
+       "المقارنة المعدلة بالمخاطرة داخل نفس الأسلوب",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست معادلات وست قواعد تغطي وحدة مخاطر وعائد المحفظة. وأكثر ما يُسأل: أثر الارتباط، ونوع المخاطرة التي يزيلها التنويع."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Portfolio return = sum of (weight x expected return)",
+       "Return"
+      ],
+      [
+       "Two-asset variance = w1sq s1sq + w2sq s2sq + 2 w1 w2 rho s1 s2",
+       "Risk"
+      ],
+      [
+       "Covariance = correlation x s1 x s2",
+       "Relation"
+      ],
+      [
+       "Risk = square root of variance",
+       "Conversion"
+      ],
+      [
+       "Sharpe = (return - risk-free) / standard deviation",
+       "Performance"
+      ],
+      [
+       "Correlation runs from -1 to +1",
+       "Bounds"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Returns are linear, risk is quadratic",
+       "Rule"
+      ],
+      [
+       "Correlation moves risk, not return",
+       "Rule"
+      ],
+      [
+       "A correlation of one leaves no diversification benefit",
+       "Rule"
+      ],
+      [
+       "Diversification removes unsystematic risk only",
+       "Rule"
+      ],
+      [
+       "Weights are reviewed because they drift",
+       "Rule"
+      ],
+      [
+       "Risk-adjusted comparison stays within one style",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six formulas and six rules cover portfolio return and risk, and the questions turn on the correlation effect and the type of risk diversification removes."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "عائد ومخاطر المحفظة المالية",
+  "sub": "الجزء الأول · القسم ب — العائد المتوقع للمحفظة، والتباين المشترك والارتباط، وبناء مخاطرة المحفظة، وحدود التنويع، والعائد المعدل بالمخاطرة (وفق وحدة The Return and Risk of a Financial Portfolio في منهج المستوى الأول).",
+  "tree": [
+   {
+    "t": "العائد",
+    "kids": [
+     "متوقع",
+     "موزون",
+     "إعادة توازن"
+    ]
+   },
+   {
+    "t": "المخاطرة",
+    "kids": [
+     "تباين",
+     "تباين مشترك",
+     "ارتباط"
+    ]
+   },
+   {
+    "t": "التنويع",
+    "kids": [
+     "منتظم",
+     "غير منتظم",
+     "حدود"
+    ]
+   },
+   {
+    "t": "الأداء",
+    "kids": [
+     "شارب",
+     "مقارنة",
+     "قيود"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "محفظة ٦٠٪ بعائد متوقع ١٢٪ و٤٠٪ بعائد ٧٪. العائد المتوقع:",
+    "opts": [
+     "١٠٪",
+     "٩٫٥٪",
+     "١١٪",
+     "٨٫٥٪"
+    ],
+    "a": 0,
+    "why": "(٠٫٦ × ١٢) + (٠٫٤ × ٧) = ١٠٪."
+   },
+   {
+    "q": "أصلان مخاطرة كل منهما ٢٠٪ و١٠٪ بأوزان متساوية وارتباط ١٫٠. مخاطرة المحفظة:",
+    "opts": [
+     "١٥٪",
+     "١٣٫٧٪",
+     "١٨٪",
+     "١٠٪"
+    ],
+    "a": 0,
+    "why": "بارتباط تام لا فائدة تنويع: (٠٫٥ × ٢٠) + (٠٫٥ × ١٠) = ١٥٪."
+   },
+   {
+    "q": "نفس الأصول بارتباط صفر. مخاطرة المحفظة:",
+    "opts": [
+     "١١٫١٨٪",
+     "١٥٪",
+     "٥٪",
+     "١٣٫٧٪"
+    ],
+    "a": 0,
+    "why": "التباين = ٠٫٢٥ × ٠٫٠٤ + ٠٫٢٥ × ٠٫٠١ = ٠٫٠١٢٥، والجذر ١١٫١٨٪."
+   },
+   {
+    "q": "وبارتباط −١ تكون المخاطرة:",
+    "opts": [
+     "٥٪",
+     "٨٪",
+     "٠٪",
+     "١٠٪"
+    ],
+    "a": 0,
+    "why": "(٠٫٥ × ٢٠) − (٠٫٥ × ١٠) = ٥٪."
+   },
+   {
+    "q": "عائد محفظة ١٠٪ وخالي من المخاطرة ٣٪ ومخاطرة ١٤٪. نسبة شارب:",
+    "opts": [
+     "٠٫٥",
+     "٠٫٧١",
+     "٠٫٢١",
+     "١٫٤"
+    ],
+    "a": 0,
+    "why": "(١٠ − ٣) ÷ ١٤ = ٠٫٥."
+   },
+   {
+    "q": "ارتباط ٠٫٣ وانحرافان ٢٠٪ و١٠٪. التباين المشترك:",
+    "opts": [
+     "٠٫٠٠٦",
+     "٠٫٠٦",
+     "٠٫٣",
+     "٠٫٠٠٠٦"
+    ],
+    "a": 0,
+    "why": "٠٫٣ × ٠٫٢٠ × ٠٫١٠ = ٠٫٠٠٦."
+   },
+   {
+    "q": "تباين محفظة ٠٫٠١٨٩. الانحراف المعياري:",
+    "opts": [
+     "١٣٫٧٪",
+     "١٨٫٩٪",
+     "٩٫٤٪",
+     "١٫٨٩٪"
+    ],
+    "a": 0,
+    "why": "الجذر التربيعي لـ٠٫٠١٨٩ = ٠٫١٣٧ أي ١٣٫٧٪."
+   },
+   {
+    "q": "التنويع يزيل:",
+    "opts": [
+     "المخاطر غير المنتظمة",
+     "المخاطر المنتظمة",
+     "كل المخاطر",
+     "مخاطر السوق"
+    ],
+    "a": 0,
+    "why": "المخاطر الخاصة بالشركة تتلاشى بالتنويع، ومخاطر السوق تبقى."
+   },
+   {
+    "q": "الارتباط يغيّر:",
+    "opts": [
+     "مخاطرة المحفظة فقط",
+     "عائد المحفظة فقط",
+     "الاثنين",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "العائد متوسط موزون لا يدخل فيه الارتباط، والمخاطرة تتأثر به."
+   },
+   {
+    "q": "محفظة ٧٠٪ بعائد ١٠٪ و٣٠٪ بعائد ٥٪. العائد المتوقع:",
+    "opts": [
+     "٨٫٥٪",
+     "٧٫٥٪",
+     "٩٪",
+     "٦٫٥٪"
+    ],
+    "a": 0,
+    "why": "(٠٫٧ × ١٠) + (٠٫٣ × ٥) = ٨٫٥٪."
+   }
+  ]
+ },
+ "en": {
+  "title": "The return and risk of a financial portfolio",
+  "sub": "Level I · Section B - expected portfolio return, covariance and correlation, building portfolio risk, the limits of diversification, and risk-adjusted return (following the Return and Risk of a Financial Portfolio module of the Level I curriculum).",
+  "tree": [
+   {
+    "t": "Return",
+    "kids": [
+     "Expected",
+     "Weighted",
+     "Rebalancing"
+    ]
+   },
+   {
+    "t": "Risk",
+    "kids": [
+     "Variance",
+     "Covariance",
+     "Correlation"
+    ]
+   },
+   {
+    "t": "Diversification",
+    "kids": [
+     "Systematic",
+     "Unsystematic",
+     "Limits"
+    ]
+   },
+   {
+    "t": "Performance",
+    "kids": [
+     "Sharpe",
+     "Comparison",
+     "Caveats"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A portfolio with 60% expected to return 12% and 40% expected to return 7%. The expected return:",
+    "opts": [
+     "10%",
+     "9.5%",
+     "11%",
+     "8.5%"
+    ],
+    "a": 0,
+    "why": "(0.6 x 12) + (0.4 x 7) = 10%."
+   },
+   {
+    "q": "Two assets with risks of 20% and 10%, equal weights, correlation 1.0. Portfolio risk:",
+    "opts": [
+     "15%",
+     "13.7%",
+     "18%",
+     "10%"
+    ],
+    "a": 0,
+    "why": "With perfect correlation there is no benefit: (0.5 x 20) + (0.5 x 10) = 15%."
+   },
+   {
+    "q": "The same assets with zero correlation. Portfolio risk:",
+    "opts": [
+     "11.18%",
+     "15%",
+     "5%",
+     "13.7%"
+    ],
+    "a": 0,
+    "why": "Variance = 0.25 x 0.04 + 0.25 x 0.01 = 0.0125, whose root is 11.18%."
+   },
+   {
+    "q": "With a correlation of -1 the risk is:",
+    "opts": [
+     "5%",
+     "8%",
+     "0%",
+     "10%"
+    ],
+    "a": 0,
+    "why": "(0.5 x 20) - (0.5 x 10) = 5%."
+   },
+   {
+    "q": "A portfolio returning 10% with a 3% risk-free rate and 14% risk. The Sharpe ratio:",
+    "opts": [
+     "0.5",
+     "0.71",
+     "0.21",
+     "1.4"
+    ],
+    "a": 0,
+    "why": "(10 - 3) / 14 = 0.5."
+   },
+   {
+    "q": "Correlation 0.3 with deviations of 20% and 10%. The covariance:",
+    "opts": [
+     "0.006",
+     "0.06",
+     "0.3",
+     "0.0006"
+    ],
+    "a": 0,
+    "why": "0.3 x 0.20 x 0.10 = 0.006."
+   },
+   {
+    "q": "A portfolio variance of 0.0189. The standard deviation:",
+    "opts": [
+     "13.7%",
+     "18.9%",
+     "9.4%",
+     "1.89%"
+    ],
+    "a": 0,
+    "why": "The root of 0.0189 is 0.137, or 13.7%."
+   },
+   {
+    "q": "Diversification removes:",
+    "opts": [
+     "unsystematic risk",
+     "systematic risk",
+     "all risk",
+     "market risk"
+    ],
+    "a": 0,
+    "why": "Company-specific risk fades with diversification; market risk stays."
+   },
+   {
+    "q": "Correlation changes:",
+    "opts": [
+     "portfolio risk only",
+     "portfolio return only",
+     "both",
+     "neither"
+    ],
+    "a": 0,
+    "why": "Return is a weighted average that ignores correlation, while risk depends on it."
+   },
+   {
+    "q": "A portfolio with 70% returning 10% and 30% returning 5%. Expected return:",
+    "opts": [
+     "8.5%",
+     "7.5%",
+     "9%",
+     "6.5%"
+    ],
+    "a": 0,
+    "why": "(0.7 x 10) + (0.3 x 5) = 8.5%."
+   }
+  ]
+ }
+}

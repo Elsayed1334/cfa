@@ -1,0 +1,721 @@
+{
+ "slug": "cf1-28",
+ "crumb_ar": "المستوى الأول · القسم ب · الموضوع ٩",
+ "crumb_en": "Level I · Section B · Topic 9",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "أنواع البيانات ومصادرها",
+   "Types of data and their sources"
+  ],
+  [
+   "أخطاء البيانات التي تُفسد كل شيء",
+   "The data errors that ruin everything"
+  ],
+  [
+   "التعلم الآلي والتوفيق الزائد",
+   "Machine learning and overfitting"
+  ],
+  [
+   "ملخص وقواعد",
+   "Summary and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "علم بيانات التمويل هو استخدام البيانات الكبيرة والأساليب الإحصائية والخفيرة للتنبؤ والتصنيف: هل هذه الشركة ستتعثر؟ ما احتمال تخلف العميل؟ أي سهم سيتفوق؟ والسؤال واحد دائمًا: هل النمط في البيانات حقيقي أم صدفة؟"
+    },
+    {
+     "type": "p",
+     "t": "والفرق بينه وبين الإحصاء التقليدي أن التركيز على التنبؤ خارج العينة لا على تفسير معاملات النموذج، وعلى جودة البيانات لا على جمال النموذج."
+    },
+    {
+     "type": "note",
+     "t": "في هذا المجال البيانات أهم من الخوارزمية. نموذج بسيط على بيانات نظيفة يتغلب على نموذج معقد على بيانات ملوثة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Financial data science uses large data and statistical and machine methods to forecast and classify: will this company default, what is the chance this customer misses a payment, which share will outperform. The question is always the same: is the pattern real or chance?"
+    },
+    {
+     "type": "p",
+     "t": "What separates it from classical statistics is the focus on out-of-sample prediction rather than on interpreting coefficients, and on data quality rather than model elegance."
+    },
+    {
+     "type": "note",
+     "t": "In this field the data matter more than the algorithm. A simple model on clean data beats a complex model on dirty data."
+    }
+   ]
+  },
+  {
+   "h_ar": "أنواع البيانات ومصادرها",
+   "h_en": "Types of data and their sources",
+   "ar": [
+    {
+     "type": "p",
+     "t": "البيانات المقطعية تقيس عدة وحدات في لحظة واحدة، والزمنية تقيس وحدة واحدة عبر الزمن، واللوحية تجمع الاثنين: عدة وحدات عبر عدة فترات، وهي الأكثر استخدامًا في التمويل."
+    },
+    {
+     "type": "table",
+     "title": "الأنواع",
+     "head": [
+      "النوع",
+      "مثال",
+      "السؤال المناسب"
+     ],
+     "rows": [
+      [
+       "مقطعية",
+       "قوائم ٥٠٠ شركة في ٢٠٢٦",
+       "ما الفرق بين الشركات الآن؟"
+      ],
+      [
+       "زمنية",
+       "عائد مؤشر شهريًا لعشر سنوات",
+       "كيف تطورت الظاهرة؟"
+      ],
+      [
+       "لوحية",
+       "٢٠٠ شركة × ١٠ سنوات",
+       "ما الذي يفسر الاختلاف بين الشركات ومع الزمن؟"
+      ],
+      [
+       "غير منظمة",
+       "نصوص التقارير والأخبار",
+       "ما النبرة والمعلومة الكامنة؟"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وخصائص البيانات الكبيرة ثلاث: الحجم، والسرعة، والتنوع. ويضاف إليها أحيانًا الصدق والقيمة. وفي التمويل يزيد تحدٍّ رابع: أن البيانات نفسها قد تكون نادرة أو متحيزة أو غير قابلة للتكرار."
+    },
+    {
+     "type": "note",
+     "t": "نوع البيانات يحدد الأسلوب: المقطعية تحتاج مقارنة، والزمنية تحتاج نموذجًا زمنيًا، واللوحية تحتاج ضبط الأثر الثابت والعشوائي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Cross-sectional data measure several units at one moment, time series measure one unit over time, and panel data combine both: several units over several periods, which is the most used in finance."
+    },
+    {
+     "type": "table",
+     "title": "The types",
+     "head": [
+      "Type",
+      "Example",
+      "The question it fits"
+     ],
+     "rows": [
+      [
+       "Cross-sectional",
+       "500 companies' statements in 2026",
+       "How do companies differ now?"
+      ],
+      [
+       "Time series",
+       "A monthly index return over ten years",
+       "How did the phenomenon evolve?"
+      ],
+      [
+       "Panel",
+       "200 companies over ten years",
+       "What explains variation across firms and over time?"
+      ],
+      [
+       "Unstructured",
+       "Report text and news",
+       "What is the tone and the buried fact?"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Big data has three marks: volume, velocity and variety, sometimes with veracity and value added. Finance adds a fourth difficulty: the data may be scarce, biased or impossible to reproduce."
+    },
+    {
+     "type": "note",
+     "t": "The data type sets the method: cross-sectional needs comparison, time series needs a time-series model, panel needs fixed or random effects."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء البيانات التي تُفسد كل شيء",
+   "h_en": "The data errors that ruin everything",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قبل أي نموذج، أربعة أخطاء بيانات تُنتج نتائج مبهرة وكاذبة. وهي أكثر ما يُسأل عنه في المنهج لأنها تُكشف بالمنطق لا بالحساب."
+    },
+    {
+     "type": "table",
+     "title": "الأخطاء",
+     "head": [
+      "الخطأ",
+      "معناه",
+      "أثره"
+     ],
+     "rows": [
+      [
+       "بقاء الناجين",
+       "البيانات تشمل الشركات الموجودة فقط",
+       "نتائج أفضل من الحقيقة"
+      ],
+      [
+       "النظر إلى المستقبل",
+       "استخدام معلومة لم تكن متاحة وقت القرار",
+       "قدرة تنبؤية وهمية"
+      ],
+      [
+       "التعبئة الرجعية",
+       "إدخال بيانات صندوق بعد إنشائه فقط",
+       "أداء تاريخي مبالغ فيه"
+      ],
+      [
+       "البيانات الناقصة",
+       "حذف الحالات الناقصة بلا فحص",
+       "عينة متحيزة وفقدان معلومة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وعلاجها معروف: استخدم قاعدة البيانات الكاملة بما فيها المفلسة، وحدد تاريخ توفر كل معلومة لا تاريخ نشرها فقط، وافحص نمط النقص قبل حذفه، وارسم التوزيع قبل حذف القيم الشاذة لأن الشاذة قد تكون هي المعلومة."
+    },
+    {
+     "type": "note",
+     "t": "كل خطأ من هذه يعطي أداءً ممتازًا على الورق وسلوكًا مخيبًا في السوق. ولهذا تُفحص البيانات قبل النموذج دائمًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Before any model, four data errors produce spectacular and false results. They are the most examined part of this module because logic exposes them, not computation."
+    },
+    {
+     "type": "table",
+     "title": "The errors",
+     "head": [
+      "Error",
+      "Meaning",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Survivorship",
+       "The data hold only the companies still standing",
+       "Results better than reality"
+      ],
+      [
+       "Look-ahead",
+       "Using information unavailable at the decision time",
+       "Imaginary predictive power"
+      ],
+      [
+       "Backfill",
+       "Adding a fund's data only from its launch",
+       "Overstated history"
+      ],
+      [
+       "Missing data",
+       "Deleting incomplete cases unexamined",
+       "A biased sample and lost information"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The cures are known: use the full database including the failed firms, date each item by when it was available rather than when it was published, examine the pattern of missingness before deleting, and plot the distribution before removing outliers, because the outlier may be the information."
+    },
+    {
+     "type": "note",
+     "t": "Each of these errors gives excellent performance on paper and disappointing behaviour in the market, which is why the data are examined before the model."
+    }
+   ]
+  },
+  {
+   "h_ar": "التعلم الآلي والتوفيق الزائد",
+   "h_en": "Machine learning and overfitting",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التعلم الخاضع للإشراف يتعلم من مدخلات ومخرجات معروفة: تصنيف إذا كان المخرج فئة، وانحدار إذا كان رقمًا. وغير الخاضع للإشراف يبحث عن تجميع أو بنية بلا مخرج معروف، مثل تقسيم العملاء إلى مجموعات متشابهة."
+    },
+    {
+     "type": "calc",
+     "title": "ثلاثة أجزاء للبيانات",
+     "lines": [
+      [
+       "تدريب: يُقدَّر عليه النموذج",
+       "٦٠–٧٠٪"
+      ],
+      [
+       "تحقق: يُختار به النموذج ويُضبط",
+       "١٥–٢٠٪"
+      ],
+      [
+       "اختبار: يُقاس عليه الأداء النهائي مرة واحدة",
+       "١٥–٢٠٪"
+      ],
+      [
+       "الأداء خارج العينة هو الرقم الوحيد الذي يُنشر",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتوفيق الزائد هو أن يحفظ النموذج تفاصيل عينة التدريب فيبدع فيها ويفشل خارجها. وعلامته الواضحة: أداء ممتاز داخل العينة وضعيف خارجها، والفارق الكبير بينهما هو التشخيص."
+    },
+    {
+     "type": "note",
+     "t": "النموذج الجيد ليس الذي يفسر الماضي، بل الذي يصمد على بيانات لم يرها. وهذا هو معيار كل عمل تنبؤي في التمويل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Supervised learning learns from known inputs and outputs: classification when the output is a category, regression when it is a number. Unsupervised learning looks for grouping or structure with no known output, such as splitting customers into similar groups."
+    },
+    {
+     "type": "calc",
+     "title": "Three parts of the data",
+     "lines": [
+      [
+       "Training: the model is estimated on it",
+       "60-70%"
+      ],
+      [
+       "Validation: used to choose and tune the model",
+       "15-20%"
+      ],
+      [
+       "Test: measures final performance once",
+       "15-20%"
+      ],
+      [
+       "Out-of-sample performance is the only number to publish",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Overfitting is a model that memorises the training sample, excelling inside it and failing outside. Its clear symptom is excellent in-sample and weak out-of-sample performance, and the size of the gap is the diagnosis."
+    },
+    {
+     "type": "note",
+     "t": "A good model is not the one that explains the past but the one that survives data it has never seen. That is the standard for all forecasting work in finance."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص وقواعد",
+   "h_en": "Summary and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "ما يجب أن يُحفظ",
+     "lines": [
+      [
+       "مقطعية، زمنية، لوحية، غير منظمة",
+       "أنواع البيانات"
+      ],
+      [
+       "بقاء الناجين، النظر إلى المستقبل، التعبئة الرجعية، النقص",
+       "أخطاء البيانات"
+      ],
+      [
+       "خاضع للإشراف: تصنيف وانحدار",
+       "تعلم آلي"
+      ],
+      [
+       "غير خاضع: تجميع وتقليل أبعاد",
+       "تعلم آلي"
+      ],
+      [
+       "تدريب، تحقق، اختبار",
+       "تقسيم البيانات"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "افحص البيانات قبل النموذج",
+       "قاعدة"
+      ],
+      [
+       "تاريخ توفر المعلومة لا تاريخ نشرها",
+       "قاعدة"
+      ],
+      [
+       "لا تحذف الشاذة قبل رسمها",
+       "قاعدة"
+      ],
+      [
+       "الأداء خارج العينة هو الحكم",
+       "قاعدة"
+      ],
+      [
+       "فارق كبير بين التدريب والاختبار = توفيق زائد",
+       "قاعدة"
+      ],
+      [
+       "بساطة النموذج ميزة لا عيب",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الوحدة مفاهيمية: تُسأل عن معنى كل خطأ بيانات وكيف يُكشف، لا عن صيغة رياضية."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "What must be known",
+     "lines": [
+      [
+       "Cross-sectional, time series, panel, unstructured",
+       "Data types"
+      ],
+      [
+       "Survivorship, look-ahead, backfill, missing data",
+       "Data errors"
+      ],
+      [
+       "Supervised: classification and regression",
+       "Machine learning"
+      ],
+      [
+       "Unsupervised: clustering and dimension reduction",
+       "Machine learning"
+      ],
+      [
+       "Training, validation, test",
+       "Data split"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Examine the data before the model",
+       "Rule"
+      ],
+      [
+       "Date information by availability, not publication",
+       "Rule"
+      ],
+      [
+       "Never delete an outlier before plotting it",
+       "Rule"
+      ],
+      [
+       "Out-of-sample performance is the verdict",
+       "Rule"
+      ],
+      [
+       "A wide training-to-test gap means overfitting",
+       "Rule"
+      ],
+      [
+       "Simplicity is a feature, not a flaw",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The module is conceptual: it asks what each data error means and how it is exposed, not for a formula."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "مقدمة في علم بيانات التمويل",
+  "sub": "الجزء الأول · القسم ب — أنواع البيانات ومصادرها، والأخطاء الأربعة التي تُفسد التحليل، والتعلم الخاضع وغير الخاضع للإشراف، والتوفيق الزائد وتقييم النموذج (وفق وحدة Introduction to Financial Data Science في منهج المستوى الأول).",
+  "tree": [
+   {
+    "t": "البيانات",
+    "kids": [
+     "مقطعية",
+     "زمنية",
+     "لوحية",
+     "غير منظمة"
+    ]
+   },
+   {
+    "t": "الأخطاء",
+    "kids": [
+     "بقاء الناجين",
+     "النظر للمستقبل",
+     "التعبئة",
+     "النقص"
+    ]
+   },
+   {
+    "t": "التعلم الآلي",
+    "kids": [
+     "خاضع للإشراف",
+     "غير خاضع",
+     "تصنيف",
+     "انحدار"
+    ]
+   },
+   {
+    "t": "التقييم",
+    "kids": [
+     "تدريب",
+     "تحقق",
+     "اختبار",
+     "توفيق زائد"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "تحليل شمل الشركات الموجودة فقط وأغفل المفلسة يعاني:",
+    "opts": [
+     "تحيّز بقاء الناجين",
+     "النظر إلى المستقبل",
+     "التعبئة الرجعية",
+     "نقص البيانات"
+    ],
+    "a": 0,
+    "why": "استبعاد المفلسة يرفع الأداء الظاهر فوق الحقيقة."
+   },
+   {
+    "q": "استخدام معلومة نُشرت بعد تاريخ القرار يُسمى:",
+    "opts": [
+     "النظر إلى المستقبل",
+     "بقاء الناجين",
+     "التعبئة الرجعية",
+     "التوفيق الزائد"
+    ],
+    "a": 0,
+    "why": "Look-ahead bias يمنح قدرة تنبؤية وهمية."
+   },
+   {
+    "q": "أداء ممتاز في عينة التدريب وضعيف في الاختبار يشير إلى:",
+    "opts": [
+     "توفيق زائد",
+     "بيانات ناقصة",
+     "ارتباط ذاتي",
+     "عينة كبيرة"
+    ],
+    "a": 0,
+    "why": "النموذج حفظ تفاصيل العينة بدل النمط العام."
+   },
+   {
+    "q": "تجميع العملاء إلى مجموعات متشابهة بلا مخرج معروف مثال على:",
+    "opts": [
+     "تعلم غير خاضع للإشراف",
+     "تعلم خاضع للإشراف",
+     "انحدار خطي",
+     "اختبار فرض"
+    ],
+    "a": 0,
+    "why": "لا يوجد متغير تابع معروف، فهو تجميع."
+   },
+   {
+    "q": "إذا كان المخرج فئة (متعثر/غير متعثر) فالمشكلة:",
+    "opts": [
+     "تصنيف",
+     "انحدار",
+     "تجميع",
+     "محاكاة"
+    ],
+    "a": 0,
+    "why": "المخرج فئوي، فالأسلوب تصنيف."
+   },
+   {
+    "q": "بيانات عدة شركات عبر عدة سنوات تُسمى:",
+    "opts": [
+     "بيانات لوحية",
+     "مقطعية",
+     "زمنية",
+     "غير منظمة"
+    ],
+    "a": 0,
+    "why": "اللوحية تجمع البعد المقطعي والزمني معًا."
+   },
+   {
+    "q": "الغرض من فصل بيانات الاختبار:",
+    "opts": [
+     "قياس الأداء على بيانات لم يرها النموذج",
+     "زيادة حجم التدريب",
+     "إزالة القيم الشاذة",
+     "تصحيح التحيّز"
+    ],
+    "a": 0,
+    "why": "الاختبار المستقل هو المقياس الوحيد غير المتحيز للأداء."
+   },
+   {
+    "q": "تنوع البيانات في مفهوم البيانات الكبيرة يعني:",
+    "opts": [
+     "اختلاف الأشكال والمصادر",
+     "سرعة التوليد",
+     "ضخامة الحجم",
+     "دقة البيانات"
+    ],
+    "a": 0,
+    "why": "Variety هي اختلاف الصيغ والمصادر، مقابل الحجم والسرعة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Introduction to financial data science",
+  "sub": "Level I · Section B - data types and sources, the four errors that ruin an analysis, supervised and unsupervised learning, and overfitting and model evaluation (following the Introduction to Financial Data Science module of the Level I curriculum).",
+  "tree": [
+   {
+    "t": "Data",
+    "kids": [
+     "Cross-sectional",
+     "Time series",
+     "Panel",
+     "Unstructured"
+    ]
+   },
+   {
+    "t": "Errors",
+    "kids": [
+     "Survivorship",
+     "Look-ahead",
+     "Backfill",
+     "Missing"
+    ]
+   },
+   {
+    "t": "Machine learning",
+    "kids": [
+     "Supervised",
+     "Unsupervised",
+     "Classification",
+     "Regression"
+    ]
+   },
+   {
+    "t": "Evaluation",
+    "kids": [
+     "Training",
+     "Validation",
+     "Test",
+     "Overfitting"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "An analysis that covers only surviving companies and omits the failed ones suffers from:",
+    "opts": [
+     "survivorship bias",
+     "look-ahead bias",
+     "backfill bias",
+     "missing data"
+    ],
+    "a": 0,
+    "why": "Dropping the failures lifts apparent performance above reality."
+   },
+   {
+    "q": "Using information published after the decision date is called:",
+    "opts": [
+     "look-ahead bias",
+     "survivorship bias",
+     "backfill bias",
+     "overfitting"
+    ],
+    "a": 0,
+    "why": "Look-ahead bias grants imaginary predictive power."
+   },
+   {
+    "q": "Excellent training performance with weak test performance points to:",
+    "opts": [
+     "overfitting",
+     "missing data",
+     "serial correlation",
+     "a large sample"
+    ],
+    "a": 0,
+    "why": "The model memorised the sample instead of the pattern."
+   },
+   {
+    "q": "Grouping customers into similar clusters with no known output is:",
+    "opts": [
+     "unsupervised learning",
+     "supervised learning",
+     "linear regression",
+     "hypothesis testing"
+    ],
+    "a": 0,
+    "why": "No dependent variable is known, so it is clustering."
+   },
+   {
+    "q": "When the output is a category, such as default or no default, the task is:",
+    "opts": [
+     "classification",
+     "regression",
+     "clustering",
+     "simulation"
+    ],
+    "a": 0,
+    "why": "A categorical output makes it classification."
+   },
+   {
+    "q": "Data on several companies over several years are called:",
+    "opts": [
+     "panel data",
+     "cross-sectional",
+     "time series",
+     "unstructured"
+    ],
+    "a": 0,
+    "why": "Panel data combine the cross-sectional and time dimensions."
+   },
+   {
+    "q": "The purpose of a separate test set:",
+    "opts": [
+     "measuring performance on data the model has not seen",
+     "enlarging the training set",
+     "removing outliers",
+     "correcting bias"
+    ],
+    "a": 0,
+    "why": "An independent test is the only unbiased measure of performance."
+   },
+   {
+    "q": "Variety in big data means:",
+    "opts": [
+     "different formats and sources",
+     "the speed of generation",
+     "the sheer volume",
+     "data accuracy"
+    ],
+    "a": 0,
+    "why": "Variety is the mix of formats and sources, against volume and velocity."
+   }
+  ]
+ }
+}
