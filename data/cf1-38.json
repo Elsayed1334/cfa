@@ -1,0 +1,675 @@
+{
+ "slug": "cf1-38",
+ "crumb_ar": "المستوى الأول · تحليل القوائم",
+ "crumb_en": "Level I · Financial analysis",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التحليل الأفقي والرأسي",
+   "Horizontal and vertical analysis"
+  ],
+  [
+   "النسب ومجموعاتها",
+   "Ratios and their groups"
+  ],
+  [
+   "المقارنة بالقطاع والحدود",
+   "Sector comparison and limits"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أساليب التحليل أدوات: تحليل أفقي (اتجاه زمني)، ورأسي (نسبة كل بند إلى أساس)، ونسب (علاقات)، ومقارنة بالقطاع. والأسلوب ليس غاية، بل وسيلة للإجابة على سؤال."
+    },
+    {
+     "type": "p",
+     "t": "وشرط كل أسلوب: أساس مقارنة سليم وتعديل الفروق قبل المقارنة."
+    },
+    {
+     "type": "note",
+     "t": "أفقي = زمن، رأسي = حجم نسبي، نسب = علاقة، قطاع = مرجع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Techniques are tools: horizontal (trend), vertical (common size), ratio and sector comparison, each needing a sound base."
+    },
+    {
+     "type": "note",
+     "t": "Time, size, relation, benchmark."
+    }
+   ]
+  },
+  {
+   "h_ar": "التحليل الأفقي والرأسي",
+   "h_en": "Horizontal and vertical analysis",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأفقي يقارن البند عبر السنوات ويحسب نسبة التغير. والرأسي يعبّر عن كل بند كنسبة من الإيراد في قائمة الدخل أو من الأصول في الميزانية."
+    },
+    {
+     "type": "table",
+     "title": "الأسلوب",
+     "head": "",
+     "rows": [
+      [
+       "الأسلوب",
+       "المعادلة",
+       "الاستخدام"
+      ],
+      [
+       "تغير أفقي",
+       "(الحالي − السابق) ÷ السابق",
+       "اتجاه"
+      ],
+      [
+       "رأسي دخل",
+       "البند ÷ الإيراد",
+       "هيكل التكلفة"
+      ],
+      [
+       "رأسي ميزانية",
+       "البند ÷ إجمالي الأصول",
+       "هيكل الأصول والتمويل"
+      ],
+      [
+       "مؤشر أساس",
+       "سنة أساس ١٠٠",
+       "مقارنة مريحة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتحليل الرأسي يكشف تغيّر هيكل التكلفة حتى لو زاد الإيراد: بند قد ينمو أسرع من الإيراد فتزيد نسبته."
+    },
+    {
+     "type": "note",
+     "t": "نمو الإيراد لا يعني تحسن الهيكل: الرأسي هو الذي يكشف ذلك."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Horizontal analysis compares an item across years; vertical analysis expresses each item as a share of revenue or total assets."
+    },
+    {
+     "type": "table",
+     "title": "Method",
+     "head": "",
+     "rows": [
+      [
+       "Method",
+       "Formula",
+       "Use"
+      ],
+      [
+       "Horizontal change",
+       "(current - prior) / prior",
+       "Trend"
+      ],
+      [
+       "Vertical income",
+       "Item / revenue",
+       "Cost structure"
+      ],
+      [
+       "Vertical balance",
+       "Item / total assets",
+       "Asset and financing structure"
+      ],
+      [
+       "Index",
+       "Base year 100",
+       "Easy comparison"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Revenue growth does not mean a better structure."
+    }
+   ]
+  },
+  {
+   "h_ar": "النسب ومجموعاتها",
+   "h_en": "Ratios and their groups",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المجموعات: النشاط (دوران)، والسيولة، والمديونية، والربحية، والسوقية. وكل مجموعة تُقرأ مع الأخرى، لأن النسب تتبادل الأثر."
+    },
+    {
+     "type": "table",
+     "title": "المجموعة",
+     "head": "",
+     "rows": [
+      [
+       "المجموعة",
+       "مؤشر",
+       "ملاحظة"
+      ],
+      [
+       "نشاط",
+       "دوران المخزون والذمم والأصول",
+       "كفاءة"
+      ],
+      [
+       "سيولة",
+       "تداول وسريعة",
+       "سداد قريب"
+      ],
+      [
+       "مديونية",
+       "دين ÷ ملكية وغطاء فائدة",
+       "مخاطرة"
+      ],
+      [
+       "ربحية",
+       "هوامش وعوائد",
+       "كفاءة الربح"
+      ],
+      [
+       "سوقية",
+       "P/E وعائد توزيع",
+       "تقييم"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وربط المجموعات هو جوهر التحليل: هامش مرتفع مع دوران منخفض قد يعني جودة عالية وسوقًا ضيقًا، أو مخزونًا راكدًا."
+    },
+    {
+     "type": "note",
+     "t": "نسبة واحدة لا تُفسر: اربط مجموعتين على الأقل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Groups: activity, liquidity, leverage, profitability and market ratios, read together."
+    },
+    {
+     "type": "table",
+     "title": "Group",
+     "head": "",
+     "rows": [
+      [
+       "Group",
+       "Ratio",
+       "Note"
+      ],
+      [
+       "Activity",
+       "Inventory, receivable and asset turnover",
+       "Efficiency"
+      ],
+      [
+       "Liquidity",
+       "Current and quick",
+       "Near payment"
+      ],
+      [
+       "Leverage",
+       "Debt/equity and interest cover",
+       "Risk"
+      ],
+      [
+       "Profitability",
+       "Margins and returns",
+       "Profit efficiency"
+      ],
+      [
+       "Market",
+       "P/E and dividend yield",
+       "Valuation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Link at least two groups."
+    }
+   ]
+  },
+  {
+   "h_ar": "المقارنة بالقطاع والحدود",
+   "h_en": "Sector comparison and limits",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المقارنة بالقطاع تحتاج تشابه النشاط والسياسات والحجم. والحدود: اختلاف المعايير، والتكلفة التاريخية، والموسمية، وتجميل القوائم، وتضخم الأسعار."
+    },
+    {
+     "type": "table",
+     "title": "الحد",
+     "head": "",
+     "rows": [
+      [
+       "الحد",
+       "الأثر",
+       "العلاج"
+      ],
+      [
+       "اختلاف المعايير",
+       "مقارنة مضللة",
+       "تعديل"
+      ],
+      [
+       "تكلفة تاريخية",
+       "قيم قديمة",
+       "تعديل سوقي"
+      ],
+      [
+       "موسمية",
+       "نسب غير ممثلة",
+       "متوسط"
+      ],
+      [
+       "تجميل",
+       "أرقام مؤقتة",
+       "تدفقات نقدية"
+      ],
+      [
+       "تضخم",
+       "تضخيم",
+       "تعديل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مقارنة شركة بمتوسط قطاع مختلف الهيكل خطأ شائع في الاختبار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Sector comparison needs similar activity, policies and size; limits include standards, historical cost, seasonality, window dressing and inflation."
+    },
+    {
+     "type": "table",
+     "title": "Limit",
+     "head": "",
+     "rows": [
+      [
+       "Limit",
+       "Effect",
+       "Remedy"
+      ],
+      [
+       "Standards",
+       "Misleading comparison",
+       "Adjust"
+      ],
+      [
+       "Historical cost",
+       "Old values",
+       "Market adjust"
+      ],
+      [
+       "Seasonality",
+       "Unrepresentative",
+       "Average"
+      ],
+      [
+       "Window dressing",
+       "Temporary figures",
+       "Cash flows"
+      ],
+      [
+       "Inflation",
+       "Inflation",
+       "Adjust"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Comparing across different sector structures is a classic error."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "نمو الإيراد = تحسن",
+       "الرأسي يكشف الهيكل"
+      ],
+      [
+       "النسب تُقرأ منفردة",
+       "تُربط"
+      ],
+      [
+       "أي قطاع مرجع صالح",
+       "تشابه النشاط"
+      ],
+      [
+       "الأفقي يكفي",
+       "مع الرأسي"
+      ],
+      [
+       "التضخم لا يؤثر",
+       "يضخم الأرقام"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Revenue growth equals improvement",
+       "Vertical analysis shows structure"
+      ],
+      [
+       "Ratios stand alone",
+       "Link them"
+      ],
+      [
+       "Any sector is a benchmark",
+       "Similar activity"
+      ],
+      [
+       "Horizontal suffices",
+       "With vertical"
+      ],
+      [
+       "Inflation does not matter",
+       "It inflates figures"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "أساليب التحليل المالي",
+  "sub": "المستوى الأول · تحليل القوائم — التحليل الأفقي والرأسي، ومجموعات النسب وربطها، والمقارنة بالقطاع وحدود التحليل.",
+  "tree": [
+   {
+    "t": "أساليب",
+    "kids": [
+     "أفقي",
+     "رأسي",
+     "نسب",
+     "قطاع"
+    ]
+   },
+   {
+    "t": "نسب",
+    "kids": [
+     "نشاط",
+     "سيولة",
+     "مديونية",
+     "ربحية"
+    ]
+   },
+   {
+    "t": "حدود",
+    "kids": [
+     "معايير",
+     "موسمية",
+     "تضخم"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "التحليل الرأسي يعبّر عن البند:",
+    "opts": [
+     "كنسبة من أساس",
+     "كنسبة تغير زمني",
+     "كمتوسط",
+     "كفرق مطلق"
+    ],
+    "a": 0,
+    "why": "نسبة من أساس."
+   },
+   {
+    "q": "التحليل الأفقي يقيس:",
+    "opts": [
+     "تغير البند عبر السنوات",
+     "نسبة البند للإيراد",
+     "العلاقة بين بندين",
+     "المقارنة بالقطاع"
+    ],
+    "a": 0,
+    "why": "تغير."
+   },
+   {
+    "q": "بند ينمو أسرع من الإيراد:",
+    "opts": [
+     "تزيد نسبته في التحليل الرأسي",
+     "لا أثر",
+     "يقل",
+     "يُلغى"
+    ],
+    "a": 0,
+    "why": "هيكل."
+   },
+   {
+    "q": "مقارنة بالقطاع تحتاج:",
+    "opts": [
+     "تشابه النشاط والسياسات",
+     "أي شركة",
+     "نفس الحجم فقط",
+     "نفس البلد فقط"
+    ],
+    "a": 0,
+    "why": "تشابه."
+   },
+   {
+    "q": "تجميل القوائم يُكتشف من:",
+    "opts": [
+     "التدفقات النقدية",
+     "نسبة السيولة",
+     "عدد الفروع",
+     "رأس المال"
+    ],
+    "a": 0,
+    "why": "تدفقات."
+   },
+   {
+    "q": "دوران الأصول يقيس:",
+    "opts": [
+     "كفاءة استخدام الأصول",
+     "السيولة",
+     "المديونية",
+     "الربحية"
+    ],
+    "a": 0,
+    "why": "كفاءة."
+   },
+   {
+    "q": "التضخم في التحليل:",
+    "opts": [
+     "يضخم الأرقام ويحتاج تعديلًا",
+     "لا يؤثر",
+     "يزيد الدقة",
+     "يُهمل"
+    ],
+    "a": 0,
+    "why": "تضخم."
+   },
+   {
+    "q": "الربط بين المجموعات:",
+    "opts": [
+     "ضروري لتفسير النسب",
+     "غير لازم",
+     "يُلغى التحليل",
+     "خاص بالبنوك"
+    ],
+    "a": 0,
+    "why": "ربط."
+   }
+  ]
+ },
+ "en": {
+  "title": "Financial analysis techniques",
+  "sub": "Level I, financial analysis - horizontal and vertical analysis, ratio groups and linking them, sector comparison and the limits of analysis.",
+  "tree": [
+   {
+    "t": "Methods",
+    "kids": [
+     "Horizontal",
+     "Vertical",
+     "Ratios",
+     "Sector"
+    ]
+   },
+   {
+    "t": "Ratios",
+    "kids": [
+     "Activity",
+     "Liquidity",
+     "Leverage",
+     "Profit"
+    ]
+   },
+   {
+    "t": "Limits",
+    "kids": [
+     "Standards",
+     "Seasonality",
+     "Inflation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Vertical analysis expresses an item as:",
+    "opts": [
+     "a share of a base",
+     "a change over time",
+     "an average",
+     "an absolute difference"
+    ],
+    "a": 0,
+    "why": "Share of base."
+   },
+   {
+    "q": "Horizontal analysis measures:",
+    "opts": [
+     "change across years",
+     "share of revenue",
+     "relation between two items",
+     "sector comparison"
+    ],
+    "a": 0,
+    "why": "Change."
+   },
+   {
+    "q": "An item growing faster than revenue:",
+    "opts": [
+     "rises in vertical analysis",
+     "has no effect",
+     "falls",
+     "is void"
+    ],
+    "a": 0,
+    "why": "Structure."
+   },
+   {
+    "q": "Sector comparison needs:",
+    "opts": [
+     "similar activity and policies",
+     "any company",
+     "same size only",
+     "same country only"
+    ],
+    "a": 0,
+    "why": "Similarity."
+   },
+   {
+    "q": "Window dressing is detected from:",
+    "opts": [
+     "cash flows",
+     "the liquidity ratio",
+     "branch count",
+     "capital"
+    ],
+    "a": 0,
+    "why": "Cash flows."
+   },
+   {
+    "q": "Asset turnover measures:",
+    "opts": [
+     "asset use efficiency",
+     "liquidity",
+     "leverage",
+     "profitability"
+    ],
+    "a": 0,
+    "why": "Efficiency."
+   },
+   {
+    "q": "Inflation in analysis:",
+    "opts": [
+     "inflates figures and needs adjustment",
+     "has no effect",
+     "raises accuracy",
+     "is ignored"
+    ],
+    "a": 0,
+    "why": "Inflation."
+   },
+   {
+    "q": "Linking ratio groups:",
+    "opts": [
+     "is needed to interpret them",
+     "is unnecessary",
+     "voids analysis",
+     "is for banks only"
+    ],
+    "a": 0,
+    "why": "Link."
+   }
+  ]
+ }
+}

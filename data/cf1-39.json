@@ -1,0 +1,689 @@
+{
+ "slug": "cf1-39",
+ "crumb_ar": "المستوى الأول · تحليل القوائم",
+ "crumb_en": "Level I · Financial analysis",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الافتراضات ومحركات القيمة",
+   "Assumptions and drivers"
+  ],
+  [
+   "بناء القوائم الثلاث",
+   "Building the three statements"
+  ],
+  [
+   "الاختبار والسيناريو",
+   "Checking and scenarios"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نمذجة القوائم تعني بناء نموذج يربط القوائم الثلاث ببعضها بحيث يتغير كل شيء تلقائيًا عند تغيير افتراض واحد. والهدف: اختبار سيناريوهات لا إنتاج رقم واحد."
+    },
+    {
+     "type": "p",
+     "t": "والترتيب الصحيح للبناء: افتراضات النشاط، ثم قائمة الدخل، ثم الميزانية، ثم التدفقات النقدية كاختبار اتساق."
+    },
+    {
+     "type": "note",
+     "t": "النموذج الجيد يُبنى بالترتيب، ويُختبر بالتدفق النقدي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Statement modelling links the three statements so that one assumption drives everything, to test scenarios rather than produce one number."
+    },
+    {
+     "type": "note",
+     "t": "Assumptions, income statement, balance sheet, cash flow as the check."
+    }
+   ]
+  },
+  {
+   "h_ar": "الافتراضات ومحركات القيمة",
+   "h_en": "Assumptions and drivers",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الافتراضات تُبنى على محركات النشاط: حجم المبيعات وسعرها، ونسبة تكلفة المبيعات، ونمو المصروفات، وأيام الذمم والمخزون، ودورة التشغيل، والإنفاق الرأسمالي والإهلاك."
+    },
+    {
+     "type": "table",
+     "title": "المحرك",
+     "head": "",
+     "rows": [
+      [
+       "المحرك",
+       "كيف يُنمذج",
+       "ملاحظة"
+      ],
+      [
+       "المبيعات",
+       "حجم × سعر أو نمو",
+       "أساس"
+      ],
+      [
+       "تكلفة المبيعات",
+       "نسبة من المبيعات",
+       "هامش"
+      ],
+      [
+       "المصروفات",
+       "نسبة أو نمو",
+       "تشغيلية"
+      ],
+      [
+       "الذمم",
+       "أيام تحصيل",
+       "رأس مال عامل"
+      ],
+      [
+       "المخزون",
+       "أيام مخزون",
+       "رأس مال عامل"
+      ],
+      [
+       "الإنفاق الرأسمالي",
+       "نسبة من الإيراد",
+       "طاقة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أيام التحصيل والمخزون هي التي تربط الدخل بالميزانية: أهم ما يُمتحن فيه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Assumptions rest on business drivers: volume and price, cost ratio, expense growth, receivable and inventory days, capital spending and depreciation."
+    },
+    {
+     "type": "table",
+     "title": "Driver",
+     "head": "",
+     "rows": [
+      [
+       "Driver",
+       "Modelled as",
+       "Note"
+      ],
+      [
+       "Sales",
+       "Volume x price or growth",
+       "The base"
+      ],
+      [
+       "Cost of sales",
+       "Share of sales",
+       "Margin"
+      ],
+      [
+       "Expenses",
+       "Share or growth",
+       "Operating"
+      ],
+      [
+       "Receivables",
+       "Collection days",
+       "Working capital"
+      ],
+      [
+       "Inventory",
+       "Inventory days",
+       "Working capital"
+      ],
+      [
+       "Capex",
+       "Share of revenue",
+       "Capacity"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Days link income to the balance sheet."
+    }
+   ]
+  },
+  {
+   "h_ar": "بناء القوائم الثلاث",
+   "h_en": "Building the three statements",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قائمة الدخل تُبنى أولًا من الافتراضات، ثم تُستخدم الأرباح المحتجزة لربط الميزانية، ثم تُشتق التدفقات من تغيرات الميزانية وقائمة الدخل."
+    },
+    {
+     "type": "table",
+     "title": "الخطوة",
+     "head": "",
+     "rows": [
+      [
+       "الخطوة",
+       "ما يُبنى",
+       "ملاحظة"
+      ],
+      [
+       "الدخل",
+       "إيراد وتكلفة ومصروفات",
+       "من الافتراضات"
+      ],
+      [
+       "الميزانية",
+       "أصول والتزامات وملكية",
+       "رأس مال عامل"
+      ],
+      [
+       "التدفقات",
+       "تشغيل واستثمار وتمويل",
+       "اختبار اتساق"
+      ],
+      [
+       "الربط",
+       "الأرباح المحتجزة",
+       "قيد الاتساق"
+      ],
+      [
+       "الدين",
+       "فائدة وسداد",
+       "دائرة تمويل"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ودائرة الدين مشكلة معروفة: الفائدة تعتمد على الدين، والدين يعتمد على النقد، والنقد يعتمد على الفائدة. وتُحل بتكرار الحساب أو بتقريب مبدئي."
+    },
+    {
+     "type": "note",
+     "t": "الدائرة التمويلية تُحل بالتكرار لا بالتخمين."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Build the income statement first, use retained earnings to link the balance sheet, then derive cash flows from changes."
+    },
+    {
+     "type": "table",
+     "title": "Step",
+     "head": "",
+     "rows": [
+      [
+       "Step",
+       "Built",
+       "Note"
+      ],
+      [
+       "Income",
+       "Revenue, cost, expenses",
+       "From assumptions"
+      ],
+      [
+       "Balance sheet",
+       "Assets, liabilities, equity",
+       "Working capital"
+      ],
+      [
+       "Cash flow",
+       "Operating, investing, financing",
+       "The check"
+      ],
+      [
+       "Link",
+       "Retained earnings",
+       "The tie"
+      ],
+      [
+       "Debt",
+       "Interest and repayment",
+       "The financing loop"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The financing loop is solved by iteration."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاختبار والسيناريو",
+   "h_en": "Checking and scenarios",
+   "ar": [
+    {
+     "type": "p",
+     "t": "اختبارات الاتساق: مجموع الأصول = الالتزامات + الملكية، والنقد النهائي يطابق الميزانية، ولا أرصدة سالبة غير مبررة. ثم تُبنى سيناريوهات (أساسي، متحفظ، متفائل)."
+    },
+    {
+     "type": "table",
+     "title": "الاختبار",
+     "head": "",
+     "rows": [
+      [
+       "الاختبار",
+       "ما يفحص",
+       "ملاحظة"
+      ],
+      [
+       "الميزانية",
+       "الاتساق",
+       "إلزامي"
+      ],
+      [
+       "النقد",
+       "المطابقة",
+       "إلزامي"
+      ],
+      [
+       "الأرصدة السالبة",
+       "المنطق",
+       "قد تكون مشروعة"
+      ],
+      [
+       "السيناريو",
+       "الحساسية",
+       "ثلاث حالات"
+      ],
+      [
+       "الافتراضات",
+       "المرجع",
+       "توثيق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "نموذج لا يتوازن ليس نموذجًا: أول اختبار هو معادلة الميزانية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Checks: assets equal liabilities plus equity, ending cash ties to the balance sheet, no unexplained negative balances; then scenarios."
+    },
+    {
+     "type": "table",
+     "title": "Check",
+     "head": "",
+     "rows": [
+      [
+       "Check",
+       "Tests",
+       "Note"
+      ],
+      [
+       "Balance sheet",
+       "Consistency",
+       "Required"
+      ],
+      [
+       "Cash",
+       "Ties",
+       "Required"
+      ],
+      [
+       "Negative balances",
+       "Logic",
+       "Sometimes valid"
+      ],
+      [
+       "Scenario",
+       "Sensitivity",
+       "Three cases"
+      ],
+      [
+       "Assumptions",
+       "Sources",
+       "Documented"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A model that does not balance is not a model."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "ابدأ بالتدفقات",
+       "ابدأ بالافتراضات والدخل"
+      ],
+      [
+       "الأيام لا تهم",
+       "تربط الدخل بالميزانية"
+      ],
+      [
+       "دائرة الدين تُحل بالتخمين",
+       "بالتكرار"
+      ],
+      [
+       "النموذج رقم واحد",
+       "سيناريوهات"
+      ],
+      [
+       "الاتساق تفصيل",
+       "أول اختبار"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Start with cash flows",
+       "Start with assumptions and income"
+      ],
+      [
+       "Days do not matter",
+       "They link income to the balance sheet"
+      ],
+      [
+       "The debt loop is guessed",
+       "Iterate"
+      ],
+      [
+       "A model is one number",
+       "Scenarios"
+      ],
+      [
+       "Balance is a detail",
+       "The first check"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "مقدمة في نمذجة القوائم المالية",
+  "sub": "المستوى الأول · تحليل القوائم — محركات الافتراضات، وبناء القوائم الثلاث وربطها، ودائرة الدين، واختبارات الاتساق والسيناريوهات.",
+  "tree": [
+   {
+    "t": "افتراضات",
+    "kids": [
+     "مبيعات",
+     "هوامش",
+     "أيام",
+     "إنفاق"
+    ]
+   },
+   {
+    "t": "قوائم",
+    "kids": [
+     "دخل",
+     "ميزانية",
+     "تدفقات"
+    ]
+   },
+   {
+    "t": "اختبار",
+    "kids": [
+     "اتساق",
+     "سيناريو",
+     "حساسية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "يُبنى النموذج بالترتيب:",
+    "opts": [
+     "افتراضات ثم دخل ثم ميزانية ثم تدفقات",
+     "تدفقات ثم دخل",
+     "ميزانية أولًا",
+     "عشوائيًا"
+    ],
+    "a": 0,
+    "why": "ترتيب."
+   },
+   {
+    "q": "أيام التحصيل تربط:",
+    "opts": [
+     "الدخل بالميزانية",
+     "الربح بالضريبة",
+     "الدين بالفائدة",
+     "الإيراد بالسعر"
+    ],
+    "a": 0,
+    "why": "ربط."
+   },
+   {
+    "q": "دائرة الدين تُحل بـ:",
+    "opts": [
+     "التكرار",
+     "التخمين",
+     "الإلغاء",
+     "تجاهل الفائدة"
+    ],
+    "a": 0,
+    "why": "تكرار."
+   },
+   {
+    "q": "أول اختبار للنموذج:",
+    "opts": [
+     "اتساق الميزانية",
+     "السيناريو",
+     "الحساسية",
+     "التقرير"
+    ],
+    "a": 0,
+    "why": "اتساق."
+   },
+   {
+    "q": "النموذج الجيد ينتج:",
+    "opts": [
+     "سيناريوهات",
+     "رقمًا واحدًا",
+     "تقريرًا فقط",
+     "رسومًا"
+    ],
+    "a": 0,
+    "why": "سيناريو."
+   },
+   {
+    "q": "المحرك الأساسي للإيراد:",
+    "opts": [
+     "حجم × سعر أو نمو",
+     "المصروفات",
+     "الإهلاك",
+     "الفائدة"
+    ],
+    "a": 0,
+    "why": "محرك."
+   },
+   {
+    "q": "الأرصدة السالبة في النموذج:",
+    "opts": [
+     "قد تكون مشروعة وتحتاج تفسيرًا",
+     "خطأ دائمًا",
+     "تُهمل",
+     "تُلغى"
+    ],
+    "a": 0,
+    "why": "منطق."
+   },
+   {
+    "q": "التدفقات النقدية في النموذج تُستخدم:",
+    "opts": [
+     "كاختبار اتساق",
+     "كبداية",
+     "بديلًا للميزانية",
+     "للضرائب فقط"
+    ],
+    "a": 0,
+    "why": "اختبار."
+   }
+  ]
+ },
+ "en": {
+  "title": "Introduction to financial statement modeling",
+  "sub": "Level I, financial analysis - assumption drivers, building and linking the three statements, the debt loop, consistency checks and scenarios.",
+  "tree": [
+   {
+    "t": "Assumptions",
+    "kids": [
+     "Sales",
+     "Margins",
+     "Days",
+     "Capex"
+    ]
+   },
+   {
+    "t": "Statements",
+    "kids": [
+     "Income",
+     "Balance",
+     "Cash"
+    ]
+   },
+   {
+    "t": "Checks",
+    "kids": [
+     "Balance",
+     "Scenarios",
+     "Sensitivity"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Build order:",
+    "opts": [
+     "assumptions, income, balance sheet, cash flow",
+     "cash flow then income",
+     "balance sheet first",
+     "randomly"
+    ],
+    "a": 0,
+    "why": "Order."
+   },
+   {
+    "q": "Collection days link:",
+    "opts": [
+     "income to the balance sheet",
+     "profit to tax",
+     "debt to interest",
+     "revenue to price"
+    ],
+    "a": 0,
+    "why": "Link."
+   },
+   {
+    "q": "The debt loop is solved by:",
+    "opts": [
+     "iteration",
+     "guessing",
+     "removal",
+     "ignoring interest"
+    ],
+    "a": 0,
+    "why": "Iteration."
+   },
+   {
+    "q": "The first model check:",
+    "opts": [
+     "balance sheet consistency",
+     "scenarios",
+     "sensitivity",
+     "the report"
+    ],
+    "a": 0,
+    "why": "Consistency."
+   },
+   {
+    "q": "A good model produces:",
+    "opts": [
+     "scenarios",
+     "one number",
+     "a report only",
+     "charts"
+    ],
+    "a": 0,
+    "why": "Scenarios."
+   },
+   {
+    "q": "The core revenue driver:",
+    "opts": [
+     "volume x price or growth",
+     "expenses",
+     "depreciation",
+     "interest"
+    ],
+    "a": 0,
+    "why": "Driver."
+   },
+   {
+    "q": "Negative balances in a model:",
+    "opts": [
+     "may be valid and need explanation",
+     "are always errors",
+     "are ignored",
+     "are void"
+    ],
+    "a": 0,
+    "why": "Logic."
+   },
+   {
+    "q": "Cash flow in a model is used:",
+    "opts": [
+     "as a consistency check",
+     "as the start",
+     "instead of the balance sheet",
+     "for tax only"
+    ],
+    "a": 0,
+    "why": "Check."
+   }
+  ]
+ }
+}
