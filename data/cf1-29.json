@@ -1,0 +1,875 @@
+{
+ "slug": "cf1-29",
+ "crumb_ar": "المستوى الأول · القسم ج · الموضوع ١",
+ "crumb_en": "Level I · Section C · Topic 1",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "هياكل السوق الأربعة",
+   "The four market structures"
+  ],
+  [
+   "قياس التركيز في السوق",
+   "Measuring concentration"
+  ],
+  [
+   "قرار الإنتاج والتسعير",
+   "Output and pricing decisions"
+  ],
+  [
+   "الوفورات الحجمية وحدود الدخول",
+   "Scale economies and barriers to entry"
+  ],
+  [
+   "ملخص وقواعد",
+   "Summary and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "هيكل السوق هو عدد البائعين ودرجة تميّز المنتج وسهولة الدخول. وهذه الثلاثة تحدد قدرة المنشأة على تسعير منتجها فوق التكلفة، أو إجبارها على قبول سعر السوق."
+    },
+    {
+     "type": "p",
+     "t": "والسؤال الذي يربط القسم كله بالتمويل: أي هيكل يسمح بأرباح اقتصادية مستمرة؟ في المنافسة الكاملة تختفي الأرباح الاقتصادية على المدى الطويل، وفي الاحتكار تُستمر لأن الدخول مغلق."
+    },
+    {
+     "type": "note",
+     "t": "كل هيكل سوق يُختبر بثلاثة أسئلة: كم بائعًا؟ هل المنتج متمايز؟ هل الدخول حر؟ والجواب يحدد القوة السعرية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Market structure is the number of sellers, the degree of product differentiation and the ease of entry. Those three decide whether a firm can price above cost or must accept the market price."
+    },
+    {
+     "type": "p",
+     "t": "The question tying this section to finance: which structure allows persistent economic profit? Under perfect competition economic profit vanishes in the long run, while under monopoly it persists because entry is closed."
+    },
+    {
+     "type": "note",
+     "t": "Every market structure is tested by three questions: how many sellers, is the product differentiated, is entry free? The answer sets the pricing power."
+    }
+   ]
+  },
+  {
+   "h_ar": "هياكل السوق الأربعة",
+   "h_en": "The four market structures",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المنافسة الكاملة: بائعون كثيرون، منتج متماثل، دخول حر، ولا قوة سعرية. والمنافسة الاحتكارية: بائعون كثيرون، منتج متمايز، دخول حر، وقوة سعرية محدودة. وهامش التميّز هو الفرق بينهما."
+    },
+    {
+     "type": "table",
+     "title": "المقارنة",
+     "head": [
+      "الهيكل",
+      "عدد البائعين",
+      "التميّز",
+      "الدخول",
+      "القوة السعرية"
+     ],
+     "rows": [
+      [
+       "منافسة كاملة",
+       "كثير",
+       "لا يوجد",
+       "حر",
+       "لا شيء"
+      ],
+      [
+       "منافسة احتكارية",
+       "كثير",
+       "مرتفع",
+       "حر",
+       "محدودة"
+      ],
+      [
+       "احتكار القلة",
+       "قليل",
+       "قد يوجد",
+       "صعب",
+       "كبيرة مع ترابط"
+      ],
+      [
+       "احتكار كامل",
+       "واحد",
+       "لا بديل",
+       "مغلق",
+       "كبيرة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحتكار القلة هو الوحيد الذي يفرض على المنشأة أن تفكر في رد فعل منافسيها قبل قرارها، ولهذا يُدرس بنظرية الألعاب: السعر ليس قرارًا فرديًا بل نتيجة تفاعل."
+    },
+    {
+     "type": "note",
+     "t": "المنافسة الاحتكارية ليست احتكارًا: كثرة البائعين وحرية الدخول تمنعان الأرباح المستمرة، والتميّز يمنح قوة سعرية مؤقتة فقط."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Perfect competition has many sellers, an identical product, free entry and no pricing power. Monopolistic competition has many sellers, a differentiated product, free entry and limited pricing power. Differentiation is the difference between them."
+    },
+    {
+     "type": "table",
+     "title": "The comparison",
+     "head": [
+      "Structure",
+      "Sellers",
+      "Differentiation",
+      "Entry",
+      "Pricing power"
+     ],
+     "rows": [
+      [
+       "Perfect competition",
+       "Many",
+       "None",
+       "Free",
+       "None"
+      ],
+      [
+       "Monopolistic competition",
+       "Many",
+       "High",
+       "Free",
+       "Limited"
+      ],
+      [
+       "Oligopoly",
+       "Few",
+       "May exist",
+       "Difficult",
+       "Large, with interdependence"
+      ],
+      [
+       "Monopoly",
+       "One",
+       "No substitute",
+       "Closed",
+       "Large"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Oligopoly is the only structure that forces a firm to think about rivals' reactions before deciding, which is why it is taught with game theory: the price is not an individual choice but an interaction."
+    },
+    {
+     "type": "note",
+     "t": "Monopolistic competition is not monopoly: many sellers and free entry prevent persistent profit, and differentiation buys only temporary pricing power."
+    }
+   ]
+  },
+  {
+   "h_ar": "قياس التركيز في السوق",
+   "h_en": "Measuring concentration",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تركيز السوق يُقاس بمقياسين: نسبة أكبر عدد من الشركات (مثل أكبر أربع شركات)، ومؤشر هيرشمان-هيرشمان الذي يجمع مربعات الحصص. والثاني أدق لأنه يرى توزيع الحصص لا مجموعها فقط."
+    },
+    {
+     "type": "calc",
+     "title": "مؤشر التركيز",
+     "lines": [
+      [
+       "مؤشر هيرشمان = مجموع مربعات الحصص السوقية (بالنسبة المئوية)",
+       "المعادلة"
+      ],
+      [
+       "حصص ٤٠٪ و٣٠٪ و٢٠٪ و١٠٪",
+       "بيانات"
+      ],
+      [
+       "١٦٠٠ + ٩٠٠ + ٤٠٠ + ١٠٠ = ٣٠٠٠",
+       "حساب"
+      ],
+      [
+       "نسبة الأربع الكبرى = ٤٠ + ٣٠ + ٢٠ + ١٠ = ١٠٠٪",
+       "مقياس ثانٍ"
+      ],
+      [
+       "مؤشر ٣٠٠٠ يشير إلى سوق مركّز",
+       "قراءة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والفارق العملي: سوقان متساويان في نسبة الأربع الكبرى قد يختلفان في مؤشر هيرشمان اختلافًا كبيرًا، لأن المؤشر يعاقب الحصة الكبيرة. والمؤشر يُستخدم في قواعد المنافسة لفحص الاندماجات."
+    },
+    {
+     "type": "note",
+     "t": "مؤشر هيرشمان يقع بين صفر (منافسة تامة) و١٠٠٠٠ (احتكار كامل). والحصص تُدخل كنسب مئوية كاملة لا ككسور."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Concentration is measured two ways: the share of the largest N firms, and the Herfindahl index, which sums the squared market shares. The second is sharper because it sees the distribution of shares, not just their total."
+    },
+    {
+     "type": "calc",
+     "title": "The concentration index",
+     "lines": [
+      [
+       "Herfindahl = the sum of the squared market shares, in whole percentages",
+       "Formula"
+      ],
+      [
+       "Shares of 40%, 30%, 20% and 10%",
+       "Data"
+      ],
+      [
+       "1,600 + 900 + 400 + 100 = 3,000",
+       "Computation"
+      ],
+      [
+       "The four-firm ratio is 40 + 30 + 20 + 10 = 100%",
+       "Second measure"
+      ],
+      [
+       "An index of 3,000 signals a concentrated market",
+       "Reading"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The practical gap: two markets with the same four-firm ratio can differ widely on the Herfindahl index, because the index penalises the largest share. Competition authorities use it to screen mergers."
+    },
+    {
+     "type": "note",
+     "t": "The index runs from zero, perfect competition, to 10,000, full monopoly. Shares enter as whole percentages, not fractions."
+    }
+   ]
+  },
+  {
+   "h_ar": "قرار الإنتاج والتسعير",
+   "h_en": "Output and pricing decisions",
+   "ar": [
+    {
+     "type": "p",
+     "t": "كل منشأة تسعى إلى تعظيم الربح عند النقطة التي يتساوي فيها الإيراد الحدي مع التكلفة الحدية. والفرق بين الهياكل أن الإيراد الحدي يساوي السعر في المنافسة الكاملة، ويقل عنه في الاحتكار."
+    },
+    {
+     "type": "calc",
+     "title": "قواعد القرار",
+     "lines": [
+      [
+       "تعظيم الربح: الإيراد الحدي = التكلفة الحدية",
+       "قاعدة عامة"
+      ],
+      [
+       "منافسة كاملة: السعر = الإيراد الحدي = التكلفة الحدية",
+       "تطبيق"
+      ],
+      [
+       "احتكار: الإيراد الحدي أقل من السعر، فالكمية أقل والسعر أعلى",
+       "تطبيق"
+      ],
+      [
+       "اختبار الإيراد الكلي: الطلب مرن إذا خفض السعر رفع الإيراد",
+       "مرونة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي الاحتكار ينتج المحتكر كمية أقل من الكمية التي تطلبها المنافسة الكاملة، فيفقد جزء من الفائض الاجتماعي: هذه خسارة الرفاهية (الخسارة الصافية). ولهذا تُفحص الاحتكارات بقواعد المنافسة لا بالكفاءة وحدها."
+    },
+    {
+     "type": "note",
+     "t": "الإيراد الحدي أقل من السعر في الاحتكار لأن زيادة الكمية تُخفض السعر على كل الوحدات، لا على الوحدة الإضافية فقط."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Every firm maximises profit where marginal revenue equals marginal cost. What differs by structure is that marginal revenue equals price under perfect competition and sits below it under monopoly."
+    },
+    {
+     "type": "calc",
+     "title": "Decision rules",
+     "lines": [
+      [
+       "Profit maximisation: marginal revenue = marginal cost",
+       "General rule"
+      ],
+      [
+       "Perfect competition: price = marginal revenue = marginal cost",
+       "Application"
+      ],
+      [
+       "Monopoly: marginal revenue is below price, so output is lower and price higher",
+       "Application"
+      ],
+      [
+       "Total revenue test: demand is elastic when a price cut raises revenue",
+       "Elasticity"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A monopolist produces less than the competitive quantity, so part of the social surplus disappears: the deadweight loss. That is why monopolies are policed by competition rules rather than by efficiency alone."
+    },
+    {
+     "type": "note",
+     "t": "Marginal revenue is below price under monopoly because raising output lowers the price on every unit, not only on the extra one."
+    }
+   ]
+  },
+  {
+   "h_ar": "الوفورات الحجمية وحدود الدخول",
+   "h_en": "Scale economies and barriers to entry",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الوفورات الحجمية تعني أن التكلفة للوحدة تنخفض مع زيادة الإنتاج. وعندما تستمر في الانخفاض حتى حجم كبير، تصبح السوق قادرة على استيعاب منشأة واحدة فقط: احتكار طبيعي."
+    },
+    {
+     "type": "table",
+     "title": "حدود الدخول",
+     "head": [
+      "النوع",
+      "المعنى",
+      "الأثر على الهيكل"
+     ],
+     "rows": [
+      [
+       "قانونية",
+       "تراخيص وبراءات وحقوق حصرية",
+       "احتكار مستمر"
+      ],
+      [
+       "اقتصادية",
+       "وفورات حجم ورأس مال كبير",
+       "احتكار طبيعي أو احتكار قلة"
+      ],
+      [
+       "استراتيجية",
+       "تسعير عدواني وولاء عملاء",
+       "احتكار قلة مستقر"
+      ],
+      [
+       "تنظيمية",
+       "معايير ترخيص مرتفعة",
+       "دخول بطيء"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والمفهوم المكمل هو الحد الأدنى للكفاءة: أصغر حجم تصل عنده التكلفة للوحدة إلى أدناها. وإذا كان هذا الحجم كبيرًا نسبة إلى حجم السوق، فالمنافسة الكاملة غير مستدامة فيه."
+    },
+    {
+     "type": "note",
+     "t": "حجم السوق يحدد الهيكل بقدر ما تحدد التكنولوجيا: نفس التكنولوجيا في سوق صغير تنتج احتكار قلة، وفي سوق كبير تنتج منافسة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Economies of scale mean unit cost falls as output rises. When it keeps falling up to a large volume, the market can carry only one firm: a natural monopoly."
+    },
+    {
+     "type": "table",
+     "title": "Barriers to entry",
+     "head": [
+      "Type",
+      "Meaning",
+      "Effect on structure"
+     ],
+     "rows": [
+      [
+       "Legal",
+       "Licences, patents and exclusive rights",
+       "Persistent monopoly"
+      ],
+      [
+       "Economic",
+       "Scale economies and large capital",
+       "Natural monopoly or oligopoly"
+      ],
+      [
+       "Strategic",
+       "Aggressive pricing and customer loyalty",
+       "A stable oligopoly"
+      ],
+      [
+       "Regulatory",
+       "High licensing standards",
+       "Slow entry"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The companion idea is minimum efficient scale: the smallest output at which unit cost reaches its lowest. When that scale is large relative to the market, perfect competition is not sustainable."
+    },
+    {
+     "type": "note",
+     "t": "Market size shapes structure as much as technology does: the same technology gives an oligopoly in a small market and competition in a large one."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص وقواعد",
+   "h_en": "Summary and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "ما يجب أن يُحفظ",
+     "lines": [
+      [
+       "أربعة هياكل: كاملة، احتكارية، قلة، احتكار",
+       "التصنيف"
+      ],
+      [
+       "القوة السعرية تأتي من التميّز وحدود الدخول",
+       "المحدد"
+      ],
+      [
+       "تعظيم الربح: إيراد حدي = تكلفة حدية",
+       "القرار"
+      ],
+      [
+       "مؤشر هيرشمان = مجموع مربعات الحصص",
+       "القياس"
+      ],
+      [
+       "احتكار طبيعي = وفورات حجم حتى حجم السوق",
+       "المفهوم"
+      ],
+      [
+       "الخسارة الصافية = أثر الاحتكار على الرفاهية",
+       "الأثر"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "منتجان متمايزان = هيكل مختلف",
+       "قاعدة"
+      ],
+      [
+       "الاحتكار ينتج أقل ويسعّر أعلى",
+       "قاعدة"
+      ],
+      [
+       "الطلب المرن يجعل خفض السعر يرفع الإيراد",
+       "قاعدة"
+      ],
+      [
+       "الحصة الكبيرة تُعاقب في مؤشر هيرشمان",
+       "قاعدة"
+      ],
+      [
+       "احتكار القلة قرار تفاعلي لا فردي",
+       "قاعدة"
+      ],
+      [
+       "حجم السوق يحدد الهيكل",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد وأربعة هياكل: كل سؤال في هذه الوحدة يعود إلى القوة السعرية أو القياس أو قرار الإنتاج."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "What must be known",
+     "lines": [
+      [
+       "Four structures: perfect competition, monopolistic, oligopoly, monopoly",
+       "Classification"
+      ],
+      [
+       "Pricing power comes from differentiation and entry barriers",
+       "Determinant"
+      ],
+      [
+       "Profit maximisation: marginal revenue = marginal cost",
+       "Decision"
+      ],
+      [
+       "Herfindahl = the sum of squared shares",
+       "Measurement"
+      ],
+      [
+       "A natural monopoly is scale economies up to market size",
+       "Concept"
+      ],
+      [
+       "Deadweight loss is the welfare cost of monopoly",
+       "Effect"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "A differentiated product means a different structure",
+       "Rule"
+      ],
+      [
+       "A monopoly produces less and prices higher",
+       "Rule"
+      ],
+      [
+       "Elastic demand makes a price cut raise revenue",
+       "Rule"
+      ],
+      [
+       "A large share is penalised in the Herfindahl index",
+       "Rule"
+      ],
+      [
+       "Oligopoly pricing is interactive, not individual",
+       "Rule"
+      ],
+      [
+       "Market size sets the structure",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules and four structures, and every question in this module returns to pricing power, measurement or the output decision."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المنشأة وهياكل السوق",
+  "sub": "الجزء الأول · القسم ج — هياكل السوق الأربعة، وقياس التركيز بمؤشر هيرشمان، وقرار الإنتاج والتسعير، والوفورات الحجمية وحدود الدخول (وفق وحدة The Firm and Market Structures في منهج المستوى الأول).",
+  "tree": [
+   {
+    "t": "الهياكل",
+    "kids": [
+     "كاملة",
+     "احتكارية",
+     "قلة",
+     "احتكار"
+    ]
+   },
+   {
+    "t": "القوة السعرية",
+    "kids": [
+     "التميّز",
+     "حدود الدخول",
+     "الوفورات"
+    ]
+   },
+   {
+    "t": "القياس",
+    "kids": [
+     "هيرشمان",
+     "نسبة الأربع",
+     "التفسير"
+    ]
+   },
+   {
+    "t": "القرار",
+    "kids": [
+     "إيراد حدي",
+     "تكلفة حدية",
+     "الخسارة الصافية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "حصص أربع شركات ٤٠٪ و٣٠٪ و٢٠٪ و١٠٪. مؤشر هيرشمان:",
+    "opts": [
+     "٣٠٠٠",
+     "١٠٠٠",
+     "١٠٠٠٠",
+     "٤٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٦٠٠ + ٩٠٠ + ٤٠٠ + ١٠٠ = ٣٠٠٠."
+   },
+   {
+    "q": "الهيكل الذي لا قوة سعرية فيه لأي منشأة:",
+    "opts": [
+     "المنافسة الكاملة",
+     "المنافسة الاحتكارية",
+     "احتكار القلة",
+     "الاحتكار"
+    ],
+    "a": 0,
+    "why": "منتج متماثل ودخول حر يجعل المنشأة متلقية للسعر."
+   },
+   {
+    "q": "تُعظَّم الأرباح عندما:",
+    "opts": [
+     "يتساوى الإيراد الحدي مع التكلفة الحدية",
+     "يتساوى السعر مع التكلفة المتوسطة",
+     "يكون الإيراد الحدي أقصى ما يمكن",
+     "تكون التكلفة المتوسطة أدنى ما يمكن"
+    ],
+    "a": 0,
+    "why": "الشرط العام لتعظيم الربح هو تساوي الإيراد الحدي والتكلفة الحدية."
+   },
+   {
+    "q": "الإيراد الحدي في الاحتكار أقل من السعر لأن:",
+    "opts": [
+     "زيادة الكمية تخفض السعر على كل الوحدات",
+     "التكلفة الحدية تزيد",
+     "الطلب غير مرن",
+     "الدخول مغلق"
+    ],
+    "a": 0,
+    "why": "خفض السعر يسري على كل الوحدات لا على الإضافية فقط."
+   },
+   {
+    "q": "الأرباح الاقتصادية في المنافسة الكاملة على المدى الطويل:",
+    "opts": [
+     "تساوي صفرًا",
+     "تستمر موجبة",
+     "تستمر سالبة",
+     "لا تُحسب"
+    ],
+    "a": 0,
+    "why": "حرية الدخول تدفع الأرباح إلى الصفر في التوازن الطويل."
+   },
+   {
+    "q": "سوق فيه بائعون كثيرون ومنتج متمايز ودخول حر:",
+    "opts": [
+     "منافسة احتكارية",
+     "احتكار قلة",
+     "احتكار كامل",
+     "منافسة كاملة"
+    ],
+    "a": 0,
+    "why": "التميّز مع كثرة البائعين وحرية الدخول هو تعريف المنافسة الاحتكارية."
+   },
+   {
+    "q": "احتكار طبيعي ينشأ عندما:",
+    "opts": [
+     "تستمر وفورات الحجم حتى حجم السوق",
+     "تُمنح براءة اختراع",
+     "تتفق الشركات على السعر",
+     "يُفرض ترخيص حكومي"
+    ],
+    "a": 0,
+    "why": "انخفاض التكلفة حتى حجم السوق يجعل منشأة واحدة أكفأ."
+   },
+   {
+    "q": "الطلب مرن وخُفِّض السعر. النتيجة:",
+    "opts": [
+     "ارتفاع الإيراد الكلي",
+     "انخفاض الإيراد الكلي",
+     "ثبات الإيراد",
+     "انعدام الأثر"
+    ],
+    "a": 0,
+    "why": "اختبار الإيراد الكلي: المرونة تجعل خفض السعر يرفع الإيراد."
+   },
+   {
+    "q": "أبرز ما يميز احتكار القلة عن غيره:",
+    "opts": [
+     "ترابط قرارات الشركات",
+     "غياب التميّز",
+     "حرية الدخول",
+     "غياب الأرباح"
+    ],
+    "a": 0,
+    "why": "قلة البائعين تجعل كل قرار سعري مرتبطًا برد فعل المنافسين."
+   },
+   {
+    "q": "سوقان لهما نفس نسبة الأربع الكبرى ويختلفان في مؤشر هيرشمان لأن المؤشر:",
+    "opts": [
+     "يعاقب الحصة الكبيرة",
+     "يتجاهل الصغار",
+     "يُحسب بالكسور",
+     "لا يعتمد على الحصص"
+    ],
+    "a": 0,
+    "why": "المربعات تُثقّل الحصة الكبيرة، فيظهر الفرق بين التوزيعين."
+   }
+  ]
+ },
+ "en": {
+  "title": "The firm and market structures",
+  "sub": "Level I · Section C - the four market structures, measuring concentration with the Herfindahl index, the output and pricing decision, and scale economies and barriers to entry (following the Firm and Market Structures module of the Level I curriculum).",
+  "tree": [
+   {
+    "t": "Structures",
+    "kids": [
+     "Perfect",
+     "Monopolistic",
+     "Oligopoly",
+     "Monopoly"
+    ]
+   },
+   {
+    "t": "Pricing power",
+    "kids": [
+     "Differentiation",
+     "Entry barriers",
+     "Scale"
+    ]
+   },
+   {
+    "t": "Measurement",
+    "kids": [
+     "Herfindahl",
+     "Four-firm ratio",
+     "Reading"
+    ]
+   },
+   {
+    "t": "Decision",
+    "kids": [
+     "Marginal revenue",
+     "Marginal cost",
+     "Deadweight loss"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Four firms with shares of 40%, 30%, 20% and 10%. The Herfindahl index:",
+    "opts": [
+     "3,000",
+     "1,000",
+     "10,000",
+     "4,000"
+    ],
+    "a": 0,
+    "why": "1,600 + 900 + 400 + 100 = 3,000."
+   },
+   {
+    "q": "The structure where no firm has pricing power:",
+    "opts": [
+     "perfect competition",
+     "monopolistic competition",
+     "oligopoly",
+     "monopoly"
+    ],
+    "a": 0,
+    "why": "An identical product and free entry make the firm a price taker."
+   },
+   {
+    "q": "Profit is maximised when:",
+    "opts": [
+     "marginal revenue equals marginal cost",
+     "price equals average cost",
+     "marginal revenue is at its maximum",
+     "average cost is at its minimum"
+    ],
+    "a": 0,
+    "why": "Equal marginal revenue and marginal cost is the general condition."
+   },
+   {
+    "q": "Marginal revenue under monopoly is below price because:",
+    "opts": [
+     "raising output lowers the price on every unit",
+     "marginal cost rises",
+     "demand is inelastic",
+     "entry is closed"
+    ],
+    "a": 0,
+    "why": "The price cut applies to all units, not only the extra one."
+   },
+   {
+    "q": "Economic profit under perfect competition in the long run:",
+    "opts": [
+     "is zero",
+     "stays positive",
+     "stays negative",
+     "is not computed"
+    ],
+    "a": 0,
+    "why": "Free entry drives profit to zero in long-run equilibrium."
+   },
+   {
+    "q": "A market with many sellers, a differentiated product and free entry is:",
+    "opts": [
+     "monopolistic competition",
+     "oligopoly",
+     "monopoly",
+     "perfect competition"
+    ],
+    "a": 0,
+    "why": "Differentiation with many sellers and free entry defines monopolistic competition."
+   },
+   {
+    "q": "A natural monopoly arises when:",
+    "opts": [
+     "scale economies persist up to market size",
+     "a patent is granted",
+     "firms agree on price",
+     "a government licence is imposed"
+    ],
+    "a": 0,
+    "why": "Falling unit cost up to market size makes one firm the efficient outcome."
+   },
+   {
+    "q": "Demand is elastic and the price is cut. The result:",
+    "opts": [
+     "total revenue rises",
+     "total revenue falls",
+     "revenue is unchanged",
+     "no effect"
+    ],
+    "a": 0,
+    "why": "The total revenue test: elasticity makes a price cut raise revenue."
+   },
+   {
+    "q": "The defining feature of oligopoly:",
+    "opts": [
+     "interdependence of firms' decisions",
+     "no differentiation",
+     "free entry",
+     "no profit"
+    ],
+    "a": 0,
+    "why": "With few sellers, every pricing decision depends on rivals' reactions."
+   },
+   {
+    "q": "Two markets with the same four-firm ratio differ on the Herfindahl index because the index:",
+    "opts": [
+     "penalises the largest share",
+     "ignores small firms",
+     "uses fractions",
+     "does not use shares"
+    ],
+    "a": 0,
+    "why": "Squaring weights the largest share, exposing the difference in distribution."
+   }
+  ]
+ }
+}

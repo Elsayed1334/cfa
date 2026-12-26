@@ -1,0 +1,697 @@
+{
+ "slug": "cf1-15",
+ "crumb_ar": "المستوى الأول · الأخلاقيات",
+ "crumb_en": "Level I · Ethics",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الولاء والعناية والعدالة",
+   "Loyalty, prudence, care and fair dealing"
+  ],
+  [
+   "الملاءمة",
+   "Suitability"
+  ],
+  [
+   "عرض الأداء والسرية",
+   "Performance presentation and confidentiality"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المعيار الثالث «الواجبات تجاه العملاء» يحكم العلاقة التي يقوم عليها العمل: من تخدم؟ وكيف تعامل الجميع بالعدل؟ وكيف تناسب الخدمة العميل؟ وكيف تعرض الأداء؟ وكيف تحفظ السر؟"
+    },
+    {
+     "type": "p",
+     "t": "والقاعدة الحاكمة: مصلحة العميل قبل مصلحة العضو أو صاحب العمل. وأي تعارض يُحل لصالح العميل أو يُفصح عنه بما لا يضر به."
+    },
+    {
+     "type": "note",
+     "t": "خمسة أجزاء: الولاء، العدالة، الملاءمة، عرض الأداء، السرية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Standard III governs the client relationship: loyalty, fair dealing, suitability, performance presentation and confidentiality, with the client interest first."
+    },
+    {
+     "type": "note",
+     "t": "Five parts, client interest first."
+    }
+   ]
+  },
+  {
+   "h_ar": "الولاء والعناية والعدالة",
+   "h_en": "Loyalty, prudence, care and fair dealing",
+   "ar": [
+    {
+     "type": "p",
+     "t": "يجب أن يضع العضو مصلحة العميل أولًا، وأن يتصرف بعناية الشخص الحكيم، وأن يعامل كل العملاء بعدل: الإفصاح عن التوصية للجميع في وقت واحد، وعدم تفضيل عميل بمعلومة قبل غيره."
+    },
+    {
+     "type": "table",
+     "title": "الحالة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "السلوك المطلوب",
+       "ملاحظة"
+      ],
+      [
+       "توصية جديدة",
+       "إفصاح متزامن",
+       "عدالة"
+      ],
+      [
+       "عميل كبير",
+       "لا تفضيل",
+       "الحجم لا يبرر"
+      ],
+      [
+       "أوامر متعددة",
+       "سياسة تخصيص مسبقة",
+       "شفافية"
+      ],
+      [
+       "تضارب مع صاحب العمل",
+       "مصلحة العميل أولًا",
+       "إفصاح"
+      ],
+      [
+       "أتعاب متغيرة",
+       "لا تؤثر على الرأي",
+       "ولاء"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "و«العدالة» ليست مساواة كاملة في الخدمة: هي عدم تفضيل في المعلومة والتنفيذ، مع جواز اختلاف مستوى الخدمة بحسب الاتفاق المعلن."
+    },
+    {
+     "type": "note",
+     "t": "الإفصاح المتزامن هو الاختبار العملي للعدالة: هل عرف الجميع في اللحظة نفسها؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Put the client interest first, act with the care of a prudent person, and deal fairly: disclose recommendations to all at the same time and prefer no client with information."
+    },
+    {
+     "type": "table",
+     "title": "Case",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Required conduct",
+       "Note"
+      ],
+      [
+       "A new recommendation",
+       "Simultaneous disclosure",
+       "Fairness"
+      ],
+      [
+       "A large client",
+       "No preference",
+       "Size does not justify"
+      ],
+      [
+       "Multiple orders",
+       "A pre-set allocation policy",
+       "Transparency"
+      ],
+      [
+       "Conflict with the employer",
+       "Client interest first",
+       "Disclose"
+      ],
+      [
+       "Variable fees",
+       "No effect on the view",
+       "Loyalty"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Simultaneous disclosure is the practical test."
+    }
+   ]
+  },
+  {
+   "h_ar": "الملاءمة",
+   "h_en": "Suitability",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التوصية يجب أن تناسب أهداف العميل وقيوده وقدرته على تحمل المخاطر. ويُحدد ذلك من معلومات يجمعها العضو، ويُحدَّث دوريًا، ويُوثَّق."
+    },
+    {
+     "type": "table",
+     "title": "العنصر",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "ما يُجمع",
+       "ملاحظة"
+      ],
+      [
+       "الأهداف",
+       "عائد واحتياج سيولة",
+       "يُوثق"
+      ],
+      [
+       "المخاطرة",
+       "القدرة والاستعداد",
+       "ليسا شيئًا واحدًا"
+      ],
+      [
+       "القيود",
+       "زمنية أو قانونية",
+       "تحكم التوصية"
+      ],
+      [
+       "الأفق الزمني",
+       "قصير أم طويل",
+       "يغيّر الملاءمة"
+      ],
+      [
+       "التحديث",
+       "دوري وعند التغير",
+       "مسؤولية مستمرة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وقدرة العميل على تحمل الخسارة تختلف عن رغبته فيها: من يرغب مخاطرة عالية ولا يقدر عليها ماليًا لا تُوصى له بها."
+    },
+    {
+     "type": "note",
+     "t": "الاستعداد للمخاطرة ≠ القدرة عليها. هذه أكثر نقطة تُخطئ فيها الإجابات."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A recommendation must suit the client objectives, constraints and risk capacity, based on documented and updated information."
+    },
+    {
+     "type": "table",
+     "title": "Element",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "Collected",
+       "Note"
+      ],
+      [
+       "Objectives",
+       "Return and liquidity needs",
+       "Documented"
+      ],
+      [
+       "Risk",
+       "Capacity and willingness",
+       "Not the same"
+      ],
+      [
+       "Constraints",
+       "Time or legal",
+       "Drive the advice"
+      ],
+      [
+       "Horizon",
+       "Short or long",
+       "Changes suitability"
+      ],
+      [
+       "Updating",
+       "Periodic and on change",
+       "A continuing duty"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Willingness to take risk is not capacity to bear it."
+    }
+   ]
+  },
+  {
+   "h_ar": "عرض الأداء والسرية",
+   "h_en": "Performance presentation and confidentiality",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عرض الأداء يجب أن يكون عادلًا ودقيقًا وكاملًا: بلا انتقاء للفترات الرابحة، ومع ذكر الرسوم والمخاطر، ومع توضيح ما إذا كانت النتائج محققة أو تقديرية. والسرية تمنع إفشاء معلومات العميل بلا إذن أو نص قانوني."
+    },
+    {
+     "type": "table",
+     "title": "الصورة",
+     "head": "",
+     "rows": [
+      [
+       "الصورة",
+       "الحكم",
+       "ملاحظة"
+      ],
+      [
+       "عرض فترة رابحة فقط",
+       "تضليل",
+       "انتقاء"
+      ],
+      [
+       "إغفال الرسوم",
+       "تضليل",
+       "أثر جوهري"
+      ],
+      [
+       "نتائج تقديرية كأنها فعلية",
+       "تضليل",
+       "بيان واضح"
+      ],
+      [
+       "إفشاء بيانات عميل",
+       "مخالفة سرية",
+       "إلا بنص"
+      ],
+      [
+       "استخدام بيانات لأغراض أخرى",
+       "مخالفة",
+       "غرض محدد"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والسرية لا تمنع الإفصاح في حالات محددة: إذن العميل، أو إلزام قانوني، أو دفاع عن النفس في نزاع، أو منع جريمة."
+    },
+    {
+     "type": "note",
+     "t": "السرية تُرفع بأربعة أبواب: الإذن، القانون، الدفاع، ومنع الجريمة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Performance presentation must be fair, accurate and complete, with fees, risk and the distinction between actual and estimated results; confidentiality bars disclosing client information without consent or law."
+    },
+    {
+     "type": "table",
+     "title": "Form",
+     "head": "",
+     "rows": [
+      [
+       "Form",
+       "Judgment",
+       "Note"
+      ],
+      [
+       "Only winning periods",
+       "Misleading",
+       "Cherry-picking"
+      ],
+      [
+       "Omitting fees",
+       "Misleading",
+       "Material"
+      ],
+      [
+       "Estimated shown as actual",
+       "Misleading",
+       "State clearly"
+      ],
+      [
+       "Disclosing client data",
+       "A confidentiality breach",
+       "Unless by law"
+      ],
+      [
+       "Using data for another purpose",
+       "Breach",
+       "Purpose limited"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Confidentiality lifts for consent, law, self-defence or preventing a crime."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "العميل الكبير يستحق أولوية",
+       "العدالة في المعلومة والتنفيذ"
+      ],
+      [
+       "الاستعداد للمخاطرة يكفي",
+       "القدرة على التحمل شرط"
+      ],
+      [
+       "عرض أفضل فترة مسموح",
+       "يجب عرض فترة كاملة"
+      ],
+      [
+       "السرية مطلقة",
+       "تُرفع بأربعة أبواب"
+      ],
+      [
+       "مصلحة صاحب العمل مقدمة",
+       "مصلحة العميل أولًا"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه أخطاء تُسأل حرفيًا. راجعها قبل الامتحان."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "A large client deserves priority",
+       "Fairness in information and execution"
+      ],
+      [
+       "Willingness to take risk suffices",
+       "Capacity is required"
+      ],
+      [
+       "Showing the best period is fine",
+       "Present a full period"
+      ],
+      [
+       "Confidentiality is absolute",
+       "It lifts in four cases"
+      ],
+      [
+       "Employer interest comes first",
+       "Client interest first"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are exam staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "دليل المعيار الثالث: الواجبات تجاه العملاء",
+  "sub": "المستوى الأول · الأخلاقيات — المعيار الثالث: الولاء والعناية والعدالة، والملاءمة، وعرض الأداء، وسرية معلومات العميل، مع الحالات والأخطاء الشائعة.",
+  "tree": [
+   {
+    "t": "الولاء",
+    "kids": [
+     "مصلحة العميل",
+     "العناية"
+    ]
+   },
+   {
+    "t": "العدالة",
+    "kids": [
+     "إفصاح متزامن",
+     "تخصيص"
+    ]
+   },
+   {
+    "t": "الملاءمة",
+    "kids": [
+     "أهداف",
+     "قدرة",
+     "قيود"
+    ]
+   },
+   {
+    "t": "الأداء والسرية",
+    "kids": [
+     "كمال",
+     "رسوم",
+     "إذن"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "توصية جديدة تُفصح:",
+    "opts": [
+     "للجميع في وقت واحد",
+     "للعملاء الكبار أولًا",
+     "لمن يطلب فقط",
+     "بعد التنفيذ"
+    ],
+    "a": 0,
+    "why": "عدالة."
+   },
+   {
+    "q": "عميل يرغب مخاطرة عالية ولا يقدر عليها:",
+    "opts": [
+     "لا تُوصى له بها",
+     "تُوصى له",
+     "قراره وحده",
+     "لا يهم"
+    ],
+    "a": 0,
+    "why": "القدرة شرط."
+   },
+   {
+    "q": "عرض أفضل فترة فقط:",
+    "opts": [
+     "تضليل",
+     "مسموح",
+     "تسويق مشروع",
+     "مطلوب"
+    ],
+    "a": 0,
+    "why": "انتقاء."
+   },
+   {
+    "q": "السرية تُرفع:",
+    "opts": [
+     "بإذن أو قانون أو دفاع أو منع جريمة",
+     "بطلب أي طرف",
+     "بمصلحة صاحب العمل",
+     "لا تُرفع"
+    ],
+    "a": 0,
+    "why": "أربعة أبواب."
+   },
+   {
+    "q": "مصلحة العميل عند التعارض:",
+    "opts": [
+     "قبل مصلحة العضو وصاحب العمل",
+     "بعد صاحب العمل",
+     "بحسب الأتعاب",
+     "بحسب الحجم"
+    ],
+    "a": 0,
+    "why": "ولاء."
+   },
+   {
+    "q": "إغفال الرسوم في عرض الأداء:",
+    "opts": [
+     "تضليل",
+     "مسموح",
+     "تفصيل",
+     "ممنوع فقط للبنوك"
+    ],
+    "a": 0,
+    "why": "أثر جوهري."
+   },
+   {
+    "q": "تفضيل عميل بمعلومة قبل غيره:",
+    "opts": [
+     "مخالفة للعدالة",
+     "مسموح للكبار",
+     "مسموح بالإذن",
+     "لا علاقة"
+    ],
+    "a": 0,
+    "why": "عدالة."
+   },
+   {
+    "q": "بيانات العميل تُستخدم:",
+    "opts": [
+     "للغرض المتفق فقط",
+     "لأي غرض مفيد",
+     "للتسويق دائمًا",
+     "دون قيد"
+    ],
+    "a": 0,
+    "why": "غرض محدد."
+   }
+  ]
+ },
+ "en": {
+  "title": "Guidance for Standard III: Duties to Clients",
+  "sub": "Level I, ethics - Standard III: loyalty, prudence and care, fair dealing, suitability, performance presentation and preservation of confidentiality, with cases and common mistakes.",
+  "tree": [
+   {
+    "t": "Loyalty",
+    "kids": [
+     "Client interest",
+     "Care"
+    ]
+   },
+   {
+    "t": "Fair dealing",
+    "kids": [
+     "Simultaneous",
+     "Allocation"
+    ]
+   },
+   {
+    "t": "Suitability",
+    "kids": [
+     "Objectives",
+     "Capacity",
+     "Constraints"
+    ]
+   },
+   {
+    "t": "Performance and secrecy",
+    "kids": [
+     "Completeness",
+     "Fees",
+     "Consent"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A new recommendation is disclosed:",
+    "opts": [
+     "to all at the same time",
+     "to large clients first",
+     "only on request",
+     "after execution"
+    ],
+    "a": 0,
+    "why": "Fairness."
+   },
+   {
+    "q": "A client wants high risk but cannot bear it:",
+    "opts": [
+     "do not recommend it",
+     "recommend it",
+     "their choice alone",
+     "irrelevant"
+    ],
+    "a": 0,
+    "why": "Capacity."
+   },
+   {
+    "q": "Showing only the best period is:",
+    "opts": [
+     "misleading",
+     "allowed",
+     "legitimate marketing",
+     "required"
+    ],
+    "a": 0,
+    "why": "Cherry-picking."
+   },
+   {
+    "q": "Confidentiality lifts:",
+    "opts": [
+     "by consent, law, self-defence or preventing a crime",
+     "on any request",
+     "for the employer interest",
+     "never"
+    ],
+    "a": 0,
+    "why": "Four doors."
+   },
+   {
+    "q": "On conflict, the client interest:",
+    "opts": [
+     "comes before the member and employer",
+     "comes after the employer",
+     "depends on fees",
+     "depends on size"
+    ],
+    "a": 0,
+    "why": "Loyalty."
+   },
+   {
+    "q": "Omitting fees from performance is:",
+    "opts": [
+     "misleading",
+     "allowed",
+     "a detail",
+     "banned only for banks"
+    ],
+    "a": 0,
+    "why": "Material."
+   },
+   {
+    "q": "Preferring one client with information:",
+    "opts": [
+     "breaches fair dealing",
+     "is fine for large clients",
+     "is fine with consent",
+     "unrelated"
+    ],
+    "a": 0,
+    "why": "Fairness."
+   },
+   {
+    "q": "Client data is used:",
+    "opts": [
+     "only for the agreed purpose",
+     "for any useful purpose",
+     "for marketing always",
+     "without limit"
+    ],
+    "a": 0,
+    "why": "Purpose."
+   }
+  ]
+ }
+}

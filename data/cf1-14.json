@@ -1,0 +1,700 @@
+{
+ "slug": "cf1-14",
+ "crumb_ar": "المستوى الأول · الأخلاقيات",
+ "crumb_en": "Level I · Ethics",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المعرفة بالقانون",
+   "Knowledge of the law"
+  ],
+  [
+   "الاستقلالية والموضوعية",
+   "Independence and objectivity"
+  ],
+  [
+   "عدم التضليل والسلوك غير المهني",
+   "Misrepresentation and misconduct"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المعيار الأول «المهنية» هو باب المدونة: يعالج المعرفة بالقانون، والاستقلالية والموضوعية، وعدم التضليل، والسلوك غير المهني. وهو أكثر معيار يُختبر في المستوى الأول لأنه يظهر في كل موقف عملي."
+    },
+    {
+     "type": "p",
+     "t": "والفكرة الجامعة: العضو مسؤول عن معرفة القواعد التي تحكم عمله، وعن حماية موضوعية رأيه، وعن صدق كل ما يقوله أو يتركه يُفهم خطأً."
+    },
+    {
+     "type": "note",
+     "t": "أربعة أجزاء: القانون، الاستقلالية، عدم التضليل، السلوك غير المهني. أي حالة ستقع في أحدها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Standard I, Professionalism, covers knowledge of the law, independence and objectivity, misrepresentation and misconduct, and it appears in almost every practical scenario."
+    },
+    {
+     "type": "note",
+     "t": "Law, independence, misrepresentation, misconduct."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعرفة بالقانون",
+   "h_en": "Knowledge of the law",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العضو يجب أن يعرف القواعد المنطبقة على نشاطه، وأن يلتزم بالأشد صرامة بين القانون والمعيار عندما يختلفان، وألا يشارك عمدًا أو يساعد في مخالفة."
+    },
+    {
+     "type": "table",
+     "title": "الحالة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "السلوك المطلوب",
+       "ملاحظة"
+      ],
+      [
+       "قانون أشد من المعيار",
+       "يُتبع الأشد",
+       "القاعدة الحاكمة"
+      ],
+      [
+       "معيار أشد من القانون",
+       "يُتبع المعيار",
+       "التزام مهني"
+      ],
+      [
+       "شك في وجود مخالفة",
+       "استشارة قانونية",
+       "لا تجاهل"
+      ],
+      [
+       "مخالفة من زميل",
+       "الرفع داخليًا ثم خارجيًا",
+       "تدرج"
+      ],
+      [
+       "مخالفة جسيمة",
+       "الانفصال عن النشاط",
+       "آخر الحلول"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولا يُشترط اليقين القانوني: يكفي علم أو شك معقول يوجب التحقق. والتجاهل المتعمد للتحقق مخالفة بذاته."
+    },
+    {
+     "type": "note",
+     "t": "«لا أعرف القانون» ليست دفاعًا: المعيار يفرض المعرفة والتحقق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A member must know the rules governing the activity, follow the stricter of law and standard, and not knowingly participate in a violation."
+    },
+    {
+     "type": "table",
+     "title": "Case",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Required conduct",
+       "Note"
+      ],
+      [
+       "Law stricter",
+       "Follow the stricter",
+       "The governing rule"
+      ],
+      [
+       "Standard stricter",
+       "Follow the standard",
+       "Professional duty"
+      ],
+      [
+       "Doubt about a breach",
+       "Seek legal advice",
+       "No ignoring"
+      ],
+      [
+       "A colleague breach",
+       "Escalate internally then externally",
+       "Graduated"
+      ],
+      [
+       "Serious breach",
+       "Dissociate",
+       "The last step"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "I did not know the law is no defence."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاستقلالية والموضوعية",
+   "h_en": "Independence and objectivity",
+   "ar": [
+    {
+     "type": "p",
+     "t": "يجب ألا يقبل العضو هدايا أو مزايا أو ضغوطًا تُضعف موضوعية رأيه، وأن يفصل بين رأيه المهني ومصالح جهة أخرى. والاستقلالية في التحليل تعني عدم الخضوع لجهة تُصدر التوصية."
+    },
+    {
+     "type": "table",
+     "title": "الموقف",
+     "head": "",
+     "rows": [
+      [
+       "الموقف",
+       "الحكم",
+       "ملاحظة"
+      ],
+      [
+       "هدية رمزية معتادة",
+       "مقبولة بشروط",
+       "لا تأثير"
+      ],
+      [
+       "رحلة مدفوعة من مُصدِر",
+       "مرفوضة",
+       "تؤثر على الرأي"
+      ],
+      [
+       "ضغط من مدير",
+       "يُقاوم ويُوثق",
+       "الموضوعية أولًا"
+      ],
+      [
+       "مصلحة شخصية في ورقة",
+       "إفصاح أو تنحٍ",
+       "تعارض"
+      ],
+      [
+       "توصية لصالح بنك مستثمر",
+       "مرفوضة",
+       "ضغط تجاري"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والمعيار لا يمنع كل هدية: يمنع ما يُضعف الموضوعية أو يبدو كذلك لعاقل. ومعيار المظهر مهم لأن الثقة رأس مال المهنة."
+    },
+    {
+     "type": "note",
+     "t": "لا تُقاس الهدية بقيمتها وحدها، بل بأثرها وبما يظهر للمراقب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A member must not accept gifts, benefits or pressure that weaken objectivity, and must separate professional judgment from another party interest."
+    },
+    {
+     "type": "table",
+     "title": "Situation",
+     "head": "",
+     "rows": [
+      [
+       "Situation",
+       "Judgment",
+       "Note"
+      ],
+      [
+       "A customary token gift",
+       "Acceptable on conditions",
+       "No influence"
+      ],
+      [
+       "An issuer-paid trip",
+       "Not acceptable",
+       "Influences the view"
+      ],
+      [
+       "Pressure from a manager",
+       "Resist and document",
+       "Objectivity first"
+      ],
+      [
+       "Personal holding in a stock",
+       "Disclose or recuse",
+       "Conflict"
+      ],
+      [
+       "A call favouring a client bank",
+       "Not acceptable",
+       "Commercial pressure"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Appearance matters as much as fact."
+    }
+   ]
+  },
+  {
+   "h_ar": "عدم التضليل والسلوك غير المهني",
+   "h_en": "Misrepresentation and misconduct",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عدم التضليل يشمل ضمان الأداء، والادعاء الكاذب بالشهادة، والاستشهاد بنتائج غير ممثلة، والاستلال (وهو نقل عمل الغير دون إسناد). والسلوك غير المهني يشمل الإخلال بالثقة والكفاءة."
+    },
+    {
+     "type": "table",
+     "title": "الصورة",
+     "head": "",
+     "rows": [
+      [
+       "الصورة",
+       "المخالفة",
+       "ملاحظة"
+      ],
+      [
+       "ضمان عائد",
+       "تضليل",
+       "ممنوع"
+      ],
+      [
+       "اقتباس بلا إسناد",
+       "استلال",
+       "إسناد واجب"
+      ],
+      [
+       "نتائج انتقائية",
+       "تضليل",
+       "عرض كامل"
+      ],
+      [
+       "وصف خبرة غير دقيقة",
+       "تضليل",
+       "دقة"
+      ],
+      [
+       "إهمال جسيم",
+       "سلوك غير مهني",
+       "كفاءة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الاستلال (plagiarism) مخالفة صريحة في المدونة: النقل بلا إسناد يُسأل عنه في المستوى الأول."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Misrepresentation covers guaranteeing performance, false claims of credentials, selective presentation and plagiarism; misconduct covers conduct damaging trust or competence."
+    },
+    {
+     "type": "table",
+     "title": "Form",
+     "head": "",
+     "rows": [
+      [
+       "Form",
+       "Breach",
+       "Note"
+      ],
+      [
+       "Guaranteeing returns",
+       "Misrepresentation",
+       "Prohibited"
+      ],
+      [
+       "Quoting without attribution",
+       "Plagiarism",
+       "Attribute"
+      ],
+      [
+       "Selective results",
+       "Misrepresentation",
+       "Present fully"
+      ],
+      [
+       "Inaccurate experience",
+       "Misrepresentation",
+       "Accuracy"
+      ],
+      [
+       "Gross negligence",
+       "Misconduct",
+       "Competence"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Plagiarism is an explicit breach."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "نقاط",
+     "lines": ""
+    },
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "«القانون يسمح» يكفي",
+       "الأشد بين القانون والمعيار"
+      ],
+      [
+       "الهدية الصغيرة لا تُسأل",
+       "تُقاس بالأثر والمظهر"
+      ],
+      [
+       "الاستلال مقبول في العمل الداخلي",
+       "الإسناد واجب"
+      ],
+      [
+       "الشك لا يُلزم بشيء",
+       "الشك المعقول يوجب التحقق"
+      ],
+      [
+       "التوصية للعميل تبرر الضغط",
+       "الموضوعية لا تُساوم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "راجع كل خطأ شائع مرة: هذه أكثر ما يخسر فيه الممتحن درجات في الأخلاقيات."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "The law allows it, so it is fine",
+       "Follow the stricter of law and standard"
+      ],
+      [
+       "A small gift is not an issue",
+       "Judge by effect and appearance"
+      ],
+      [
+       "Quoting internally is fine",
+       "Attribution is required"
+      ],
+      [
+       "Doubt means nothing",
+       "Reasonable doubt requires checking"
+      ],
+      [
+       "A client instruction justifies pressure",
+       "Objectivity is not negotiable"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Review the common mistakes."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "دليل المعيار الأول: المهنية",
+  "sub": "المستوى الأول · الأخلاقيات — المعيار الأول بأجزائه الأربعة: المعرفة بالقانون، والاستقلالية والموضوعية، وعدم التضليل، والسلوك غير المهني، مع الحالات والحدود والأخطاء الشائعة.",
+  "tree": [
+   {
+    "t": "القانون",
+    "kids": [
+     "المعرفة",
+     "الأشد",
+     "التحقق"
+    ]
+   },
+   {
+    "t": "الاستقلالية",
+    "kids": [
+     "الهدايا",
+     "الضغط",
+     "المصلحة"
+    ]
+   },
+   {
+    "t": "التضليل",
+    "kids": [
+     "ضمان",
+     "استلال",
+     "انتقاء"
+    ]
+   },
+   {
+    "t": "السلوك",
+    "kids": [
+     "الثقة",
+     "الكفاءة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "إذا كان القانون أشد من المعيار:",
+    "opts": [
+     "يُتبع الأشد",
+     "يُتبع المعيار",
+     "يُتبع الأسهل",
+     "يُترك النشاط"
+    ],
+    "a": 0,
+    "why": "الأشد هو القاعدة."
+   },
+   {
+    "q": "هدية من مُصدِر قد تؤثر على الرأي:",
+    "opts": [
+     "يجب رفضها",
+     "مقبولة دائمًا",
+     "تُقبل مع الإفصاح فقط",
+     "خاصة بالإدارة"
+    ],
+    "a": 0,
+    "why": "الموضوعية."
+   },
+   {
+    "q": "ضمان عائد استثمار:",
+    "opts": [
+     "تضليل ممنوع",
+     "مسموح بشروط",
+     "مسموح للعملاء الكبار",
+     "غير منظم"
+    ],
+    "a": 0,
+    "why": "ممنوع."
+   },
+   {
+    "q": "نقل عمل الغير دون إسناد:",
+    "opts": [
+     "استلال ومخالفة",
+     "مسموح",
+     "مسموح داخليًا",
+     "غير مهم"
+    ],
+    "a": 0,
+    "why": "استلال."
+   },
+   {
+    "q": "الشك المعقول في وجود مخالفة:",
+    "opts": [
+     "يوجب التحقق",
+     "لا يوجب شيئًا",
+     "يوجب الانفصال فورًا",
+     "يوجب الصمت"
+    ],
+    "a": 0,
+    "why": "تحقق."
+   },
+   {
+    "q": "مخالفة يرتكبها زميل:",
+    "opts": [
+     "الرفع داخليًا ثم التصعيد",
+     "تجاهلها",
+     "إبلاغ الصحافة فورًا",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "تدرج."
+   },
+   {
+    "q": "عرض نتائج انتقائية:",
+    "opts": [
+     "تضليل",
+     "مسموح بشرط",
+     "تحسين تسويقي",
+     "لا علاقة"
+    ],
+    "a": 0,
+    "why": "تضليل."
+   },
+   {
+    "q": "الاستقلالية في التحليل تعني:",
+    "opts": [
+     "عدم الخضوع لضغط جهة تُصدر التوصية",
+     "الاستقلال المالي فقط",
+     "عدم التحدث للعملاء",
+     "العمل منفردًا"
+    ],
+    "a": 0,
+    "why": "موضوعية."
+   }
+  ]
+ },
+ "en": {
+  "title": "Guidance for Standard I: Professionalism",
+  "sub": "Level I, ethics - Standard I in its four parts: knowledge of the law, independence and objectivity, misrepresentation, and misconduct, with cases, limits and common mistakes.",
+  "tree": [
+   {
+    "t": "Law",
+    "kids": [
+     "Knowledge",
+     "Stricter",
+     "Verify"
+    ]
+   },
+   {
+    "t": "Independence",
+    "kids": [
+     "Gifts",
+     "Pressure",
+     "Interest"
+    ]
+   },
+   {
+    "t": "Misrepresentation",
+    "kids": [
+     "Guarantee",
+     "Plagiarism",
+     "Selection"
+    ]
+   },
+   {
+    "t": "Conduct",
+    "kids": [
+     "Trust",
+     "Competence"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "If the law is stricter than the standard:",
+    "opts": [
+     "follow the stricter",
+     "follow the standard",
+     "follow the easier",
+     "stop working"
+    ],
+    "a": 0,
+    "why": "Stricter governs."
+   },
+   {
+    "q": "A gift from an issuer that may affect the view:",
+    "opts": [
+     "must be refused",
+     "always acceptable",
+     "acceptable with disclosure only",
+     "a management matter"
+    ],
+    "a": 0,
+    "why": "Objectivity."
+   },
+   {
+    "q": "Guaranteeing an investment return is:",
+    "opts": [
+     "prohibited misrepresentation",
+     "allowed on conditions",
+     "allowed for large clients",
+     "unregulated"
+    ],
+    "a": 0,
+    "why": "Prohibited."
+   },
+   {
+    "q": "Using another work without attribution is:",
+    "opts": [
+     "plagiarism and a breach",
+     "acceptable",
+     "fine internally",
+     "irrelevant"
+    ],
+    "a": 0,
+    "why": "Plagiarism."
+   },
+   {
+    "q": "Reasonable doubt about a breach:",
+    "opts": [
+     "requires checking",
+     "requires nothing",
+     "requires immediate dissociation",
+     "requires silence"
+    ],
+    "a": 0,
+    "why": "Verify."
+   },
+   {
+    "q": "A colleague breach:",
+    "opts": [
+     "escalate internally then up",
+     "ignore",
+     "go to the press at once",
+     "do nothing"
+    ],
+    "a": 0,
+    "why": "Graduated."
+   },
+   {
+    "q": "Selective presentation of results is:",
+    "opts": [
+     "misrepresentation",
+     "allowed with a condition",
+     "marketing polish",
+     "unrelated"
+    ],
+    "a": 0,
+    "why": "Misrepresentation."
+   },
+   {
+    "q": "Independence in analysis means:",
+    "opts": [
+     "no submission to pressure from a recommending party",
+     "financial independence only",
+     "not talking to clients",
+     "working alone"
+    ],
+    "a": 0,
+    "why": "Objectivity."
+   }
+  ]
+ }
+}
