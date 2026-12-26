@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cfa.itqan-ifrs.com/sitemap.xml
