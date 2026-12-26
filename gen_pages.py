@@ -22,19 +22,26 @@ def gen_index():
     pub = sum(1 for p in PARTS for s in p['sections'] for t in s['topics'] if published(t[0]))
     body = []
     body.append('<h1><span class="ar">إتقان CFA · FMVA — المحلل المالي المعتمد والنمذجة المالية بالعربي</span><span class="en">Itqan CFA · FMVA — the CFA charter and financial modeling, explained properly</span></h1>')
-    body.append('<p class="sub"><span class="ar">شرح مفصّل لكل موضوع في مستويات CFA الثلاثة وفي قسم FMVA: حالات عملية بالأرقام، أسئلة بإجابات مشروحة، قواعد وملخصات وملف PDF لكل موضوع. المحتوى من تأليفنا ومبني على المهارات التي يغطيها المنهجان، وليس منقولًا من مواد محمية الحقوق.</span>'
-                '<span class="en">Detailed coverage of every topic across the three CFA levels and the FMVA section: numeric practice cases, questions with explained answers, rules, summaries and a PDF per topic. Original content built on the skills both syllabi cover; no copyrighted materials reproduced.</span></p>')
-    body.append('<div class="chips"><a class="chip" href="part1.html"><span class="ar">ابدأ الجزء الأول</span><span class="en">Start Part 1</span></a>'
-                '<a class="chip" href="part2.html"><span class="ar">ابدأ الجزء الثاني</span><span class="en">Start Part 2</span></a>'
-                '<a class="chip" href="part3.html"><span class="ar">ابدأ الجزء الثالث</span><span class="en">Start Part 3</span></a>'
-                '<a class="chip" href="part4.html"><span class="ar">قسم FMVA — النمذجة المالية والتقييم</span><span class="en">FMVA section — financial modeling and valuation</span></a>'
-                '<a class="chip" href="plan.html"><span class="ar">خطة مذاكرة ١٠ أسابيع</span><span class="en">10-week study plan</span></a>'
-                '<a class="chip" href="exams.html"><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></a></div>')
-    body.append('<section class="sec"><h2><span class="ar">الأجزاء الثلاثة</span><span class="en">The three parts</span></h2><div class="grid">')
+    body.append('<p class="sub"><span class="ar">شرح مفصّل لمواضيع CFA: حالات عملية بالأرقام، أسئلة بإجابات مشروحة، قواعد وملخصات وملف PDF لكل موضوع. المحتوى من تأليفنا ومبني على المهارات التي يغطيها المنهج الرسمي، وليس منقولًا من مواد محمية الحقوق.</span>'
+                '<span class="en">Detailed CFA topic coverage: numeric practice cases, questions with explained answers, rules, summaries and a PDF per topic. Original content built on the skills the official curriculum covers; no copyrighted materials reproduced.</span></p>')
+    _chips = []
+    for _p in PARTS:
+        if any(published(t0[0]) for s0 in _p['sections'] for t0 in s0['topics']):
+            _ar = 'ابدأ الجزء الأول' if _p['n'] == 1 else ('قسم FMVA — النمذجة المالية والتقييم' if _p['n'] == 4 else 'ابدأ الجزء %s' % ('الثاني' if _p['n'] == 2 else 'الثالث'))
+            _en = 'Start Part %d' % _p['n'] if _p['n'] != 4 else 'FMVA section — financial modeling and valuation'
+            _chips.append('<a class="chip" href="part%d.html"><span class="ar">%s</span><span class="en">%s</span></a>' % (_p['n'], _ar, _en))
+    _chips.append('<a class="chip" href="plan.html"><span class="ar">خطة مذاكرة ١٢ أسبوعًا</span><span class="en">12-week study plan</span></a>')
+    _chips.append('<a class="chip" href="exams.html"><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></a>')
+    body.append('<div class="chips">%s</div>' % ''.join(_chips))
+    body.append('<section class="sec"><h2><span class="ar">الأجزاء</span><span class="en">The parts</span></h2><div class="grid">')
     for p in PARTS:
-        body.append(card('الجزء %d' % p['n'], 'Part %d' % p['n'], 'part%d.html' % p['n'],
+        if not any(published(t0[0]) for s0 in p['sections'] for t0 in s0['topics']):
+            continue
+        _lbl_ar = 'قسم FMVA' if p['n'] == 4 else 'الجزء %d' % p['n']
+        _lbl_en = 'FMVA section' if p['n'] == 4 else 'Part %d' % p['n']
+        body.append(card(_lbl_ar, _lbl_en, 'part%d.html' % p['n'],
                          p['ar'].split(': ', 1)[1], p['en'].split(': ', 1)[1]))
-    body.append('</div><p class="fine"><span class="ar">%s موضوعًا في المنهج · %s منشور حتى الآن، والباقي بيتنزّل على دفعات.</span><span class="en">%d topics in the outline · %d published so far, the rest arriving in batches.</span></p></section>' % (ad(total), ad(pub), total, pub))
+    body.append('</div><p class="fine"><span class="ar">%s موضوعًا مشروحًا حتى الآن، كل موضوع بصفحة كاملة وملف PDF.</span><span class="en">%d topics explained so far, each with a full page and a PDF.</span></p></section>' % (ad(pub), pub))
     body.append('<section class="sec"><h2><span class="ar">كل موضوع فيه إيه</span><span class="en">What every topic contains</span></h2><div class="grid">')
     for a, e, d_ar, d_en in [
         ('شجرة الفهم', 'Understanding tree', 'خريطة الموضوع كاملة قبل أي تفصيل', 'The whole topic mapped before the detail'),
@@ -146,7 +153,7 @@ def gen_misc():
     open(os.path.join(ROOT, 'assets', 'logo.svg'), 'w', encoding='utf-8').write(logo)
     open(os.path.join(ROOT, 'CNAME'), 'w').write('cfa.itqan-ifrs.com\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' % SITE)
-    urls = ['/', '/part1.html', '/part2.html', '/part3.html', '/part4.html', '/plan.html', '/exams.html']
+    urls = ['/'] + ['/part%d.html' % p['n'] for p in PARTS if any(published(t0[0]) for s0 in p['sections'] for t0 in s0['topics'])] + ['/plan.html', '/exams.html']
     for p in PARTS:
         for s in p['sections']:
             for t in s['topics']:
@@ -164,5 +171,10 @@ def gen_misc():
 
 if __name__ == '__main__':
     gen_index()
-    for p in PARTS: gen_part(p)
+    for p in PARTS:
+        if any(published(t0[0]) for s0 in p['sections'] for t0 in s0['topics']):
+            gen_part(p)
+        else:
+            f = os.path.join(ROOT, 'part%d.html' % p['n'])
+            if os.path.exists(f): os.remove(f); print('part%d.html hidden (no published topics)' % p['n'])
     gen_plan(); gen_exams(); gen_misc()

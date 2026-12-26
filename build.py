@@ -21,10 +21,7 @@ HEAD = '''<!doctype html>
 <header class="top"><div class="nav">
 <a class="brand" href="index.html"><img src="assets/logo.svg" alt="CFA · FMVA"><span class="ar">إتقان CFA · FMVA</span><span class="en">Itqan CFA · FMVA</span></a>
 <span class="sp"></span>
-<a class="l" href="part1.html"><span class="ar">الجزء الأول</span><span class="en">Part 1</span></a>
-<a class="l" href="part2.html"><span class="ar">الجزء الثاني</span><span class="en">Part 2</span></a>
-<a class="l" href="part3.html"><span class="ar">الجزء الثالث</span><span class="en">Part 3</span></a>
-<a class="l" href="part4.html"><span class="ar">FMVA</span><span class="en">FMVA</span></a>
+__NAVLINKS__
 <a class="l" href="plan.html"><span class="ar">خطة المذاكرة</span><span class="en">Study plan</span></a>
 <a class="l" href="exams.html"><span class="ar">الامتحان</span><span class="en">Exam</span></a>
 <button class="lang" id="lg" type="button">English</button>
@@ -35,7 +32,7 @@ HEAD = '''<!doctype html>
 FOOT = '''</main>
 <footer><div class="in">
 <p><b><span class="ar">إتقان CFA · FMVA</span><span class="en">Itqan CFA · FMVA</span></b> — <span class="ar">موقع مجاني لدراسة شهادة المحلل المالي المعتمد CFA: شرح، حالات عملية، أسئلة مشروحة، وامتحانات.</span><span class="en">A free CFA study site: explanations, practice cases, explained questions and mock exams.</span></p>
-<p style="margin:0 0 10px;display:flex;gap:14px;flex-wrap:wrap"><a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a><a href="part1.html"><span class="ar">الجزء الأول</span><span class="en">Part 1</span></a><a href="part2.html"><span class="ar">الجزء الثاني</span><span class="en">Part 2</span></a><a href="part3.html"><span class="ar">الجزء الثالث</span><span class="en">Part 3</span></a><a href="part4.html"><span class="ar">FMVA — النمذجة والتقييم</span><span class="en">FMVA — modeling and valuation</span></a><a href="plan.html"><span class="ar">خطة المذاكرة</span><span class="en">Study plan</span></a><a href="exams.html"><span class="ar">الامتحان</span><span class="en">Exam</span></a></p>
+__FOOTLINKS__
 <p style="margin:0 0 10px;display:flex;gap:14px;flex-wrap:wrap"><a href="https://sites.itqan-ifrs.com">كل المواقع</a><a href="https://itqan-ifrs.com">IFRS</a><a href="https://zomala.itqan-ifrs.com">SOCPA</a><a href="https://cia.itqan-ifrs.com">CIA</a><a href="https://cma.itqan-ifrs.com">CMA</a><a href="https://cpa.itqan-ifrs.com">CPA</a><a href="https://cfa.itqan-ifrs.com">CFA</a><a href="https://esaa.itqan-ifrs.com">ESAA</a><a href="https://quiz.itqan-ifrs.com">Quiz</a><a href="https://itqan-ifrs.com">IFRS</a></p>
 <p class="fine"><span class="ar">من إعداد <a href="index.html" style="color:inherit;text-decoration:underline">إتقان CFA · FMVA</a> — المحاسب: السيد إبراهيم. المحتوى من تأليفنا ومبني على منهج CFA الرسمي الصادر عن CFA Institute، وليس منقولًا من مواد محمية الحقوق.</span><span class="en">Prepared by <a href="index.html" style="color:inherit;text-decoration:underline">Itqan CFA · FMVA</a> — Accountant: Elsayed Ibrahim. Original content built on the official CFA Institute curriculum; no copyrighted materials reproduced.</span></p>
 </div></footer>
@@ -59,9 +56,39 @@ FOOT = '''</main>
 </body></html>
 '''
 
+
+PART_META = [(1, 'الجزء الأول', 'Part 1'), (2, 'الجزء الثاني', 'Part 2'),
+             (3, 'الجزء الثالث', 'Part 3'), (4, 'FMVA — النمذجة والتقييم', 'FMVA — modeling and valuation')]
+
+def live_parts():
+    """الأجزاء التي عندها موضوع منشور واحد على الأقل — الباقي لا يُعرض للزائر."""
+    return [n for n, _, _ in PART_META if os.path.exists(os.path.join(ROOT, 'part%d.html' % n))]
+
+def nav_links():
+    out = []
+    for n, ar, en in PART_META:
+        if n in live_parts():
+            short_ar = 'FMVA' if n == 4 else ar
+            short_en = 'FMVA' if n == 4 else en
+            out.append('<a class="l" href="part%d.html"><span class="ar">%s</span><span class="en">%s</span></a>' % (n, short_ar, short_en))
+    out.append('<a class="l" href="plan.html"><span class="ar">خطة المذاكرة</span><span class="en">Study plan</span></a>')
+    out.append('<a class="l" href="exams.html"><span class="ar">الامتحان</span><span class="en">Exam</span></a>')
+    return '\n'.join(out)
+
+def foot_links():
+    out = ['<a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>']
+    for n, ar, en in PART_META:
+        if n in live_parts():
+            out.append('<a href="part%d.html"><span class="ar">%s</span><span class="en">%s</span></a>' % (n, ar, en))
+    out.append('<a href="plan.html"><span class="ar">خطة المذاكرة</span><span class="en">Study plan</span></a>')
+    out.append('<a href="exams.html"><span class="ar">الامتحان</span><span class="en">Exam</span></a>')
+    return '<p style="margin:0 0 10px;display:flex;gap:14px;flex-wrap:wrap">%s</p>' % ''.join(out)
+
 def page(title, desc, url, body):
-    return (HEAD.replace('__TITLE__', esc(title)).replace('__DESC__', esc(desc)).replace('__URL__', url)
-            + body + FOOT)
+    head = (HEAD.replace('__TITLE__', esc(title)).replace('__DESC__', esc(desc))
+            .replace('__URL__', url).replace('__NAVLINKS__', nav_links()))
+    foot = FOOT.replace('__FOOTLINKS__', foot_links())
+    return head + body + foot
 
 def block(b, lang):
     t = b.get('type')
