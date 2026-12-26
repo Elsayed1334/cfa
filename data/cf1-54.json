@@ -1,0 +1,531 @@
+{
+ "slug": "cf1-54",
+ "crumb_ar": "المستوى الأول · الدخل الثابت",
+ "crumb_en": "Level I · Fixed income",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الدرجات والفرق بينها",
+   "Rating scales"
+  ],
+  [
+   "مقاييس الائتمان",
+   "Credit metrics"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تحليل الائتمان يجيب: هل يستطيع المُصدر سداد الفائدة والأصل في مواعيدها؟ والأدوات: التدفق النقدي، والرفع، والتغطية، وجودة الأصول، وبيئة الأعمال."
+    },
+    {
+     "type": "p",
+     "t": "والتصنيف الائتماني رأي وكالة في هذه القدرة، لا ضمان. والدرجات العليا (AAA إلى BBB) تُسمى استثمارية، وما دونها مضاربة."
+    },
+    {
+     "type": "note",
+     "t": "التصنيف يتغير مع تغير الأساس، والاعتماد عليه وحده لا يكفي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Credit analysis asks whether the issuer can pay coupons and principal on time, using cash flow, leverage, coverage and asset quality."
+    },
+    {
+     "type": "note",
+     "t": "A rating is an opinion, not a guarantee."
+    }
+   ]
+  },
+  {
+   "h_ar": "الدرجات والفرق بينها",
+   "h_en": "Rating scales",
+   "ar": [
+    {
+     "type": "table",
+     "title": "التصنيف",
+     "head": "",
+     "rows": [
+      [
+       "الفئة",
+       "أمثلة",
+       "الوصف"
+      ],
+      [
+       "استثماري",
+       "AAA إلى BBB",
+       "قدرة سداد قوية"
+      ],
+      [
+       "مضاربة",
+       "BB إلى B",
+       "حساسية للظروف"
+      ],
+      [
+       "متعثر",
+       "CCC وأقل",
+       "خطر مرتفع"
+      ],
+      [
+       "عائد مرتفع",
+       "أقل من استثماري",
+       "عائد أعلى"
+      ],
+      [
+       "بلا تصنيف",
+       "—",
+       "مخاطرة غير مقاسة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الفرق بين الفئتين ليس شكليًا: كثير من المستثمرين المؤسسيين لا يستطيعون حيازة غير الاستثماري."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Category",
+     "head": "",
+     "rows": [
+      [
+       "Category",
+       "Examples",
+       "Description"
+      ],
+      [
+       "Investment grade",
+       "AAA to BBB",
+       "Strong capacity"
+      ],
+      [
+       "Speculative",
+       "BB to B",
+       "Sensitive to conditions"
+      ],
+      [
+       "Distressed",
+       "CCC and below",
+       "High risk"
+      ],
+      [
+       "High yield",
+       "Below investment grade",
+       "Higher yield"
+      ],
+      [
+       "Unrated",
+       "-",
+       "Unmeasured risk"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Many institutions cannot hold below investment grade."
+    }
+   ]
+  },
+  {
+   "h_ar": "مقاييس الائتمان",
+   "h_en": "Credit metrics",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "النسب",
+     "lines": [
+      [
+       "الرفع = الدين ÷ EBITDA",
+       "قدرة السداد"
+      ],
+      [
+       "التغطية = EBITDA ÷ الفائدة",
+       "خدمة الدين"
+      ],
+      [
+       "التدفق الحر ÷ الدين",
+       "مرونة"
+      ],
+      [
+       "مثال: EBITDA ١٠٠ والفائدة ٢٥ ⇒ تغطية ٤×",
+       "مثال"
+      ],
+      [
+       "مثال: دين ٣٠٠ وEBITDA ١٠٠ ⇒ رفع ٣×",
+       "مثال"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الأمثلة محسوبة: ١٠٠÷٢٥ = ٤، و٣٠٠÷١٠٠ = ٣."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Metrics",
+     "lines": [
+      [
+       "Leverage = debt / EBITDA",
+       "Capacity"
+      ],
+      [
+       "Coverage = EBITDA / interest",
+       "Debt service"
+      ],
+      [
+       "Free cash flow / debt",
+       "Flexibility"
+      ],
+      [
+       "Example: EBITDA 100 and interest 25 gives 4x coverage",
+       "Example"
+      ],
+      [
+       "Example: debt 300 with EBITDA 100 is 3x leverage",
+       "Example"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "100/25 = 4x and 300/100 = 3x."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "التصنيف ضمان",
+       "رأي"
+      ],
+      [
+       "عائد أعلى = أمان أعلى",
+       "مخاطرة أعلى"
+      ],
+      [
+       "التغطية = الرفع",
+       "مقياسان مختلفان"
+      ],
+      [
+       "التصنيف ثابت",
+       "يتغير"
+      ],
+      [
+       "كل السندات قابلة للحيازة",
+       "قيود مؤسسية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "A rating is a guarantee",
+       "It is an opinion"
+      ],
+      [
+       "Higher yield means safer",
+       "Riskier"
+      ],
+      [
+       "Coverage is leverage",
+       "Different metrics"
+      ],
+      [
+       "Ratings are fixed",
+       "They change"
+      ],
+      [
+       "All bonds are holdable",
+       "Institutional limits apply"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تحليل الائتمان والتصنيفات",
+  "sub": "المستوى الأول · الدخل الثابت — القدرة على السداد، وفئات التصنيف (استثماري ومضاربة ومتعثر)، ومقاييس الرفع والتغطية.",
+  "tree": [
+   {
+    "t": "تحليل",
+    "kids": [
+     "تدفق نقدي",
+     "رفع",
+     "تغطية"
+    ]
+   },
+   {
+    "t": "تصنيف",
+    "kids": [
+     "استثماري",
+     "مضاربة",
+     "متعثر"
+    ]
+   },
+   {
+    "t": "مقاييس",
+    "kids": [
+     "EBITDA/فائدة",
+     "دين/EBITDA"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "التصنيف الاستثماري يبدأ من:",
+    "opts": [
+     "BBB وأعلى",
+     "BB وأعلى",
+     "B وأعلى",
+     "CCC"
+    ],
+    "a": 0,
+    "why": "فئة."
+   },
+   {
+    "q": "EBITDA ١٠٠ والفائدة ٢٥ ⇒ التغطية:",
+    "opts": [
+     "٤×",
+     "٢٥×",
+     "١٠٠×",
+     "٠٫٢٥×"
+    ],
+    "a": 0,
+    "why": "١٠٠÷٢٥."
+   },
+   {
+    "q": "دين ٣٠٠ وEBITDA ١٠٠ ⇒ الرفع:",
+    "opts": [
+     "٣×",
+     "٣٠٠×",
+     "١٠٠×",
+     "٠٫٣×"
+    ],
+    "a": 0,
+    "why": "٣٠٠÷١٠٠."
+   },
+   {
+    "q": "عائد أعلى يعني عادة:",
+    "opts": [
+     "مخاطرة أعلى",
+     "أمانًا أعلى",
+     "لا علاقة",
+     "ضمانًا"
+    ],
+    "a": 0,
+    "why": "تسعير."
+   },
+   {
+    "q": "التصنيف:",
+    "opts": [
+     "رأي لا ضمان",
+     "ضمان",
+     "قانون",
+     "تقييم سعري"
+    ],
+    "a": 0,
+    "why": "رأي."
+   },
+   {
+    "q": "الرفع يقيس:",
+    "opts": [
+     "الدين نسبةً إلى EBITDA",
+     "الفائدة ÷ الدين",
+     "السعر ÷ الأصل",
+     "الكوبون"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "فئة المضاربة:",
+    "opts": [
+     "BB إلى B",
+     "AAA",
+     "BBB",
+     "بلا تصنيف"
+    ],
+    "a": 0,
+    "why": "فئة."
+   },
+   {
+    "q": "التصنيف مع الزمن:",
+    "opts": [
+     "يتغير",
+     "ثابت",
+     "يصبح ضمانًا",
+     "يُلغى دائمًا"
+    ],
+    "a": 0,
+    "why": "ديناميكي."
+   }
+  ]
+ },
+ "en": {
+  "title": "Credit analysis and ratings",
+  "sub": "Level I, fixed income - capacity to pay, rating categories (investment grade, speculative, distressed), and leverage and coverage metrics.",
+  "tree": [
+   {
+    "t": "Analysis",
+    "kids": [
+     "Cash flow",
+     "Leverage",
+     "Coverage"
+    ]
+   },
+   {
+    "t": "Ratings",
+    "kids": [
+     "Investment grade",
+     "Speculative",
+     "Distressed"
+    ]
+   },
+   {
+    "t": "Metrics",
+    "kids": [
+     "EBITDA/interest",
+     "Debt/EBITDA"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Investment grade starts at:",
+    "opts": [
+     "BBB and above",
+     "BB and above",
+     "B and above",
+     "CCC"
+    ],
+    "a": 0,
+    "why": "Category."
+   },
+   {
+    "q": "EBITDA 100 with interest 25 gives coverage of:",
+    "opts": [
+     "4x",
+     "25x",
+     "100x",
+     "0.25x"
+    ],
+    "a": 0,
+    "why": "100/25."
+   },
+   {
+    "q": "Debt 300 with EBITDA 100 is leverage of:",
+    "opts": [
+     "3x",
+     "300x",
+     "100x",
+     "0.3x"
+    ],
+    "a": 0,
+    "why": "300/100."
+   },
+   {
+    "q": "A higher yield usually means:",
+    "opts": [
+     "higher risk",
+     "more safety",
+     "no relation",
+     "a guarantee"
+    ],
+    "a": 0,
+    "why": "Pricing."
+   },
+   {
+    "q": "A rating is:",
+    "opts": [
+     "an opinion, not a guarantee",
+     "a guarantee",
+     "a law",
+     "a price estimate"
+    ],
+    "a": 0,
+    "why": "Opinion."
+   },
+   {
+    "q": "Leverage measures:",
+    "opts": [
+     "debt relative to EBITDA",
+     "interest / debt",
+     "price / par",
+     "the coupon"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "The speculative category runs:",
+    "opts": [
+     "BB to B",
+     "AAA",
+     "BBB",
+     "unrated"
+    ],
+    "a": 0,
+    "why": "Category."
+   },
+   {
+    "q": "Over time a rating:",
+    "opts": [
+     "changes",
+     "is fixed",
+     "becomes a guarantee",
+     "is always withdrawn"
+    ],
+    "a": 0,
+    "why": "Dynamic."
+   }
+  ]
+ }
+}

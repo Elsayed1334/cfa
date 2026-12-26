@@ -1,0 +1,517 @@
+{
+ "slug": "cf1-53",
+ "crumb_ar": "المستوى الأول · الدخل الثابت",
+ "crumb_en": "Level I · Fixed income",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المعادلة والتفسير",
+   "Formula and interpretation"
+  ],
+  [
+   "ما يحرك المدة",
+   "What drives duration"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المدة (duration) تقيس حساسية سعر السند لتغير صغير في العائد: هي متوسط الوقت المرجّح لاستلام التدفقات. وتُستخدم لتقدير نسبة تغير السعر."
+    },
+    {
+     "type": "p",
+     "t": "والقاعدة: مدة أطول تعني حساسية أعلى. لهذا السند الطويل بلا كوبون هو الأكثر حساسية، والسند قصير الأجل بكوبون مرتفع هو الأقل."
+    },
+    {
+     "type": "note",
+     "t": "المدة ليست الاستحقاق: سند بكوبونات له مدة أقل من استحقاقه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Duration measures a bond price sensitivity to a small yield change, as the weighted average time to cash flows."
+    },
+    {
+     "type": "note",
+     "t": "Duration is not maturity: a coupon bond has a shorter duration."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلة والتفسير",
+   "h_en": "Formula and interpretation",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المدة والتغير السعري",
+     "lines": [
+      [
+       "التغير في السعر ٪ ≈ − المدة × التغير في العائد",
+       "تقريب"
+      ],
+      [
+       "مدة ٥ وتغير عائد ١٪ ⇒ السعر يهبط ~٥٪",
+       "مثال"
+      ],
+      [
+       "مدة ٥ وتغير عائد ٠٫٥٪ ⇒ ~٢٫٥٪",
+       "مثال"
+      ],
+      [
+       "المدة المعدلة = مدة ماكولي ÷ (١ + العائد/عدد الدفعات)",
+       "تعديل"
+      ],
+      [
+       "التحدب يصحح التقريب عند التغيرات الكبيرة",
+       "تحدب"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الأمثلة محسوبة من المعادلة الخطية: ٥ × ١ = ٥٪، و٥ × ٠٫٥ = ٢٫٥٪."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Duration and price change",
+     "lines": [
+      [
+       "Price change % is roughly minus duration x yield change",
+       "Approximation"
+      ],
+      [
+       "Duration 5 with a 1% yield rise cuts the price by about 5%",
+       "Example"
+      ],
+      [
+       "Duration 5 with a 0.5% rise gives about 2.5%",
+       "Example"
+      ],
+      [
+       "Modified duration = Macaulay duration / (1 + yield/periods)",
+       "Adjustment"
+      ],
+      [
+       "Convexity corrects the approximation for large moves",
+       "Convexity"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "5x1 = 5% and 5x0.5 = 2.5%."
+    }
+   ]
+  },
+  {
+   "h_ar": "ما يحرك المدة",
+   "h_en": "What drives duration",
+   "ar": [
+    {
+     "type": "table",
+     "title": "العامل",
+     "head": "",
+     "rows": [
+      [
+       "العامل",
+       "الأثر على المدة"
+      ],
+      [
+       "استحقاق أطول",
+       "مدة أطول"
+      ],
+      [
+       "كوبون أعلى",
+       "مدة أقصر"
+      ],
+      [
+       "عائد أعلى",
+       "مدة أقصر"
+      ],
+      [
+       "سند بلا كوبون",
+       "مدة = الاستحقاق"
+      ],
+      [
+       "سند دائم",
+       "مدة كبيرة جدًا"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ارتفاع العائد يقلل المدة لأن القيمة الحالية للتدفقات البعيدة تنخفض أكثر."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Driver",
+     "head": "",
+     "rows": [
+      [
+       "Driver",
+       "Effect on duration"
+      ],
+      [
+       "Longer maturity",
+       "Longer duration"
+      ],
+      [
+       "Higher coupon",
+       "Shorter duration"
+      ],
+      [
+       "Higher yield",
+       "Shorter duration"
+      ],
+      [
+       "Zero coupon",
+       "Duration equals maturity"
+      ],
+      [
+       "Perpetual",
+       "Very long duration"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A higher yield shortens duration."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "المدة = الاستحقاق",
+       "مدة أقل مع كوبون"
+      ],
+      [
+       "كوبون أعلى ⇒ مدة أطول",
+       "أقصر"
+      ],
+      [
+       "التقريب الخطي دقيق دائمًا",
+       "التحدب يصحح"
+      ],
+      [
+       "المدة تقيس مخاطرة السداد",
+       "مخاطرة السعر"
+      ],
+      [
+       "العائد الأعلى يطيل المدة",
+       "يقصرها"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Duration equals maturity",
+       "Shorter with coupons"
+      ],
+      [
+       "A higher coupon lengthens duration",
+       "It shortens it"
+      ],
+      [
+       "The linear estimate is always exact",
+       "Convexity corrects it"
+      ],
+      [
+       "Duration measures default risk",
+       "It measures price risk"
+      ],
+      [
+       "A higher yield lengthens duration",
+       "It shortens it"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المدة ومخاطرة أسعار الفائدة",
+  "sub": "المستوى الأول · الدخل الثابت — مدة ماكولي والمدة المعدلة، وتقدير تغير السعر، ومحركات المدة، ودور التحدب.",
+  "tree": [
+   {
+    "t": "المدة",
+    "kids": [
+     "تعريف",
+     "معادلة",
+     "تفسير"
+    ]
+   },
+   {
+    "t": "محركات",
+    "kids": [
+     "استحقاق",
+     "كوبون",
+     "عائد"
+    ]
+   },
+   {
+    "t": "تحدب",
+    "kids": [
+     "تصحيح"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "المدة تقيس:",
+    "opts": [
+     "حساسية السعر للعائد",
+     "مخاطرة السداد",
+     "السيولة",
+     "التضخم"
+    ],
+    "a": 0,
+    "why": "سعر."
+   },
+   {
+    "q": "مدة ٥ وتغير عائد ١٪ ⇒ السعر:",
+    "opts": [
+     "~−٥٪",
+     "~+٥٪",
+     "لا تغيير",
+     "−١٪"
+    ],
+    "a": 0,
+    "why": "٥×١."
+   },
+   {
+    "q": "كوبون أعلى ⇒ المدة:",
+    "opts": [
+     "أقصر",
+     "أطول",
+     "لا تتغير",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "تدفقات أبكر."
+   },
+   {
+    "q": "سند بلا كوبون: المدة",
+    "opts": [
+     "= الاستحقاق",
+     "أقل",
+     "أكبر",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "ارتفاع العائد ⇒ المدة:",
+    "opts": [
+     "أقصر",
+     "أطول",
+     "لا تتغير",
+     "سالبة"
+    ],
+    "a": 0,
+    "why": "قيمة حالية."
+   },
+   {
+    "q": "التقريب الخطي يُصحح بـ:",
+    "opts": [
+     "التحدب",
+     "المدة المعدلة",
+     "الكوبون",
+     "التصنيف"
+    ],
+    "a": 0,
+    "why": "تحدب."
+   },
+   {
+    "q": "الأكثر حساسية:",
+    "opts": [
+     "سند طويل بلا كوبون",
+     "سند قصير بكوبون مرتفع",
+     "سند متوسط",
+     "لا فرق"
+    ],
+    "a": 0,
+    "why": "مدة."
+   },
+   {
+    "q": "المدة المعدلة =",
+    "opts": [
+     "ماكولي ÷ (١+العائد/الدفعات)",
+     "ماكولي × العائد",
+     "الاستحقاق",
+     "الكوبون"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   }
+  ]
+ },
+ "en": {
+  "title": "Duration and interest-rate risk",
+  "sub": "Level I, fixed income - Macaulay and modified duration, estimating price change, duration drivers, and convexity.",
+  "tree": [
+   {
+    "t": "Duration",
+    "kids": [
+     "Definition",
+     "Formula",
+     "Interpretation"
+    ]
+   },
+   {
+    "t": "Drivers",
+    "kids": [
+     "Maturity",
+     "Coupon",
+     "Yield"
+    ]
+   },
+   {
+    "t": "Convexity",
+    "kids": [
+     "Correction"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Duration measures:",
+    "opts": [
+     "price sensitivity to yield",
+     "default risk",
+     "liquidity",
+     "inflation"
+    ],
+    "a": 0,
+    "why": "Price."
+   },
+   {
+    "q": "Duration 5 with a 1% yield rise cuts the price by about:",
+    "opts": [
+     "5%",
+     "-5% gain",
+     "nothing",
+     "1%"
+    ],
+    "a": 0,
+    "why": "5x1."
+   },
+   {
+    "q": "A higher coupon makes duration:",
+    "opts": [
+     "shorter",
+     "longer",
+     "unchanged",
+     "zero"
+    ],
+    "a": 0,
+    "why": "Earlier flows."
+   },
+   {
+    "q": "For a zero-coupon bond, duration:",
+    "opts": [
+     "equals maturity",
+     "is lower",
+     "is higher",
+     "is zero"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "A higher yield makes duration:",
+    "opts": [
+     "shorter",
+     "longer",
+     "unchanged",
+     "negative"
+    ],
+    "a": 0,
+    "why": "Present value."
+   },
+   {
+    "q": "The linear estimate is corrected by:",
+    "opts": [
+     "convexity",
+     "modified duration",
+     "the coupon",
+     "the rating"
+    ],
+    "a": 0,
+    "why": "Convexity."
+   },
+   {
+    "q": "Most sensitive:",
+    "opts": [
+     "a long zero-coupon bond",
+     "a short high-coupon bond",
+     "a medium bond",
+     "no difference"
+    ],
+    "a": 0,
+    "why": "Duration."
+   },
+   {
+    "q": "Modified duration equals:",
+    "opts": [
+     "Macaulay / (1 + yield/periods)",
+     "Macaulay x yield",
+     "maturity",
+     "coupon"
+    ],
+    "a": 0,
+    "why": "Definition."
+   }
+  ]
+ }
+}
