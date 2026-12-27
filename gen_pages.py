@@ -30,6 +30,7 @@ def gen_index():
             _ar = 'ابدأ الجزء الأول' if _p['n'] == 1 else ('قسم FMVA — النمذجة المالية والتقييم' if _p['n'] == 4 else 'ابدأ الجزء %s' % ('الثاني' if _p['n'] == 2 else 'الثالث'))
             _en = 'Start Part %d' % _p['n'] if _p['n'] != 4 else 'FMVA section — financial modeling and valuation'
             _chips.append('<a class="chip" href="part%d.html"><span class="ar">%s</span><span class="en">%s</span></a>' % (_p['n'], _ar, _en))
+    _chips.append('<a class="chip" href="coverage.html"><span class="ar">تغطية المنهج الرسمي</span><span class="en">Official coverage</span></a>')
     _chips.append('<a class="chip" href="plan.html"><span class="ar">خطة مذاكرة ١٢ أسبوعًا</span><span class="en">12-week study plan</span></a>')
     _chips.append('<a class="chip" href="exams.html"><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></a>')
     body.append('<div class="chips">%s</div>' % ''.join(_chips))
@@ -153,7 +154,7 @@ def gen_misc():
     open(os.path.join(ROOT, 'assets', 'logo.svg'), 'w', encoding='utf-8').write(logo)
     open(os.path.join(ROOT, 'CNAME'), 'w').write('cfa.itqan-ifrs.com\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' % SITE)
-    urls = ['/'] + ['/part%d.html' % p['n'] for p in PARTS if any(published(t0[0]) for s0 in p['sections'] for t0 in s0['topics'])] + ['/plan.html', '/exams.html']
+    urls = ['/'] + ['/part%d.html' % p['n'] for p in PARTS if any(published(t0[0]) for s0 in p['sections'] for t0 in s0['topics'])] + ['/coverage.html', '/plan.html', '/exams.html']
     for p in PARTS:
         for s in p['sections']:
             for t in s['topics']:
