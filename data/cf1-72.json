@@ -1,0 +1,395 @@
+{
+ "slug": "cf1-72",
+ "crumb_ar": "المستوى الأول · الدخل الثابت",
+ "crumb_en": "Level I · Fixed income",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأنواع والهيكل",
+   "Types and structure"
+  ],
+  [
+   "الشرائح والمخاطرة",
+   "Tranches and risk"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التوريق تجميع أصول مولّدة للتدفق (قروض أو رهون) في محفظة، وإصدار سندات مدعومة بها. والتدفق من الأصول يخدم السندات."
+    },
+    {
+     "type": "p",
+     "t": "والفائدة: تحويل أصول غير سائلة إلى أوراق متداولة، وتوزيع المخاطرة على شرائح (tranches) بحسب الأولوية."
+    },
+    {
+     "type": "note",
+     "t": "الشريحة الأولى تتحمل أول خسارة مقابل عائد أعلى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Securitization pools cash-flow assets and issues bonds backed by them; tranching distributes losses by priority."
+    },
+    {
+     "type": "note",
+     "t": "The first-loss tranche carries the highest yield."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأنواع والهيكل",
+   "h_en": "Types and structure",
+   "ar": [
+    {
+     "type": "table",
+     "title": "النوع",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "الأصل",
+       "ملاحظة"
+      ],
+      [
+       "ABS",
+       "قروض استهلاكية وبطاقات",
+       "متنوع"
+      ],
+      [
+       "MBS",
+       "رهون عقارية",
+       "سداد مبكر"
+      ],
+      [
+       "RMBS",
+       "رهون سكنية",
+       "حساس للفائدة"
+      ],
+      [
+       "CMBS",
+       "رهون تجارية",
+       "مخاطرة عقار"
+      ],
+      [
+       "CDO",
+       "محافظ ديون",
+       "تعقيد أعلى"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مخاطرة السداد المبكر في MBS تخص المستثمر: يُعاد استثمار الأصل في سعر أقل."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Type",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "Collateral",
+       "Note"
+      ],
+      [
+       "ABS",
+       "Consumer loans and cards",
+       "Diversified"
+      ],
+      [
+       "MBS",
+       "Mortgages",
+       "Prepayment"
+      ],
+      [
+       "RMBS",
+       "Residential mortgages",
+       "Rate sensitive"
+      ],
+      [
+       "CMBS",
+       "Commercial mortgages",
+       "Property risk"
+      ],
+      [
+       "CDO",
+       "Debt portfolios",
+       "More complex"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Prepayment risk in MBS hits the investor."
+    }
+   ]
+  },
+  {
+   "h_ar": "الشرائح والمخاطرة",
+   "h_en": "Tranches and risk",
+   "ar": [
+    {
+     "type": "table",
+     "title": "الشريحة",
+     "head": "",
+     "rows": [
+      [
+       "الشريحة",
+       "الأولوية",
+       "العائد"
+      ],
+      [
+       "عليا",
+       "أولًا في السداد",
+       "أقل"
+      ],
+      [
+       "وسطى",
+       "بعد العليا",
+       "متوسط"
+      ],
+      [
+       "أدنى/أول خسارة",
+       "تتحمل أول خسارة",
+       "أعلى"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التصنيف لا يلغي المخاطرة: يعيد توزيعها بين الشرائح."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Tranche",
+     "head": "",
+     "rows": [
+      [
+       "Tranche",
+       "Priority",
+       "Yield"
+      ],
+      [
+       "Senior",
+       "First in the waterfall",
+       "Lowest"
+      ],
+      [
+       "Mezzanine",
+       "After senior",
+       "Middle"
+      ],
+      [
+       "Equity/first loss",
+       "Absorbs first losses",
+       "Highest"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A rating redistributes risk rather than removing it."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التوريق وسندات ABS وMBS",
+  "sub": "المستوى الأول · الدخل الثابت — تجميع الأصول وإصدار السندات، وأنواع ABS وMBS، والشرائح وأولويات الخسارة والسداد المبكر.",
+  "tree": [
+   {
+    "t": "أنواع",
+    "kids": [
+     "ABS",
+     "MBS",
+     "RMBS",
+     "CMBS"
+    ]
+   },
+   {
+    "t": "شرائح",
+    "kids": [
+     "عليا",
+     "وسطى",
+     "أول خسارة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "التوريق يحوّل:",
+    "opts": [
+     "أصولًا غير سائلة إلى أوراق",
+     "أسهمًا إلى سندات",
+     "نقدًا إلى أصول",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "الشريحة الأولى تتحمل:",
+    "opts": [
+     "أول خسارة",
+     "آخر خسارة",
+     "لا خسارة",
+     "كل الخسارة دائمًا"
+    ],
+    "a": 0,
+    "why": "أولوية."
+   },
+   {
+    "q": "مخاطرة السداد المبكر تخص:",
+    "opts": [
+     "مستثمر MBS",
+     "المُصدر فقط",
+     "البنك المركزي",
+     "لا أحد"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "ABS تُدعم عادة بـ:",
+    "opts": [
+     "قروض استهلاكية",
+     "رهون تجارية",
+     "أسهم",
+     "عملات"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "الشريحة العليا عائدها:",
+    "opts": [
+     "أقل",
+     "أعلى",
+     "مساوٍ",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "أولوية."
+   },
+   {
+    "q": "التصنيف الائتماني:",
+    "opts": [
+     "يعيد توزيع المخاطرة",
+     "يلغيها",
+     "يزيدها فقط",
+     "لا علاقة"
+    ],
+    "a": 0,
+    "why": "تفسير."
+   }
+  ]
+ },
+ "en": {
+  "title": "Fixed-income securitization: ABS and MBS",
+  "sub": "Level I, fixed income - pooling assets and issuing bonds, ABS and MBS types, tranching, loss priority and prepayment.",
+  "tree": [
+   {
+    "t": "Types",
+    "kids": [
+     "ABS",
+     "MBS",
+     "RMBS",
+     "CMBS"
+    ]
+   },
+   {
+    "t": "Tranches",
+    "kids": [
+     "Senior",
+     "Mezzanine",
+     "First loss"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Securitization turns:",
+    "opts": [
+     "illiquid assets into securities",
+     "shares into bonds",
+     "cash into assets",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "The first-loss tranche absorbs:",
+    "opts": [
+     "initial losses",
+     "last losses",
+     "no losses",
+     "all losses always"
+    ],
+    "a": 0,
+    "why": "Priority."
+   },
+   {
+    "q": "Prepayment risk hits:",
+    "opts": [
+     "the MBS investor",
+     "the issuer only",
+     "the central bank",
+     "nobody"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "ABS are typically backed by:",
+    "opts": [
+     "consumer loans",
+     "commercial mortgages",
+     "equities",
+     "currencies"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "The senior tranche yields:",
+    "opts": [
+     "least",
+     "most",
+     "the same",
+     "zero"
+    ],
+    "a": 0,
+    "why": "Priority."
+   },
+   {
+    "q": "A credit rating:",
+    "opts": [
+     "redistributes risk",
+     "eliminates it",
+     "only adds risk",
+     "is unrelated"
+    ],
+    "a": 0,
+    "why": "Interpretation."
+   }
+  ]
+ }
+}

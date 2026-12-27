@@ -1,0 +1,381 @@
+{
+ "slug": "cf1-71",
+ "crumb_ar": "المستوى الأول · الدخل الثابت",
+ "crumb_en": "Level I · Fixed income",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المقاييس",
+   "The measures"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المدة والتحدب يقيسان تغيرًا متوازيًا في المنحنى. لكن المنحنى قد يلتوي: القصير يتحرك والطويل لا. ومقاييس المنحنى تعالج هذا."
+    },
+    {
+     "type": "p",
+     "t": "ومقاييس تجريبية تُقدّر الحساسية من بيانات تاريخية فعلية لا من صيغة، فتلتقط ما لا تلتقطه الصيغة."
+    },
+    {
+     "type": "note",
+     "t": "تغير غير متوازٍ في المنحنى لا تلتقطه المدة وحدها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Duration and convexity assume a parallel shift; curve-based measures handle non-parallel moves, and empirical measures estimate sensitivity from historical data."
+    },
+    {
+     "type": "note",
+     "t": "Duration alone misses non-parallel shifts."
+    }
+   ]
+  },
+  {
+   "h_ar": "المقاييس",
+   "h_en": "The measures",
+   "ar": [
+    {
+     "type": "table",
+     "title": "المقياس",
+     "head": "",
+     "rows": [
+      [
+       "المقياس",
+       "يقيس",
+       "يستخدم"
+      ],
+      [
+       "مدة السعر الأساسي",
+       "الحساسية لنقطة على المنحنى",
+       "إدارة الفجوات"
+      ],
+      [
+       "مدة المنحنى الفعالة",
+       "تغير القيمة بمنحنيات سيناريو",
+       "تحوط"
+      ],
+      [
+       "التحدب الفعال",
+       "لا خطية التغير",
+       "دقة أعلى"
+      ],
+      [
+       "مقاييس تجريبية",
+       "حساسية من بيانات فعلية",
+       "نماذج"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مدة السعر الأساسي تفكك المخاطرة إلى نقاط: ٢ سنة، ٥، ١٠، ٣٠."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Measure",
+     "head": "",
+     "rows": [
+      [
+       "Measure",
+       "Measures",
+       "Use"
+      ],
+      [
+       "Key rate duration",
+       "Sensitivity at one curve point",
+       "Gap management"
+      ],
+      [
+       "Effective duration",
+       "Value change under a curve scenario",
+       "Hedging"
+      ],
+      [
+       "Effective convexity",
+       "Non-linearity",
+       "More precision"
+      ],
+      [
+       "Empirical measures",
+       "Sensitivity from actual data",
+       "Models"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Key rate duration splits risk by point on the curve."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "المدة تكفي لكل تغير",
+       "تفترض توازيًا"
+      ],
+      [
+       "المنحنى يتحرك ككل دائمًا",
+       "قد يلتوي"
+      ],
+      [
+       "المقاييس التجريبية نظرية",
+       "من بيانات"
+      ],
+      [
+       "مدة السعر الأساسي مقياس واحد",
+       "عدة نقاط"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أربع نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Duration covers all moves",
+       "It assumes a parallel shift"
+      ],
+      [
+       "The curve always shifts as one",
+       "It can twist"
+      ],
+      [
+       "Empirical measures are theoretical",
+       "They use data"
+      ],
+      [
+       "Key rate duration is one number",
+       "Several points"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Four staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "مقاييس المخاطرة القائمة على المنحنى والتجريبية",
+  "sub": "المستوى الأول · الدخل الثابت — مدة السعر الأساسي والمدة الفعالة، وحدود الافتراض المتوازي، والمقاييس التجريبية من البيانات.",
+  "tree": [
+   {
+    "t": "مقاييس",
+    "kids": [
+     "سعر أساسي",
+     "فعالة",
+     "تجريبية"
+    ]
+   },
+   {
+    "t": "حدود",
+    "kids": [
+     "تغير متوازٍ",
+     "التواء"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "المدة تفترض تغيرًا:",
+    "opts": [
+     "متوازيًا",
+     "ملتويًا",
+     "عشوائيًا",
+     "صفرًا"
+    ],
+    "a": 0,
+    "why": "افتراض."
+   },
+   {
+    "q": "مدة السعر الأساسي تقيس:",
+    "opts": [
+     "الحساسية عند نقطة",
+     "التغير الكلي",
+     "الائتمان",
+     "السيولة"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "الالتواء يعني:",
+    "opts": [
+     "تغيرًا غير متوازٍ",
+     "تغيرًا متوازيًا",
+     "ثباتًا",
+     "انحدارًا فقط"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "المقاييس التجريبية تعتمد على:",
+    "opts": [
+     "بيانات فعلية",
+     "صيغة فقط",
+     "رأي",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "المدة الفعالة تُستخدم في:",
+    "opts": [
+     "سيناريو منحنى",
+     "الائتمان",
+     "السيولة",
+     "الضريبة"
+    ],
+    "a": 0,
+    "why": "تحوط."
+   },
+   {
+    "q": "مدة السعر الأساسي تُفكك المخاطرة:",
+    "opts": [
+     "إلى نقاط على المنحنى",
+     "إلى تصنيفات",
+     "إلى عملات",
+     "لا تفكك"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   }
+  ]
+ },
+ "en": {
+  "title": "Curve-based and empirical fixed-income risk measures",
+  "sub": "Level I, fixed income - key rate and effective duration, the limits of the parallel-shift assumption, and empirical measures from data.",
+  "tree": [
+   {
+    "t": "Measures",
+    "kids": [
+     "Key rate",
+     "Effective",
+     "Empirical"
+    ]
+   },
+   {
+    "t": "Limits",
+    "kids": [
+     "Parallel shift",
+     "Twist"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Duration assumes a shift that is:",
+    "opts": [
+     "parallel",
+     "twisting",
+     "random",
+     "zero"
+    ],
+    "a": 0,
+    "why": "Assumption."
+   },
+   {
+    "q": "Key rate duration measures:",
+    "opts": [
+     "sensitivity at one point",
+     "total change",
+     "credit",
+     "liquidity"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "A twist is:",
+    "opts": [
+     "a non-parallel move",
+     "a parallel move",
+     "no change",
+     "only a steepening"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Empirical measures rely on:",
+    "opts": [
+     "actual data",
+     "a formula only",
+     "opinion",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Effective duration is used for:",
+    "opts": [
+     "a curve scenario",
+     "credit",
+     "liquidity",
+     "tax"
+    ],
+    "a": 0,
+    "why": "Hedging."
+   },
+   {
+    "q": "Key rate duration splits risk:",
+    "opts": [
+     "by curve point",
+     "by rating",
+     "by currency",
+     "it does not"
+    ],
+    "a": 0,
+    "why": "Definition."
+   }
+  ]
+ }
+}

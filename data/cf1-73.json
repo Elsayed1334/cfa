@@ -1,0 +1,357 @@
+{
+ "slug": "cf1-73",
+ "crumb_ar": "المستوى الأول · إدارة المحافظ",
+ "crumb_en": "Level I · Portfolio management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "أشهر التحيزات",
+   "Common biases"
+  ],
+  [
+   "التعامل معها",
+   "Handling them"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المستثمر ليس آلة حساب. التحيزات السلوكية أخطاء منهجية متكررة في التقدير والاختيار، وتظهر في القرار الفعلي لا في النظرية."
+    },
+    {
+     "type": "p",
+     "t": "وتنقسم إلى تحيزات إدراكية (كيف نفسر المعلومة) وتحيزات عاطفية (كيف نشعر تجاهها)."
+    },
+    {
+     "type": "note",
+     "t": "التحيز ليس نقص معرفة: من يعرفه يقع فيه أيضًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Behavioural biases are systematic errors of judgement and choice; cognitive biases concern interpretation, emotional biases concern feeling."
+    },
+    {
+     "type": "note",
+     "t": "Knowing a bias does not remove it."
+    }
+   ]
+  },
+  {
+   "h_ar": "أشهر التحيزات",
+   "h_en": "Common biases",
+   "ar": [
+    {
+     "type": "table",
+     "title": "التحيز",
+     "head": "",
+     "rows": [
+      [
+       "التحيز",
+       "المعنى",
+       "أثره"
+      ],
+      [
+       "تثبيت (anchoring)",
+       "التعلق برقم أول",
+       "تقدير مشوه"
+      ],
+      [
+       "تأكيد (confirmation)",
+       "البحث عن ما يوافق الرأي",
+       "تجاهل المخالف"
+      ],
+      [
+       "تفاؤل مفرط",
+       "المبالغة في القدرة",
+       "مخاطرة زائدة"
+      ],
+      [
+       "خسارة الكره (loss aversion)",
+       "الألم من الخسارة أكبر",
+       "الاحتفاظ بالخاسر"
+      ],
+      [
+       "محاكاة القطيع",
+       "تقليد الآخرين",
+       "شراء في القمة"
+      ],
+      [
+       "ثقة زائدة",
+       "الثقة في التوقع",
+       "تركيز مفرط"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "كره الخسارة يفسر بيع الرابح والاحتفاظ بالخاسر."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Bias",
+     "head": "",
+     "rows": [
+      [
+       "Bias",
+       "Meaning",
+       "Effect"
+      ],
+      [
+       "Anchoring",
+       "Clinging to a first number",
+       "Distorted estimate"
+      ],
+      [
+       "Confirmation",
+       "Seeking agreeing evidence",
+       "Ignoring contrary facts"
+      ],
+      [
+       "Overconfidence",
+       "Overrating own skill",
+       "Excess risk"
+      ],
+      [
+       "Loss aversion",
+       "Losses hurt more",
+       "Holding losers"
+      ],
+      [
+       "Herding",
+       "Copying others",
+       "Buying at the top"
+      ],
+      [
+       "Representativeness",
+       "Judging by resemblance",
+       "Base-rate neglect"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Loss aversion explains selling winners and keeping losers."
+    }
+   ]
+  },
+  {
+   "h_ar": "التعامل معها",
+   "h_en": "Handling them",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العلاج العملي: قواعد مكتوبة مسبقًا، ومراجعة دورية، وتحويل القرار إلى عملية تُفحص لا إلى حدس يُدافع عنه."
+    },
+    {
+     "type": "note",
+     "t": "القاعدة المكتوبة قبل القرار أفضل وسيلة ضد التحيز."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Practical remedies: written rules in advance, periodic review, and a decision process that can be checked rather than a hunch defended."
+    },
+    {
+     "type": "note",
+     "t": "A rule written before the decision is the best defence."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التحيزات السلوكية للأفراد",
+  "sub": "المستوى الأول · إدارة المحافظ — التحيزات الإدراكية والعاطفية، وأشهرها التثبيت والتأكيد والثقة الزائدة وكره الخسارة والقطيع، وسبل التعامل معها.",
+  "tree": [
+   {
+    "t": "أنواع",
+    "kids": [
+     "إدراكية",
+     "عاطفية"
+    ]
+   },
+   {
+    "t": "أمثلة",
+    "kids": [
+     "تثبيت",
+     "تأكيد",
+     "قطيع",
+     "كره خسارة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "التحيز الإدراكي يتعلق بـ:",
+    "opts": [
+     "تفسير المعلومة",
+     "الشعور",
+     "السعر",
+     "الرسوم"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "كره الخسارة يفسر:",
+    "opts": [
+     "الاحتفاظ بالخاسر",
+     "بيع الخاسر",
+     "التنويع",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "سلوك."
+   },
+   {
+    "q": "تثبيت يعني:",
+    "opts": [
+     "التعلق برقم أول",
+     "تجاهل الأرقام",
+     "متابعة القطيع",
+     "ثقة زائدة"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "تحيز التأكيد:",
+    "opts": [
+     "البحث عن ما يوافق الرأي",
+     "رفض الرأي",
+     "لا علاقة",
+     "تحسين التقدير"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "القطيع يظهر في:",
+    "opts": [
+     "الشراء في القمة",
+     "البيع المبكر",
+     "التنويع",
+     "التحليل"
+    ],
+    "a": 0,
+    "why": "سلوك."
+   },
+   {
+    "q": "أفضل علاج:",
+    "opts": [
+     "قواعد مكتوبة مسبقًا",
+     "الاعتماد على الحدس",
+     "السرعة",
+     "تجاهل المراجعة"
+    ],
+    "a": 0,
+    "why": "علاج."
+   }
+  ]
+ },
+ "en": {
+  "title": "The behavioural biases of individuals",
+  "sub": "Level I, portfolio management - cognitive and emotional biases (anchoring, confirmation, overconfidence, loss aversion, herding) and how to handle them.",
+  "tree": [
+   {
+    "t": "Types",
+    "kids": [
+     "Cognitive",
+     "Emotional"
+    ]
+   },
+   {
+    "t": "Examples",
+    "kids": [
+     "Anchoring",
+     "Confirmation",
+     "Herding",
+     "Loss aversion"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A cognitive bias concerns:",
+    "opts": [
+     "interpretation of information",
+     "feelings",
+     "price",
+     "fees"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Loss aversion explains:",
+    "opts": [
+     "holding losers",
+     "selling losers",
+     "diversifying",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Behaviour."
+   },
+   {
+    "q": "Anchoring means:",
+    "opts": [
+     "clinging to a first number",
+     "ignoring numbers",
+     "following the crowd",
+     "overconfidence"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Confirmation bias is:",
+    "opts": [
+     "seeking agreeing evidence",
+     "rejecting views",
+     "unrelated",
+     "improving estimates"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Herding shows up in:",
+    "opts": [
+     "buying at the top",
+     "early selling",
+     "diversifying",
+     "analysis"
+    ],
+    "a": 0,
+    "why": "Behaviour."
+   },
+   {
+    "q": "The best remedy is:",
+    "opts": [
+     "written rules in advance",
+     "relying on hunches",
+     "speed",
+     "skipping review"
+    ],
+    "a": 0,
+    "why": "Remedy."
+   }
+  ]
+ }
+}

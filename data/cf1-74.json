@@ -1,0 +1,395 @@
+{
+ "slug": "cf1-74",
+ "crumb_ar": "المستوى الأول · إدارة المحافظ",
+ "crumb_en": "Level I · Portfolio management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "أنواع المخاطر والأدوات",
+   "Risk types and tools"
+  ],
+  [
+   "الشهية والقياس",
+   "Appetite and measurement"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "إدارة المخاطر ليست تجنبها: هي تحديدها وقياسها وتحديد ما يُقبل وما يُتحوط منه وما يُنقل. والمخاطرة قد تكون مصدر عائد لا عدوًا فقط."
+    },
+    {
+     "type": "p",
+     "t": "والخطوات: تحديد المخاطر، وقياسها، وتحديد الشهية، ثم اختيار الأداة (تحوط أو تنويع أو تأمين أو تجنب)."
+    },
+    {
+     "type": "note",
+     "t": "إدارة المخاطر قرار بما لا نفعله، لا قائمة مخاوف."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Risk management identifies, measures and decides what to accept, hedge or transfer; risk can be a source of return."
+    },
+    {
+     "type": "note",
+     "t": "It is a decision about what not to do."
+    }
+   ]
+  },
+  {
+   "h_ar": "أنواع المخاطر والأدوات",
+   "h_en": "Risk types and tools",
+   "ar": [
+    {
+     "type": "table",
+     "title": "المخاطرة",
+     "head": "",
+     "rows": [
+      [
+       "المخاطرة",
+       "المصدر",
+       "الأداة"
+      ],
+      [
+       "سوقية",
+       "الأسعار",
+       "تنويع/تحوط"
+      ],
+      [
+       "ائتمانية",
+       "الطرف المقابل",
+       "ضمان/تصنيف"
+      ],
+      [
+       "سيولة",
+       "السوق",
+       "احتياطي نقدي"
+      ],
+      [
+       "تشغيلية",
+       "العمليات",
+       "ضوابط"
+      ],
+      [
+       "قانونية/تنظيمية",
+       "الجهات",
+       "امتثال"
+      ],
+      [
+       "سمعة",
+       "السلوك",
+       "حوكمة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المخاطرة التشغيلية لا تُقاس بسعر: تُقاس بالضوابط والفقد المحتمل."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Risk",
+     "head": "",
+     "rows": [
+      [
+       "Risk",
+       "Source",
+       "Tool"
+      ],
+      [
+       "Market",
+       "Prices",
+       "Diversify/hedge"
+      ],
+      [
+       "Credit",
+       "Counterparty",
+       "Collateral/ratings"
+      ],
+      [
+       "Liquidity",
+       "Market",
+       "Cash buffer"
+      ],
+      [
+       "Operational",
+       "Processes",
+       "Controls"
+      ],
+      [
+       "Legal",
+       "Authorities",
+       "Compliance"
+      ],
+      [
+       "Reputation",
+       "Conduct",
+       "Governance"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Operational risk is managed with controls, not prices."
+    }
+   ]
+  },
+  {
+   "h_ar": "الشهية والقياس",
+   "h_en": "Appetite and measurement",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "مفاهيم",
+     "lines": [
+      [
+       "الشهية = أقصى مخاطرة مقبولة",
+       "تعريف"
+      ],
+      [
+       "قيمة معرضة للخطر (VaR) = أقصى خسارة متوقعة في فترة وثقة",
+       "مقياس"
+      ],
+      [
+       "مثال: VaR ٩٥٪ يومي ٢٪ يعني تجاوز الخسارة في ٥٪ من الأيام",
+       "مثال"
+      ],
+      [
+       "التحوط يخفض المخاطرة مقابل تكلفة",
+       "مقايضة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "VaR لا يقول شيئًا عن حجم الخسارة بعد الحد: هذا حدّه الأساسي."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Concepts",
+     "lines": [
+      [
+       "Appetite is the maximum acceptable risk",
+       "Definition"
+      ],
+      [
+       "VaR is the maximum expected loss over a period at a confidence level",
+       "Measure"
+      ],
+      [
+       "Example: a 95% one-day VaR of 2% is exceeded on 5% of days",
+       "Example"
+      ],
+      [
+       "Hedging lowers risk at a cost",
+       "Trade-off"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "VaR says nothing about the size of losses beyond the threshold."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "مقدمة في إدارة المخاطر",
+  "sub": "المستوى الأول · إدارة المحافظ — تحديد المخاطر وأنواعها (سوقية وائتمانية وسيولة وتشغيلية)، والشهية، وVaR، وأدوات التحوط والتنويع.",
+  "tree": [
+   {
+    "t": "أنواع",
+    "kids": [
+     "سوقية",
+     "ائتمانية",
+     "سيولة",
+     "تشغيلية"
+    ]
+   },
+   {
+    "t": "أدوات",
+    "kids": [
+     "تحوط",
+     "تنويع",
+     "تأمين"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "إدارة المخاطر تعني:",
+    "opts": [
+     "تحديد ما يُقبل ويُتحوط له",
+     "تجنب كل مخاطرة",
+     "تجاهلها",
+     "الاعتماد على الحظ"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "المخاطرة التشغيلية تُدار بـ:",
+    "opts": [
+     "الضوابط",
+     "السعر",
+     "التنويع فقط",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "أداة."
+   },
+   {
+    "q": "VaR يقيس:",
+    "opts": [
+     "أقصى خسارة متوقعة في فترة",
+     "الخسارة بعد الحد",
+     "العائد",
+     "الرسوم"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "التحوط:",
+    "opts": [
+     "يخفض المخاطرة بتكلفة",
+     "يزيد العائد دائمًا",
+     "بلا تكلفة",
+     "يلغي المخاطرة"
+    ],
+    "a": 0,
+    "why": "مقايضة."
+   },
+   {
+    "q": "مخاطرة الطرف المقابل:",
+    "opts": [
+     "ائتمانية",
+     "سوقية",
+     "سيولة",
+     "تشغيلية"
+    ],
+    "a": 0,
+    "why": "تصنيف."
+   },
+   {
+    "q": "حد VaR الأساسي:",
+    "opts": [
+     "لا يقول حجم ما بعد الحد",
+     "دقيق دائمًا",
+     "يقيس السيولة",
+     "لا حد له"
+    ],
+    "a": 0,
+    "why": "حد."
+   }
+  ]
+ },
+ "en": {
+  "title": "Introduction to risk management",
+  "sub": "Level I, portfolio management - identifying risk types (market, credit, liquidity, operational), risk appetite, VaR, and hedging and diversification tools.",
+  "tree": [
+   {
+    "t": "Types",
+    "kids": [
+     "Market",
+     "Credit",
+     "Liquidity",
+     "Operational"
+    ]
+   },
+   {
+    "t": "Tools",
+    "kids": [
+     "Hedge",
+     "Diversify",
+     "Insure"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Risk management means:",
+    "opts": [
+     "deciding what to accept and hedge",
+     "avoiding all risk",
+     "ignoring it",
+     "relying on luck"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Operational risk is managed with:",
+    "opts": [
+     "controls",
+     "price",
+     "diversification only",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Tool."
+   },
+   {
+    "q": "VaR measures:",
+    "opts": [
+     "the maximum expected loss over a period",
+     "losses beyond the threshold",
+     "return",
+     "fees"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Hedging:",
+    "opts": [
+     "lowers risk at a cost",
+     "always raises return",
+     "is free",
+     "eliminates risk"
+    ],
+    "a": 0,
+    "why": "Trade-off."
+   },
+   {
+    "q": "Counterparty risk is:",
+    "opts": [
+     "credit risk",
+     "market risk",
+     "liquidity risk",
+     "operational risk"
+    ],
+    "a": 0,
+    "why": "Type."
+   },
+   {
+    "q": "The main limit of VaR:",
+    "opts": [
+     "it ignores losses beyond the threshold",
+     "it is always exact",
+     "it measures liquidity",
+     "it has no limit"
+    ],
+    "a": 0,
+    "why": "Limit."
+   }
+  ]
+ }
+}

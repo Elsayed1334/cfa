@@ -1,0 +1,463 @@
+{
+ "slug": "cf1-69",
+ "crumb_ar": "المستوى الأول · الأسهم",
+ "crumb_en": "Level I · Equity",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "مكونات التقرير",
+   "Report anatomy"
+  ],
+  [
+   "قراءة نقدية",
+   "Reading critically"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تقرير المحلل يجمع الفرضية والتوقعات والتقييم والتوصية والمخاطر، والقارئ المحترف يقرأ الفرضية قبل الرقم."
+    },
+    {
+     "type": "note",
+     "t": "تقرير بلا فرضية صريحة تقرير بلا قيمة: الرقم وحده لا يُفحص."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An analyst report carries a thesis, forecasts, valuation, a recommendation and risks; the thesis comes before the number."
+    },
+    {
+     "type": "note",
+     "t": "A report without an explicit thesis cannot be checked."
+    }
+   ]
+  },
+  {
+   "h_ar": "مكونات التقرير",
+   "h_en": "Report anatomy",
+   "ar": [
+    {
+     "type": "table",
+     "title": "المكوّن",
+     "head": "",
+     "rows": [
+      [
+       "المكوّن",
+       "المعنى",
+       "السؤال"
+      ],
+      [
+       "الفرضية",
+       "لماذا السهم مقيم خطأ",
+       "ما الذي يعرفه السوق خطأ؟"
+      ],
+      [
+       "التوقعات",
+       "أرقام مستقبلية",
+       "على أي أساس؟"
+      ],
+      [
+       "التقييم",
+       "قيمة مستهدفة",
+       "بأي طريقة؟"
+      ],
+      [
+       "التوصية",
+       "شراء/بيع/احتفاظ",
+       "مقابل أي سعر؟"
+      ],
+      [
+       "المخاطر",
+       "ما يهدم الفرضية",
+       "ما الذي يُراقب؟"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "توصية بلا سعر مستهدف وبلا مخاطر دعوة غير قابلة للفحص."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Component",
+     "head": "",
+     "rows": [
+      [
+       "Component",
+       "Meaning",
+       "Question"
+      ],
+      [
+       "Thesis",
+       "Why the price is wrong",
+       "What does the market miss?"
+      ],
+      [
+       "Forecasts",
+       "Future numbers",
+       "On what basis?"
+      ],
+      [
+       "Valuation",
+       "Target value",
+       "By which method?"
+      ],
+      [
+       "Recommendation",
+       "Buy/sell/hold",
+       "Against which price?"
+      ],
+      [
+       "Risks",
+       "What breaks the thesis",
+       "What to watch?"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A recommendation without a target and risks cannot be tested."
+    }
+   ]
+  },
+  {
+   "h_ar": "قراءة نقدية",
+   "h_en": "Reading critically",
+   "ar": [
+    {
+     "type": "p",
+     "t": "اختبر قابلية الفرضية للاختبار، واتساق التوقعات مع تاريخ الشركة، وحساسية التقييم لافتراض واحد، وسبب تغيّر التوصية."
+    },
+    {
+     "type": "note",
+     "t": "أخطر ما في التقرير: قيمة مستهدفة تعتمد على افتراض واحد غير مُعلن."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Test the thesis for falsifiability, the forecasts against history, the valuation sensitivity, and why a rating changed."
+    },
+    {
+     "type": "note",
+     "t": "The biggest risk is a target resting on one undisclosed assumption."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "الرقم أهم من الفرضية",
+       "الفرضية أولًا"
+      ],
+      [
+       "توصية بلا سعر",
+       "غير قابلة للفحص"
+      ],
+      [
+       "بلا مخاطر",
+       "ناقص"
+      ],
+      [
+       "تقييم بلا حساسية",
+       "مضلل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أربع نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "The number beats the thesis",
+       "Thesis first"
+      ],
+      [
+       "A rating without a price",
+       "Untestable"
+      ],
+      [
+       "No risks listed",
+       "Incomplete"
+      ],
+      [
+       "Valuation without sensitivity",
+       "Misleading"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Four staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تقارير المحللين وكيف تُقرأ",
+  "sub": "المستوى الأول · الأسهم — مكونات تقرير المحلل (الفرضية والتوقعات والتقييم والتوصية والمخاطر)، والقراءة النقدية وأسئلتها.",
+  "tree": [
+   {
+    "t": "مكونات",
+    "kids": [
+     "فرضية",
+     "توقعات",
+     "تقييم",
+     "توصية",
+     "مخاطر"
+    ]
+   },
+   {
+    "t": "قراءة نقدية",
+    "kids": [
+     "قابلية الاختبار",
+     "حساسية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أهم مكوّن في التقرير:",
+    "opts": [
+     "الفرضية",
+     "الرقم",
+     "التوصية",
+     "الشعار"
+    ],
+    "a": 0,
+    "why": "أساس."
+   },
+   {
+    "q": "توصية بلا سعر مستهدف:",
+    "opts": [
+     "غير قابلة للفحص",
+     "أفضل",
+     "كافية",
+     "لا تُكتب"
+    ],
+    "a": 0,
+    "why": "فحص."
+   },
+   {
+    "q": "تقرير بلا مخاطر:",
+    "opts": [
+     "ناقص",
+     "ممتاز",
+     "طبيعي",
+     "لا مشكلة"
+    ],
+    "a": 0,
+    "why": "نقص."
+   },
+   {
+    "q": "تقييم بلا حساسية:",
+    "opts": [
+     "مضلل",
+     "دقيق",
+     "كافٍ",
+     "إلزامي"
+    ],
+    "a": 0,
+    "why": "حساسية."
+   },
+   {
+    "q": "تغيير التوصية بلا سبب جوهري:",
+    "opts": [
+     "إشارة سلبية",
+     "إشارة إيجابية",
+     "لا معنى",
+     "إلزامي"
+    ],
+    "a": 0,
+    "why": "حذر."
+   },
+   {
+    "q": "الفرضية الجيدة:",
+    "opts": [
+     "قابلة للاختبار",
+     "غامضة",
+     "بلا دليل",
+     "سرية"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "التوقعات تُختبر مقابل:",
+    "opts": [
+     "تاريخ الشركة",
+     "رأي المحلل",
+     "السعر فقط",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "اختبار."
+   },
+   {
+    "q": "القيمة المستهدفة تعتمد على:",
+    "opts": [
+     "افتراضات معلنة",
+     "سعر الأمس",
+     "لا شيء",
+     "التوصية"
+    ],
+    "a": 0,
+    "why": "شفافية."
+   }
+  ]
+ },
+ "en": {
+  "title": "Equity analyst research reports",
+  "sub": "Level I, equity - the components of an analyst report (thesis, forecasts, valuation, recommendation, risks) and how to read it critically.",
+  "tree": [
+   {
+    "t": "Components",
+    "kids": [
+     "Thesis",
+     "Forecasts",
+     "Valuation",
+     "Recommendation",
+     "Risks"
+    ]
+   },
+   {
+    "t": "Critical reading",
+    "kids": [
+     "Testability",
+     "Sensitivity"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The most important component is:",
+    "opts": [
+     "the thesis",
+     "the number",
+     "the rating",
+     "the logo"
+    ],
+    "a": 0,
+    "why": "Basis."
+   },
+   {
+    "q": "A rating without a target price is:",
+    "opts": [
+     "untestable",
+     "better",
+     "sufficient",
+     "not written"
+    ],
+    "a": 0,
+    "why": "Test."
+   },
+   {
+    "q": "A report without risks is:",
+    "opts": [
+     "incomplete",
+     "excellent",
+     "normal",
+     "fine"
+    ],
+    "a": 0,
+    "why": "Gap."
+   },
+   {
+    "q": "Valuation without sensitivity is:",
+    "opts": [
+     "misleading",
+     "accurate",
+     "sufficient",
+     "mandatory"
+    ],
+    "a": 0,
+    "why": "Sensitivity."
+   },
+   {
+    "q": "A rating change with no fundamental reason is:",
+    "opts": [
+     "a red flag",
+     "positive",
+     "meaningless",
+     "required"
+    ],
+    "a": 0,
+    "why": "Caution."
+   },
+   {
+    "q": "A good thesis is:",
+    "opts": [
+     "testable",
+     "vague",
+     "evidence-free",
+     "secret"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Forecasts are tested against:",
+    "opts": [
+     "company history",
+     "the analyst opinion",
+     "price only",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Test."
+   },
+   {
+    "q": "A target price rests on:",
+    "opts": [
+     "disclosed assumptions",
+     "yesterday price",
+     "nothing",
+     "the rating"
+    ],
+    "a": 0,
+    "why": "Transparency."
+   }
+  ]
+ }
+}

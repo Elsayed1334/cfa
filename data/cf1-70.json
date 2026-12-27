@@ -1,0 +1,375 @@
+{
+ "slug": "cf1-70",
+ "crumb_ar": "المستوى الأول · الدخل الثابت",
+ "crumb_en": "Level I · Fixed income",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المعادلات والقياس",
+   "Formulas and measures"
+  ],
+  [
+   "ما يحرك الفرق",
+   "What moves the margin"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السند متغير السعر يعيد تسعير كوبونه كل فترة مرجعية (quoted margin فوق سعر مرجعي مثل SOFR). ولهذا حساسيته لأسعار الفائدة قصيرة جدًا."
+    },
+    {
+     "type": "p",
+     "t": "والعائد المطلوب يُقاس بفرق (spread) عن السعر المرجعي، والفرق الذي يساوي السعر بالتدفقات هو الفرق المطلوب (required margin)."
+    },
+    {
+     "type": "note",
+     "t": "سند متغير السعر يحمي من تغير الفائدة لكنه لا يحمي من مخاطرة الائتمان."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A floating-rate note resets its coupon each period at a reference rate plus a quoted margin, so its rate sensitivity is short."
+    },
+    {
+     "type": "note",
+     "t": "It hedges rate risk, not credit risk."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقياس",
+   "h_en": "Formulas and measures",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الفرق",
+     "lines": [
+      [
+       "الكوبون = السعر المرجعي + الهامش المعلن",
+       "تعريف"
+      ],
+      [
+       "الفرق المطلوب = الفرق الذي يساوي السعر بالتدفقات",
+       "تعريف"
+      ],
+      [
+       "فرق ١٫٥٪ = ١٥٠ نقطة أساس",
+       "تحويل"
+      ],
+      [
+       "مثال: مرجع ٤٪ + هامش ١٫٥٪ ⇒ كوبون ٥٫٥٪",
+       "مثال"
+      ],
+      [
+       "مدة السند المتغير قصيرة عند إعادة التسعير",
+       "حساسية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المثال محسوب: ٤ + ١٫٥ = ٥٫٥٪."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Spreads",
+     "lines": [
+      [
+       "Coupon = reference rate + quoted margin",
+       "Definition"
+      ],
+      [
+       "Required margin equates price to cash flows",
+       "Definition"
+      ],
+      [
+       "A 1.5% margin is 150 basis points",
+       "Conversion"
+      ],
+      [
+       "Example: reference 4% plus 1.5% gives a 5.5% coupon",
+       "Example"
+      ],
+      [
+       "Duration is short at each reset",
+       "Sensitivity"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "4 + 1.5 = 5.5%."
+    }
+   ]
+  },
+  {
+   "h_ar": "ما يحرك الفرق",
+   "h_en": "What moves the margin",
+   "ar": [
+    {
+     "type": "table",
+     "title": "العامل",
+     "head": "",
+     "rows": [
+      [
+       "العامل",
+       "الأثر"
+      ],
+      [
+       "رفع التصنيف",
+       "فرق أضيق"
+      ],
+      [
+       "خفض التصنيف",
+       "فرق أوسع"
+      ],
+      [
+       "سيولة أقل",
+       "فرق أوسع"
+      ],
+      [
+       "سقف/أرضية الكوبون",
+       "تقييد التغير"
+      ],
+      [
+       "سوق مرجعي ضعيف",
+       "فرق أوسع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "اتساع الفرق بعد إعادة التسعير يعني أن السوق يطالب بعائد أعلى من الهامش المعلن."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Driver",
+     "head": "",
+     "rows": [
+      [
+       "Driver",
+       "Effect"
+      ],
+      [
+       "Rating upgrade",
+       "Tighter spread"
+      ],
+      [
+       "Rating downgrade",
+       "Wider spread"
+      ],
+      [
+       "Less liquidity",
+       "Wider spread"
+      ],
+      [
+       "Coupon caps and floors",
+       "Limited reset"
+      ],
+      [
+       "Weak reference market",
+       "Wider spread"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A wider required margin means the market demands more than the quoted margin."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "السندات متغيرة السعر وفروق عائدها",
+  "sub": "المستوى الأول · الدخل الثابت — إعادة تسعير الكوبون عند السعر المرجعي، والهامش المعلن والفرق المطلوب، وما يحرك الفرق.",
+  "tree": [
+   {
+    "t": "كوبون",
+    "kids": [
+     "سعر مرجعي",
+     "هامش"
+    ]
+   },
+   {
+    "t": "فرق",
+    "kids": [
+     "معلن",
+     "مطلوب"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "كوبون السند المتغير =",
+    "opts": [
+     "السعر المرجعي + الهامش",
+     "سعر ثابت",
+     "السعر − الهامش",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "مرجع ٤٪ وهامش ١٫٥٪ ⇒",
+    "opts": [
+     "٥٫٥٪",
+     "٤٪",
+     "١٫٥٪",
+     "٦٪"
+    ],
+    "a": 0,
+    "why": "جمع."
+   },
+   {
+    "q": "حساسية السند المتغير:",
+    "opts": [
+     "قصيرة",
+     "طويلة جدًا",
+     "صفر دائمًا",
+     "كالبعيد"
+    ],
+    "a": 0,
+    "why": "إعادة تسعير."
+   },
+   {
+    "q": "خفض التصنيف يؤدي إلى:",
+    "opts": [
+     "فرق أوسع",
+     "فرق أضيق",
+     "لا أثر",
+     "كوبون أعلى دائمًا"
+    ],
+    "a": 0,
+    "why": "ائتمان."
+   },
+   {
+    "q": "الفرق المطلوب:",
+    "opts": [
+     "يساوي السعر بالتدفقات",
+     "الهامش المعلن",
+     "السعر المرجعي",
+     "الكوبون"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "السند المتغير يحمي من:",
+    "opts": [
+     "مخاطرة الفائدة",
+     "مخاطرة الائتمان",
+     "كل المخاطر",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "نوع."
+   }
+  ]
+ },
+ "en": {
+  "title": "Yield and spread measures for floating-rate instruments",
+  "sub": "Level I, fixed income - coupon resets off a reference rate, quoted versus required margin, and what moves the spread.",
+  "tree": [
+   {
+    "t": "Coupon",
+    "kids": [
+     "Reference rate",
+     "Margin"
+    ]
+   },
+   {
+    "t": "Spread",
+    "kids": [
+     "Quoted",
+     "Required"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "An FRN coupon equals:",
+    "opts": [
+     "the reference rate plus the margin",
+     "a fixed rate",
+     "the rate minus the margin",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Reference 4% with a 1.5% margin gives:",
+    "opts": [
+     "5.5%",
+     "4%",
+     "1.5%",
+     "6%"
+    ],
+    "a": 0,
+    "why": "Sum."
+   },
+   {
+    "q": "FRN rate sensitivity is:",
+    "opts": [
+     "short",
+     "very long",
+     "always zero",
+     "like a long bond"
+    ],
+    "a": 0,
+    "why": "Reset."
+   },
+   {
+    "q": "A downgrade leads to:",
+    "opts": [
+     "a wider spread",
+     "a tighter spread",
+     "no effect",
+     "always a higher coupon"
+    ],
+    "a": 0,
+    "why": "Credit."
+   },
+   {
+    "q": "The required margin:",
+    "opts": [
+     "equates price to cash flows",
+     "is the quoted margin",
+     "is the reference rate",
+     "is the coupon"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "An FRN hedges:",
+    "opts": [
+     "interest rate risk",
+     "credit risk",
+     "all risk",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Type."
+   }
+  ]
+ }
+}

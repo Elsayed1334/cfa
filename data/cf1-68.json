@@ -1,0 +1,501 @@
+{
+ "slug": "cf1-68",
+ "crumb_ar": "المستوى الأول · الأسهم",
+ "crumb_en": "Level I · Equity",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "خطوات البناء",
+   "Building the forecast"
+  ],
+  [
+   "الفحص والاتساق",
+   "Sanity checks"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory points and common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقييم يبدأ بتوقّع القوائم لا بضرب مضاعف: الإيراد ثم الهامش ثم رأس المال العامل والاستثمار، وتنتهي السلسلة بتدفق نقدي حر."
+    },
+    {
+     "type": "p",
+     "t": "أي كسر في الحلقة يهدم التقييم، ولهذا تُراجع التوقعات كل عام مقابل الأداء الفعلي."
+    },
+    {
+     "type": "note",
+     "t": "التوقّع بناء متسق لا تخمين رقم واحد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Valuation starts from forecast statements: revenue, margin, working capital, investment, then free cash flow."
+    },
+    {
+     "type": "note",
+     "t": "A forecast is a coherent build, not one guessed number."
+    }
+   ]
+  },
+  {
+   "h_ar": "خطوات البناء",
+   "h_en": "Building the forecast",
+   "ar": [
+    {
+     "type": "table",
+     "title": "الخطوة",
+     "head": "",
+     "rows": [
+      [
+       "الخطوة",
+       "الأساس",
+       "الخطر"
+      ],
+      [
+       "الإيراد",
+       "نمو السوق والحصة",
+       "نمو متفائل"
+      ],
+      [
+       "الهامش",
+       "التكلفة والتشغيل",
+       "تحسن بلا سبب"
+      ],
+      [
+       "رأس المال العامل",
+       "أيام التحصيل والمخزون",
+       "افتراض ثابت"
+      ],
+      [
+       "الاستثمار",
+       "إهلاك ونمو",
+       "إنفاق غير متسق"
+      ],
+      [
+       "التمويل",
+       "دين وفائدة",
+       "رفع مخفي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "رأس المال العامل أكثر بند يُهمل وأكثر بند يستهلك النقد في النمو."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Step",
+     "head": "",
+     "rows": [
+      [
+       "Step",
+       "Basis",
+       "Risk"
+      ],
+      [
+       "Revenue",
+       "Market growth and share",
+       "Optimistic growth"
+      ],
+      [
+       "Margin",
+       "Cost and operations",
+       "Unexplained improvement"
+      ],
+      [
+       "Working capital",
+       "Collection and inventory days",
+       "Constant assumption"
+      ],
+      [
+       "Investment",
+       "Depreciation and growth",
+       "Inconsistent spend"
+      ],
+      [
+       "Financing",
+       "Debt and interest",
+       "Hidden leverage"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Working capital is the most overlooked cash consumer."
+    }
+   ]
+  },
+  {
+   "h_ar": "الفحص والاتساق",
+   "h_en": "Sanity checks",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "فحوص",
+     "lines": [
+      [
+       "التدفق الحر = EBITDA − الضريبة − رأس المال العامل − الاستثمار",
+       "بناء"
+      ],
+      [
+       "مثال: ١٠٠ − ٢٠ − ١٠ − ٢٥ = ٤٥",
+       "مثال"
+      ],
+      [
+       "النمو المستدام ≈ ROE × (١ − نسبة التوزيع)",
+       "قيد"
+      ],
+      [
+       "الدين/EBITDA يبقى في نطاق منطقي",
+       "فحص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المثال محسوب: ١٠٠−٢٠−١٠−٢٥ = ٤٥."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Checks",
+     "lines": [
+      [
+       "FCF = EBITDA - tax - working capital - capex",
+       "Build"
+      ],
+      [
+       "Example: 100 - 20 - 10 - 25 = 45",
+       "Example"
+      ],
+      [
+       "Sustainable growth is roughly ROE x retention",
+       "Constraint"
+      ],
+      [
+       "Debt/EBITDA stays in a plausible range",
+       "Check"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "100-20-10-25 = 45."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ شائع",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "التوقّع رقم واحد",
+       "بناء متسق"
+      ],
+      [
+       "الهامش يتحسن تلقائيًا",
+       "يحتاج سببًا"
+      ],
+      [
+       "رأس المال العامل ثابت",
+       "يتحرك مع النمو"
+      ],
+      [
+       "نمو بلا استثمار",
+       "غير مستدام"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أربع نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "A forecast is one number",
+       "A coherent build"
+      ],
+      [
+       "Margins improve by default",
+       "They need a reason"
+      ],
+      [
+       "Working capital is fixed",
+       "It scales with growth"
+      ],
+      [
+       "Growth without investment",
+       "Not sustainable"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Four staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التنبؤ بالقوائم المالية في تقييم الأسهم",
+  "sub": "المستوى الأول · الأسهم — توقعات الإيراد والهامش ورأس المال العامل والاستثمار، والتدفق النقدي الحر، وفحوص الاتساق.",
+  "tree": [
+   {
+    "t": "خطوات",
+    "kids": [
+     "إيراد",
+     "هامش",
+     "رأس مال عامل",
+     "استثمار"
+    ]
+   },
+   {
+    "t": "تدفق حر",
+    "kids": [
+     "بناء",
+     "فحص"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "التدفق الحر =",
+    "opts": [
+     "EBITDA − ضريبة − رأس مال عامل − استثمار",
+     "EBITDA فقط",
+     "الإيراد − التكلفة",
+     "الربح الصافي"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "١٠٠−٢٠−١٠−٢٥ =",
+    "opts": [
+     "٤٥",
+     "٥٥",
+     "٣٥",
+     "٢٥"
+    ],
+    "a": 0,
+    "why": "حساب."
+   },
+   {
+    "q": "أكثر بند يستهلك النقد في النمو:",
+    "opts": [
+     "رأس المال العامل",
+     "الإهلاك",
+     "الضريبة",
+     "الفائدة"
+    ],
+    "a": 0,
+    "why": "عامل."
+   },
+   {
+    "q": "تحسن الهامش بلا سبب:",
+    "opts": [
+     "خطأ شائع",
+     "أمر عادي",
+     "ضروري",
+     "مستحيل"
+    ],
+    "a": 0,
+    "why": "حذر."
+   },
+   {
+    "q": "النمو المستدام يعتمد على:",
+    "opts": [
+     "ROE ونسبة الاحتفاظ",
+     "السعر",
+     "الرسوم",
+     "الحصة فقط"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "التوقّع الجيد:",
+    "opts": [
+     "بناء متسق",
+     "رقم واحد",
+     "مضاعف",
+     "رأي"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "الدين/EBITDA يُستخدم لـ:",
+    "opts": [
+     "فحص المنطقية",
+     "تحديد السعر",
+     "حساب الضريبة",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "فحص."
+   },
+   {
+    "q": "التوقعات تُراجع:",
+    "opts": [
+     "مقابل الأداء الفعلي",
+     "أبدًا",
+     "بعد التقييم فقط",
+     "لا تُراجع"
+    ],
+    "a": 0,
+    "why": "مراجعة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Financial statement forecasting in equity valuation",
+  "sub": "Level I, equity - forecasting revenue, margin, working capital and investment, free cash flow and consistency checks.",
+  "tree": [
+   {
+    "t": "Steps",
+    "kids": [
+     "Revenue",
+     "Margin",
+     "Working capital",
+     "Investment"
+    ]
+   },
+   {
+    "t": "Free cash flow",
+    "kids": [
+     "Build",
+     "Check"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "FCF equals:",
+    "opts": [
+     "EBITDA - tax - working capital - capex",
+     "EBITDA only",
+     "revenue - cost",
+     "net profit"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "100-20-10-25 equals:",
+    "opts": [
+     "45",
+     "55",
+     "35",
+     "25"
+    ],
+    "a": 0,
+    "why": "Arithmetic."
+   },
+   {
+    "q": "The biggest cash consumer in growth is:",
+    "opts": [
+     "working capital",
+     "depreciation",
+     "tax",
+     "interest"
+    ],
+    "a": 0,
+    "why": "Driver."
+   },
+   {
+    "q": "An unexplained margin gain is:",
+    "opts": [
+     "a common mistake",
+     "normal",
+     "necessary",
+     "impossible"
+    ],
+    "a": 0,
+    "why": "Caution."
+   },
+   {
+    "q": "Sustainable growth depends on:",
+    "opts": [
+     "ROE and retention",
+     "price",
+     "fees",
+     "share only"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "A good forecast is:",
+    "opts": [
+     "a coherent build",
+     "one number",
+     "a multiple",
+     "an opinion"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Debt/EBITDA is used to:",
+    "opts": [
+     "check plausibility",
+     "set the price",
+     "compute tax",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Check."
+   },
+   {
+    "q": "Forecasts are reviewed:",
+    "opts": [
+     "against actuals",
+     "never",
+     "only after valuation",
+     "not at all"
+    ],
+    "a": 0,
+    "why": "Review."
+   }
+  ]
+ }
+}
