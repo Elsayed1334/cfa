@@ -118,7 +118,8 @@ PARTS = [
      ('cf2-13','تحليل المؤسسات المالية','Analysis of financial institutions'),
      ('cf2-14','تقييم جودة التقارير المالية','Evaluating the quality of financial reports'),
      ('cf2-15','تكامل تقنيات تحليل القوائم المالية','Integration of financial statement analysis techniques'),
-     ('cf2-16','تحليل توزيعات الأرباح وإعادة شراء الأسهم','Analysis of dividends and share repurchases')
+     ('cf2-16','تحليل توزيعات الأرباح وإعادة شراء الأسهم','Analysis of dividends and share repurchases'),
+     ('cf2-17','اعتبارات البيئة والمجتمع والحوكمة في التحليل','ESG considerations in investment analysis')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
