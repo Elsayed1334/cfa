@@ -1,0 +1,645 @@
+{
+ "slug": "cf4-12",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "النمو يحتاج نقدًا: مخزون أكبر، ومدينين أكثر، وأصولًا جديدة. والنموذج الذي يتوقع نموًا بلا هذا الاستثمار يتوقع معجزة لا خطة."
+    },
+    {
+     "type": "table",
+     "title": "ثلاثة روابط",
+     "head": [
+      "الرابط",
+      "المحرك"
+     ],
+     "rows": [
+      [
+       "رأس المال العامل",
+       "أيام التحصيل والمخزون والسداد"
+      ],
+      [
+       "الإنفاق الرأسمالي",
+       "نسبة من الإيراد أو خطة مشروعات"
+      ],
+      [
+       "الإهلاك",
+       "نسبة من رصيد الأصول"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: النمو بلا إنفاق رأسمالي ولا رأس مال عامل إضافي يفترض أن الشركة تنتج أكثر بنفس الأصول ونفس دورة التحصيل، وهذا يخالف الواقع في معظم القطاعات."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Growth needs cash: more inventory, more receivables and new assets. A model that forecasts growth without that investment forecasts a miracle rather than a plan."
+    },
+    {
+     "type": "table",
+     "title": "Three links",
+     "head": [
+      "Link",
+      "Driver"
+     ],
+     "rows": [
+      [
+       "Working capital",
+       "Collection, inventory and payment days"
+      ],
+      [
+       "Capital expenditure",
+       "A share of revenue or a project plan"
+      ],
+      [
+       "Depreciation",
+       "A percentage of the asset balance"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: growth with no capital expenditure and no extra working capital assumes the company produces more with the same assets and the same collection cycle, which contradicts reality in most sectors."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "رأس المال العامل يُبنى بالأيام، والأصول الثابتة بدورة، والإهلاك بنسبة من الرصيد. الروابط الثلاثة تجعل النموذج يتصرف كشركة لا كجدول."
+    },
+    {
+     "type": "table",
+     "title": "الدورة الكاملة",
+     "head": [
+      "السطر",
+      "المعادلة"
+     ],
+     "rows": [
+      [
+       "رصيد افتتاحي",
+       "من السنة السابقة"
+      ],
+      [
+       "إنفاق رأسمالي",
+       "من خطة أو نسبة"
+      ],
+      [
+       "إهلاك",
+       "الرصيد × المعدل"
+      ],
+      [
+       "رصيد ختامي",
+       "افتتاحي + إنفاق − إهلاك"
+      ],
+      [
+       "التغير في رأس المال العامل",
+       "الرصيد الجديد − القديم"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ويفرَّق بين إنفاق الصيانة وإنفاق النمو: الأول يحفظ الطاقة القائمة، والثاني يضيف طاقة. ومن يخلط بينهما لا يعرف هل النمو ممول أم مستهلك."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل الإهلاك يُحسب على الرصيد الافتتاحي أم على المتوسط؟ على الافتتاحي أبسط وأقل إثارة للحلقية، وعلى المتوسط أدق إن كان الإنفاق موزعًا خلال السنة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Working capital is built in days, fixed assets as a roll-forward, and depreciation as a percentage of the balance. The three links make the model behave like a company rather than a table."
+    },
+    {
+     "type": "table",
+     "title": "The full roll-forward",
+     "head": [
+      "Line",
+      "Formula"
+     ],
+     "rows": [
+      [
+       "Opening balance",
+       "From the prior year"
+      ],
+      [
+       "Capital expenditure",
+       "From a plan or a percentage"
+      ],
+      [
+       "Depreciation",
+       "Balance x rate"
+      ],
+      [
+       "Closing balance",
+       "Opening + capex - depreciation"
+      ],
+      [
+       "The change in working capital",
+       "The new balance less the old"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Maintenance capex is separated from growth capex: the first preserves existing capacity and the second adds it. Mixing them leaves no way to know whether growth is funded or consumed."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is depreciation computed on the opening or the average balance? On the opening it is simpler and less circular; on the average it is more accurate where spending is spread through the year."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أصول ثابتة افتتاحية ١٠٬٠٠٠٬٠٠٠، إنفاق رأسمالي ١٬٢٠٠٬٠٠٠، معدل الإهلاك ٥٪ من الرصيد الافتتاحي."
+    },
+    {
+     "type": "calc",
+     "title": "دورة الأصول",
+     "lines": [
+      [
+       "الافتتاحي",
+       "١٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "+ إنفاق رأسمالي",
+       "١٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "− إهلاك ٥٪ × ١٠٬٠٠٠٬٠٠٠",
+       "(٥٠٠٬٠٠٠)"
+      ],
+      [
+       "الختامي",
+       "١٠٬٧٠٠٬٠٠٠"
+      ],
+      [
+       "إهلاك السنة التالية ٥٪ × ١٠٬٧٠٠٬٠٠٠",
+       "٥٣٥٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي رأس المال العامل: الإيراد ١١٬٢٢٠٬٠٠٠ بأيام تحصيل ٥٤٫٧٥ يومًا، والتكلفة ٦٬٧٣٢٬٠٠٠ بأيام مخزون ٧٣ يومًا وسداد ٥٤٫٧٥ يومًا."
+    },
+    {
+     "type": "calc",
+     "title": "أرصدة رأس المال العامل",
+     "lines": [
+      [
+       "المدينون = ٥٤٫٧٥ ÷ ٣٦٥ × ١١٬٢٢٠٬٠٠٠",
+       "١٬٦٨٢٬٩٥٩"
+      ],
+      [
+       "المخزون = ٧٣ ÷ ٣٦٥ × ٦٬٧٣٢٬٠٠٠",
+       "١٬٣٤٦٬٤٠٠"
+      ],
+      [
+       "الدائنون = ٥٤٫٧٥ ÷ ٣٦٥ × ٦٬٧٣٢٬٠٠٠",
+       "١٬٠٠٩٬٨٠٠"
+      ],
+      [
+       "رأس المال العامل الصافي",
+       "١٬٠١٩٬٥٥٩"
+      ],
+      [
+       "التغير عن ٨٥٠٬٠٠٠",
+       "+١٦٩٬٥٥٩ نقدًا محتجزًا"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: النمو أضاف ١٦٩٬٥٥٩ إلى رأس المال العامل و١٬٢٠٠٬٠٠٠ إنفاقًا. النموذج الذي يتجاهل هذين الرقمين يبالغ في النقد المتاح دائمًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Opening fixed assets 10,000,000, capital expenditure 1,200,000, and a depreciation rate of 5% of the opening balance."
+    },
+    {
+     "type": "calc",
+     "title": "The asset roll-forward",
+     "lines": [
+      [
+       "Opening",
+       "10,000,000"
+      ],
+      [
+       "+ Capital expenditure",
+       "1,200,000"
+      ],
+      [
+       "- Depreciation at 5% x 10,000,000",
+       "(500,000)"
+      ],
+      [
+       "Closing",
+       "10,700,000"
+      ],
+      [
+       "Next year's depreciation at 5% x 10,700,000",
+       "535,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "And in working capital: revenue 11,220,000 at 54.75 collection days, and cost 6,732,000 at 73 inventory days and 54.75 payment days."
+    },
+    {
+     "type": "calc",
+     "title": "Working capital balances",
+     "lines": [
+      [
+       "Receivables = 54.75 / 365 x 11,220,000",
+       "1,682,959"
+      ],
+      [
+       "Inventory = 73 / 365 x 6,732,000",
+       "1,346,400"
+      ],
+      [
+       "Payables = 54.75 / 365 x 6,732,000",
+       "1,009,800"
+      ],
+      [
+       "Net working capital",
+       "1,019,559"
+      ],
+      [
+       "The change from 850,000",
+       "+169,559 of cash tied up"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: growth added 169,559 to working capital and 1,200,000 of capital expenditure. A model that ignores both always overstates available cash."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "نمو بلا إنفاق",
+       "إنفاق ورأس مال عامل"
+      ],
+      [
+       "إهلاك بلا دورة أصول",
+       "دورة كاملة"
+      ],
+      [
+       "خلط صيانة ونمو",
+       "فصل النوعين"
+      ],
+      [
+       "رأس مال عامل بنسبة ثابتة",
+       "أيام"
+      ],
+      [
+       "تجاهل التغير في رأس المال العامل",
+       "يُخصم من النقد"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ أن النمو له فاتورة: إنفاق رأسمالي ورأس مال عامل. ومن لا يدفعها في النموذج يدفعها العميل في الواقع."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "Growth with no spending",
+       "Capex and working capital"
+      ],
+      [
+       "Depreciation with no asset roll-forward",
+       "A full roll-forward"
+      ],
+      [
+       "Mixing maintenance and growth capex",
+       "Separate the two"
+      ],
+      [
+       "Working capital on a fixed percentage",
+       "Days"
+      ],
+      [
+       "Ignoring the change in working capital",
+       "Deduct it from cash"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember that growth has an invoice: capital expenditure and working capital. Whoever does not pay it in the model pays it in reality."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "رأس المال العامل والأصول الثابتة والإهلاك",
+  "sub": "الأيام، ودورة الأصول، وفصل الصيانة عن النمو",
+  "tree": [
+   {
+    "t": "الروابط",
+    "kids": [
+     "أيام",
+     "إنفاق",
+     "إهلاك"
+    ]
+   },
+   {
+    "t": "الدورة",
+    "kids": [
+     "افتتاحي",
+     "إنفاق",
+     "إهلاك",
+     "ختامي"
+    ]
+   },
+   {
+    "t": "الأنواع",
+    "kids": [
+     "صيانة",
+     "نمو",
+     "نقد محتجز"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "النمو يحتاج:",
+    "opts": [
+     "إنفاقًا ورأس مال عامل",
+     "لا شيء",
+     "هامشًا أعلى فقط",
+     "سعرًا أعلى فقط"
+    ],
+    "a": 0,
+    "why": "فاتورة النمو."
+   },
+   {
+    "q": "١٠٬٠٠٠٬٠٠٠ + ١٬٢٠٠٬٠٠٠ − ٥٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "١٠٬٧٠٠٬٠٠٠",
+     "١١٬٢٠٠٬٠٠٠",
+     "١٠٬٥٠٠٬٠٠٠",
+     "٩٬٥٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الرصيد الختامي."
+   },
+   {
+    "q": "٥٪ من ١٠٬٧٠٠٬٠٠٠ تساوي:",
+    "opts": [
+     "٥٣٥٬٠٠٠",
+     "٥٠٠٬٠٠٠",
+     "٥٥٠٬٠٠٠",
+     "٤٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "إهلاك السنة التالية."
+   },
+   {
+    "q": "المدينون بأيام ٥٤٫٧٥ على إيراد ١١٬٢٢٠٬٠٠٠:",
+    "opts": [
+     "١٬٦٨٢٬٩٥٩",
+     "١٬٥٠٠٬٠٠٠",
+     "١٬٣٤٦٬٤٠٠",
+     "١٬٠٠٩٬٨٠٠"
+    ],
+    "a": 0,
+    "why": "أيام ÷ ٣٦٥ × الإيراد."
+   },
+   {
+    "q": "المخزون بأيام ٧٣ على تكلفة ٦٬٧٣٢٬٠٠٠:",
+    "opts": [
+     "١٬٣٤٦٬٤٠٠",
+     "١٬٦٨٢٬٩٥٩",
+     "١٬٠٠٩٬٨٠٠",
+     "٩٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "أيام ÷ ٣٦٥ × التكلفة."
+   },
+   {
+    "q": "إنفاق الصيانة يختلف عن إنفاق النمو في أنه:",
+    "opts": [
+     "يحفظ الطاقة القائمة",
+     "يضيف طاقة",
+     "لا يُسجل",
+     "يُصرف فورًا"
+    ],
+    "a": 0,
+    "why": "وظيفة مختلفة."
+   },
+   {
+    "q": "التغير في رأس المال العامل:",
+    "opts": [
+     "يُخصم من النقد المتاح",
+     "يُضاف",
+     "يُهمل",
+     "يُضاعف"
+    ],
+    "a": 0,
+    "why": "نقد محتجز."
+   },
+   {
+    "q": "الإهلاك على الرصيد الافتتاحي:",
+    "opts": [
+     "أبسط وأقل حلقية",
+     "أدق دائمًا",
+     "خطأ",
+     "ممنوع"
+    ],
+    "a": 0,
+    "why": "اختيار عملي."
+   }
+  ]
+ },
+ "en": {
+  "title": "Working capital, capital assets and depreciation",
+  "sub": "Days, the asset roll-forward, and separating maintenance from growth",
+  "tree": [
+   {
+    "t": "Links",
+    "kids": [
+     "Days",
+     "Capex",
+     "Depreciation"
+    ]
+   },
+   {
+    "t": "Roll-forward",
+    "kids": [
+     "Opening",
+     "Capex",
+     "Depreciation",
+     "Closing"
+    ]
+   },
+   {
+    "t": "Kinds",
+    "kids": [
+     "Maintenance",
+     "Growth",
+     "Trapped cash"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Growth needs:",
+    "opts": [
+     "Capex and working capital",
+     "Nothing",
+     "A higher margin only",
+     "A higher price only"
+    ],
+    "a": 0,
+    "why": "Growth has an invoice."
+   },
+   {
+    "q": "10,000,000 + 1,200,000 - 500,000 equals:",
+    "opts": [
+     "10,700,000",
+     "11,200,000",
+     "10,500,000",
+     "9,500,000"
+    ],
+    "a": 0,
+    "why": "The closing balance."
+   },
+   {
+    "q": "5% of 10,700,000 equals:",
+    "opts": [
+     "535,000",
+     "500,000",
+     "550,000",
+     "450,000"
+    ],
+    "a": 0,
+    "why": "Next year's depreciation."
+   },
+   {
+    "q": "Receivables at 54.75 days on revenue of 11,220,000:",
+    "opts": [
+     "1,682,959",
+     "1,500,000",
+     "1,346,400",
+     "1,009,800"
+    ],
+    "a": 0,
+    "why": "Days / 365 x revenue."
+   },
+   {
+    "q": "Inventory at 73 days on cost of 6,732,000:",
+    "opts": [
+     "1,346,400",
+     "1,682,959",
+     "1,009,800",
+     "900,000"
+    ],
+    "a": 0,
+    "why": "Days / 365 x cost."
+   },
+   {
+    "q": "Maintenance capex differs from growth capex in that it:",
+    "opts": [
+     "Preserves existing capacity",
+     "Adds capacity",
+     "Is not recorded",
+     "Is expensed at once"
+    ],
+    "a": 0,
+    "why": "A different function."
+   },
+   {
+    "q": "The change in working capital:",
+    "opts": [
+     "Is deducted from available cash",
+     "Is added",
+     "Is ignored",
+     "Is doubled"
+    ],
+    "a": 0,
+    "why": "Trapped cash."
+   },
+   {
+    "q": "Depreciation on the opening balance is:",
+    "opts": [
+     "Simpler and less circular",
+     "Always more accurate",
+     "Wrong",
+     "Prohibited"
+    ],
+    "a": 0,
+    "why": "A practical choice."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — رأس المال العامل والأصول الثابتة والإهلاك. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - working capital, capital assets and depreciation. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}

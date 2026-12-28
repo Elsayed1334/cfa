@@ -1,0 +1,645 @@
+{
+ "slug": "cf4-13",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الدين في النموذج جدول لا رقم: رصيد افتتاحي، سحب، سداد، فائدة، رصيد ختامي. والخطأ الشائع أن تُحسب الفائدة على الرصيد الافتتاحي بينما السحب حدث في منتصف السنة."
+    },
+    {
+     "type": "table",
+     "title": "مكونات الجدول",
+     "head": [
+      "البند",
+      "المحرك"
+     ],
+     "rows": [
+      [
+       "الافتتاحي",
+       "من السنة السابقة"
+      ],
+      [
+       "السحب",
+       "حسب خطة التمويل"
+      ],
+      [
+       "السداد",
+       "من التدفق النقدي الحر أو جدول"
+      ],
+      [
+       "الفائدة",
+       "الرصيد × السعر"
+      ],
+      [
+       "الختامي",
+       "افتتاحي + سحب − سداد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: كل سداد لا يظهر أثره في الفائدة يخالف نفسه. والنموذج الذي يسدد الدين ويحتفظ بالفائدة القديمة يبالغ في المصروف."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Debt in a model is a schedule rather than a figure: opening balance, drawdown, repayment, interest, closing balance. The common error is computing interest on the opening balance when the drawdown happened mid-year."
+    },
+    {
+     "type": "table",
+     "title": "The schedule components",
+     "head": [
+      "Line",
+      "Driver"
+     ],
+     "rows": [
+      [
+       "Opening",
+       "From the prior year"
+      ],
+      [
+       "Drawdown",
+       "Per the funding plan"
+      ],
+      [
+       "Repayment",
+       "From free cash flow or a schedule"
+      ],
+      [
+       "Interest",
+       "Balance x rate"
+      ],
+      [
+       "Closing",
+       "Opening + drawdown - repayment"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: every repayment whose effect is missing from interest contradicts itself. A model that repays debt and keeps the old interest overstates the expense."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الفائدة على المتوسط أدق: (الافتتاحي + الختامي) ÷ ٢ × السعر. وهي تخلق حلقية لأن الختامي يعتمد على الفائدة التي تعتمد على الختامي، وتُحل بمفتاح تشغيل."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث حالات",
+     "head": [
+      "الحالة",
+      "الحل"
+     ],
+     "rows": [
+      [
+       "فائدة على الافتتاحي",
+       "بلا حلقية وأقل دقة"
+      ],
+      [
+       "فائدة على المتوسط",
+       "حلقية تحتاج مفتاحًا"
+      ],
+      [
+       "سداد من التدفق الحر",
+       "يُحسب بعد الفائدة"
+      ],
+      [
+       "حد أدنى للنقد",
+       "يجعل السداد تلقائيًا"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والسداد من التدفق النقدي الحر (cash sweep) يعني أن كل نقد زائد بعد الحد الأدنى يذهب للسداد. وهو يقلل الدين تلقائيًا ويجعل النموذج يعكس سياسة الشركة."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: لماذا يظهر خطأ الحلقية في بعض الملفات فقط؟ لأن إكسيل يحسب بالتكرار، وإذا لم يُفعّل أو كان عدد التكرارات قليلًا يبقى الرقم غير مستقر، والتحقق يكشف ذلك."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Interest on the average is more accurate: (opening + closing) / 2 x rate. It creates circularity because the closing balance depends on interest, which depends on the closing balance, resolved with a switch."
+    },
+    {
+     "type": "table",
+     "title": "Three cases",
+     "head": [
+      "Case",
+      "Solution"
+     ],
+     "rows": [
+      [
+       "Interest on the opening",
+       "No circularity, less accuracy"
+      ],
+      [
+       "Interest on the average",
+       "Circularity needing a switch"
+      ],
+      [
+       "Repayment from free cash flow",
+       "Computed after interest"
+      ],
+      [
+       "A minimum cash floor",
+       "Makes repayment automatic"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Repayment from free cash flow (a cash sweep) means all cash above the floor goes to repayment. It reduces debt automatically and makes the model reflect company policy."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: why does the circularity error appear in some files only? Because Excel calculates by iteration, and if it is not enabled or the iteration count is low the figure stays unstable, which a check cell reveals."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "دين افتتاحي ٣٬٠٠٠٬٠٠٠، سحب ٥٠٠٬٠٠٠ في منتصف السنة، سداد ٤٠٠٬٠٠٠ من التدفق الحر، والفائدة ٨٪ على المتوسط."
+    },
+    {
+     "type": "calc",
+     "title": "جدول الدين",
+     "lines": [
+      [
+       "الافتتاحي",
+       "٣٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "+ سحب",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "− سداد",
+       "(٤٠٠٬٠٠٠)"
+      ],
+      [
+       "الختامي",
+       "٣٬١٠٠٬٠٠٠"
+      ],
+      [
+       "المتوسط = (٣٬٠٠٠ + ٣٬١٠٠) ÷ ٢",
+       "٣٬٠٥٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الفائدة وأثرها",
+     "lines": [
+      [
+       "الفائدة = ٣٬٠٥٠٬٠٠٠ × ٨٪",
+       "٢٤٤٬٠٠٠"
+      ],
+      [
+       "لو حُسبت على الافتتاحي ٣٬٠٠٠٬٠٠٠ × ٨٪",
+       "٢٤٠٬٠٠٠"
+      ],
+      [
+       "الفرق",
+       "٤٬٠٠٠"
+      ],
+      [
+       "أثره على صافي الدخل بعد الضريبة ٢٢٫٥٪",
+       "٣٬١٠٠ أقل"
+      ],
+      [
+       "الحكم",
+       "فرق صغير هنا لكنه يتسع مع الدين"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ٤٬٠٠٠ فرق فائدة صغير في مثال بسيط، لكنه يتضاعف مع الدين الكبير والسحوبات المتعددة. الحلقية ليست ترفًا حسابيًا بل دقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Opening debt 3,000,000, a drawdown of 500,000 mid-year, a repayment of 400,000 from free cash flow, and interest at 8% on the average."
+    },
+    {
+     "type": "calc",
+     "title": "The debt schedule",
+     "lines": [
+      [
+       "Opening",
+       "3,000,000"
+      ],
+      [
+       "+ Drawdown",
+       "500,000"
+      ],
+      [
+       "- Repayment",
+       "(400,000)"
+      ],
+      [
+       "Closing",
+       "3,100,000"
+      ],
+      [
+       "Average = (3,000 + 3,100) / 2",
+       "3,050,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Interest and its effect",
+     "lines": [
+      [
+       "Interest = 3,050,000 x 8%",
+       "244,000"
+      ],
+      [
+       "On the opening balance, 3,000,000 x 8%",
+       "240,000"
+      ],
+      [
+       "The difference",
+       "4,000"
+      ],
+      [
+       "Effect on net income at 22.5% tax",
+       "3,100 lower"
+      ],
+      [
+       "The judgement",
+       "Small here, but it widens with debt"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: a 4,000 difference in interest in a simple example, but it multiplies with large debt and multiple drawdowns. Circularity is accuracy rather than a computational luxury."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "فائدة على الافتتاحي مع سحب نصفي",
+       "المتوسط أو مفتاح"
+      ],
+      [
+       "سداد بلا أثر في الفائدة",
+       "جدول متكامل"
+      ],
+      [
+       "حلقية بلا مفتاح",
+       "مفتاح موثق"
+      ],
+      [
+       "سداد قبل حساب الفائدة",
+       "بعدها"
+      ],
+      [
+       "نقد بلا حد أدنى",
+       "حد أدنى يحدد السداد"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ أن جدول الدين هو أكثر موضع تظهر فيه أخطاء النموذج: لأنه يربط قائمة الدخل بالميزانية بالتدفقات. أي خطأ فيه يظهر في ثلاث قوائم."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "Interest on the opening with a mid-year drawdown",
+       "The average or a switch"
+      ],
+      [
+       "Repayment with no effect on interest",
+       "A complete schedule"
+      ],
+      [
+       "Circularity with no switch",
+       "A documented switch"
+      ],
+      [
+       "Repaying before computing interest",
+       "After it"
+      ],
+      [
+       "Cash with no floor",
+       "A floor that drives repayment"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember that the debt schedule is where model errors surface most: it links the income statement, the balance sheet and the cash flows. An error there appears in three statements."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الدين والفائدة وحلقة القوائم",
+  "sub": "جدول الدين، والفائدة على المتوسط، ومفتاح الحلقية",
+  "tree": [
+   {
+    "t": "الجدول",
+    "kids": [
+     "افتتاحي",
+     "سحب",
+     "سداد",
+     "فائدة",
+     "ختامي"
+    ]
+   },
+   {
+    "t": "الحلقية",
+    "kids": [
+     "متوسط",
+     "مفتاح",
+     "تكرار"
+    ]
+   },
+   {
+    "t": "السياسة",
+    "kids": [
+     "سداد من التدفق",
+     "حد نقدي أدنى"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الدين في النموذج يُبنى كـ:",
+    "opts": [
+     "جدول",
+     "رقم واحد",
+     "نسبة",
+     "هامش"
+    ],
+    "a": 0,
+    "why": "جدول متكامل."
+   },
+   {
+    "q": "٣٬٠٠٠٬٠٠٠ + ٥٠٠٬٠٠٠ − ٤٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٣٬١٠٠٬٠٠٠",
+     "٣٬٥٠٠٬٠٠٠",
+     "٢٬٩٠٠٬٠٠٠",
+     "٣٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الرصيد الختامي."
+   },
+   {
+    "q": "المتوسط بين ٣٬٠٠٠٬٠٠٠ و٣٬١٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٣٬٠٥٠٬٠٠٠",
+     "٣٬٠٥٥٬٠٠٠",
+     "٣٬٠٠٠٬٠٠٠",
+     "٣٬١٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "المتوسط."
+   },
+   {
+    "q": "٨٪ على ٣٬٠٥٠٬٠٠٠ تساوي:",
+    "opts": [
+     "٢٤٤٬٠٠٠",
+     "٢٤٠٬٠٠٠",
+     "٢٥٠٬٠٠٠",
+     "٢٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الفائدة."
+   },
+   {
+    "q": "الفائدة على المتوسط تخلق:",
+    "opts": [
+     "حلقية",
+     "خطأً دائمًا",
+     "إيرادًا",
+     "سيولة"
+    ],
+    "a": 0,
+    "why": "الختامي يعتمد عليها."
+   },
+   {
+    "q": "الحلقية تُحل بـ:",
+    "opts": [
+     "مفتاح تشغيل",
+     "حذف الفائدة",
+     "إلغاء الدين",
+     "لا تُحل"
+    ],
+    "a": 0,
+    "why": "حل موثق."
+   },
+   {
+    "q": "السداد من التدفق الحر يُحسب:",
+    "opts": [
+     "بعد الفائدة",
+     "قبلها",
+     "بلا ترتيب",
+     "لا يُحسب"
+    ],
+    "a": 0,
+    "why": "الترتيب الصحيح."
+   },
+   {
+    "q": "خطأ جدول الدين يظهر في:",
+    "opts": [
+     "ثلاث قوائم",
+     "قائمة واحدة",
+     "لا يظهر",
+     "الميزانية فقط"
+    ],
+    "a": 0,
+    "why": "يربط الثلاث."
+   }
+  ]
+ },
+ "en": {
+  "title": "Debt, interest and the circularity",
+  "sub": "The debt schedule, interest on the average, and the circularity switch",
+  "tree": [
+   {
+    "t": "Schedule",
+    "kids": [
+     "Opening",
+     "Drawdown",
+     "Repayment",
+     "Interest",
+     "Closing"
+    ]
+   },
+   {
+    "t": "Circularity",
+    "kids": [
+     "Average",
+     "Switch",
+     "Iteration"
+    ]
+   },
+   {
+    "t": "Policy",
+    "kids": [
+     "Cash sweep",
+     "Cash floor"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Debt in a model is built as:",
+    "opts": [
+     "A schedule",
+     "One figure",
+     "A percentage",
+     "A margin"
+    ],
+    "a": 0,
+    "why": "A full schedule."
+   },
+   {
+    "q": "3,000,000 + 500,000 - 400,000 equals:",
+    "opts": [
+     "3,100,000",
+     "3,500,000",
+     "2,900,000",
+     "3,000,000"
+    ],
+    "a": 0,
+    "why": "The closing balance."
+   },
+   {
+    "q": "The average of 3,000,000 and 3,100,000 is:",
+    "opts": [
+     "3,050,000",
+     "3,055,000",
+     "3,000,000",
+     "3,100,000"
+    ],
+    "a": 0,
+    "why": "The average."
+   },
+   {
+    "q": "8% of 3,050,000 is:",
+    "opts": [
+     "244,000",
+     "240,000",
+     "250,000",
+     "200,000"
+    ],
+    "a": 0,
+    "why": "Interest."
+   },
+   {
+    "q": "Interest on the average creates:",
+    "opts": [
+     "Circularity",
+     "A permanent error",
+     "Revenue",
+     "Liquidity"
+    ],
+    "a": 0,
+    "why": "Closing depends on it."
+   },
+   {
+    "q": "Circularity is resolved with:",
+    "opts": [
+     "A switch",
+     "Deleting interest",
+     "Removing debt",
+     "It cannot be"
+    ],
+    "a": 0,
+    "why": "A documented solution."
+   },
+   {
+    "q": "Repayment from free cash flow is computed:",
+    "opts": [
+     "After interest",
+     "Before it",
+     "In no order",
+     "Not at all"
+    ],
+    "a": 0,
+    "why": "The correct order."
+   },
+   {
+    "q": "An error in the debt schedule appears in:",
+    "opts": [
+     "Three statements",
+     "One statement",
+     "Nowhere",
+     "The balance sheet only"
+    ],
+    "a": 0,
+    "why": "It links all three."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — الدين والفائدة وحلقة القوائم. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - debt, interest and the circularity. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}

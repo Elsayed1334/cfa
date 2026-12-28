@@ -1,0 +1,629 @@
+{
+ "slug": "cf4-11",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "توقع الإيراد ليس رقمًا تُختاره، بل محرك تُختبره: كمية × سعر، أو عدد عملاء × متوسط إنفاق، أو طاقة إنتاج × نسبة استخدام. المحرك يجعل التوقع قابلًا للنقاش."
+    },
+    {
+     "type": "table",
+     "title": "ثلاثة أساليب",
+     "head": [
+      "الأسلوب",
+      "متى يُستخدم"
+     ],
+     "rows": [
+      [
+       "نمو سنوي",
+       "شركة مستقرة بلا بيانات تفصيلية"
+      ],
+      [
+       "محركات",
+       "بيانات كمية وسعر متاحة"
+      ],
+      [
+       "حصة سوق",
+       "سوق محدد ومعروف الحجم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: أي توقع بلا قيد طاقة أو سوق هو أمنية. النموذج الذي يفترض نموًا ٣٠٪ لخمس سنوات بلا استثمار إضافي يخالف نفسه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A revenue forecast is not a number you choose but a driver you test: quantity x price, or customers x average spend, or capacity x utilisation. A driver makes the forecast discussable."
+    },
+    {
+     "type": "table",
+     "title": "Three approaches",
+     "head": [
+      "Approach",
+      "When it is used"
+     ],
+     "rows": [
+      [
+       "Annual growth",
+       "A stable company with no granular data"
+      ],
+      [
+       "Drivers",
+       "Volume and price data are available"
+      ],
+      [
+       "Market share",
+       "A defined market with a known size"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: a forecast with no capacity or market constraint is a wish. A model assuming 30% growth for five years with no added investment contradicts itself."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التكلفة تُفصل إلى متغيرة وثابتة، لأن سلوكها مختلف عند تغير الحجم. المتغيرة تتحرك مع الكمية، والثابتة تبقى في مدى معين ثم تقفز."
+    },
+    {
+     "type": "table",
+     "title": "السلوك",
+     "head": [
+      "النوع",
+      "السلوك عند نمو الحجم"
+     ],
+     "rows": [
+      [
+       "متغيرة",
+       "تزيد بنسبة الحجم"
+      ],
+      [
+       "ثابتة",
+       "تبقى حتى حد الطاقة"
+      ],
+      [
+       "مختلطة",
+       "جزء ثابت وجزء متغير"
+      ],
+      [
+       "مقفزة",
+       "ترتفع بخطوة عند إضافة طاقة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والرفع التشغيلي نتيجة هذا الفصل: كلما زادت نسبة الثابتة، زاد أثر تغير الإيراد على الربح. وهذا يفسر لماذا تنهار أرباح بعض الشركات عند انخفاض بسيط في المبيعات."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل يُفترض تحسن الهامش كل سنة؟ لا بلا سبب. تحسن الهامش يحتاج وفورات حجم أو تغيير مزيج أو انخفاض تكلفة، وإلا فهو تحسين على الورق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Cost is split into variable and fixed because they behave differently as volume changes. Variable cost moves with quantity, and fixed cost stays within a range and then steps up."
+    },
+    {
+     "type": "table",
+     "title": "The behaviour",
+     "head": [
+      "Type",
+      "Behaviour as volume grows"
+     ],
+     "rows": [
+      [
+       "Variable",
+       "Rises with volume"
+      ],
+      [
+       "Fixed",
+       "Stays until a capacity limit"
+      ],
+      [
+       "Mixed",
+       "A fixed part and a variable part"
+      ],
+      [
+       "Step",
+       "Rises in a step when capacity is added"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Operating leverage follows from that split: the higher the fixed share, the larger the effect of a change in revenue on profit. That explains why some companies' profits collapse on a small fall in sales."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is margin improvement assumed every year? Not without a cause. Improving the margin needs economies of scale, a mix change or a lower cost, otherwise it is improvement on paper."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السنة الحالية: ٥٠٬٠٠٠ وحدة بسعر ٢٠٠، والتكلفة المتغيرة ٦٠٪، والتكاليف الثابتة ٢٬٢٠٠٬٠٠٠. الخطة: كمية +١٠٪ وسعر +٢٪."
+    },
+    {
+     "type": "calc",
+     "title": "السنة القادمة",
+     "lines": [
+      [
+       "الكمية الجديدة = ٥٠٬٠٠٠ × ١٫١",
+       "٥٥٬٠٠٠ وحدة"
+      ],
+      [
+       "السعر الجديد = ٢٠٠ × ١٫٠٢",
+       "٢٠٤"
+      ],
+      [
+       "الإيراد = ٥٥٬٠٠٠ × ٢٠٤",
+       "١١٬٢٢٠٬٠٠٠"
+      ],
+      [
+       "التكلفة المتغيرة ٦٠٪",
+       "(٦٬٧٣٢٬٠٠٠)"
+      ],
+      [
+       "الهامش الإجمالي",
+       "٤٬٤٨٨٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الربح والهامش",
+     "lines": [
+      [
+       "التكاليف الثابتة",
+       "(٢٬٢٠٠٬٠٠٠)"
+      ],
+      [
+       "EBITDA",
+       "٢٬٢٨٨٬٠٠٠"
+      ],
+      [
+       "هامش EBITDA = ٢٬٢٨٨ ÷ ١١٬٢٢٠",
+       "٢٠٫٤٪"
+      ],
+      [
+       "السنة الحالية: ٢٬٠٠٠٬٠٠٠ على ١٠٬٠٠٠٬٠٠٠",
+       "٢٠٪"
+      ],
+      [
+       "التحسن",
+       "من الرفع التشغيلي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: الإيراد زاد ١٢٫٢٪ وEBITDA زاد ١٤٫٤٪ لأن التكاليف الثابتة لم تتغير. هذا هو الرفع التشغيلي، وهو يعمل في الاتجاهين عند انخفاض المبيعات."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Current year: 50,000 units at 200, variable cost 60% and fixed costs 2,200,000. The plan: volume up 10% and price up 2%."
+    },
+    {
+     "type": "calc",
+     "title": "Next year",
+     "lines": [
+      [
+       "New volume = 50,000 x 1.1",
+       "55,000 units"
+      ],
+      [
+       "New price = 200 x 1.02",
+       "204"
+      ],
+      [
+       "Revenue = 55,000 x 204",
+       "11,220,000"
+      ],
+      [
+       "Variable cost at 60%",
+       "(6,732,000)"
+      ],
+      [
+       "Gross margin",
+       "4,488,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Profit and margin",
+     "lines": [
+      [
+       "Fixed costs",
+       "(2,200,000)"
+      ],
+      [
+       "EBITDA",
+       "2,288,000"
+      ],
+      [
+       "EBITDA margin = 2,288 / 11,220",
+       "20.4%"
+      ],
+      [
+       "Current year: 2,000,000 on 10,000,000",
+       "20%"
+      ],
+      [
+       "The improvement",
+       "From operating leverage"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: revenue rose 12.2% and EBITDA 14.4% because fixed costs did not move. That is operating leverage, and it works both ways when sales fall."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "نمو بلا قيد طاقة",
+       "قيد طاقة وسوق"
+      ],
+      [
+       "تحسن هامش تلقائي",
+       "سبب محدد"
+      ],
+      [
+       "تكلفة كلها متغيرة",
+       "فصل متغيرة وثابتة"
+      ],
+      [
+       "إيراد بلا كمية وسعر",
+       "محرك واضح"
+      ],
+      [
+       "إهمال الرفع التشغيلي",
+       "أثره في الأرباح"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ أن التوقع الجيد يُقرأ من أسفل لأعلى: الكمية من الطاقة أو السوق، والسعر من القدرة التسعيرية، والتكلفة من سلوكها."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "Growth with no capacity limit",
+       "A capacity and market constraint"
+      ],
+      [
+       "Automatic margin improvement",
+       "A specific cause"
+      ],
+      [
+       "All cost treated as variable",
+       "Split variable and fixed"
+      ],
+      [
+       "Revenue with no volume and price",
+       "A clear driver"
+      ],
+      [
+       "Operating leverage ignored",
+       "Its effect on profit"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember that a good forecast reads bottom up: volume from capacity or market, price from pricing power, and cost from its behaviour."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "توقع الإيرادات والتكاليف",
+  "sub": "المحركات، وسلوك التكلفة، والرفع التشغيلي",
+  "tree": [
+   {
+    "t": "الأساليب",
+    "kids": [
+     "نمو",
+     "محركات",
+     "حصة سوق"
+    ]
+   },
+   {
+    "t": "التكلفة",
+    "kids": [
+     "متغيرة",
+     "ثابتة",
+     "مختلطة",
+     "مقفزة"
+    ]
+   },
+   {
+    "t": "الأثر",
+    "kids": [
+     "رفع تشغيلي",
+     "هامش",
+     "طاقة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "التوقع الجيد يبدأ من:",
+    "opts": [
+     "المحرك",
+     "النتيجة",
+     "الهامش",
+     "المضاعف"
+    ],
+    "a": 0,
+    "why": "كمية × سعر."
+   },
+   {
+    "q": "٥٠٬٠٠٠ × ١٫١ يساوي:",
+    "opts": [
+     "٥٥٬٠٠٠",
+     "٥٤٬٠٠٠",
+     "٦٠٬٠٠٠",
+     "٥٢٬٥٠٠"
+    ],
+    "a": 0,
+    "why": "الكمية الجديدة."
+   },
+   {
+    "q": "٢٠٠ × ١٫٠٢ يساوي:",
+    "opts": [
+     "٢٠٤",
+     "٢٠٢",
+     "٢١٠",
+     "٢٠٦"
+    ],
+    "a": 0,
+    "why": "السعر الجديد."
+   },
+   {
+    "q": "٥٥٬٠٠٠ × ٢٠٤ يساوي:",
+    "opts": [
+     "١١٬٢٢٠٬٠٠٠",
+     "١١٬٠٠٠٬٠٠٠",
+     "١٠٬٥٠٠٬٠٠٠",
+     "١٢٬٢٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الإيراد."
+   },
+   {
+    "q": "٤٠٪ من ١١٬٢٢٠٬٠٠٠ تساوي:",
+    "opts": [
+     "٤٬٤٨٨٬٠٠٠",
+     "٤٬٢٠٠٬٠٠٠",
+     "٤٬٦٠٠٬٠٠٠",
+     "٤٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الهامش الإجمالي."
+   },
+   {
+    "q": "٤٬٤٨٨٬٠٠٠ − ٢٬٢٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٢٬٢٨٨٬٠٠٠",
+     "٢٬٠٠٠٬٠٠٠",
+     "٢٬٤٠٠٬٠٠٠",
+     "١٬٨٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "EBITDA."
+   },
+   {
+    "q": "الرفع التشغيلي يعني:",
+    "opts": [
+     "أثر أكبر للإيراد عند ثبات التكاليف",
+     "تكلفة متغيرة أعلى",
+     "هامش أقل",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "نسبة الثابتة."
+   },
+   {
+    "q": "تحسن الهامش بلا سبب:",
+    "opts": [
+     "تحسين على الورق",
+     "مقبول",
+     "مطلوب",
+     "دقيق"
+    ],
+    "a": 0,
+    "why": "يحتاج سببًا."
+   }
+  ]
+ },
+ "en": {
+  "title": "Forecasting revenue and costs",
+  "sub": "Drivers, cost behaviour, and operating leverage",
+  "tree": [
+   {
+    "t": "Approaches",
+    "kids": [
+     "Growth",
+     "Drivers",
+     "Market share"
+    ]
+   },
+   {
+    "t": "Cost",
+    "kids": [
+     "Variable",
+     "Fixed",
+     "Mixed",
+     "Step"
+    ]
+   },
+   {
+    "t": "Effect",
+    "kids": [
+     "Operating leverage",
+     "Margin",
+     "Capacity"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A good forecast starts from:",
+    "opts": [
+     "The driver",
+     "The result",
+     "The margin",
+     "The multiple"
+    ],
+    "a": 0,
+    "why": "Quantity x price."
+   },
+   {
+    "q": "50,000 x 1.1 equals:",
+    "opts": [
+     "55,000",
+     "54,000",
+     "60,000",
+     "52,500"
+    ],
+    "a": 0,
+    "why": "The new volume."
+   },
+   {
+    "q": "200 x 1.02 equals:",
+    "opts": [
+     "204",
+     "202",
+     "210",
+     "206"
+    ],
+    "a": 0,
+    "why": "The new price."
+   },
+   {
+    "q": "55,000 x 204 equals:",
+    "opts": [
+     "11,220,000",
+     "11,000,000",
+     "10,500,000",
+     "12,200,000"
+    ],
+    "a": 0,
+    "why": "Revenue."
+   },
+   {
+    "q": "40% of 11,220,000 equals:",
+    "opts": [
+     "4,488,000",
+     "4,200,000",
+     "4,600,000",
+     "4,000,000"
+    ],
+    "a": 0,
+    "why": "The gross margin."
+   },
+   {
+    "q": "4,488,000 - 2,200,000 equals:",
+    "opts": [
+     "2,288,000",
+     "2,000,000",
+     "2,400,000",
+     "1,800,000"
+    ],
+    "a": 0,
+    "why": "EBITDA."
+   },
+   {
+    "q": "Operating leverage means:",
+    "opts": [
+     "A larger revenue effect when costs are fixed",
+     "Higher variable cost",
+     "A lower margin",
+     "No effect"
+    ],
+    "a": 0,
+    "why": "The fixed share."
+   },
+   {
+    "q": "Margin improvement with no cause is:",
+    "opts": [
+     "Improvement on paper",
+     "Acceptable",
+     "Required",
+     "Precise"
+    ],
+    "a": 0,
+    "why": "It needs a cause."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — توقع الإيرادات والتكاليف. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - forecasting revenue and costs. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}
