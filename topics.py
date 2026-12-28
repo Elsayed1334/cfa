@@ -137,7 +137,8 @@ PARTS = [
      ('cf2-32','تقييم الحقوق المشروطة','Valuation of contingent claims'),
      ('cf2-33','مقدمة في السلع ومشتقاتها','Introduction to commodities and commodity derivatives'),
      ('cf2-34','مدخل إلى أنواع الاستثمار العقاري','Overview of types of real estate investment'),
-     ('cf2-35','الاستثمار العقاري عبر أوراق مالية متداولة','Investments in real estate through publicly traded securities')
+     ('cf2-35','الاستثمار العقاري عبر أوراق مالية متداولة','Investments in real estate through publicly traded securities'),
+     ('cf2-36','استراتيجيات صناديق التحوط','Hedge fund strategies')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
