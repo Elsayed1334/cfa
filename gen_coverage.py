@@ -47,7 +47,7 @@ SRC2 = 'https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-progr
 AREAS2 = ['Quantitative Methods','Economics','Financial Statement Analysis','Corporate Issuers','Equity Valuation','Fixed Income','Derivatives','Alternative Investments','Portfolio Management','Ethics']
 AREA2_AR = {'Quantitative Methods':'الأدوات الكمية','Economics':'الاقتصاد','Financial Statement Analysis':'تحليل القوائم المالية','Corporate Issuers':'جهات الإصدار المؤسسية','Equity Valuation':'تقييم الأسهم','Fixed Income':'الدخل الثابت','Derivatives':'المشتقات','Alternative Investments':'البدائل','Portfolio Management':'إدارة المحافظ','Ethics':'الأخلاقيات والمعايير المهنية'}
 COUNT2 = [7,2,6,4,6,5,2,4,6,9]
-MAP2 = ['cf2-01','cf2-02','cf2-03','cf2-04'] + [None]*47
+MAP2 = ['cf2-01','cf2-02','cf2-03','cf2-04','cf2-05'] + [None]*46
 
 def readings2():
     lines=[l.rstrip() for l in open(os.path.join(ROOT,'ref','level2-outline-2027.txt'),encoding='utf-8')]
