@@ -132,7 +132,8 @@ PARTS = [
      ('cf2-27','الإطار الخالي من المراجحة','The arbitrage-free valuation framework'),
      ('cf2-28','تقييم السندات ذات الخيارات المدمجة','Valuation and analysis of bonds with embedded options'),
      ('cf2-29','نماذج تحليل الائتمان','Credit analysis models'),
-     ('cf2-30','مقايضات العجز عن السداد','Credit default swaps')
+     ('cf2-30','مقايضات العجز عن السداد','Credit default swaps'),
+     ('cf2-31','تسعير وتقييم الالتزامات الآجلة','Pricing and valuation of forward commitments')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
