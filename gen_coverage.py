@@ -59,7 +59,8 @@ for (area,title),slug in zip(R,MAP):
     tar,ten=T[slug]; total+=1
     body.append('<tr><td>%s</td><td><a href="%s.html">%s<br><span class="en">%s</span></a></td></tr>'%(title,slug,tar,ten))
 body.append('</tbody></table></div></section>')
-body.append('<p class="fine"><span class="ar">عدد القراءات الرسمية المغطاة: %d من ١٠٢.</span><span class="en">Official readings covered: %d of 102.</span></p>'%(total,total))
+_gaps=[t for (a,t),sl in zip(R,MAP) if not os.path.exists(os.path.join(ROOT,sl+'.html'))]
+body.append('<p class="fine"><span class="ar">عدد القراءات الرسمية المغطاة: %d من ١٠٢. قراءات رسمية بدون موضوع: %d%s.</span><span class="en">Official readings covered: %d of 102. Official readings without a topic: %d%s.</span></p>'%(total,len(_gaps),(' (' + '، '.join(_gaps) + ')') if _gaps else '',total,len(_gaps),(' (' + '; '.join(_gaps) + ')') if _gaps else ''))
 body.append('<section class="sec"><h2><span class="ar">المصدر</span><span class="en">Source</span></h2><p class="fine"><span class="ar">معهد CFA — مخطط المستوى الأول ٢٠٢٧: <a href="%s" target="_blank" rel="noopener">CFA Institute Level I topic outline 2027 (PDF)</a>. الأسماء الرسمية للقراءات منقولة كما هي، والشرح والأسئلة من تأليفنا.</span><span class="en">CFA Institute, 2027 Level I topic outline: <a href="%s" target="_blank" rel="noopener">official PDF</a>. Reading names are verbatim from the outline; explanations and questions are ours.</span></p></section>'%(SRC,SRC))
 open(os.path.join(ROOT,'coverage.html'),'w',encoding='utf-8').write(B.page('تغطية المنهج الرسمي — CFA المستوى الأول','Official coverage of the 2027 CFA Level I topic outline: every official reading and the published topic covering it.',SITE+'/coverage.html',''.join(body)))
 print('coverage.html rows',total,'missing',missing)
