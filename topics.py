@@ -113,7 +113,8 @@ PARTS = [
    {'k':'C','ar':'الاقتصاد والتقارير','en':'Economics and reporting','pct':'—','topics':[
      ('cf2-09','النمو الاقتصادي','Economic growth'),
      ('cf2-10','الاستثمارات بين الشركات','Intercorporate investments'),
-     ('cf2-11','مزايا العاملين بعد الخدمة والمزايا بالأسهم','Post-employment and share-based benefits')
+     ('cf2-11','مزايا العاملين بعد الخدمة والمزايا بالأسهم','Post-employment and share-based benefits'),
+     ('cf2-12','العمليات المتعددة الجنسيات','Multinational operations')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
