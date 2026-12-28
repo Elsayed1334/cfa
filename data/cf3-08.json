@@ -1,0 +1,663 @@
+{
+ "slug": "cf3-08",
+ "crumb_ar": "المستوى الثالث · إدارة المحافظ",
+ "crumb_en": "Level III · Portfolio management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأدوات",
+   "The tools"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الحالة المتكاملة تختبر ما لا تختبره الأسئلة المنفصلة: هل تستطيع أن تنتقل من حقائق العميل إلى توصية مكتوبة يمكن الدفاع عنها؟ والمسار واحد دائمًا: حقائق، قيود، تخصيص، تنفيذ، متابعة."
+    },
+    {
+     "type": "table",
+     "title": "خمس خطوات",
+     "head": [
+      "الخطوة",
+      "المخرج"
+     ],
+     "rows": [
+      [
+       "الحقائق",
+       "أهداف وقيود وأفق وسيولة وضرائب"
+      ],
+      [
+       "التشخيص",
+       "ما المشكلة فعلًا؟ عائد أم خطر أم سيولة"
+      ],
+      [
+       "التوصية",
+       "تخصيص وأدوات بحدود واضحة"
+      ],
+      [
+       "التنفيذ",
+       "تكلفة وتوقيت ومسار"
+      ],
+      [
+       "المتابعة",
+       "معايير مراجعة وإعادة توازن"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: التوصية التي لا تذكر ما قد يجعلها خاطئة ليست توصية مهنية. كل توصية تحمل شرط إبطالها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An integrated case tests what separate questions cannot: can you move from the client's facts to a written recommendation you can defend? The path is always the same: facts, constraints, allocation, implementation, monitoring."
+    },
+    {
+     "type": "table",
+     "title": "Five steps",
+     "head": [
+      "Step",
+      "Output"
+     ],
+     "rows": [
+      [
+       "The facts",
+       "Objectives, constraints, horizon, liquidity, tax"
+      ],
+      [
+       "The diagnosis",
+       "What is the real problem: return, risk or liquidity"
+      ],
+      [
+       "The recommendation",
+       "An allocation and instruments with explicit limits"
+      ],
+      [
+       "Implementation",
+       "Cost, timing and route"
+      ],
+      [
+       "Monitoring",
+       "Review criteria and rebalancing"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: a recommendation that does not state what would make it wrong is not a professional recommendation. Every one carries its invalidation condition."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأدوات",
+   "h_en": "The tools",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في الحالة المتكاملة تُطلب منك أرقام قليلة وترتيب واضح. وأكثر ما يُفقد فيه الدرجات هو القفز إلى التخصيص قبل تشخيص المشكلة."
+    },
+    {
+     "type": "table",
+     "title": "أين تُفقد الدرجات",
+     "head": [
+      "الخطأ",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "تخصيص قبل الأهداف",
+       "محفظة لا تخدم العميل"
+      ],
+      [
+       "تجاهل السيولة",
+       "بيع اضطراري في وقت سيئ"
+      ],
+      [
+       "توصية بلا شرط إبطال",
+       "توصية غير قابلة للدفاع"
+      ],
+      [
+       "إهمال التكلفة",
+       "عائد صافٍ مبالغ فيه"
+      ],
+      [
+       "متابعة بلا معيار",
+       "لا يعرف أحد هل نجحت"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتشخيص هو أصعب خطوة: عميل يقول «أريد عائدًا أعلى» وقد تكون مشكلته أنه لا يحتمل الخطر الذي يطلبه، أو أن سيولته غير كافية. الحل حينها ليس زيادة الأسهم."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل تُقبل توصية بمخالفة السياسة لتحقيق هدف العميل؟ لا، بل يُعاد التفاوض على السياسة أولًا، لأن مخالفتها بصمت تُلغي قيمتها كلها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An integrated case asks for few numbers and a clear order. What loses most marks is jumping to an allocation before diagnosing the problem."
+    },
+    {
+     "type": "table",
+     "title": "Where marks are lost",
+     "head": [
+      "Error",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "An allocation before the objectives",
+       "A portfolio that does not serve the client"
+      ],
+      [
+       "Ignoring liquidity",
+       "A forced sale at a bad time"
+      ],
+      [
+       "A recommendation with no invalidation condition",
+       "A recommendation that cannot be defended"
+      ],
+      [
+       "Ignoring cost",
+       "An overstated net return"
+      ],
+      [
+       "Monitoring with no criterion",
+       "Nobody knows whether it worked"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Diagnosis is the hardest step: a client asks for a higher return when the real problem is that they cannot bear the risk it requires, or that their liquidity is insufficient. The answer then is not more equity."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is a recommendation that breaches the policy acceptable to meet the client's objective? No; the policy is renegotiated first, because breaching it quietly destroys its whole value."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عميل ٥٨ سنة، ثروة ٤٬٠٠٠٬٠٠٠، يحتاج ٢٠٠٬٠٠٠ سنويًا للإنفاق من السنة القادمة، ويطلب «عائدًا ١٢٪». وهدفه الثانوي الحفاظ على رأس المال الحقيقي."
+    },
+    {
+     "type": "calc",
+     "title": "تشخيص الطلب",
+     "lines": [
+      [
+       "الإنفاق السنوي المطلوب",
+       "٢٠٠٬٠٠٠"
+      ],
+      [
+       "نسبته إلى الثروة = ٢٠٠ ÷ ٤٬٠٠٠",
+       "٥٪"
+      ],
+      [
+       "التضخم المفترض",
+       "٢٫٥٪"
+      ],
+      [
+       "العائد المطلوب الحقيقي",
+       "٧٫٥٪ قبل التكاليف"
+      ],
+      [
+       "طلب العميل ١٢٪",
+       "أعلى من الحاجة ومعه خطر أعلى"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "فالتشخيص: العميل لا يحتاج ١٢٪، بل يحتاج ٧٫٥٪ بثبات. وطلب الـ١٢٪ يزيد احتمال أن يبيع في قاع السوق عند أول انخفاض حاد."
+    },
+    {
+     "type": "calc",
+     "title": "التوصية",
+     "lines": [
+      [
+       "احتياطي سيولة ٣ سنوات = ٢٠٠٬٠٠٠ × ٣",
+       "٦٠٠٬٠٠٠ نقد وأجل قصير"
+      ],
+      [
+       "المتبقي ٣٬٤٠٠٬٠٠٠",
+       "محفظة نمو متوازن"
+      ],
+      [
+       "العائد المستهدف",
+       "٧٫٥٪ إلى ٨٪"
+      ],
+      [
+       "شرط الإبطال",
+       "إن تجاوز الإنفاق ٦٪ من الثروة يُعاد التخطيط"
+      ],
+      [
+       "المتابعة",
+       "مراجعة سنوية وحدود إعادة توازن"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ٦٠٠٬٠٠٠ احتياطي سيولة يحمي من البيع الاضطراري، و٧٫٥٪ كافية. التوصية لم تُلبِّ طلب العميل حرفيًا لكنها لبت حاجته، وهذا هو عمل المستشار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A 58 year old client with wealth of 4,000,000 needs 200,000 a year of spending from next year and asks for a \"12% return\". The secondary objective is preserving real capital."
+    },
+    {
+     "type": "calc",
+     "title": "Diagnosing the request",
+     "lines": [
+      [
+       "Required annual spending",
+       "200,000"
+      ],
+      [
+       "As a share of wealth = 200 / 4,000",
+       "5%"
+      ],
+      [
+       "Assumed inflation",
+       "2.5%"
+      ],
+      [
+       "Required real return",
+       "7.5% before costs"
+      ],
+      [
+       "The client's 12% request",
+       "Above the need, with more risk"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The diagnosis: the client does not need 12%, but 7.5% delivered steadily. Asking for 12% raises the chance of selling at the bottom in the first sharp fall."
+    },
+    {
+     "type": "calc",
+     "title": "The recommendation",
+     "lines": [
+      [
+       "A liquidity reserve of three years = 200,000 x 3",
+       "600,000 in cash and short maturities"
+      ],
+      [
+       "The remaining 3,400,000",
+       "A balanced growth portfolio"
+      ],
+      [
+       "Target return",
+       "7.5% to 8%"
+      ],
+      [
+       "The invalidation condition",
+       "If spending exceeds 6% of wealth, the plan is redone"
+      ],
+      [
+       "Monitoring",
+       "An annual review and rebalancing bands"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: a 600,000 liquidity reserve protects against forced selling, and 7.5% is sufficient. The recommendation did not meet the client's literal request but met the need, and that is the adviser's work."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "تنفيذ الطلب حرفيًا",
+       "تشخيص الحاجة أولًا"
+      ],
+      [
+       "توصية بلا شرط إبطال",
+       "كل توصية تحمل شرطها"
+      ],
+      [
+       "إغفال احتياطي السيولة",
+       "السيولة تحمي من البيع الاضطراري"
+      ],
+      [
+       "مخالفة السياسة بصمت",
+       "إعادة التفاوض عليها"
+      ],
+      [
+       "متابعة بلا معيار",
+       "معيار مراجعة مكتوب"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ أن الحالة المتكاملة تُقاس بالترتيب والاتساق: هل الأرقام تخدم الأهداف؟ هل التوصية تخدم التشخيص؟ هل المتابعة تخدم التوصية؟ أي انقطاع في السلسلة يُفقد الدرجة."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "Executing the request literally",
+       "Diagnose the need first"
+      ],
+      [
+       "A recommendation with no invalidation condition",
+       "Every one carries its condition"
+      ],
+      [
+       "Omitting a liquidity reserve",
+       "Liquidity protects against forced selling"
+      ],
+      [
+       "Breaching the policy quietly",
+       "Renegotiate it"
+      ],
+      [
+       "Monitoring with no criterion",
+       "A written review criterion"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember that an integrated case is judged on order and consistency: do the numbers serve the objectives, does the recommendation serve the diagnosis, and does the monitoring serve the recommendation? A break anywhere in the chain loses marks."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "حالات متكاملة: من التحليل إلى التوصية",
+  "sub": "التشخيص، والتوصية القابلة للدفاع، وشرط الإبطال",
+  "tree": [
+   {
+    "t": "الخطوات",
+    "kids": [
+     "حقائق",
+     "تشخيص",
+     "توصية",
+     "تنفيذ",
+     "متابعة"
+    ]
+   },
+   {
+    "t": "التشخيص",
+    "kids": [
+     "عائد",
+     "خطر",
+     "سيولة"
+    ]
+   },
+   {
+    "t": "الدفاع",
+    "kids": [
+     "أرقام",
+     "شرط إبطال",
+     "معيار"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أول خطوة في الحالة المتكاملة:",
+    "opts": [
+     "الحقائق والقيود",
+     "التخصيص",
+     "التنفيذ",
+     "المتابعة"
+    ],
+    "a": 0,
+    "why": "الحقائق أولًا."
+   },
+   {
+    "q": "٢٠٠٬٠٠٠ إنفاق من ثروة ٤٬٠٠٠٬٠٠٠ يعني:",
+    "opts": [
+     "٥٪",
+     "٢٪",
+     "١٠٪",
+     "٧٫٥٪"
+    ],
+    "a": 0,
+    "why": "٢٠٠ ÷ ٤٠٠٠."
+   },
+   {
+    "q": "العائد المطلوب مع تضخم ٢٫٥٪ وإنفاق ٥٪:",
+    "opts": [
+     "٧٫٥٪",
+     "٥٪",
+     "٢٫٥٪",
+     "١٢٪"
+    ],
+    "a": 0,
+    "why": "المجموع."
+   },
+   {
+    "q": "احتياطي ٣ سنوات إنفاق ٢٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٦٠٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "٩٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٣ × ٢٠٠ ألف."
+   },
+   {
+    "q": "طلب العميل ١٢٪ مع حاجة ٧٫٥٪ يعني:",
+    "opts": [
+     "خطرًا أعلى من الحاجة",
+     "حاجة أعلى",
+     "لا فرق",
+     "سيولة أعلى"
+    ],
+    "a": 0,
+    "why": "تشخيص."
+   },
+   {
+    "q": "التوصية بلا شرط إبطال:",
+    "opts": [
+     "غير قابلة للدفاع",
+     "مقبولة",
+     "مطلوبة",
+     "أفضل"
+    ],
+    "a": 0,
+    "why": "يجب بيان ما يبطلها."
+   },
+   {
+    "q": "مخالفة السياسة بصمت:",
+    "opts": [
+     "تُلغي قيمة السياسة",
+     "مقبولة",
+     "واجبة",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "إعادة التفاوض أولًا."
+   },
+   {
+    "q": "المتابعة تحتاج:",
+    "opts": [
+     "معيارًا مكتوبًا",
+     "لا معيار",
+     "رأيًا شخصيًا",
+     "توقيتًا عشوائيًا"
+    ],
+    "a": 0,
+    "why": "معيار مراجعة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Integrated cases: from analysis to recommendation",
+  "sub": "Diagnosis, a defensible recommendation, and the invalidation condition",
+  "tree": [
+   {
+    "t": "Steps",
+    "kids": [
+     "Facts",
+     "Diagnosis",
+     "Recommendation",
+     "Implementation",
+     "Monitoring"
+    ]
+   },
+   {
+    "t": "Diagnosis",
+    "kids": [
+     "Return",
+     "Risk",
+     "Liquidity"
+    ]
+   },
+   {
+    "t": "Defence",
+    "kids": [
+     "Numbers",
+     "Invalidation",
+     "Criterion"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The first step in an integrated case is:",
+    "opts": [
+     "The facts and constraints",
+     "The allocation",
+     "Implementation",
+     "Monitoring"
+    ],
+    "a": 0,
+    "why": "Facts first."
+   },
+   {
+    "q": "Spending of 200,000 from wealth of 4,000,000 is:",
+    "opts": [
+     "5%",
+     "2%",
+     "10%",
+     "7.5%"
+    ],
+    "a": 0,
+    "why": "200 / 4,000."
+   },
+   {
+    "q": "The required return with 2.5% inflation and 5% spending is:",
+    "opts": [
+     "7.5%",
+     "5%",
+     "2.5%",
+     "12%"
+    ],
+    "a": 0,
+    "why": "The sum."
+   },
+   {
+    "q": "A three year reserve on spending of 200,000 is:",
+    "opts": [
+     "600,000",
+     "200,000",
+     "300,000",
+     "900,000"
+    ],
+    "a": 0,
+    "why": "3 x 200 thousand."
+   },
+   {
+    "q": "A client request for 12% against a need of 7.5% means:",
+    "opts": [
+     "More risk than the need requires",
+     "A greater need",
+     "No difference",
+     "More liquidity"
+    ],
+    "a": 0,
+    "why": "The diagnosis."
+   },
+   {
+    "q": "A recommendation with no invalidation condition is:",
+    "opts": [
+     "Not defensible",
+     "Acceptable",
+     "Required",
+     "Better"
+    ],
+    "a": 0,
+    "why": "State what would break it."
+   },
+   {
+    "q": "Breaching the policy quietly:",
+    "opts": [
+     "Destroys the policy's value",
+     "Is acceptable",
+     "Is required",
+     "Has no effect"
+    ],
+    "a": 0,
+    "why": "Renegotiate first."
+   },
+   {
+    "q": "Monitoring requires:",
+    "opts": [
+     "A written criterion",
+     "No criterion",
+     "A personal view",
+     "Arbitrary timing"
+    ],
+    "a": 0,
+    "why": "A review criterion."
+   }
+  ]
+ },
+ "source_ar": "منهج CFA Institute الرسمي — المستوى الثالث، حالات متكاملة: من التحليل إلى التوصية. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل نصوص المعهد ولا أسئلة امتحاناته. وأي رقم رسمي يُقرأ من مصدره الرسمي وقت الحاجة.",
+ "source_en": "Official CFA Institute curriculum, Level III, integrated cases: from analysis to recommendation. Explanations, examples and questions are ours, with no Institute text or exam question reproduced. Any official figure is read from its official source when needed."
+}

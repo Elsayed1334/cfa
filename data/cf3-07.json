@@ -1,0 +1,657 @@
+{
+ "slug": "cf3-07",
+ "crumb_ar": "المستوى الثالث · إدارة المحافظ",
+ "crumb_en": "Level III · Portfolio management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأدوات",
+   "The tools"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المستثمر المؤسسي ليس شخصًا: هو صندوق معاشات أو جامعة أو شركة تأمين أو بنك. وملفه يُكتب باللوائح والالتزامات لا بالمشاعر، وهدفه تغطية التزامات محددة في تواريخ محددة."
+    },
+    {
+     "type": "table",
+     "title": "أربعة أنواع وهمومها",
+     "head": [
+      "النوع",
+      "الهم الأساسي"
+     ],
+     "rows": [
+      [
+       "معاشات مكافأة محددة",
+       "مطابقة الأصول للالتزامات"
+      ],
+      [
+       "معاشات اشتراك محدد",
+       "اختيارات المشاركين والتعليم"
+      ],
+      [
+       "أوقاف وجامعات",
+       "الاستدامة وقاعدة الإنفاق"
+      ],
+      [
+       "شركات تأمين",
+       "مطابقة المدة والسيولة"
+      ],
+      [
+       "بنوك",
+       "السيولة وتنظيم رأس المال"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: المؤسسة التي التزاماتها طويلة تستطيع تحمل تقلب أعلى، والمؤسسة التي التزاماتها قصيرة لا تستطيع. الأفق هنا مشتق من الالتزام لا من العمر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An institutional investor is not a person: it is a pension fund, a university, an insurer or a bank. Its mandate is written in regulations and liabilities rather than feelings, and its objective is to cover defined obligations on defined dates."
+    },
+    {
+     "type": "table",
+     "title": "Four types and their concerns",
+     "head": [
+      "Type",
+      "Core concern"
+     ],
+     "rows": [
+      [
+       "Defined benefit pensions",
+       "Matching assets to liabilities"
+      ],
+      [
+       "Defined contribution pensions",
+       "Participant choices and education"
+      ],
+      [
+       "Endowments and universities",
+       "Sustainability and the spending rule"
+      ],
+      [
+       "Insurers",
+       "Duration matching and liquidity"
+      ],
+      [
+       "Banks",
+       "Liquidity and capital regulation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: an institution with long dated liabilities can bear higher volatility, and one with short liabilities cannot. The horizon here derives from the liability rather than from age."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأدوات",
+   "h_en": "The tools",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العائد المطلوب في الوقف يُبنى من ثلاثة أجزاء: نسبة الإنفاق، والتضخم، والتكاليف. ومجموعها هو الحد الأدنى للعائد الذي يحفظ القيمة الحقيقية على المدى الطويل."
+    },
+    {
+     "type": "table",
+     "title": "حسابات تُسأل",
+     "head": [
+      "الحساب",
+      "المعادلة"
+     ],
+     "rows": [
+      [
+       "العائد المطلوب للوقف",
+       "إنفاق + تضخم + تكاليف"
+      ],
+      [
+       "الفائض أو العجز",
+       "قيمة الأصول − القيمة الحالية للالتزامات"
+      ],
+      [
+       "نسبة التغطية",
+       "الأصول ÷ الالتزامات"
+      ],
+      [
+       "مطابقة المدة",
+       "مدة الأصول مقابل مدة الالتزامات"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي معاشات المكافأة المحددة، الخطر الحقيقي هو فجوة التمويل: أن تنقص الأصول عن القيمة الحالية للالتزامات. ولهذا يُستخدم مزيج من السندات طويلة الأجل وأدوات مطابقة."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل رفع نسبة الأسهم يحل العجز؟ قد يزيد العائد المتوقع لكنه يزيد احتمال أن يتسع العجز في سنة سيئة. القرار يعتمد على قدرة الراعي على تغطية العجز."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The required return of an endowment is built from three parts: the spending rate, inflation and costs. Their sum is the minimum return that preserves real value over the long run."
+    },
+    {
+     "type": "table",
+     "title": "Computations examined",
+     "head": [
+      "Computation",
+      "Formula"
+     ],
+     "rows": [
+      [
+       "Endowment required return",
+       "Spending + inflation + costs"
+      ],
+      [
+       "Surplus or deficit",
+       "Asset value less the present value of liabilities"
+      ],
+      [
+       "Funding ratio",
+       "Assets / liabilities"
+      ],
+      [
+       "Duration matching",
+       "Asset duration against liability duration"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "In defined benefit pensions the real risk is the funding gap: assets falling short of the present value of liabilities. A mix of long bonds and matching instruments is therefore used."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: does raising the equity weight cure a deficit? It may raise expected return but raises the chance the deficit widens in a bad year. The decision depends on the sponsor's ability to cover it."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "وقف قيمته ٥٠٠٬٠٠٠٬٠٠٠، سياسته إنفاق ٤٫٥٪، وتضخم متوقع ٢٫٥٪، وتكاليف ٠٫٥٪."
+    },
+    {
+     "type": "calc",
+     "title": "العائد المطلوب",
+     "lines": [
+      [
+       "الإنفاق",
+       "٤٫٥٪"
+      ],
+      [
+       "التضخم",
+       "٢٫٥٪"
+      ],
+      [
+       "التكاليف",
+       "٠٫٥٪"
+      ],
+      [
+       "العائد المطلوب",
+       "٧٫٥٪"
+      ],
+      [
+       "مبلغ الإنفاق السنوي = ٤٫٥٪ × ٥٠٠٬٠٠٠٬٠٠٠",
+       "٢٢٬٥٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي معاش: أصول ٨٠٠٬٠٠٠٬٠٠٠ والقيمة الحالية للالتزامات ١٬٠٠٠٬٠٠٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "فجوة التمويل",
+     "lines": [
+      [
+       "الأصول",
+       "٨٠٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الالتزامات",
+       "١٬٠٠٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "العجز",
+       "٢٠٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "نسبة التغطية = ٨٠٠ ÷ ١٠٠٠",
+       "٨٠٪"
+      ],
+      [
+       "القراءة",
+       "كل ١٠٠ من الالتزام يقابلها ٨٠ من الأصول"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ٧٫٥٪ عائد مطلوب للوقف و٨٠٪ تغطية للمعاش. الرقمان يحددان سياسة مختلفة تمامًا: الأول يبحث عن نمو مستدام، والثاني عن سد فجوة بلا مخاطرة إضافية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An endowment of 500,000,000 with a spending policy of 4.5%, expected inflation of 2.5% and costs of 0.5%."
+    },
+    {
+     "type": "calc",
+     "title": "The required return",
+     "lines": [
+      [
+       "Spending",
+       "4.5%"
+      ],
+      [
+       "Inflation",
+       "2.5%"
+      ],
+      [
+       "Costs",
+       "0.5%"
+      ],
+      [
+       "Required return",
+       "7.5%"
+      ],
+      [
+       "Annual spending = 4.5% x 500,000,000",
+       "22,500,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "And in a pension: assets of 800,000,000 against a present value of liabilities of 1,000,000,000."
+    },
+    {
+     "type": "calc",
+     "title": "The funding gap",
+     "lines": [
+      [
+       "Assets",
+       "800,000,000"
+      ],
+      [
+       "Liabilities",
+       "1,000,000,000"
+      ],
+      [
+       "The deficit",
+       "200,000,000"
+      ],
+      [
+       "Funding ratio = 800 / 1,000",
+       "80%"
+      ],
+      [
+       "The reading",
+       "Every 100 of liability is covered by 80 of assets"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 7.5% required return for the endowment and 80% coverage for the pension. The two figures imply completely different policies: one seeks sustainable growth, the other must close a gap without added risk."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "الوقف يحتاج عائدًا يساوي الإنفاق",
+       "يساوي الإنفاق والتضخم والتكاليف"
+      ],
+      [
+       "نسبة التغطية ١٠٠٪ تعني فائضًا كبيرًا",
+       "تعني تغطية تامة فقط"
+      ],
+      [
+       "رفع الأسهم يحل العجز دائمًا",
+       "يزيد احتمال اتساعه"
+      ],
+      [
+       "المعاش الاشتراكي يحمل خطر الاستثمار على الراعي",
+       "على المشارك"
+      ],
+      [
+       "البنوك كالمؤسسات الأخرى",
+       "مقيدة بتنظيم سيولة ورأس مال"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ أن ملف المؤسسة يُشتق من التزامها: مدة الالتزام تحدد الأفق، وحجمه يحدد السيولة، وطبيعته تحدد الأدوات المسموحة."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "An endowment needs a return equal to spending",
+       "Equal to spending, inflation and costs"
+      ],
+      [
+       "A 100% funding ratio means a large surplus",
+       "It means full coverage only"
+      ],
+      [
+       "Raising equity always cures a deficit",
+       "It raises the chance it widens"
+      ],
+      [
+       "In a DC plan the sponsor bears investment risk",
+       "The participant does"
+      ],
+      [
+       "Banks are like other institutions",
+       "They are bound by liquidity and capital regulation"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember that an institution's mandate derives from its liability: the duration sets the horizon, the size sets the liquidity, and the nature sets the permitted instruments."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المستثمر المؤسسي والصناديق",
+  "sub": "المعاشات والأوقاف والتأمين والبنوك، والعائد المطلوب وفجوة التمويل",
+  "tree": [
+   {
+    "t": "الأنواع",
+    "kids": [
+     "معاش مكافأة",
+     "معاش اشتراك",
+     "وقف",
+     "تأمين",
+     "بنك"
+    ]
+   },
+   {
+    "t": "الحسابات",
+    "kids": [
+     "عائد مطلوب",
+     "فجوة",
+     "تغطية",
+     "مدة"
+    ]
+   },
+   {
+    "t": "القيود",
+    "kids": [
+     "سيولة",
+     "تنظيم",
+     "التزام"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "العائد المطلوب للوقف يساوي:",
+    "opts": [
+     "الإنفاق + التضخم + التكاليف",
+     "الإنفاق فقط",
+     "التضخم فقط",
+     "المعيار"
+    ],
+    "a": 0,
+    "why": "ثلاثة أجزاء."
+   },
+   {
+    "q": "٤٫٥ + ٢٫٥ + ٠٫٥ يساوي:",
+    "opts": [
+     "٧٫٥٪",
+     "٦٫٥٪",
+     "٥٪",
+     "٨٪"
+    ],
+    "a": 0,
+    "why": "المجموع."
+   },
+   {
+    "q": "٤٫٥٪ من ٥٠٠٬٠٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٢٢٬٥٠٠٬٠٠٠",
+     "٢٥٬٠٠٠٬٠٠٠",
+     "٢٠٬٠٠٠٬٠٠٠",
+     "٤٥٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "نسبة الإنفاق."
+   },
+   {
+    "q": "أصول ٨٠٠٬٠٠٠٬٠٠٠ والتزامات ١٬٠٠٠٬٠٠٠٬٠٠٠ تعني تغطية:",
+    "opts": [
+     "٨٠٪",
+     "١٢٠٪",
+     "٢٠٪",
+     "٨٪"
+    ],
+    "a": 0,
+    "why": "٨٠٠ ÷ ١٠٠٠."
+   },
+   {
+    "q": "في معاش الاشتراك المحدد يتحمل خطر الاستثمار:",
+    "opts": [
+     "المشارك",
+     "الراعي",
+     "البنك",
+     "الجهة الرقابية"
+    ],
+    "a": 0,
+    "why": "المشارك."
+   },
+   {
+    "q": "رفع وزن الأسهم لسد العجز:",
+    "opts": [
+     "يزيد احتمال اتساع العجز",
+     "يلغيه",
+     "لا أثر",
+     "ممنوع"
+    ],
+    "a": 0,
+    "why": "خطر أعلى."
+   },
+   {
+    "q": "مدة الالتزام تحدد:",
+    "opts": [
+     "أفق الاستثمار",
+     "الأتعاب",
+     "العملة",
+     "الجهة"
+    ],
+    "a": 0,
+    "why": "الأفق."
+   },
+   {
+    "q": "البنك مقيد بـ:",
+    "opts": [
+     "تنظيم السيولة ورأس المال",
+     "لا قيود",
+     "الأهداف فقط",
+     "المعيار"
+    ],
+    "a": 0,
+    "why": "تنظيم."
+   }
+  ]
+ },
+ "en": {
+  "title": "Institutional investors and funds",
+  "sub": "Pensions, endowments, insurers and banks; required return and the funding gap",
+  "tree": [
+   {
+    "t": "Types",
+    "kids": [
+     "DB pension",
+     "DC pension",
+     "Endowment",
+     "Insurer",
+     "Bank"
+    ]
+   },
+   {
+    "t": "Computations",
+    "kids": [
+     "Required return",
+     "Gap",
+     "Coverage",
+     "Duration"
+    ]
+   },
+   {
+    "t": "Constraints",
+    "kids": [
+     "Liquidity",
+     "Regulation",
+     "Liability"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "An endowment's required return equals:",
+    "opts": [
+     "Spending + inflation + costs",
+     "Spending only",
+     "Inflation only",
+     "The benchmark"
+    ],
+    "a": 0,
+    "why": "Three parts."
+   },
+   {
+    "q": "4.5 + 2.5 + 0.5 equals:",
+    "opts": [
+     "7.5%",
+     "6.5%",
+     "5%",
+     "8%"
+    ],
+    "a": 0,
+    "why": "The sum."
+   },
+   {
+    "q": "4.5% of 500,000,000 is:",
+    "opts": [
+     "22,500,000",
+     "25,000,000",
+     "20,000,000",
+     "45,000,000"
+    ],
+    "a": 0,
+    "why": "The spending rate."
+   },
+   {
+    "q": "Assets of 800,000,000 against liabilities of 1,000,000,000 give coverage of:",
+    "opts": [
+     "80%",
+     "120%",
+     "20%",
+     "8%"
+    ],
+    "a": 0,
+    "why": "800 / 1,000."
+   },
+   {
+    "q": "In a DC plan investment risk is borne by:",
+    "opts": [
+     "The participant",
+     "The sponsor",
+     "The bank",
+     "The regulator"
+    ],
+    "a": 0,
+    "why": "The participant."
+   },
+   {
+    "q": "Raising the equity weight to close a deficit:",
+    "opts": [
+     "Raises the chance the deficit widens",
+     "Eliminates it",
+     "Has no effect",
+     "Is prohibited"
+    ],
+    "a": 0,
+    "why": "More risk."
+   },
+   {
+    "q": "Liability duration sets:",
+    "opts": [
+     "The investment horizon",
+     "The fee",
+     "The currency",
+     "The regulator"
+    ],
+    "a": 0,
+    "why": "The horizon."
+   },
+   {
+    "q": "A bank is bound by:",
+    "opts": [
+     "Liquidity and capital regulation",
+     "No constraints",
+     "Objectives only",
+     "The benchmark"
+    ],
+    "a": 0,
+    "why": "Regulation."
+   }
+  ]
+ },
+ "source_ar": "منهج CFA Institute الرسمي — المستوى الثالث، المستثمر المؤسسي والصناديق. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل نصوص المعهد ولا أسئلة امتحاناته. وأي رقم رسمي يُقرأ من مصدره الرسمي وقت الحاجة.",
+ "source_en": "Official CFA Institute curriculum, Level III, institutional investors and funds. Explanations, examples and questions are ours, with no Institute text or exam question reproduced. Any official figure is read from its official source when needed."
+}

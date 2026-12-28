@@ -1,0 +1,663 @@
+{
+ "slug": "cf3-06",
+ "crumb_ar": "المستوى الثالث · إدارة المحافظ",
+ "crumb_en": "Level III · Portfolio management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأدوات",
+   "The tools"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "إدارة ثروة فرد أو أسرة تختلف عن إدارة محفظة مؤسسة في أمر واحد حاسم: العميل إنسان له عمر وأسرة وأهداف غير مالية. فالمحفظة تُبنى للأهداف لا للمقارنة بالسوق."
+    },
+    {
+     "type": "table",
+     "title": "ما يميز الفرد",
+     "head": [
+      "العنصر",
+      "أثره"
+     ],
+     "rows": [
+      [
+       "رأس المال البشري",
+       "قيمة دخله المستقبلي وأثرها على قدرة تحمل الخطر"
+      ],
+      [
+       "الأفق المتعدد",
+       "أهداف قصيرة وطويلة في ملف واحد"
+      ],
+      [
+       "الضرائب",
+       "قرار بيع أو تأجيل له أثر كبير"
+      ],
+      [
+       "الملكية الخاصة",
+       "نشاط عائلي غير سائل"
+      ],
+      [
+       "الأسرة",
+       "تعليم وأبناء ووصية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الشاب الذي دخله مستقر يملك رأس مال بشري كبير، فيستطيع تحمل خطر أعلى في محفظته المالية. والمتقاعد العكس. الخطر يُقاس على الثروة الكلية لا على المحفظة وحدها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Managing the wealth of a person or family differs from managing an institutional portfolio in one decisive way: the client is a human being with a lifespan, a family and non-financial goals. The portfolio is built for the goals rather than for a comparison with the market."
+    },
+    {
+     "type": "table",
+     "title": "What is distinctive",
+     "head": [
+      "Element",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Human capital",
+       "The value of future income and its effect on risk tolerance"
+      ],
+      [
+       "Multiple horizons",
+       "Short and long objectives in one mandate"
+      ],
+      [
+       "Taxes",
+       "A decision to sell or defer matters greatly"
+      ],
+      [
+       "Private ownership",
+       "An illiquid family business"
+      ],
+      [
+       "Family",
+       "Education, children and inheritance"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: a young person with stable income holds large human capital and can bear more risk in the financial portfolio. A retiree is the opposite. Risk is measured on total wealth, not on the portfolio alone."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأدوات",
+   "h_en": "The tools",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإطار العملي هو التخطيط بالأهداف: لكل هدف مبلغ وتاريخ وأولوية، ولكل هدف محفظة فرعية بدرجة خطر تناسب أفقه. ثم تُجمع الأهداف في تخصيص واحد متسق."
+    },
+    {
+     "type": "table",
+     "title": "أدوات الأسرة",
+     "head": [
+      "الأداة",
+      "الوظيفة"
+     ],
+     "rows": [
+      [
+       "محفظة لكل هدف",
+       "خطر يناسب الأفق"
+      ],
+      [
+       "التأمين",
+       "حماية الدخل والأصول"
+      ],
+      [
+       "الوصية والائتمان",
+       "تنظيم الانتقال وتخفيف الضريبة"
+      ],
+      [
+       "الوقف العائلي",
+       "استمرار الملكية والحكم"
+      ],
+      [
+       "الاستبعاد الأخلاقي",
+       "توافق مع قيم الأسرة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والملكية الخاصة تُقيَّم بحذر: قيمتها الدفترية لا تساوي قيمتها السوقية، وقد تكون غير قابلة للبيع لسنوات. ولهذا تُخفَّض أو تُستبعد من السيولة المتاحة."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل تُحسب الملكية الخاصة ضمن تخصيص الأسهم؟ نعم في الثروة الكلية، لكن مع خصم للسيولة وقيود على المخاطرة، وإلا بدت المحفظة أكثر تنويعًا مما هي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The practical framework is goals-based planning: each goal has an amount, a date and a priority, and each goal has a sub-portfolio with risk suited to its horizon. The goals are then combined into one consistent allocation."
+    },
+    {
+     "type": "table",
+     "title": "Family tools",
+     "head": [
+      "Tool",
+      "Function"
+     ],
+     "rows": [
+      [
+       "A portfolio per goal",
+       "Risk matched to the horizon"
+      ],
+      [
+       "Insurance",
+       "Protection of income and assets"
+      ],
+      [
+       "Will and trusts",
+       "Organising transfer and easing tax"
+      ],
+      [
+       "A family foundation",
+       "Continuity of ownership and governance"
+      ],
+      [
+       "Ethical exclusions",
+       "Alignment with family values"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Private ownership is valued cautiously: its book value is not its market value, and it may be unsellable for years. It is therefore discounted or excluded from available liquidity."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is private ownership counted within the equity allocation? Yes in total wealth, but with a liquidity discount and risk limits, otherwise the portfolio looks more diversified than it is."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عميل يحتاج ١٬٠٠٠٬٠٠٠ بعد ١٠ سنوات لتعليم أبنائه، وعائد متوقع ٥٪ سنويًا."
+    },
+    {
+     "type": "calc",
+     "title": "المبلغ المطلوب اليوم",
+     "lines": [
+      [
+       "المبلغ المستهدف",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "المدة",
+       "١٠ سنوات"
+      ],
+      [
+       "معامل الخصم عند ٥٪",
+       "٠٫٦١٣٩"
+      ],
+      [
+       "القيمة الحالية = ١٬٠٠٠٬٠٠٠ × ٠٫٦١٣٩",
+       "٦١٣٬٩١٣"
+      ],
+      [
+       "المعنى",
+       "هذا ما يجب تخصيصه اليوم لهذا الهدف"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو أضاف العميل هدفًا ثانيًا: ٥٠٠٬٠٠٠ بعد ٥ سنوات، فالقيمة الحالية ٥٠٠٬٠٠٠ × ٠٫٧٨٣٥ = ٣٩١٬٧٦٣."
+    },
+    {
+     "type": "calc",
+     "title": "مجموع الأهداف",
+     "lines": [
+      [
+       "هدف التعليم",
+       "٦١٣٬٩١٣"
+      ],
+      [
+       "هدف آخر بعد ٥ سنوات",
+       "٣٩١٬٧٦٣"
+      ],
+      [
+       "الإجمالي المطلوب اليوم",
+       "١٬٠٠٥٬٦٧٦"
+      ],
+      [
+       "من ثروة ١٬٥٠٠٬٠٠٠",
+       "يبقى ٤٩٤٬٣٢٤ للمرونة"
+      ],
+      [
+       "القرار",
+       "تخصيص الأهداف أولًا ثم بناء الباقي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: الأهداف استهلكت ثلثي الثروة تقريبًا، والباقي هو المساحة الحرة للمخاطرة. من يبدأ بتخصيص الأصول قبل حساب الأهداف يبني محفظة لا تعرف ماذا تخدم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A client needs 1,000,000 in 10 years for children's education, with an expected return of 5% a year."
+    },
+    {
+     "type": "calc",
+     "title": "The amount needed today",
+     "lines": [
+      [
+       "Target amount",
+       "1,000,000"
+      ],
+      [
+       "The period",
+       "10 years"
+      ],
+      [
+       "Discount factor at 5%",
+       "0.6139"
+      ],
+      [
+       "Present value = 1,000,000 x 0.6139",
+       "613,913"
+      ],
+      [
+       "Meaning",
+       "What must be set aside today for this goal"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "If the client adds a second goal of 500,000 in 5 years, the present value is 500,000 x 0.7835 = 391,763."
+    },
+    {
+     "type": "calc",
+     "title": "Total goals",
+     "lines": [
+      [
+       "The education goal",
+       "613,913"
+      ],
+      [
+       "The second goal in 5 years",
+       "391,763"
+      ],
+      [
+       "Total needed today",
+       "1,005,676"
+      ],
+      [
+       "Out of wealth of 1,500,000",
+       "494,324 remains as flexibility"
+      ],
+      [
+       "The decision",
+       "Fund the goals first, then build the rest"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: the goals consume about two thirds of the wealth, and the remainder is the free space for risk. Starting with an asset allocation before computing the goals builds a portfolio that does not know what it serves."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "الخطر يُقاس على المحفظة فقط",
+       "على الثروة الكلية مع رأس المال البشري"
+      ],
+      [
+       "الملكية الخاصة سائلة",
+       "غير سائلة وتُخصم"
+      ],
+      [
+       "هدف واحد لكل الثروة",
+       "أهداف متعددة بأفق مختلف"
+      ],
+      [
+       "الضرائب تفصيل بعدي",
+       "تحدد قرار البيع"
+      ],
+      [
+       "الاستبعاد الأخلاقي رفاهية",
+       "قيد حقيقي في الملف"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ الترتيب: أهداف ← مبالغ وتواريخ ← محفظة لكل هدف ← تخصيص متسق ← مراجعة عند تغير الحياة لا عند تغير السوق."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "Risk is measured on the portfolio only",
+       "On total wealth including human capital"
+      ],
+      [
+       "Private ownership is liquid",
+       "It is illiquid and discounted"
+      ],
+      [
+       "One goal for the whole wealth",
+       "Several goals with different horizons"
+      ],
+      [
+       "Tax is a detail afterwards",
+       "It drives the selling decision"
+      ],
+      [
+       "Ethical exclusions are a luxury",
+       "A real constraint in the mandate"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Learn the order: goals, then amounts and dates, then a portfolio per goal, then one consistent allocation, then review when life changes rather than when the market does."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الثروة الخاصة والخطط العائلية",
+  "sub": "رأس المال البشري، والتخطيط بالأهداف، والضرائب والملكية الخاصة",
+  "tree": [
+   {
+    "t": "الملف",
+    "kids": [
+     "رأس مال بشري",
+     "أفق",
+     "ضرائب",
+     "أسرة"
+    ]
+   },
+   {
+    "t": "الأدوات",
+    "kids": [
+     "محفظة لكل هدف",
+     "تأمين",
+     "وصية",
+     "وقف"
+    ]
+   },
+   {
+    "t": "القيود",
+    "kids": [
+     "سيولة",
+     "ملكية خاصة",
+     "قيم"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "رأس المال البشري يعني:",
+    "opts": [
+     "قيمة الدخل المستقبلي",
+     "الأصول السائلة",
+     "الملكية الخاصة",
+     "الضرائب"
+    ],
+    "a": 0,
+    "why": "الدخل المستقبلي."
+   },
+   {
+    "q": "شاب بدخل مستقر يستطيع:",
+    "opts": [
+     "تحمل خطر أعلى في محفظته",
+     "خطرًا أقل",
+     "لا مخاطرة",
+     "لا استثمار"
+    ],
+    "a": 0,
+    "why": "رأس مال بشري كبير."
+   },
+   {
+    "q": "١٬٠٠٠٬٠٠٠ بعد ١٠ سنوات بـ ٥٪ تعني قيمة حالية:",
+    "opts": [
+     "٦١٣٬٩١٣",
+     "٧٨٣٬٥٠٠",
+     "١٬٦٢٨٬٨٩٥",
+     "٥٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الخصم ١٠ سنوات."
+   },
+   {
+    "q": "٥٠٠٬٠٠٠ بعد ٥ سنوات بـ ٥٪ تعني:",
+    "opts": [
+     "٣٩١٬٧٦٣",
+     "٦١٣٬٩١٣",
+     "٤٧٦٬١٩٠",
+     "٣٧٨٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الخصم ٥ سنوات."
+   },
+   {
+    "q": "الملكية الخاصة في التخصيص:",
+    "opts": [
+     "تُحسب بخصم سيولة",
+     "تُحسب بالقيمة السوقية",
+     "تُهمل",
+     "تُحسب نقدًا"
+    ],
+    "a": 0,
+    "why": "غير سائلة."
+   },
+   {
+    "q": "التخطيط بالأهداف يبدأ بـ:",
+    "opts": [
+     "تحديد الأهداف ومبالغها وتواريخها",
+     "اختيار الأسهم",
+     "قياس المعيار",
+     "تحديد الأتعاب"
+    ],
+    "a": 0,
+    "why": "الأهداف أولًا."
+   },
+   {
+    "q": "الاستبعاد الأخلاقي:",
+    "opts": [
+     "قيد في الملف",
+     "رفاهية",
+     "ممنوع",
+     "تفصيل شكلي"
+    ],
+    "a": 0,
+    "why": "قيد حقيقي."
+   },
+   {
+    "q": "المراجعة تحدث عند:",
+    "opts": [
+     "تغير الحياة والأهداف",
+     "تغير السوق اليومي",
+     "كل أسبوع",
+     "لا تحدث"
+    ],
+    "a": 0,
+    "why": "تغير الظروف."
+   }
+  ]
+ },
+ "en": {
+  "title": "Private wealth and family planning",
+  "sub": "Human capital, goals-based planning, tax and private ownership",
+  "tree": [
+   {
+    "t": "The mandate",
+    "kids": [
+     "Human capital",
+     "Horizon",
+     "Tax",
+     "Family"
+    ]
+   },
+   {
+    "t": "Tools",
+    "kids": [
+     "Portfolio per goal",
+     "Insurance",
+     "Will",
+     "Foundation"
+    ]
+   },
+   {
+    "t": "Constraints",
+    "kids": [
+     "Liquidity",
+     "Private ownership",
+     "Values"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Human capital means:",
+    "opts": [
+     "The value of future income",
+     "Liquid assets",
+     "Private ownership",
+     "Taxes"
+    ],
+    "a": 0,
+    "why": "Future income."
+   },
+   {
+    "q": "A young person with stable income can:",
+    "opts": [
+     "Bear more risk in the financial portfolio",
+     "Bear less risk",
+     "Bear no risk",
+     "Not invest"
+    ],
+    "a": 0,
+    "why": "Large human capital."
+   },
+   {
+    "q": "1,000,000 in 10 years at 5% has a present value of:",
+    "opts": [
+     "613,913",
+     "783,500",
+     "1,628,895",
+     "500,000"
+    ],
+    "a": 0,
+    "why": "A ten year discount."
+   },
+   {
+    "q": "500,000 in 5 years at 5% has a present value of:",
+    "opts": [
+     "391,763",
+     "613,913",
+     "476,190",
+     "378,000"
+    ],
+    "a": 0,
+    "why": "A five year discount."
+   },
+   {
+    "q": "Private ownership in the allocation:",
+    "opts": [
+     "Is counted with a liquidity discount",
+     "At market value",
+     "Is ignored",
+     "Is counted as cash"
+    ],
+    "a": 0,
+    "why": "It is illiquid."
+   },
+   {
+    "q": "Goals-based planning starts with:",
+    "opts": [
+     "Defining goals, amounts and dates",
+     "Choosing securities",
+     "Measuring the benchmark",
+     "Setting fees"
+    ],
+    "a": 0,
+    "why": "Goals first."
+   },
+   {
+    "q": "An ethical exclusion is:",
+    "opts": [
+     "A constraint in the mandate",
+     "A luxury",
+     "Prohibited",
+     "A formality"
+    ],
+    "a": 0,
+    "why": "A real constraint."
+   },
+   {
+    "q": "The review happens when:",
+    "opts": [
+     "Life and objectives change",
+     "The market moves daily",
+     "Every week",
+     "Never"
+    ],
+    "a": 0,
+    "why": "A change in circumstances."
+   }
+  ]
+ },
+ "source_ar": "منهج CFA Institute الرسمي — المستوى الثالث، الثروة الخاصة والخطط العائلية. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل نصوص المعهد ولا أسئلة امتحاناته. وأي رقم رسمي يُقرأ من مصدره الرسمي وقت الحاجة.",
+ "source_en": "Official CFA Institute curriculum, Level III, private wealth and family planning. Explanations, examples and questions are ours, with no Institute text or exam question reproduced. Any official figure is read from its official source when needed."
+}
