@@ -1,0 +1,735 @@
+{
+ "slug": "cf4-05",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قائمة الدخل تحكي كيف تحول الإيراد إلى ربح: تُطرح التكلفة المباشرة، ثم المصروف التشغيلي، ثم الإهلاك والفوائد والضريبة. وكل سطر يخبر عن شيء مختلف عن كفاءة النشاط."
+    },
+    {
+     "type": "table",
+     "title": "السطور ومعناها",
+     "head": [
+      "السطر",
+      "ما يقيسه"
+     ],
+     "rows": [
+      [
+       "الإيراد",
+       "حجم النشاط"
+      ],
+      [
+       "التكلفة المباشرة",
+       "كفاءة الإنتاج والتسعير"
+      ],
+      [
+       "المصروف التشغيلي",
+       "كفاءة الإدارة"
+      ],
+      [
+       "الإهلاك",
+       "استهلاك الأصول لا نقدًا"
+      ],
+      [
+       "الفوائد",
+       "تكلفة التمويل"
+      ],
+      [
+       "الضريبة",
+       "أثر التشريع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: EBITDA ليس نقدًا. هو ربح قبل الإهلاك والفوائد والضريبة، ولا يعني أن الشركة تملك هذا المبلغ في البنك."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The income statement tells how revenue became profit: direct cost is deducted, then operating expense, then depreciation, interest and tax. Each line speaks about something different in the efficiency of the business."
+    },
+    {
+     "type": "table",
+     "title": "The lines and their meaning",
+     "head": [
+      "Line",
+      "What it measures"
+     ],
+     "rows": [
+      [
+       "Revenue",
+       "The scale of activity"
+      ],
+      [
+       "Direct cost",
+       "Production and pricing efficiency"
+      ],
+      [
+       "Operating expense",
+       "Management efficiency"
+      ],
+      [
+       "Depreciation",
+       "Asset consumption, not cash"
+      ],
+      [
+       "Interest",
+       "The cost of funding"
+      ],
+      [
+       "Tax",
+       "The effect of legislation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: EBITDA is not cash. It is profit before depreciation, interest and tax, and it does not mean the company holds that amount in the bank."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "كل رقم في القائمة يجب أن يكون مشتقًا من محرك: كمية × سعر، أو نسبة من الإيراد، أو رصيد × معدل. القائمة التي تُكتب أرقامها مباشرة لا تصلح لنموذج."
+    },
+    {
+     "type": "table",
+     "title": "محركات شائعة",
+     "head": [
+      "البند",
+      "المحرك"
+     ],
+     "rows": [
+      [
+       "الإيراد",
+       "كمية × سعر أو نمو سنوي"
+      ],
+      [
+       "التكلفة المباشرة",
+       "نسبة من الإيراد أو تكلفة الوحدة"
+      ],
+      [
+       "المصروف التشغيلي",
+       "عدد الموظفين × متوسط التكلفة"
+      ],
+      [
+       "الإهلاك",
+       "الرصيد × المعدل"
+      ],
+      [
+       "الفوائد",
+       "الدين × سعر الفائدة"
+      ],
+      [
+       "الضريبة",
+       "الربح قبل الضريبة × المعدل"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتحليل بالحجم المشترك (common size) يجعل القائمة قابلة للمقارنة: كل بند كنسبة من الإيراد. وهو يكشف تغير الهيكل حتى لو تغير الحجم كله."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل يُضاف الإهلاك مرة أخرى إلى صافي الدخل؟ في قائمة التدفقات النقدية نعم لأنه مصروف غير نقدي، وفي قائمة الدخل لا لأنه مصروف حقيقي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Every figure in the statement must be derived from a driver: quantity x price, a percentage of revenue, or a balance x a rate. A statement with typed figures is not usable in a model."
+    },
+    {
+     "type": "table",
+     "title": "Common drivers",
+     "head": [
+      "Line",
+      "Driver"
+     ],
+     "rows": [
+      [
+       "Revenue",
+       "Quantity x price, or annual growth"
+      ],
+      [
+       "Direct cost",
+       "A percentage of revenue or a unit cost"
+      ],
+      [
+       "Operating expense",
+       "Headcount x average cost"
+      ],
+      [
+       "Depreciation",
+       "Balance x rate"
+      ],
+      [
+       "Interest",
+       "Debt x interest rate"
+      ],
+      [
+       "Tax",
+       "Profit before tax x rate"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Common size analysis makes the statement comparable: each line as a percentage of revenue. It reveals a change in structure even where the whole scale changed."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is depreciation added back to net income? In the cash flow statement yes, because it is a non-cash expense; in the income statement no, because it is a real expense."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "إيراد ١٠٬٠٠٠٬٠٠٠، تكلفة مباشرة ٦٬٠٠٠٬٠٠٠، مصروف تشغيلي ٢٬٢٠٠٬٠٠٠، إهلاك ٥٠٠٬٠٠٠، فوائد ٣٠٠٬٠٠٠، ضريبة ٢٢٫٥٪."
+    },
+    {
+     "type": "calc",
+     "title": "بناء القائمة",
+     "lines": [
+      [
+       "الإيراد",
+       "١٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "التكلفة المباشرة",
+       "(٦٬٠٠٠٬٠٠٠)"
+      ],
+      [
+       "الهامش الإجمالي",
+       "٤٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "المصروف التشغيلي",
+       "(٢٬٢٠٠٬٠٠٠)"
+      ],
+      [
+       "EBITDA",
+       "١٬٨٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "إلى صافي الدخل",
+     "lines": [
+      [
+       "الإهلاك",
+       "(٥٠٠٬٠٠٠)"
+      ],
+      [
+       "EBIT",
+       "١٬٣٠٠٬٠٠٠"
+      ],
+      [
+       "الفوائد",
+       "(٣٠٠٬٠٠٠)"
+      ],
+      [
+       "الربح قبل الضريبة",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الضريبة ٢٢٫٥٪",
+       "(٢٢٥٬٠٠٠)"
+      ],
+      [
+       "صافي الدخل",
+       "٧٧٥٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "بالنسبة إلى الإيراد",
+     "lines": [
+      [
+       "الهامش الإجمالي = ٤٬٠٠٠ ÷ ١٠٬٠٠٠",
+       "٤٠٪"
+      ],
+      [
+       "هامش EBITDA = ١٬٨٠٠ ÷ ١٠٬٠٠٠",
+       "١٨٪"
+      ],
+      [
+       "هامش EBIT",
+       "١٣٪"
+      ],
+      [
+       "هامش صافي الدخل = ٧٧٥ ÷ ١٠٬٠٠٠",
+       "٧٫٧٥٪"
+      ],
+      [
+       "القراءة",
+       "كل ١٠٠ إيراد تتحول إلى ٧٫٧٥ ربحًا"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ٧٧٥٬٠٠٠ ناتجة من ستة سطور، و٧٫٧٥٪ هي نسبة الربح. ومن ينظر إلى EBITDA ١٨٪ وحده يظن الشركة أكثر ربحية مما هي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Revenue 10,000,000, direct cost 6,000,000, operating expense 2,200,000, depreciation 500,000, interest 300,000 and tax at 22.5%."
+    },
+    {
+     "type": "calc",
+     "title": "Building the statement",
+     "lines": [
+      [
+       "Revenue",
+       "10,000,000"
+      ],
+      [
+       "Direct cost",
+       "(6,000,000)"
+      ],
+      [
+       "Gross margin",
+       "4,000,000"
+      ],
+      [
+       "Operating expense",
+       "(2,200,000)"
+      ],
+      [
+       "EBITDA",
+       "1,800,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "To net income",
+     "lines": [
+      [
+       "Depreciation",
+       "(500,000)"
+      ],
+      [
+       "EBIT",
+       "1,300,000"
+      ],
+      [
+       "Interest",
+       "(300,000)"
+      ],
+      [
+       "Profit before tax",
+       "1,000,000"
+      ],
+      [
+       "Tax at 22.5%",
+       "(225,000)"
+      ],
+      [
+       "Net income",
+       "775,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "As a share of revenue",
+     "lines": [
+      [
+       "Gross margin = 4,000 / 10,000",
+       "40%"
+      ],
+      [
+       "EBITDA margin = 1,800 / 10,000",
+       "18%"
+      ],
+      [
+       "EBIT margin",
+       "13%"
+      ],
+      [
+       "Net margin = 775 / 10,000",
+       "7.75%"
+      ],
+      [
+       "The reading",
+       "Every 100 of revenue becomes 7.75 of profit"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 775,000 comes from six lines, and 7.75% is the profit ratio. Looking only at an 18% EBITDA margin makes the company look more profitable than it is."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "EBITDA نقد",
+       "ليس نقدًا"
+      ],
+      [
+       "الإهلاك يُضاف في قائمة الدخل",
+       "يبقى مصروفًا"
+      ],
+      [
+       "الفوائد مصروف تشغيلي",
+       "بند تمويلي"
+      ],
+      [
+       "أرقام مكتوبة بلا محرك",
+       "نسبة أو كمية × سعر"
+      ],
+      [
+       "الضريبة على EBITDA",
+       "على الربح قبل الضريبة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ أن كل سطر يجيب عن سؤال مختلف: الهامش الإجمالي عن التسعير، وEBITDA عن التشغيل، وEBIT عن الأصول، وصافي الدخل عن المساهم. من يخلط بينها يفسر الأداء خطأ."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "EBITDA is cash",
+       "It is not cash"
+      ],
+      [
+       "Depreciation is added back in the income statement",
+       "It stays an expense"
+      ],
+      [
+       "Interest is an operating expense",
+       "A financing line"
+      ],
+      [
+       "Figures typed with no driver",
+       "A percentage or quantity x price"
+      ],
+      [
+       "Tax on EBITDA",
+       "On profit before tax"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember that each line answers a different question: gross margin about pricing, EBITDA about operations, EBIT about assets, net income about the shareholder. Mixing them misreads performance."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "قائمة الدخل: من الإيراد إلى صافي الدخل",
+  "sub": "المحركات، والهوامش، والتحليل بالحجم المشترك",
+  "tree": [
+   {
+    "t": "السطور",
+    "kids": [
+     "إيراد",
+     "تكلفة مباشرة",
+     "تشغيلي",
+     "إهلاك",
+     "فوائد",
+     "ضريبة"
+    ]
+   },
+   {
+    "t": "المحركات",
+    "kids": [
+     "كمية × سعر",
+     "نسبة",
+     "رصيد × معدل"
+    ]
+   },
+   {
+    "t": "الهوامش",
+    "kids": [
+     "إجمالي",
+     "EBITDA",
+     "EBIT",
+     "صافي"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "EBITDA يعني:",
+    "opts": [
+     "ربحًا قبل الإهلاك والفوائد والضريبة",
+     "نقدًا في البنك",
+     "صافي الدخل",
+     "إجمالي الربح"
+    ],
+    "a": 0,
+    "why": "ليس نقدًا."
+   },
+   {
+    "q": "إيراد ١٠٬٠٠٠٬٠٠٠ وتكلفة ٦٬٠٠٠٬٠٠٠ يعني هامشًا إجماليًا:",
+    "opts": [
+     "٤٬٠٠٠٬٠٠٠",
+     "٦٬٠٠٠٬٠٠٠",
+     "٢٬٢٠٠٬٠٠٠",
+     "١٬٨٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الفرق."
+   },
+   {
+    "q": "٤٬٠٠٠٬٠٠٠ − ٢٬٢٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "١٬٨٠٠٬٠٠٠",
+     "٢٬٢٠٠٬٠٠٠",
+     "١٬٣٠٠٬٠٠٠",
+     "٥٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "EBITDA."
+   },
+   {
+    "q": "١٬٨٠٠٬٠٠٠ − ٥٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "١٬٣٠٠٬٠٠٠",
+     "١٬٨٠٠٬٠٠٠",
+     "٧٧٥٬٠٠٠",
+     "١٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "EBIT."
+   },
+   {
+    "q": "الضريبة ٢٢٫٥٪ على ١٬٠٠٠٬٠٠٠ تساوي:",
+    "opts": [
+     "٢٢٥٬٠٠٠",
+     "٢٥٠٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "٣٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٢٫٥٪."
+   },
+   {
+    "q": "صافي الدخل في المثال:",
+    "opts": [
+     "٧٧٥٬٠٠٠",
+     "١٬٠٠٠٬٠٠٠",
+     "٨٠٠٬٠٠٠",
+     "٧٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٬٠٠٠ − ٢٢٥."
+   },
+   {
+    "q": "هامش صافي الدخل:",
+    "opts": [
+     "٧٫٧٥٪",
+     "١٨٪",
+     "٤٠٪",
+     "١٣٪"
+    ],
+    "a": 0,
+    "why": "٧٧٥ ÷ ١٠٬٠٠٠."
+   },
+   {
+    "q": "الفوائد في قائمة الدخل:",
+    "opts": [
+     "بند تمويلي",
+     "مصروف تشغيلي",
+     "إيراد",
+     "ضريبة"
+    ],
+    "a": 0,
+    "why": "تمويل لا تشغيل."
+   }
+  ]
+ },
+ "en": {
+  "title": "The income statement: revenue to net income",
+  "sub": "Drivers, margins, and common size analysis",
+  "tree": [
+   {
+    "t": "Lines",
+    "kids": [
+     "Revenue",
+     "Direct cost",
+     "Operating",
+     "Depreciation",
+     "Interest",
+     "Tax"
+    ]
+   },
+   {
+    "t": "Drivers",
+    "kids": [
+     "Quantity x price",
+     "Percentage",
+     "Balance x rate"
+    ]
+   },
+   {
+    "t": "Margins",
+    "kids": [
+     "Gross",
+     "EBITDA",
+     "EBIT",
+     "Net"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "EBITDA means:",
+    "opts": [
+     "Profit before depreciation, interest and tax",
+     "Cash in the bank",
+     "Net income",
+     "Gross profit"
+    ],
+    "a": 0,
+    "why": "Not cash."
+   },
+   {
+    "q": "Revenue of 10,000,000 with cost of 6,000,000 gives gross margin of:",
+    "opts": [
+     "4,000,000",
+     "6,000,000",
+     "2,200,000",
+     "1,800,000"
+    ],
+    "a": 0,
+    "why": "The difference."
+   },
+   {
+    "q": "4,000,000 - 2,200,000 equals:",
+    "opts": [
+     "1,800,000",
+     "2,200,000",
+     "1,300,000",
+     "500,000"
+    ],
+    "a": 0,
+    "why": "EBITDA."
+   },
+   {
+    "q": "1,800,000 - 500,000 equals:",
+    "opts": [
+     "1,300,000",
+     "1,800,000",
+     "775,000",
+     "1,000,000"
+    ],
+    "a": 0,
+    "why": "EBIT."
+   },
+   {
+    "q": "Tax at 22.5% on 1,000,000 is:",
+    "opts": [
+     "225,000",
+     "250,000",
+     "100,000",
+     "300,000"
+    ],
+    "a": 0,
+    "why": "22.5%."
+   },
+   {
+    "q": "Net income in the example is:",
+    "opts": [
+     "775,000",
+     "1,000,000",
+     "800,000",
+     "750,000"
+    ],
+    "a": 0,
+    "why": "1,000 - 225."
+   },
+   {
+    "q": "The net margin is:",
+    "opts": [
+     "7.75%",
+     "18%",
+     "40%",
+     "13%"
+    ],
+    "a": 0,
+    "why": "775 / 10,000."
+   },
+   {
+    "q": "Interest in the income statement is:",
+    "opts": [
+     "A financing line",
+     "An operating expense",
+     "Revenue",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "Financing, not operating."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — قائمة الدخل: من الإيراد إلى صافي الدخل. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - the income statement: revenue to net income. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}

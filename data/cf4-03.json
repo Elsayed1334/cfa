@@ -1,0 +1,647 @@
+{
+ "slug": "cf4-03",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الجدول الزمني هو عمود فقري النموذج: تواريخ حقيقية في الأعلى، وسنة كاملة تُبنى منها الأعمدة، وأعلام (flags) تحدد متى يبدأ البند ومتى ينتهي. النموذج بلا جدول زمني لا يستطيع أن يجيب عن «متى»."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث أدوات",
+     "head": [
+      "الأداة",
+      "الوظيفة"
+     ],
+     "rows": [
+      [
+       "عمود تاريخ حقيقي",
+       "حساب الشهر والسنة تلقائيًا"
+      ],
+      [
+       "علم (flag)",
+       "١ إذا وقع الشهر داخل الفترة و٠ خارجه"
+      ],
+      [
+       "ربط الأوراق",
+       "كل رقم يُقرأ من موضع واحد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا تكتب «٢٠٢٦» كنص في رأس العمود. اكتب تاريخًا، واستخرج السنة منه، وإلا انكسر النموذج عند إضافة سنة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The timeline is the backbone of a model: real dates across the top, a full year built from them, and flags that show when an item starts and ends. A model with no timeline cannot answer a \"when\" question."
+    },
+    {
+     "type": "table",
+     "title": "Three tools",
+     "head": [
+      "Tool",
+      "Function"
+     ],
+     "rows": [
+      [
+       "A real date row",
+       "Derives the month and the year automatically"
+      ],
+      [
+       "A flag",
+       "1 where the month falls inside the period, 0 outside"
+      ],
+      [
+       "Linking sheets",
+       "Every figure is read from one place"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: never type \"2026\" as text in a column header. Write a date, derive the year from it, otherwise the model breaks when a year is added."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أكثر حساب يتكرر في النماذج هو حساب «الدلو»: رصيد افتتاحي، إضافات، استبعادات، ورصيد ختامي. ويُبنى أفقيًا في سطر واحد حتى يُقرأ كقصة."
+    },
+    {
+     "type": "table",
+     "title": "بنية الدلو",
+     "head": [
+      "البند",
+      "الإشارة"
+     ],
+     "rows": [
+      [
+       "رصيد افتتاحي",
+       "من رصيد إقفال السنة السابقة"
+      ],
+      [
+       "إضافات",
+       "موجبة"
+      ],
+      [
+       "استبعادات",
+       "سالبة"
+      ],
+      [
+       "إهلاك أو إطفاء",
+       "سالبة"
+      ],
+      [
+       "رصيد ختامي",
+       "مجموع الأربعة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والربط بين الأوراق يُكتب بسطر واحد لكل بند. وأي ربط يعود بالنتيجة إلى سطر يغذي نفسه يخلق حلقية، وتُحل بمفتاح تشغيل (switch) أو بحساب الفائدة على متوسط الرصيد."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: كيف تُحل الحلقية بين الفائدة والدين؟ بمفتاح تشغيل يوقف الحلقة عند الحاجة، أو بحساب الفائدة على رصيد الافتتاح لا المتوسط. الاختيار يُوثق في ورقة الافتراضات."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The most repeated calculation in models is the roll-forward: opening balance, additions, disposals, closing balance. It is built horizontally on one row so it reads as a story."
+    },
+    {
+     "type": "table",
+     "title": "The roll-forward structure",
+     "head": [
+      "Line",
+      "Sign"
+     ],
+     "rows": [
+      [
+       "Opening balance",
+       "From the prior year's closing"
+      ],
+      [
+       "Additions",
+       "Positive"
+      ],
+      [
+       "Disposals",
+       "Negative"
+      ],
+      [
+       "Depreciation or amortisation",
+       "Negative"
+      ],
+      [
+       "Closing balance",
+       "The sum of the four"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Linking between sheets is written one row per item. Any link that sends a result back into a row that feeds it creates circularity, resolved with a switch or by computing interest on the average balance."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: how is the debt and interest circularity resolved? With a switch that breaks the loop when needed, or by computing interest on the opening rather than the average balance. The choice is documented on the assumptions sheet."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "سطر أصول ثابتة: رصيد افتتاحي ٥٬٠٠٠٬٠٠٠، إنفاق رأسمالي ١٬٢٠٠٬٠٠٠، استبعاد بقيمة دفترية ٢٠٠٬٠٠٠، إهلاك ٨٠٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "الرصيد الختامي",
+     "lines": [
+      [
+       "الافتتاحي",
+       "٥٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "+ إنفاق رأسمالي",
+       "١٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "− استبعاد",
+       "(٢٠٠٬٠٠٠)"
+      ],
+      [
+       "− إهلاك",
+       "(٨٠٠٬٠٠٠)"
+      ],
+      [
+       "الختامي",
+       "٥٬٢٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي الجدول الزمني: ١٢ شهرًا في السنة الأولى، فعلم الشهر = ١ داخل السنة و٠ خارجها. وإجمالي السنة يُحسب بضرب سطر الشهر في علم السنة ثم الجمع."
+    },
+    {
+     "type": "calc",
+     "title": "من الشهر إلى السنة",
+     "lines": [
+      [
+       "مبيعات شهرية ثابتة ١٠٠٬٠٠٠",
+       "١٢ شهرًا"
+      ],
+      [
+       "علم الأشهر داخل السنة",
+       "١ في كل شهر"
+      ],
+      [
+       "إجمالي السنة = ١٠٠٬٠٠٠ × ١٢",
+       "١٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "لو أضفت سنة جديدة",
+       "العلم يتحول تلقائيًا"
+      ],
+      [
+       "بلا تعديل صيغة",
+       "النموذج يتمدد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ٥٬٢٠٠٬٠٠٠ ناتجة من أربعة بنود في سطر واحد، و١٬٢٠٠٬٠٠٠ من ضرب سطر في علم. النموذج الذي يكتب الإجمالي يدويًا يخسر القدرة على التمدد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A fixed asset row: opening 5,000,000, capital expenditure 1,200,000, a disposal at a book value of 200,000 and depreciation of 800,000."
+    },
+    {
+     "type": "calc",
+     "title": "The closing balance",
+     "lines": [
+      [
+       "Opening",
+       "5,000,000"
+      ],
+      [
+       "+ Capital expenditure",
+       "1,200,000"
+      ],
+      [
+       "- Disposal",
+       "(200,000)"
+      ],
+      [
+       "- Depreciation",
+       "(800,000)"
+      ],
+      [
+       "Closing",
+       "5,200,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "On the timeline: 12 months in the first year, and a month flag of 1 inside the year and 0 outside it. The annual total is the month row multiplied by the year flag and then summed."
+    },
+    {
+     "type": "calc",
+     "title": "From months to years",
+     "lines": [
+      [
+       "Monthly sales of 100,000, constant",
+       "12 months"
+      ],
+      [
+       "The flag for months inside the year",
+       "1 in each month"
+      ],
+      [
+       "Annual total = 100,000 x 12",
+       "1,200,000"
+      ],
+      [
+       "Add a new year",
+       "The flag shifts automatically"
+      ],
+      [
+       "With no formula edited",
+       "The model extends"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 5,200,000 comes from four lines on one row, and 1,200,000 from a row multiplied by a flag. A model that types totals loses the ability to extend."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "سنة مكتوبة كنص",
+       "تاريخ حقيقي"
+      ],
+      [
+       "إجمالي مكتوب يدويًا",
+       "جمع بعلم"
+      ],
+      [
+       "ربط بلا سطر مصدر واضح",
+       "سطر لكل بند"
+      ],
+      [
+       "حلقية بلا مفتاح",
+       "مفتاح تشغيل موثق"
+      ],
+      [
+       "أشهر بلا علم",
+       "علم داخل وخارج الفترة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ أن الجدول الزمني يجيب عن ثلاثة أسئلة: متى يبدأ البند؟ متى ينتهي؟ وكم شهرًا وقع داخل السنة المالية؟ الإجابة عن الثلاثة في الأعلى تمنع أخطاء التقسيم الزمني."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "A year typed as text",
+       "A real date"
+      ],
+      [
+       "A hand-typed total",
+       "A flag-based sum"
+      ],
+      [
+       "A link with no clear source row",
+       "One row per item"
+      ],
+      [
+       "Circularity with no switch",
+       "A documented switch"
+      ],
+      [
+       "Months with no flag",
+       "A flag inside and outside the period"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember that the timeline answers three questions: when does the item start, when does it end, and how many months fall inside the fiscal year? Answering all three at the top prevents timing errors."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الجدول الزمني وربط الأوراق",
+  "sub": "التواريخ والأعلام، والدلو الأفقي، وحل الحلقية",
+  "tree": [
+   {
+    "t": "الزمن",
+    "kids": [
+     "تاريخ",
+     "شهر",
+     "سنة",
+     "علم"
+    ]
+   },
+   {
+    "t": "الدلو",
+    "kids": [
+     "افتتاحي",
+     "إضافات",
+     "استبعاد",
+     "إهلاك"
+    ]
+   },
+   {
+    "t": "الربط",
+    "kids": [
+     "سطر لكل بند",
+     "مصدر واحد",
+     "حلقية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "رأس العمود الزمني يجب أن يكون:",
+    "opts": [
+     "تاريخًا حقيقيًا",
+     "نصًا",
+     "رقمًا",
+     "لونًا"
+    ],
+    "a": 0,
+    "why": "لاستخراج السنة تلقائيًا."
+   },
+   {
+    "q": "العلم (flag) يساوي:",
+    "opts": [
+     "١ داخل الفترة و٠ خارجها",
+     "رقمًا عشوائيًا",
+     "نصًا",
+     "تاريخًا"
+    ],
+    "a": 0,
+    "why": "وظيفة العلم."
+   },
+   {
+    "q": "٥٬٠٠٠٬٠٠٠ + ١٬٢٠٠٬٠٠٠ − ٢٠٠٬٠٠٠ − ٨٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٥٬٢٠٠٬٠٠٠",
+     "٥٬٤٠٠٬٠٠٠",
+     "٥٬٠٠٠٬٠٠٠",
+     "٦٬٢٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "مجموع الدلو."
+   },
+   {
+    "q": "١٠٠٬٠٠٠ × ١٢ يساوي:",
+    "opts": [
+     "١٬٢٠٠٬٠٠٠",
+     "١٬٠٠٠٬٠٠٠",
+     "١٬٤٠٠٬٠٠٠",
+     "١٢٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "إجمالي السنة."
+   },
+   {
+    "q": "الدلو الأفقي يشمل:",
+    "opts": [
+     "افتتاحي وإضافات واستبعاد وإهلاك",
+     "الافتتاحي فقط",
+     "الإهلاك فقط",
+     "الختامي فقط"
+    ],
+    "a": 0,
+    "why": "بنية الدلو."
+   },
+   {
+    "q": "الحلقية بين الفائدة والدين تُحل بـ:",
+    "opts": [
+     "مفتاح تشغيل أو رصيد الافتتاح",
+     "حذف الفائدة",
+     "إلغاء الدين",
+     "لا تُحل"
+    ],
+    "a": 0,
+    "why": "حل موثق."
+   },
+   {
+    "q": "إجمالي مكتوب يدويًا:",
+    "opts": [
+     "يمنع التمدد",
+     "يسرّع النموذج",
+     "يزيد الدقة",
+     "مطلوب"
+    ],
+    "a": 0,
+    "why": "يفقد المرونة."
+   },
+   {
+    "q": "الربط بين الأوراق يُكتب:",
+    "opts": [
+     "سطرًا لكل بند",
+     "بلا مصدر",
+     "بالنسخ اليدوي",
+     "بالصور"
+    ],
+    "a": 0,
+    "why": "وضوح المصدر."
+   }
+  ]
+ },
+ "en": {
+  "title": "The timeline and linking the workbook",
+  "sub": "Dates and flags, the horizontal roll-forward, and resolving circularity",
+  "tree": [
+   {
+    "t": "Time",
+    "kids": [
+     "Date",
+     "Month",
+     "Year",
+     "Flag"
+    ]
+   },
+   {
+    "t": "Roll-forward",
+    "kids": [
+     "Opening",
+     "Additions",
+     "Disposals",
+     "Depreciation"
+    ]
+   },
+   {
+    "t": "Linking",
+    "kids": [
+     "One row per item",
+     "Single source",
+     "Circularity"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The time header must be:",
+    "opts": [
+     "A real date",
+     "Text",
+     "A number",
+     "A colour"
+    ],
+    "a": 0,
+    "why": "To derive the year automatically."
+   },
+   {
+    "q": "A flag equals:",
+    "opts": [
+     "1 inside the period and 0 outside",
+     "A random number",
+     "Text",
+     "A date"
+    ],
+    "a": 0,
+    "why": "The function of a flag."
+   },
+   {
+    "q": "5,000,000 + 1,200,000 - 200,000 - 800,000 equals:",
+    "opts": [
+     "5,200,000",
+     "5,400,000",
+     "5,000,000",
+     "6,200,000"
+    ],
+    "a": 0,
+    "why": "The roll-forward sum."
+   },
+   {
+    "q": "100,000 x 12 equals:",
+    "opts": [
+     "1,200,000",
+     "1,000,000",
+     "1,400,000",
+     "120,000"
+    ],
+    "a": 0,
+    "why": "The annual total."
+   },
+   {
+    "q": "The horizontal roll-forward includes:",
+    "opts": [
+     "Opening, additions, disposals and depreciation",
+     "Only opening",
+     "Only depreciation",
+     "Only closing"
+    ],
+    "a": 0,
+    "why": "The roll-forward structure."
+   },
+   {
+    "q": "The debt and interest circularity is resolved with:",
+    "opts": [
+     "A switch or the opening balance",
+     "Deleting interest",
+     "Removing debt",
+     "It cannot be"
+    ],
+    "a": 0,
+    "why": "A documented solution."
+   },
+   {
+    "q": "A hand-typed total:",
+    "opts": [
+     "Prevents extension",
+     "Speeds the model",
+     "Improves accuracy",
+     "Is required"
+    ],
+    "a": 0,
+    "why": "It loses flexibility."
+   },
+   {
+    "q": "Linking between sheets is written:",
+    "opts": [
+     "One row per item",
+     "With no source",
+     "By manual copy",
+     "With images"
+    ],
+    "a": 0,
+    "why": "A clear source."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — الجدول الزمني وربط الأوراق. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - the timeline and linking the workbook. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}

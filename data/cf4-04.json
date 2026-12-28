@@ -1,0 +1,643 @@
+{
+ "slug": "cf4-04",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قبل أي تحليل، تُنظف البيانات: لا صفوف مكررة، ولا مسافات زائدة، ولا تواريخ نصية، ولا خلايا مدمجة. الجدول المحوري أداة تلخيص لا أداة تنظيف."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث خطوات",
+     "head": [
+      "الخطوة",
+      "الأداة"
+     ],
+     "rows": [
+      [
+       "تنظيف",
+       "TRIM و CLEAN وإزالة التكرار"
+      ],
+      [
+       "تحقق",
+       "قائمة منسدلة تمنع إدخالًا خاطئًا"
+      ],
+      [
+       "تلخيص",
+       "جدول محوري أو SUMIFS"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: كل جدول بيانات يُحوَّل إلى جدول منظم (Table) قبل التحليل، لأن النطاقات الثابتة تنكسر عند إضافة صف، والجدول المنظم يتمدد وحده."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Before any analysis, clean the data: no duplicate rows, no trailing spaces, no text dates, no merged cells. A pivot table is a summarising tool rather than a cleaning tool."
+    },
+    {
+     "type": "table",
+     "title": "Three steps",
+     "head": [
+      "Step",
+      "Tool"
+     ],
+     "rows": [
+      [
+       "Clean",
+       "TRIM, CLEAN and remove duplicates"
+      ],
+      [
+       "Validate",
+       "A drop-down list that blocks a wrong entry"
+      ],
+      [
+       "Summarise",
+       "A pivot table or SUMIFS"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: convert every data range into a structured Table before analysis, because fixed ranges break when a row is added while a Table extends itself."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التحقق من صحة الإدخال هو أرخص وسيلة لمنع الخطأ: قائمة منسدلة للمناطق، وحد أعلى للمبلغ، وتاريخ لا يقبل نصًا. المنع أرخص من التصحيح بعد سنة."
+    },
+    {
+     "type": "table",
+     "title": "أدوات التحقق",
+     "head": [
+      "الأداة",
+      "تمنع"
+     ],
+     "rows": [
+      [
+       "قائمة منسدلة",
+       "كتابة اسم منطقة مختلف"
+      ],
+      [
+       "حد رقمي",
+       "مبلغًا خارج النطاق"
+      ],
+      [
+       "تاريخ إلزامي",
+       "تاريخًا نصيًا"
+      ],
+      [
+       "منع التكرار",
+       "رقم فاتورة مكرر"
+      ],
+      [
+       "خانة تحقق",
+       "فرقًا بين المصدر والملخص"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والجدول المحوري يلخص بسرعة لكنه لا يُستخدم مصدرًا للنموذج. النموذج يقرأ من الجدول الأصلي بـSUMIFS أو INDEX، لأن المحوري يحتاج تحديثًا يدويًا وقد يبقى قديمًا بلا أن يلاحظ أحد."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل يكفي الجدول المحوري في التقرير الشهري؟ للتقرير نعم، وللنموذج لا. الفرق أن التقرير يُقرأ والنموذج يُحسب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Data validation is the cheapest way to prevent error: a drop-down for regions, an upper limit for an amount, a date field that rejects text. Prevention is cheaper than correction a year later."
+    },
+    {
+     "type": "table",
+     "title": "Validation tools",
+     "head": [
+      "Tool",
+      "Prevents"
+     ],
+     "rows": [
+      [
+       "A drop-down list",
+       "Typing a different region name"
+      ],
+      [
+       "A numeric limit",
+       "An amount outside the range"
+      ],
+      [
+       "A required date",
+       "A text date"
+      ],
+      [
+       "Duplicate blocking",
+       "A repeated invoice number"
+      ],
+      [
+       "A check cell",
+       "A gap between source and summary"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A pivot table summarises quickly but is not used as the model's source. The model reads from the original table with SUMIFS or INDEX, because a pivot needs a manual refresh and may stay stale unnoticed."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is a pivot enough for the monthly report? For a report yes, for a model no. The difference is that a report is read while a model is calculated."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ملف مبيعات بألف صف: المنطقة أ ٦٠٠٬٠٠٠، والمنطقة ب ٤٠٠٬٠٠٠، والإجمالي من المصدر ١٬٠٠٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "التحقق من الملخص",
+     "lines": [
+      [
+       "إجمالي المصدر",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "ملخص المنطقة أ",
+       "٦٠٠٬٠٠٠"
+      ],
+      [
+       "ملخص المنطقة ب",
+       "٤٠٠٬٠٠٠"
+      ],
+      [
+       "مجموع الملخصين",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "فرق التحقق",
+       "صفر"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو ظهر صف بمنطقة مكتوبة «المنطقه أ» بهمزة مختلفة، لاختلف المجموع بـ٢٥٬٠٠٠، وهو خطأ إدخال لا خطأ حساب."
+    },
+    {
+     "type": "calc",
+     "title": "أثر خطأ الإدخال",
+     "lines": [
+      [
+       "ملخص المنطقتين",
+       "٩٧٥٬٠٠٠"
+      ],
+      [
+       "المصدر",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الفرق",
+       "٢٥٬٠٠٠"
+      ],
+      [
+       "السبب",
+       "اسم منطقة غير مطابق"
+      ],
+      [
+       "الحل",
+       "قائمة منسدلة تمنع الكتابة الحرة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: الفرق ٢٥٬٠٠٠ لم يكن في الحساب بل في التسمية. القائمة المنسدلة كانت ستمنعه قبل حدوثه، وهذا هو معنى أن المنع أرخص من التصحيح."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A sales file with a thousand rows: region A 600,000, region B 400,000, and a source total of 1,000,000."
+    },
+    {
+     "type": "calc",
+     "title": "Checking the summary",
+     "lines": [
+      [
+       "Source total",
+       "1,000,000"
+      ],
+      [
+       "Region A summary",
+       "600,000"
+      ],
+      [
+       "Region B summary",
+       "400,000"
+      ],
+      [
+       "Sum of the two summaries",
+       "1,000,000"
+      ],
+      [
+       "The check difference",
+       "Zero"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Had one row carried the region typed with a different character, the total would differ by 25,000, which is an input error rather than a calculation error."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of an input error",
+     "lines": [
+      [
+       "The two-region summary",
+       "975,000"
+      ],
+      [
+       "The source",
+       "1,000,000"
+      ],
+      [
+       "The difference",
+       "25,000"
+      ],
+      [
+       "The cause",
+       "A non-matching region name"
+      ],
+      [
+       "The fix",
+       "A drop-down that blocks free typing"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: the 25,000 difference was in the naming rather than the calculation. A drop-down would have prevented it, which is what prevention being cheaper than correction means."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "جدول محوري مصدرًا للنموذج",
+       "المصدر الجدول الأصلي"
+      ],
+      [
+       "نطاق ثابت في الصيغة",
+       "جدول منظم"
+      ],
+      [
+       "خلايا مدمجة",
+       "خلايا منفصلة"
+      ],
+      [
+       "كتابة حرة للأسماء",
+       "قائمة منسدلة"
+      ],
+      [
+       "تحليل بلا تحقق",
+       "خانة تحقق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ أن البيانات لا تُصدق لأنها كثيرة: ألف صف فيه صف مكتوب خطأ أسوأ من عشرين صفًا نظيفًا، لأن الخطأ يختفي في الحجم."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "A pivot as the model's source",
+       "The original table as the source"
+      ],
+      [
+       "A fixed range in the formula",
+       "A structured Table"
+      ],
+      [
+       "Merged cells",
+       "Separate cells"
+      ],
+      [
+       "Free typing of names",
+       "A drop-down list"
+      ],
+      [
+       "Analysis with no check",
+       "A check cell"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember that data is not trustworthy because it is plentiful: a thousand rows with one mistyped is worse than twenty clean rows, because the error hides in the volume."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الجداول المحورية والتصفية والتحقق",
+  "sub": "تنظيف البيانات، ومنع الإدخال الخاطئ، والفرق بين التقرير والنموذج",
+  "tree": [
+   {
+    "t": "الخطوات",
+    "kids": [
+     "تنظيف",
+     "تحقق",
+     "تلخيص"
+    ]
+   },
+   {
+    "t": "الأدوات",
+    "kids": [
+     "TRIM",
+     "منع التكرار",
+     "قائمة منسدلة",
+     "محوري"
+    ]
+   },
+   {
+    "t": "الفرق",
+    "kids": [
+     "تقرير يُقرأ",
+     "نموذج يُحسب"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "قبل التحليل يجب:",
+    "opts": [
+     "تنظيف البيانات",
+     "بناء المخططات",
+     "كتابة التقرير",
+     "حذف الأعمدة"
+    ],
+    "a": 0,
+    "why": "التنظيف أولًا."
+   },
+   {
+    "q": "الجدول المحوري أداة:",
+    "opts": [
+     "تلخيص",
+     "تنظيف",
+     "تحقق",
+     "ربط"
+    ],
+    "a": 0,
+    "why": "تلخيص لا تنظيف."
+   },
+   {
+    "q": "٦٠٠٬٠٠٠ + ٤٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "١٬٠٠٠٬٠٠٠",
+     "٩٠٠٬٠٠٠",
+     "١٬١٠٠٬٠٠٠",
+     "٩٧٥٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "مجموع المنطقتين."
+   },
+   {
+    "q": "الفرق ٢٥٬٠٠٠ بين ١٬٠٠٠٬٠٠٠ و٩٧٥٬٠٠٠ سببه:",
+    "opts": [
+     "اسم منطقة غير مطابق",
+     "خطأ في الجمع",
+     "خطأ في النسبة",
+     "خطأ في التاريخ"
+    ],
+    "a": 0,
+    "why": "خطأ إدخال."
+   },
+   {
+    "q": "القائمة المنسدلة:",
+    "opts": [
+     "تمنع الإدخال الخاطئ",
+     "تسرّع الحساب",
+     "تلخص البيانات",
+     "ترسم المخطط"
+    ],
+    "a": 0,
+    "why": "منع لا علاج."
+   },
+   {
+    "q": "استخدام المحوري مصدرًا للنموذج:",
+    "opts": [
+     "خطر بقاء البيانات قديمة",
+     "مطلوب",
+     "أسرع وأدق",
+     "محايد"
+    ],
+    "a": 0,
+    "why": "يحتاج تحديثًا يدويًا."
+   },
+   {
+    "q": "النطاق الثابت في الصيغة:",
+    "opts": [
+     "ينكسر عند إضافة صف",
+     "يتمدد تلقائيًا",
+     "أفضل من الجدول",
+     "مطلوب"
+    ],
+    "a": 0,
+    "why": "الجدول المنظم يتمدد."
+   },
+   {
+    "q": "بيانات كثيرة فيها خطأ:",
+    "opts": [
+     "يختفي الخطأ في الحجم",
+     "لا خطأ",
+     "أفضل من قليلة",
+     "لا تُفحص"
+    ],
+    "a": 0,
+    "why": "الخطر يزيد."
+   }
+  ]
+ },
+ "en": {
+  "title": "Pivot tables, filtering and validation",
+  "sub": "Cleaning data, preventing bad input, and the difference between a report and a model",
+  "tree": [
+   {
+    "t": "Steps",
+    "kids": [
+     "Clean",
+     "Validate",
+     "Summarise"
+    ]
+   },
+   {
+    "t": "Tools",
+    "kids": [
+     "TRIM",
+     "Duplicate block",
+     "Drop-down",
+     "Pivot"
+    ]
+   },
+   {
+    "t": "The difference",
+    "kids": [
+     "A report is read",
+     "A model is calculated"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Before analysis you must:",
+    "opts": [
+     "Clean the data",
+     "Build the charts",
+     "Write the report",
+     "Delete columns"
+    ],
+    "a": 0,
+    "why": "Cleaning first."
+   },
+   {
+    "q": "A pivot table is a tool for:",
+    "opts": [
+     "Summarising",
+     "Cleaning",
+     "Validation",
+     "Linking"
+    ],
+    "a": 0,
+    "why": "Summarising, not cleaning."
+   },
+   {
+    "q": "600,000 + 400,000 equals:",
+    "opts": [
+     "1,000,000",
+     "900,000",
+     "1,100,000",
+     "975,000"
+    ],
+    "a": 0,
+    "why": "The two regions."
+   },
+   {
+    "q": "The 25,000 gap between 1,000,000 and 975,000 is caused by:",
+    "opts": [
+     "A non-matching region name",
+     "A sum error",
+     "A ratio error",
+     "A date error"
+    ],
+    "a": 0,
+    "why": "An input error."
+   },
+   {
+    "q": "A drop-down list:",
+    "opts": [
+     "Prevents a wrong entry",
+     "Speeds the calculation",
+     "Summarises data",
+     "Draws the chart"
+    ],
+    "a": 0,
+    "why": "Prevention, not cure."
+   },
+   {
+    "q": "Using a pivot as the model's source:",
+    "opts": [
+     "Risks stale data",
+     "Is required",
+     "Is faster and more accurate",
+     "Is neutral"
+    ],
+    "a": 0,
+    "why": "It needs a manual refresh."
+   },
+   {
+    "q": "A fixed range in a formula:",
+    "opts": [
+     "Breaks when a row is added",
+     "Extends automatically",
+     "Beats a Table",
+     "Is required"
+    ],
+    "a": 0,
+    "why": "A Table extends itself."
+   },
+   {
+    "q": "Plentiful data with an error:",
+    "opts": [
+     "Hides the error in the volume",
+     "Has no error",
+     "Is better than little data",
+     "Needs no check"
+    ],
+    "a": 0,
+    "why": "The risk grows."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — الجداول المحورية والتصفية والتحقق. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - pivot tables, filtering and validation. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}
