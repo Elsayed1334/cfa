@@ -121,7 +121,8 @@ PARTS = [
      ('cf2-16','تحليل توزيعات الأرباح وإعادة شراء الأسهم','Analysis of dividends and share repurchases'),
      ('cf2-17','اعتبارات البيئة والمجتمع والحوكمة في التحليل','ESG considerations in investment analysis'),
      ('cf2-18','تكلفة رأس المال: موضوعات متقدمة','Cost of capital: advanced topics'),
-     ('cf2-19','إعادة هيكلة الشركات','Corporate restructuring')
+     ('cf2-19','إعادة هيكلة الشركات','Corporate restructuring'),
+     ('cf2-20','تقييم الأسهم: التطبيقات والعمليات','Equity valuation: applications and processes')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
