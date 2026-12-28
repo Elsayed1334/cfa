@@ -1,0 +1,667 @@
+{
+ "slug": "cf4-10",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "صفحة الافتراضات هي عقد النموذج: كل ما يمكن تغييره موجود فيها مرة واحدة، وكل ورقة أخرى تقرأ منها. النموذج الذي تتناثر فيه الافتراضات لا يمكن اختباره ولا الدفاع عنه."
+    },
+    {
+     "type": "table",
+     "title": "ما يوضع فيها",
+     "head": [
+      "النوع",
+      "أمثلة"
+     ],
+     "rows": [
+      [
+       "محركات النشاط",
+       "نمو الإيراد، عدد العملاء، متوسط السعر"
+      ],
+      [
+       "هوامش",
+       "هامش إجمالي، نسبة مصروف"
+      ],
+      [
+       "معدلات",
+       "فائدة، ضريبة، إهلاك"
+      ],
+      [
+       "رأس المال العامل",
+       "أيام تحصيل ومخزون وسداد"
+      ],
+      [
+       "مفتاح السيناريو",
+       "١ للأساس و٢ للتحفظ"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: إذا احتجت أن تسأل «من أين جاء هذا الرقم؟» ولم تجد جوابًا في صفحة الافتراضات، فالنموذج غير مكتمل لا أنت."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The assumptions sheet is the model's contract: everything that can change sits there once, and every other sheet reads from it. A model with assumptions scattered through it can be neither tested nor defended."
+    },
+    {
+     "type": "table",
+     "title": "What goes on it",
+     "head": [
+      "Kind",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Activity drivers",
+       "Revenue growth, customer count, average price"
+      ],
+      [
+       "Margins",
+       "Gross margin, expense ratio"
+      ],
+      [
+       "Rates",
+       "Interest, tax, depreciation"
+      ],
+      [
+       "Working capital",
+       "Collection, inventory and payment days"
+      ],
+      [
+       "Scenario switch",
+       "1 for base, 2 for conservative"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: if you need to ask \"where did this figure come from?\" and the answer is not on the assumptions sheet, the model is incomplete rather than you."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "كل افتراض يحمل ثلاثة أعمدة على الأقل: القيمة، والوحدة، والمصدر أو السند. الافتراض بلا مصدر تقدير، والتقدير بلا وصف تخمين."
+    },
+    {
+     "type": "table",
+     "title": "بنية سطر الافتراض",
+     "head": [
+      "العمود",
+      "محتواه"
+     ],
+     "rows": [
+      [
+       "الاسم",
+       "نمو إيراد الخدمات"
+      ],
+      [
+       "القيمة",
+       "١٢٪"
+      ],
+      [
+       "الوحدة",
+       "نسبة سنوية"
+      ],
+      [
+       "السند",
+       "متوسط آخر ٣ سنوات أو خطة الإدارة"
+      ],
+      [
+       "النطاق",
+       "٨٪ إلى ١٥٪"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ومفتاح السيناريو يجعل النموذج يختبر نفسه: قيمة واحدة في الأعلى تُبدل مجموعة الافتراضات كلها. وهذا أرخص من نسخ النموذج ثلاث مرات، وأقل عرضة للتناقض."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل تُكتب الافتراضات في ورقة الحسابات لتقصير المسافة؟ لا، لأن التقصير يجعل التغيير يحتاج بحثًا. المسافة القصيرة مكسب صغير مقابل خطر كبير."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Every assumption carries at least three columns: the value, the unit and the source or support. An assumption with no source is an estimate, and an estimate with no description is a guess."
+    },
+    {
+     "type": "table",
+     "title": "The structure of an assumption line",
+     "head": [
+      "Column",
+      "Content"
+     ],
+     "rows": [
+      [
+       "Name",
+       "Services revenue growth"
+      ],
+      [
+       "Value",
+       "12%"
+      ],
+      [
+       "Unit",
+       "Annual percentage"
+      ],
+      [
+       "Support",
+       "The last three years' average or management's plan"
+      ],
+      [
+       "Range",
+       "8% to 15%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A scenario switch lets the model test itself: one value at the top swaps the whole set of assumptions. That is cheaper than copying the model three times and less prone to inconsistency."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: are assumptions written on the calculations sheet to shorten the path? No, because shortening makes a change require a hunt. A short path is a small gain against a large risk."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نموذج بخمسة افتراضات: نمو الإيراد ١٢٪، هامش إجمالي ٤٠٪، مصروف تشغيلي ٢٢٪ من الإيراد، إهلاك ٥٪ من الأصول، ضريبة ٢٢٫٥٪. الإيراد الحالي ١٠٬٠٠٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "السنة الأولى",
+     "lines": [
+      [
+       "الإيراد = ١٠٬٠٠٠٬٠٠٠ × ١٫١٢",
+       "١١٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "الهامش الإجمالي ٤٠٪",
+       "٤٬٤٨٠٬٠٠٠"
+      ],
+      [
+       "المصروف التشغيلي ٢٢٪",
+       "(٢٬٤٦٤٬٠٠٠)"
+      ],
+      [
+       "EBITDA",
+       "٢٬٠١٦٬٠٠٠"
+      ],
+      [
+       "هامش EBITDA",
+       "١٨٪"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو غيّرنا نمو الإيراد إلى ٥٪ في السيناريو المتحفظ، يتغير الإيراد إلى ١٠٬٥٠٠٬٠٠٠ وEBITDA إلى ١٬٨٩٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "السيناريو المتحفظ",
+     "lines": [
+      [
+       "الإيراد = ١٠٬٠٠٠٬٠٠٠ × ١٫٠٥",
+       "١٠٬٥٠٠٬٠٠٠"
+      ],
+      [
+       "الهامش الإجمالي ٤٠٪",
+       "٤٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "المصروف ٢٢٪",
+       "(٢٬٣١٠٬٠٠٠)"
+      ],
+      [
+       "EBITDA",
+       "١٬٨٩٠٬٠٠٠"
+      ],
+      [
+       "الفرق عن الأساس",
+       "١٢٦٬٠٠٠ أقل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: تغيير افتراض واحد حرّك EBITDA ١٢٦٬٠٠٠. ولهذا كل افتراض يجب أن يكون في صفحة واحدة: لتُقاس حساسية النموذج بسرعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A model with five assumptions: revenue growth 12%, gross margin 40%, operating expense 22% of revenue, depreciation 5% of assets, and tax 22.5%. Current revenue is 10,000,000."
+    },
+    {
+     "type": "calc",
+     "title": "Year one",
+     "lines": [
+      [
+       "Revenue = 10,000,000 x 1.12",
+       "11,200,000"
+      ],
+      [
+       "Gross margin at 40%",
+       "4,480,000"
+      ],
+      [
+       "Operating expense at 22%",
+       "(2,464,000)"
+      ],
+      [
+       "EBITDA",
+       "2,016,000"
+      ],
+      [
+       "The EBITDA margin",
+       "18%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "If revenue growth were set to 5% in the conservative scenario, revenue becomes 10,500,000 and EBITDA 1,890,000."
+    },
+    {
+     "type": "calc",
+     "title": "The conservative scenario",
+     "lines": [
+      [
+       "Revenue = 10,000,000 x 1.05",
+       "10,500,000"
+      ],
+      [
+       "Gross margin at 40%",
+       "4,200,000"
+      ],
+      [
+       "Expense at 22%",
+       "(2,310,000)"
+      ],
+      [
+       "EBITDA",
+       "1,890,000"
+      ],
+      [
+       "The gap to base",
+       "126,000 lower"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: changing one assumption moved EBITDA by 126,000. That is why every assumption belongs on one sheet: so the model's sensitivity can be measured quickly."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "افتراضات متناثرة",
+       "صفحة واحدة"
+      ],
+      [
+       "افتراض بلا مصدر",
+       "سند أو نطاق"
+      ],
+      [
+       "نسخ النموذج لكل سيناريو",
+       "مفتاح سيناريو"
+      ],
+      [
+       "افتراض داخل ورقة الحساب",
+       "في صفحة الافتراضات"
+      ],
+      [
+       "نطاق غير مذكور",
+       "نطاق معقول لكل افتراض"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ أن صفحة الافتراضات هي أول ما يقرأه الممول وأول ما يسأل عنه: من أين جاءت هذه الأرقام؟ النموذج الذي يجيب في سطر واحد يُقبل، والذي يجيب «هكذا وُضعت» يُرفض."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "Scattered assumptions",
+       "One sheet"
+      ],
+      [
+       "An assumption with no source",
+       "Support or a range"
+      ],
+      [
+       "Copying the model per scenario",
+       "A scenario switch"
+      ],
+      [
+       "An assumption inside the calculation sheet",
+       "On the assumptions sheet"
+      ],
+      [
+       "No range stated",
+       "A reasonable range for each"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember that the assumptions sheet is the first thing a financier reads and the first thing they ask about: where did these numbers come from? A model that answers in one line is accepted, and one that answers \"that is how they were set\" is rejected."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "صفحة الافتراضات والمحركات",
+  "sub": "ما يوضع فيها، وبينة السطر، ومفتاح السيناريو",
+  "tree": [
+   {
+    "t": "المحتوى",
+    "kids": [
+     "محركات",
+     "هوامش",
+     "معدلات",
+     "أيام",
+     "سيناريو"
+    ]
+   },
+   {
+    "t": "السطر",
+    "kids": [
+     "اسم",
+     "قيمة",
+     "وحدة",
+     "سند",
+     "نطاق"
+    ]
+   },
+   {
+    "t": "الاختبار",
+    "kids": [
+     "حساسية",
+     "سند",
+     "اتساق"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الافتراضات تُجمع في:",
+    "opts": [
+     "صفحة واحدة",
+     "كل ورقة",
+     "ورقة الحساب",
+     "لا تُجمع"
+    ],
+    "a": 0,
+    "why": "لتسهيل التغيير."
+   },
+   {
+    "q": "كل افتراض يحمل:",
+    "opts": [
+     "قيمة ووحدة وسندًا",
+     "قيمة فقط",
+     "سندًا فقط",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "ثلاثة أعمدة."
+   },
+   {
+    "q": "١٠٬٠٠٠٬٠٠٠ × ١٫١٢ يساوي:",
+    "opts": [
+     "١١٬٢٠٠٬٠٠٠",
+     "١٠٬٥٠٠٬٠٠٠",
+     "١٢٬٠٠٠٬٠٠٠",
+     "١١٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "نمو ١٢٪."
+   },
+   {
+    "q": "٤٠٪ من ١١٬٢٠٠٬٠٠٠ تساوي:",
+    "opts": [
+     "٤٬٤٨٠٬٠٠٠",
+     "٤٬٢٠٠٬٠٠٠",
+     "٤٬٠٠٠٬٠٠٠",
+     "٤٬٦٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الهامش الإجمالي."
+   },
+   {
+    "q": "٤٬٤٨٠٬٠٠٠ − ٢٬٤٦٤٬٠٠٠ يساوي:",
+    "opts": [
+     "٢٬٠١٦٬٠٠٠",
+     "١٬٨٩٠٬٠٠٠",
+     "٢٬٢٠٠٬٠٠٠",
+     "١٬٩٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "EBITDA."
+   },
+   {
+    "q": "مفتاح السيناريو:",
+    "opts": [
+     "يبدل مجموعة الافتراضات",
+     "ينسخ النموذج",
+     "يحذف الورقة",
+     "لا فائدة منه"
+    ],
+    "a": 0,
+    "why": "بديل النسخ."
+   },
+   {
+    "q": "افتراض بلا مصدر:",
+    "opts": [
+     "تقدير غير مسند",
+     "مقبول",
+     "دقيق",
+     "مطلوب"
+    ],
+    "a": 0,
+    "why": "يحتاج سندًا."
+   },
+   {
+    "q": "حساسية النموذج تُقاس بـ:",
+    "opts": [
+     "تغيير افتراض واحد",
+     "نسخ الملف",
+     "حذف ورقة",
+     "تغيير الشكل"
+    ],
+    "a": 0,
+    "why": "اختبار الحساسية."
+   }
+  ]
+ },
+ "en": {
+  "title": "The assumptions and drivers page",
+  "sub": "What belongs on it, the line structure, and the scenario switch",
+  "tree": [
+   {
+    "t": "Content",
+    "kids": [
+     "Drivers",
+     "Margins",
+     "Rates",
+     "Days",
+     "Scenario"
+    ]
+   },
+   {
+    "t": "The line",
+    "kids": [
+     "Name",
+     "Value",
+     "Unit",
+     "Support",
+     "Range"
+    ]
+   },
+   {
+    "t": "The test",
+    "kids": [
+     "Sensitivity",
+     "Support",
+     "Consistency"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Assumptions are gathered:",
+    "opts": [
+     "On one sheet",
+     "On every sheet",
+     "On the calculation sheet",
+     "Nowhere"
+    ],
+    "a": 0,
+    "why": "To make change easy."
+   },
+   {
+    "q": "Every assumption carries:",
+    "opts": [
+     "A value, a unit and support",
+     "A value only",
+     "Support only",
+     "Nothing"
+    ],
+    "a": 0,
+    "why": "Three columns."
+   },
+   {
+    "q": "10,000,000 x 1.12 equals:",
+    "opts": [
+     "11,200,000",
+     "10,500,000",
+     "12,000,000",
+     "11,000,000"
+    ],
+    "a": 0,
+    "why": "12% growth."
+   },
+   {
+    "q": "40% of 11,200,000 equals:",
+    "opts": [
+     "4,480,000",
+     "4,200,000",
+     "4,000,000",
+     "4,600,000"
+    ],
+    "a": 0,
+    "why": "The gross margin."
+   },
+   {
+    "q": "4,480,000 - 2,464,000 equals:",
+    "opts": [
+     "2,016,000",
+     "1,890,000",
+     "2,200,000",
+     "1,900,000"
+    ],
+    "a": 0,
+    "why": "EBITDA."
+   },
+   {
+    "q": "A scenario switch:",
+    "opts": [
+     "Swaps the assumption set",
+     "Copies the model",
+     "Deletes a sheet",
+     "Has no use"
+    ],
+    "a": 0,
+    "why": "A substitute for copying."
+   },
+   {
+    "q": "An assumption with no source is:",
+    "opts": [
+     "An unsupported estimate",
+     "Acceptable",
+     "Precise",
+     "Required"
+    ],
+    "a": 0,
+    "why": "It needs support."
+   },
+   {
+    "q": "Model sensitivity is measured by:",
+    "opts": [
+     "Changing one assumption",
+     "Copying the file",
+     "Deleting a sheet",
+     "Changing the format"
+    ],
+    "a": 0,
+    "why": "A sensitivity test."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — صفحة الافتراضات والمحركات. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - the assumptions and drivers page. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}

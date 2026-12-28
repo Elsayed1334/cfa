@@ -1,0 +1,637 @@
+{
+ "slug": "cf4-08",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "النسبة ليست رقمًا يُقرأ وحده، بل مقارنة: مع سنة سابقة، أو مع منافس، أو مع متوسط القطاع. النسبة بلا مرجع لا تقول شيئًا."
+    },
+    {
+     "type": "table",
+     "title": "أربع عائلات",
+     "head": [
+      "العائلة",
+      "أمثلة"
+     ],
+     "rows": [
+      [
+       "السيولة",
+       "التداول، السريع"
+      ],
+      [
+       "الرفع",
+       "الدين إلى حقوق الملكية، تغطية الفوائد"
+      ],
+      [
+       "الكفاءة",
+       "دوران الأصول، أيام التحصيل"
+      ],
+      [
+       "الربحية",
+       "هامش صافي، عائد على حقوق الملكية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: نسبة سيولة عالية قد تكون ضعفًا لا قوة إن كانت من مخزون بطيء. الأرقام تُفسر بالتفكيك لا بالحكم المباشر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A ratio is not a number to read alone but a comparison: with last year, with a competitor, or with the sector average. A ratio without a reference says nothing."
+    },
+    {
+     "type": "table",
+     "title": "Four families",
+     "head": [
+      "Family",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Liquidity",
+       "Current, quick"
+      ],
+      [
+       "Leverage",
+       "Debt to equity, interest cover"
+      ],
+      [
+       "Efficiency",
+       "Asset turnover, collection days"
+      ],
+      [
+       "Profitability",
+       "Net margin, return on equity"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: a high liquidity ratio may be weakness rather than strength where it comes from slow inventory. Figures are interpreted by decomposition rather than by direct verdict."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تحليل دوبون يفكك العائد على حقوق الملكية إلى ثلاثة أسباب: هامش، ودوران، ورفع. وهو يكشف من أين جاء العائد، وهل هو مستدام."
+    },
+    {
+     "type": "table",
+     "title": "المعادلات",
+     "head": [
+      "النسبة",
+      "المعادلة"
+     ],
+     "rows": [
+      [
+       "التداول",
+       "أصول متداولة ÷ التزامات متداولة"
+      ],
+      [
+       "السريع",
+       "(أصول متداولة − مخزون) ÷ التزامات متداولة"
+      ],
+      [
+       "دوران الأصول",
+       "الإيراد ÷ إجمالي الأصول"
+      ],
+      [
+       "تغطية الفوائد",
+       "EBIT ÷ الفوائد"
+      ],
+      [
+       "دوبون",
+       "هامش صافي × دوران أصول × مضاعف حقوق الملكية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ورفع العائد بالرفع وحده خطر: يزيد العائد في السنوات الجيدة ويضخم الخسارة في السيئة. ومن يقرأ دوبون يعرف أي مكوّن نما."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل نسبة تداول ٢ جيدة؟ ليست جيدة ولا سيئة بذاتها. الجواب يعتمد على القطاع وعلى سرعة تحويل المخزون إلى نقد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "DuPont analysis breaks return on equity into three causes: margin, turnover and leverage. It reveals where the return came from and whether it is sustainable."
+    },
+    {
+     "type": "table",
+     "title": "The formulas",
+     "head": [
+      "Ratio",
+      "Formula"
+     ],
+     "rows": [
+      [
+       "Current",
+       "Current assets / current liabilities"
+      ],
+      [
+       "Quick",
+       "(Current assets - inventory) / current liabilities"
+      ],
+      [
+       "Asset turnover",
+       "Revenue / total assets"
+      ],
+      [
+       "Interest cover",
+       "EBIT / interest"
+      ],
+      [
+       "DuPont",
+       "Net margin x asset turnover x equity multiplier"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Raising the return by leverage alone is risky: it raises the return in good years and magnifies the loss in bad ones. Reading DuPont shows which component grew."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is a current ratio of 2 good? It is neither good nor bad in itself. The answer depends on the sector and on how fast inventory turns into cash."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أصول ٨٬٠٠٠٬٠٠٠، حقوق ملكية ٥٬٠٠٠٬٠٠٠، إيراد ١٠٬٠٠٠٬٠٠٠، صافي دخل ٧٧٥٬٠٠٠، أصول متداولة ٣٬٥٠٠٬٠٠٠، مخزون ١٬٢٠٠٬٠٠٠، التزامات متداولة ١٬٦٠٠٬٠٠٠، دين ٣٬٠٠٠٬٠٠٠، EBIT ١٬٣٠٠٬٠٠٠، فوائد ٣٠٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "السيولة والرفع",
+     "lines": [
+      [
+       "التداول = ٣٬٥٠٠ ÷ ١٬٦٠٠",
+       "٢٫١٩"
+      ],
+      [
+       "السريع = (٣٬٥٠٠ − ١٬٢٠٠) ÷ ١٬٦٠٠",
+       "١٫٤٤"
+      ],
+      [
+       "الدين إلى الحقوق = ٣٬٠٠٠ ÷ ٥٬٠٠٠",
+       "٠٫٦"
+      ],
+      [
+       "تغطية الفوائد = ١٬٣٠٠ ÷ ٣٠٠",
+       "٤٫٣٣ مرة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "دوبون",
+     "lines": [
+      [
+       "هامش صافي = ٧٧٥ ÷ ١٠٬٠٠٠",
+       "٧٫٧٥٪"
+      ],
+      [
+       "دوران الأصول = ١٠٬٠٠٠ ÷ ٨٬٠٠٠",
+       "١٫٢٥"
+      ],
+      [
+       "مضاعف الحقوق = ٨٬٠٠٠ ÷ ٥٬٠٠٠",
+       "١٫٦"
+      ],
+      [
+       "٧٫٧٥٪ × ١٫٢٥ × ١٫٦",
+       "١٥٫٥٪"
+      ],
+      [
+       "العائد المباشر = ٧٧٥ ÷ ٥٬٠٠٠",
+       "١٥٫٥٪ ✓"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ١٥٫٥٪ عائد على حقوق الملكية، منها ٦٠٪ رفع. ومن يرفع الدين أكثر يزيد العائد حسابيًا ويقلل الأمان فعليًا، وتغطية الفوائد ٤٫٣٣ هي الحبل الذي يحدد المساحة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Assets 8,000,000, equity 5,000,000, revenue 10,000,000, net income 775,000, current assets 3,500,000, inventory 1,200,000, current liabilities 1,600,000, debt 3,000,000, EBIT 1,300,000 and interest 300,000."
+    },
+    {
+     "type": "calc",
+     "title": "Liquidity and leverage",
+     "lines": [
+      [
+       "Current = 3,500 / 1,600",
+       "2.19"
+      ],
+      [
+       "Quick = (3,500 - 1,200) / 1,600",
+       "1.44"
+      ],
+      [
+       "Debt to equity = 3,000 / 5,000",
+       "0.6"
+      ],
+      [
+       "Interest cover = 1,300 / 300",
+       "4.33 times"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "DuPont",
+     "lines": [
+      [
+       "Net margin = 775 / 10,000",
+       "7.75%"
+      ],
+      [
+       "Asset turnover = 10,000 / 8,000",
+       "1.25"
+      ],
+      [
+       "Equity multiplier = 8,000 / 5,000",
+       "1.6"
+      ],
+      [
+       "7.75% x 1.25 x 1.6",
+       "15.5%"
+      ],
+      [
+       "The direct return = 775 / 5,000",
+       "15.5% (check)"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 15.5% return on equity, of which 60% leverage. More debt would raise the arithmetic return and lower real safety, and the 4.33 interest cover is the rope that sets the room."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "نسبة بلا مرجع",
+       "مقارنة بزمن أو قطاع"
+      ],
+      [
+       "سيولة عالية تعني قوة",
+       "قد تكون مخزونًا بطيئًا"
+      ],
+      [
+       "رفع العائد بالدين مكسب",
+       "يزيد الخطر أيضًا"
+      ],
+      [
+       "دوبون تفصيل",
+       "يكشف مصدر العائد"
+      ],
+      [
+       "تغطية الفوائد مهملة",
+       "مؤشر القدرة على الاستمرار"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ أن النسب تُقرأ معًا: سيولة مع أيام مخزون، وربحية مع دوران، ورفع مع تغطية فوائد. النسبة الواحدة قابلة للتجميل، والمجموعة أقل."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "A ratio with no reference",
+       "Compare across time or sector"
+      ],
+      [
+       "High liquidity means strength",
+       "It may be slow inventory"
+      ],
+      [
+       "Raising return with debt is a gain",
+       "It also raises risk"
+      ],
+      [
+       "DuPont is a detail",
+       "It reveals the source of the return"
+      ],
+      [
+       "Interest cover is ignored",
+       "A signal of the ability to continue"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember that ratios are read together: liquidity with inventory days, profitability with turnover, and leverage with interest cover. A single ratio can be dressed up; the set is harder."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تحليل النسب والهوامش والعائد",
+  "sub": "السيولة والرفع والكفاءة والربحية، وتفكيك دوبون",
+  "tree": [
+   {
+    "t": "العائلات",
+    "kids": [
+     "سيولة",
+     "رفع",
+     "كفاءة",
+     "ربحية"
+    ]
+   },
+   {
+    "t": "دوبون",
+    "kids": [
+     "هامش",
+     "دوران",
+     "رفع"
+    ]
+   },
+   {
+    "t": "القراءة",
+    "kids": [
+     "مرجع",
+     "معًا",
+     "استدامة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "النسبة بلا مرجع:",
+    "opts": [
+     "لا تقول شيئًا",
+     "كافية",
+     "حكم نهائي",
+     "دقيقة"
+    ],
+    "a": 0,
+    "why": "تحتاج مقارنة."
+   },
+   {
+    "q": "٣٬٥٠٠ ÷ ١٬٦٠٠ يساوي:",
+    "opts": [
+     "٢٫١٩",
+     "١٫٤٤",
+     "٠٫٦",
+     "١٫٢٥"
+    ],
+    "a": 0,
+    "why": "نسبة التداول."
+   },
+   {
+    "q": "السريع = (٣٬٥٠٠ − ١٬٢٠٠) ÷ ١٬٦٠٠ يساوي:",
+    "opts": [
+     "١٫٤٤",
+     "٢٫١٩",
+     "١٫٢٥",
+     "٠٫٦"
+    ],
+    "a": 0,
+    "why": "بعد استبعاد المخزون."
+   },
+   {
+    "q": "الدين إلى الحقوق = ٣٬٠٠٠ ÷ ٥٬٠٠٠ يساوي:",
+    "opts": [
+     "٠٫٦",
+     "١٫٦",
+     "١٫٢٥",
+     "٢٫١٩"
+    ],
+    "a": 0,
+    "why": "الرفع."
+   },
+   {
+    "q": "تغطية الفوائد = ١٬٣٠٠ ÷ ٣٠٠ تساوي:",
+    "opts": [
+     "٤٫٣٣",
+     "٣٫٣٣",
+     "٥",
+     "٢٫٣٣"
+    ],
+    "a": 0,
+    "why": "EBIT ÷ الفوائد."
+   },
+   {
+    "q": "دوبون: ٧٫٧٥٪ × ١٫٢٥ × ١٫٦ يساوي:",
+    "opts": [
+     "١٥٫٥٪",
+     "١٢٪",
+     "١٨٪",
+     "٩٪"
+    ],
+    "a": 0,
+    "why": "العائد على الحقوق."
+   },
+   {
+    "q": "سيولة عالية بسبب مخزون بطيء:",
+    "opts": [
+     "ضعف لا قوة",
+     "قوة",
+     "محايدة",
+     "لا علاقة"
+    ],
+    "a": 0,
+    "why": "جودة الأصول المتداولة."
+   },
+   {
+    "q": "رفع العائد بالدين:",
+    "opts": [
+     "يزيد الخطر",
+     "لا أثر",
+     "يقلل الخطر",
+     "يلغي الخسارة"
+    ],
+    "a": 0,
+    "why": "الرفع سلاح ذو حدين."
+   }
+  ]
+ },
+ "en": {
+  "title": "Ratio, margin and return analysis",
+  "sub": "Liquidity, leverage, efficiency and profitability, and the DuPont breakdown",
+  "tree": [
+   {
+    "t": "Families",
+    "kids": [
+     "Liquidity",
+     "Leverage",
+     "Efficiency",
+     "Profitability"
+    ]
+   },
+   {
+    "t": "DuPont",
+    "kids": [
+     "Margin",
+     "Turnover",
+     "Leverage"
+    ]
+   },
+   {
+    "t": "Reading",
+    "kids": [
+     "Reference",
+     "Together",
+     "Sustainability"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A ratio with no reference:",
+    "opts": [
+     "Says nothing",
+     "Is sufficient",
+     "Is a verdict",
+     "Is precise"
+    ],
+    "a": 0,
+    "why": "It needs comparison."
+   },
+   {
+    "q": "3,500 / 1,600 equals:",
+    "opts": [
+     "2.19",
+     "1.44",
+     "0.6",
+     "1.25"
+    ],
+    "a": 0,
+    "why": "The current ratio."
+   },
+   {
+    "q": "Quick = (3,500 - 1,200) / 1,600 equals:",
+    "opts": [
+     "1.44",
+     "2.19",
+     "1.25",
+     "0.6"
+    ],
+    "a": 0,
+    "why": "After excluding inventory."
+   },
+   {
+    "q": "Debt to equity = 3,000 / 5,000 equals:",
+    "opts": [
+     "0.6",
+     "1.6",
+     "1.25",
+     "2.19"
+    ],
+    "a": 0,
+    "why": "Leverage."
+   },
+   {
+    "q": "Interest cover = 1,300 / 300 equals:",
+    "opts": [
+     "4.33",
+     "3.33",
+     "5",
+     "2.33"
+    ],
+    "a": 0,
+    "why": "EBIT / interest."
+   },
+   {
+    "q": "DuPont: 7.75% x 1.25 x 1.6 equals:",
+    "opts": [
+     "15.5%",
+     "12%",
+     "18%",
+     "9%"
+    ],
+    "a": 0,
+    "why": "The return on equity."
+   },
+   {
+    "q": "High liquidity from slow inventory is:",
+    "opts": [
+     "Weakness, not strength",
+     "Strength",
+     "Neutral",
+     "Unrelated"
+    ],
+    "a": 0,
+    "why": "The quality of current assets."
+   },
+   {
+    "q": "Raising the return with debt:",
+    "opts": [
+     "Raises risk",
+     "Has no effect",
+     "Lowers risk",
+     "Removes losses"
+    ],
+    "a": 0,
+    "why": "Leverage cuts both ways."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — تحليل النسب والهوامش والعائد. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - ratio, margin and return analysis. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}

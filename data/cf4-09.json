@@ -1,0 +1,651 @@
+{
+ "slug": "cf4-09",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قبل تقييم شركة، تُنظَّف أرباحها: ما كان لمرة واحدة يُستبعد، وما كان مبالغًا فيه أو ناقصًا يُعدل، حتى يصبح الرقم معبرًا عن قدرة النشاط المتكررة."
+    },
+    {
+     "type": "table",
+     "title": "ثلاثة أنواع من التعديل",
+     "head": [
+      "النوع",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "بند غير متكرر",
+       "دعوى أو إعادة هيكلة أو غرامة"
+      ],
+      [
+       "ربح غير تشغيلي",
+       "بيع أصل أو تعويض تأمين"
+      ],
+      [
+       "مصروف شخصي",
+       "راتب مالك أعلى من السوق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: التعديل يُبرر بالسبب لا بالنتيجة. من يستبعد كل مصروف مزعج ينتج أرباحًا لا تشبه الشركة، وهي أرباح لن يدفع أحد ثمنها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Before valuing a company, its earnings are cleaned: what happened once is removed, what was overstated or understated is adjusted, until the figure reflects the recurring capacity of the business."
+    },
+    {
+     "type": "table",
+     "title": "Three kinds of adjustment",
+     "head": [
+      "Kind",
+      "Example"
+     ],
+     "rows": [
+      [
+       "A non-recurring item",
+       "A lawsuit, a restructuring or a fine"
+      ],
+      [
+       "A non-operating gain",
+       "An asset sale or insurance recovery"
+      ],
+      [
+       "A personal expense",
+       "An owner salary above market"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: an adjustment is justified by the cause rather than the result. Excluding every awkward expense produces earnings that do not resemble the company, and nobody will pay for them."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "كل تعديل يحتاج ثلاثة أشياء: وصفًا، ومبلغًا، وسندًا. والتعديل غير المسند لا يُقبل في التقييم لأنه يفتح الباب لتحسين الرقم بلا حد."
+    },
+    {
+     "type": "table",
+     "title": "ما يُعدل وما لا يُعدل",
+     "head": [
+      "البند",
+      "الحكم"
+     ],
+     "rows": [
+      [
+       "غرامة تنظيمية لمرة واحدة",
+       "تُستبعد"
+      ],
+      [
+       "إعلان كبير غير معتاد",
+       "يُستبعد جزئيًا بحسب التكرار"
+      ],
+      [
+       "رواتب الإدارة العليا",
+       "تُعدل إلى مستوى السوق"
+      ],
+      [
+       "إيجار مبنى مملوك",
+       "يُعدل إلى إيجار سوقي"
+      ],
+      [
+       "مصروف صيانة مؤجل",
+       "يُعاد إلى مستواه الطبيعي"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ورأس المال العامل يُعدل أيضًا: شركة تعمل بأيام تحصيل ٩٠ يومًا لا تساوي نفس الشركة بأيام ٣٠، لأن الفرق نقد محتجز داخل النشاط."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل يُستبعد ربح بيع أصل من EBITDA؟ نعم، لأنه غير تشغيلي وغير متكرر. أما الإهلاك فلا يُستبعد من EBITDA لأنه مصروف تشغيلي متكرر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Every adjustment needs three things: a description, an amount and a support. An unsupported adjustment is rejected in valuation because it opens the door to improving the figure without limit."
+    },
+    {
+     "type": "table",
+     "title": "What is adjusted and what is not",
+     "head": [
+      "Item",
+      "Position"
+     ],
+     "rows": [
+      [
+       "A one-off regulatory fine",
+       "Excluded"
+      ],
+      [
+       "An unusually large marketing campaign",
+       "Partly excluded depending on recurrence"
+      ],
+      [
+       "Senior management pay",
+       "Adjusted to market level"
+      ],
+      [
+       "Rent of an owned building",
+       "Adjusted to a market rent"
+      ],
+      [
+       "Deferred maintenance expense",
+       "Restored to its normal level"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Working capital is adjusted too: a company running at 90 collection days is not worth the same as one at 30, because the difference is cash trapped inside the business."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is a gain on an asset sale excluded from EBITDA? Yes, because it is neither operating nor recurring. Depreciation is not excluded from EBITDA because it is a recurring operating expense."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "EBITDA معلن ١٬٨٠٠٬٠٠٠، منه مصروف دعوى لمرة واحدة ٢٥٠٬٠٠٠، وربح بيع أصل ٤٠٠٬٠٠٠، وراتب مالك أعلى من السوق بـ٢٠٠٬٠٠٠، وإيجار مبنى مملوك أقل من السوق بـ١٠٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "الوصول إلى EBITDA المعدل",
+     "lines": [
+      [
+       "EBITDA المعلن",
+       "١٬٨٠٠٬٠٠٠"
+      ],
+      [
+       "+ مصروف الدعوى لمرة واحدة",
+       "٢٥٠٬٠٠٠"
+      ],
+      [
+       "− ربح بيع الأصل",
+       "(٤٠٠٬٠٠٠)"
+      ],
+      [
+       "+ زيادة راتب المالك",
+       "٢٠٠٬٠٠٠"
+      ],
+      [
+       "+ فرق الإيجار السوقي",
+       "١٠٠٬٠٠٠"
+      ],
+      [
+       "EBITDA المعدل",
+       "١٬٩٥٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والإيراد ١٠٬٠٠٠٬٠٠٠، فهامش EBITDA المعلن ١٨٪ والمعدل ١٩٫٥٪."
+    },
+    {
+     "type": "calc",
+     "title": "الأثر على الهامش",
+     "lines": [
+      [
+       "الهامش المعلن = ١٬٨٠٠ ÷ ١٠٬٠٠٠",
+       "١٨٪"
+      ],
+      [
+       "الهامش المعدل = ١٬٩٥٠ ÷ ١٠٬٠٠٠",
+       "١٩٫٥٪"
+      ],
+      [
+       "الفرق",
+       "١٫٥ نقطة"
+      ],
+      [
+       "أثره على التقييم",
+       "مضاعف ٨ يعني فرق ١٬٢٠٠٬٠٠٠ في القيمة"
+      ],
+      [
+       "الشرط",
+       "كل تعديل مسند"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ١٥٠٬٠٠٠ فرق في الأرباح المعدلة، و١٫٥ نقطة في الهامش. أثره على القيمة أكبر بكثير من حجمه لأنه يُضرب في المضاعف."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Reported EBITDA is 1,800,000, including a one-off lawsuit expense of 250,000, a gain on an asset sale of 400,000, owner salary above market by 200,000, and rent of an owned building below market by 100,000."
+    },
+    {
+     "type": "calc",
+     "title": "Reaching adjusted EBITDA",
+     "lines": [
+      [
+       "Reported EBITDA",
+       "1,800,000"
+      ],
+      [
+       "+ The one-off lawsuit expense",
+       "250,000"
+      ],
+      [
+       "- The asset sale gain",
+       "(400,000)"
+      ],
+      [
+       "+ The excess owner salary",
+       "200,000"
+      ],
+      [
+       "+ The market rent difference",
+       "100,000"
+      ],
+      [
+       "Adjusted EBITDA",
+       "1,950,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Revenue is 10,000,000, so the reported EBITDA margin is 18% and the adjusted one 19.5%."
+    },
+    {
+     "type": "calc",
+     "title": "The effect on the margin",
+     "lines": [
+      [
+       "Reported margin = 1,800 / 10,000",
+       "18%"
+      ],
+      [
+       "Adjusted margin = 1,950 / 10,000",
+       "19.5%"
+      ],
+      [
+       "The difference",
+       "1.5 points"
+      ],
+      [
+       "Its effect on valuation",
+       "A multiple of 8 means a 1,200,000 difference in value"
+      ],
+      [
+       "The condition",
+       "Every adjustment is supported"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 150,000 of difference in adjusted earnings and 1.5 points of margin. Its effect on value is far larger than its size because it is multiplied by the multiple."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "استبعاد كل مصروف مزعج",
+       "استبعاد غير المتكرر بسند"
+      ],
+      [
+       "ربح بيع أصل تشغيلي",
+       "غير تشغيلي"
+      ],
+      [
+       "الإهلاك يُستبعد من EBITDA",
+       "يبقى"
+      ],
+      [
+       "تعديل بلا مبلغ",
+       "وصف ومبلغ وسند"
+      ],
+      [
+       "رأس المال العامل لا يُعدل",
+       "يُعدل لأنه نقد محتجز"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ الحد: التعديل يهدف إلى تقدير الأرباح المتكررة، لا إلى تقديم أفضل صورة ممكنة. أي تعديل لا يخدم التكرار يُرفض."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "Excluding every awkward expense",
+       "Exclude what is non-recurring, with support"
+      ],
+      [
+       "An asset sale gain is operating",
+       "It is not"
+      ],
+      [
+       "Depreciation is excluded from EBITDA",
+       "It stays"
+      ],
+      [
+       "An adjustment with no amount",
+       "Description, amount and support"
+      ],
+      [
+       "Working capital is not adjusted",
+       "It is, because it traps cash"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember the limit: an adjustment aims at recurring earnings, not at presenting the best possible picture. Any adjustment that does not serve recurrence is rejected."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تعديلات الجودة: البنود غير المتكررة والتقديرات",
+  "sub": "ما يُستبعد وما يُعاد إلى مستواه، وأثر التعديل على القيمة",
+  "tree": [
+   {
+    "t": "الأنواع",
+    "kids": [
+     "غير متكرر",
+     "غير تشغيلي",
+     "شخصي"
+    ]
+   },
+   {
+    "t": "الشروط",
+    "kids": [
+     "وصف",
+     "مبلغ",
+     "سند"
+    ]
+   },
+   {
+    "t": "الأثر",
+    "kids": [
+     "هامش",
+     "مضاعف",
+     "قيمة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "التعديل يُبرر بـ:",
+    "opts": [
+     "السبب لا النتيجة",
+     "النتيجة",
+     "حجم المبلغ",
+     "رأي الإدارة"
+    ],
+    "a": 0,
+    "why": "سبب التكرار."
+   },
+   {
+    "q": "١٬٨٠٠٬٠٠٠ + ٢٥٠٬٠٠٠ − ٤٠٠٬٠٠٠ + ٢٠٠٬٠٠٠ + ١٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "١٬٩٥٠٬٠٠٠",
+     "١٬٨٠٠٬٠٠٠",
+     "٢٬٧٥٠٬٠٠٠",
+     "١٬٦٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "EBITDA المعدل."
+   },
+   {
+    "q": "هامش ١٬٩٥٠ ÷ ١٠٬٠٠٠ يساوي:",
+    "opts": [
+     "١٩٫٥٪",
+     "١٨٪",
+     "٢٠٪",
+     "١٧٪"
+    ],
+    "a": 0,
+    "why": "الهامش المعدل."
+   },
+   {
+    "q": "ربح بيع أصل:",
+    "opts": [
+     "غير تشغيلي يُستبعد",
+     "تشغيلي",
+     "متكرر",
+     "إيراد أساسي"
+    ],
+    "a": 0,
+    "why": "غير تشغيلي."
+   },
+   {
+    "q": "الإهلاك في EBITDA:",
+    "opts": [
+     "يبقى لأنه متكرر",
+     "يُستبعد",
+     "يُضاف",
+     "لا علاقة"
+    ],
+    "a": 0,
+    "why": "EBITDA قبل الإهلاك أصلًا."
+   },
+   {
+    "q": "كل تعديل يحتاج:",
+    "opts": [
+     "وصفًا ومبلغًا وسندًا",
+     "وصفًا فقط",
+     "مبلغًا فقط",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "ثلاثة عناصر."
+   },
+   {
+    "q": "رأس المال العامل يُعدل لأن:",
+    "opts": [
+     "يحجز نقدًا",
+     "لا يؤثر",
+     "ثابت",
+     "خارج التقييم"
+    ],
+    "a": 0,
+    "why": "نقد محتجز."
+   },
+   {
+    "q": "تعديل ١٥٠٬٠٠٠ بمضاعف ٨ يعني أثرًا:",
+    "opts": [
+     "١٬٢٠٠٬٠٠٠",
+     "١٥٠٬٠٠٠",
+     "٨٠٠٬٠٠٠",
+     "٣٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "×٨."
+   }
+  ]
+ },
+ "en": {
+  "title": "Quality adjustments: non-recurring items and estimates",
+  "sub": "What is excluded, what is restored, and the effect of an adjustment on value",
+  "tree": [
+   {
+    "t": "Kinds",
+    "kids": [
+     "Non-recurring",
+     "Non-operating",
+     "Personal"
+    ]
+   },
+   {
+    "t": "Conditions",
+    "kids": [
+     "Description",
+     "Amount",
+     "Support"
+    ]
+   },
+   {
+    "t": "Effect",
+    "kids": [
+     "Margin",
+     "Multiple",
+     "Value"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "An adjustment is justified by:",
+    "opts": [
+     "The cause, not the result",
+     "The result",
+     "Its size",
+     "Management's view"
+    ],
+    "a": 0,
+    "why": "The reason for recurrence."
+   },
+   {
+    "q": "1,800,000 + 250,000 - 400,000 + 200,000 + 100,000 equals:",
+    "opts": [
+     "1,950,000",
+     "1,800,000",
+     "2,750,000",
+     "1,650,000"
+    ],
+    "a": 0,
+    "why": "Adjusted EBITDA."
+   },
+   {
+    "q": "The margin 1,950 / 10,000 equals:",
+    "opts": [
+     "19.5%",
+     "18%",
+     "20%",
+     "17%"
+    ],
+    "a": 0,
+    "why": "The adjusted margin."
+   },
+   {
+    "q": "A gain on an asset sale is:",
+    "opts": [
+     "Non-operating and excluded",
+     "Operating",
+     "Recurring",
+     "Core revenue"
+    ],
+    "a": 0,
+    "why": "Non-operating."
+   },
+   {
+    "q": "Depreciation in EBITDA:",
+    "opts": [
+     "Stays because it recurs",
+     "Is excluded",
+     "Is added",
+     "Is unrelated"
+    ],
+    "a": 0,
+    "why": "EBITDA is before depreciation."
+   },
+   {
+    "q": "Every adjustment needs:",
+    "opts": [
+     "A description, an amount and support",
+     "A description only",
+     "An amount only",
+     "Nothing"
+    ],
+    "a": 0,
+    "why": "Three elements."
+   },
+   {
+    "q": "Working capital is adjusted because:",
+    "opts": [
+     "It traps cash",
+     "It has no effect",
+     "It is fixed",
+     "It is outside valuation"
+    ],
+    "a": 0,
+    "why": "Trapped cash."
+   },
+   {
+    "q": "An adjustment of 150,000 at a multiple of 8 has an effect of:",
+    "opts": [
+     "1,200,000",
+     "150,000",
+     "800,000",
+     "300,000"
+    ],
+    "a": 0,
+    "why": "x 8."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — تعديلات الجودة: البنود غير المتكررة والتقديرات. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - quality adjustments: non-recurring items and estimates. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}
