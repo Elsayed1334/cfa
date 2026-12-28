@@ -1,0 +1,593 @@
+{
+ "slug": "cf4-21",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المخطط ليس زينة: هو قرار. الأعمدة للمقارنة بين فئات، والخط للزمن، والجسر لتفكيك التغير إلى أسبابه، والجدول حين تكون الدقة أهم من الصورة."
+    },
+    {
+     "type": "table",
+     "title": "متى تستخدم ماذا",
+     "head": [
+      "الحالة",
+      "المخطط"
+     ],
+     "rows": [
+      [
+       "مقارنة بين سنوات",
+       "أعمدة"
+      ],
+      [
+       "اتجاه شهري",
+       "خط"
+      ],
+      [
+       "لماذا تغير الربح",
+       "جسر"
+      ],
+      [
+       "أرقام تحتاج دقة",
+       "جدول"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: محور الأعمدة يبدأ من الصفر. محور مقطوع يضخم فروقًا صغيرة ويجعل ٢٪ تبدو انهيارًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A chart is not decoration: it is a decision. Bars compare categories, lines show time, a waterfall breaks a change into its causes, and a table wins when precision matters more than the picture."
+    },
+    {
+     "type": "table",
+     "title": "When to use what",
+     "head": [
+      "Case",
+      "Chart"
+     ],
+     "rows": [
+      [
+       "A comparison across years",
+       "Bars"
+      ],
+      [
+       "A monthly trend",
+       "A line"
+      ],
+      [
+       "Why profit moved",
+       "A waterfall"
+      ],
+      [
+       "Numbers that need precision",
+       "A table"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: a bar axis starts at zero. A truncated axis exaggerates small gaps and makes 2% look like a collapse."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "اللوحة الجيدة تُقرأ في ثوان: ثلاثة إلى خمسة مؤشرات، كل مؤشر بمقارنة (بالفترة السابقة أو بالميزانية) وباتجاه، ومصدر مكتوب لكل رقم."
+    },
+    {
+     "type": "table",
+     "title": "عناصر اللوحة",
+     "head": [
+      "العنصر",
+      "الغرض"
+     ],
+     "rows": [
+      [
+       "المؤشر",
+       "قياس واحد واضح"
+      ],
+      [
+       "المقارنة",
+       "معنى للرقم"
+      ],
+      [
+       "الاتجاه",
+       "هل يتحسن؟"
+      ],
+      [
+       "المصدر",
+       "قابلية التحقق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وتجنب: ثلاثي الأبعاد، والألوان الزائدة، وشبكات كثيفة، ومحاور بلا وحدات. كل عنصر لا يخدم قرارًا يُحذف."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A good dashboard reads in seconds: three to five measures, each with a comparison (to the prior period or to budget) and a direction, and a written source for every number."
+    },
+    {
+     "type": "table",
+     "title": "Dashboard elements",
+     "head": [
+      "Element",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "The measure",
+       "One clear quantity"
+      ],
+      [
+       "The comparison",
+       "Meaning for the number"
+      ],
+      [
+       "The direction",
+       "Is it improving?"
+      ],
+      [
+       "The source",
+       "Verifiability"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Avoid 3D, extra colours, dense grids and axes with no units. Every element that serves no decision is removed."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "جسر من EBITDA ٢٬٠٠٠٬٠٠٠ إلى ٢٬١٥٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "جسر الأرباح",
+     "lines": [
+      [
+       "EBITDA بداية",
+       "٢٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "أثر السعر +٢٪",
+       "+٤٠٠٬٠٠٠"
+      ],
+      [
+       "أثر الحجم −١٪",
+       "−٢٠٠٬٠٠٠"
+      ],
+      [
+       "أثر التكلفة",
+       "−٥٠٬٠٠٠"
+      ],
+      [
+       "EBITDA نهاية",
+       "٢٬١٥٠٬٠٠٠"
+      ],
+      [
+       "صافي التغير",
+       "+١٥٠٬٠٠٠ (٧٫٥٪)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "لاحظ أن السعر رفع ٤٠٠٬٠٠٠ والحجم خفض ٢٠٠٬٠٠٠. الجسر يقول إن النمو جاء من السعر، وهو ما لا يقوله رقم صافٍ واحد."
+    },
+    {
+     "type": "note",
+     "t": "والقاعدة: مجموع بنود الجسر يساوي الفرق بين البداية والنهاية، وإلا كان الجسر خاطئًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A bridge from EBITDA of 2,000,000 to 2,150,000."
+    },
+    {
+     "type": "calc",
+     "title": "The earnings bridge",
+     "lines": [
+      [
+       "Opening EBITDA",
+       "2,000,000"
+      ],
+      [
+       "Price effect +2%",
+       "+400,000"
+      ],
+      [
+       "Volume effect -1%",
+       "-200,000"
+      ],
+      [
+       "Cost effect",
+       "-50,000"
+      ],
+      [
+       "Closing EBITDA",
+       "2,150,000"
+      ],
+      [
+       "The net change",
+       "+150,000 (7.5%)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Note that price added 400,000 and volume took 200,000. The bridge says the growth came from price, which a single net figure does not say."
+    },
+    {
+     "type": "note",
+     "t": "The rule: the bridge items sum to the difference between start and end, or the bridge is wrong."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "محور مقطوع",
+       "يبدأ من الصفر"
+      ],
+      [
+       "مخطط دائري بعشر شرائح",
+       "أعمدة"
+      ],
+      [
+       "خط لبيانات فئوية",
+       "أعمدة"
+      ],
+      [
+       "لوحة بلا مصدر",
+       "مصدر لكل رقم"
+      ],
+      [
+       "جسر لا يتوازن",
+       "مجموع = الفرق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وأخيرًا: اللوحة أداة حوار لا لوحة إعلانات. إن لم تُغيّر قرارًا أو تُثرِ سؤالًا، فالتفصيل فيها يستهلك انتباه القارئ بلا مقابل."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "A truncated axis",
+       "Starts at zero"
+      ],
+      [
+       "A pie chart with ten slices",
+       "Bars"
+      ],
+      [
+       "A line for categorical data",
+       "Bars"
+      ],
+      [
+       "A dashboard with no source",
+       "A source for every number"
+      ],
+      [
+       "A bridge that does not balance",
+       "The items sum to the difference"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Last: a dashboard is a tool for a conversation, not a billboard. If it changes no decision and raises no question, its detail spends the reader's attention for nothing."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "لوحات المعلومات والمخططات المالية",
+  "sub": "اختيار المخطط الصحيح، وجسر الأرباح، وتجنب الزخرفة",
+  "tree": [
+   {
+    "t": "اختيار المخطط",
+    "kids": [
+     "أعمدة",
+     "خط",
+     "جسر",
+     "جدول"
+    ]
+   },
+   {
+    "t": "الجسر",
+    "kids": [
+     "بداية",
+     "بنود",
+     "نهاية"
+    ]
+   },
+   {
+    "t": "اللوحة",
+    "kids": [
+     "KPI",
+     "تنبيه",
+     "مصدر"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الخط الزمني يُعرض بـ:",
+    "opts": [
+     "خط",
+     "دائري",
+     "جسر",
+     "جدول فقط"
+    ],
+    "a": 0,
+    "why": "الزمن للخط."
+   },
+   {
+    "q": "٢٬٠٠٠٬٠٠٠ + ٤٠٠٬٠٠٠ − ٢٠٠٬٠٠٠ − ٥٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٢٬١٥٠٬٠٠٠",
+     "٢٬٢٥٠٬٠٠٠",
+     "٢٬١٠٠٬٠٠٠",
+     "٢٬٣٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "إغلاق الجسر."
+   },
+   {
+    "q": "١٥٠٬٠٠٠ ÷ ٢٬٠٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٧٫٥٪",
+     "٥٪",
+     "١٠٪",
+     "١٥٪"
+    ],
+    "a": 0,
+    "why": "نسبة التغير."
+   },
+   {
+    "q": "محور الأعمدة يبدأ من:",
+    "opts": [
+     "الصفر",
+     "أدنى قيمة",
+     "المتوسط",
+     "أي نقطة"
+    ],
+    "a": 0,
+    "why": "تجنب التضخيم."
+   },
+   {
+    "q": "الجسر يوضح:",
+    "opts": [
+     "أسباب التغير",
+     "النسبة فقط",
+     "التاريخ",
+     "السيولة"
+    ],
+    "a": 0,
+    "why": "تفكيك التغير."
+   },
+   {
+    "q": "عدد مؤشرات اللوحة الجيدة:",
+    "opts": [
+     "٣ إلى ٥",
+     "١٥",
+     "٢٠",
+     "١٠"
+    ],
+    "a": 0,
+    "why": "قراءة في ثوان."
+   },
+   {
+    "q": "كل رقم في اللوحة يحتاج:",
+    "opts": [
+     "مصدرًا",
+     "لونًا",
+     "ثلاثي الأبعاد",
+     "تعليقًا"
+    ],
+    "a": 0,
+    "why": "قابلية التحقق."
+   },
+   {
+    "q": "مجموع بنود الجسر يجب أن يساوي:",
+    "opts": [
+     "الفرق بين الطرفين",
+     "الصفر",
+     "المتوسط",
+     "التكلفة"
+    ],
+    "a": 0,
+    "why": "اتزان الجسر."
+   }
+  ]
+ },
+ "en": {
+  "title": "Financial dashboards and charts",
+  "sub": "Choosing the right chart, the earnings bridge, and avoiding clutter",
+  "tree": [
+   {
+    "t": "Chart choice",
+    "kids": [
+     "Bars",
+     "Line",
+     "Waterfall",
+     "Table"
+    ]
+   },
+   {
+    "t": "The bridge",
+    "kids": [
+     "Start",
+     "Items",
+     "End"
+    ]
+   },
+   {
+    "t": "The dashboard",
+    "kids": [
+     "KPIs",
+     "Alerts",
+     "Source"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A time trend is shown with:",
+    "opts": [
+     "A line",
+     "A pie",
+     "A bridge",
+     "A table only"
+    ],
+    "a": 0,
+    "why": "Time calls for a line."
+   },
+   {
+    "q": "2,000,000 + 400,000 - 200,000 - 50,000 equals:",
+    "opts": [
+     "2,150,000",
+     "2,250,000",
+     "2,100,000",
+     "2,350,000"
+    ],
+    "a": 0,
+    "why": "Closing the bridge."
+   },
+   {
+    "q": "150,000 / 2,000,000 equals:",
+    "opts": [
+     "7.5%",
+     "5%",
+     "10%",
+     "15%"
+    ],
+    "a": 0,
+    "why": "The change percentage."
+   },
+   {
+    "q": "A bar axis starts at:",
+    "opts": [
+     "Zero",
+     "The lowest value",
+     "The mean",
+     "Any point"
+    ],
+    "a": 0,
+    "why": "Avoiding exaggeration."
+   },
+   {
+    "q": "A bridge shows:",
+    "opts": [
+     "The causes of a change",
+     "The ratio only",
+     "History",
+     "Liquidity"
+    ],
+    "a": 0,
+    "why": "Breaking down a change."
+   },
+   {
+    "q": "A good dashboard has:",
+    "opts": [
+     "3 to 5 measures",
+     "15",
+     "20",
+     "10"
+    ],
+    "a": 0,
+    "why": "Read in seconds."
+   },
+   {
+    "q": "Every number on a dashboard needs:",
+    "opts": [
+     "A source",
+     "A colour",
+     "3D",
+     "A comment"
+    ],
+    "a": 0,
+    "why": "Verifiability."
+   },
+   {
+    "q": "Bridge items must sum to:",
+    "opts": [
+     "The gap between the ends",
+     "Zero",
+     "The mean",
+     "The cost"
+    ],
+    "a": 0,
+    "why": "A balanced bridge."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — لوحات المعلومات والمخططات المالية. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - financial dashboards and charts. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}

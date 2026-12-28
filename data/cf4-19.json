@@ -1,0 +1,639 @@
+{
+ "slug": "cf4-19",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تقييم صفقة استحواذ يختلف عن تقييم سهم متداول: الأول يشمل علاوة سيطرة، والثاني تقييم أقلية. وتقييم شركة خاصة يشمل خصمًا لانعدام السوق، وإلا بدت أغلى من نظيرتها المتداولة."
+    },
+    {
+     "type": "table",
+     "title": "ثلاثة تعديلات",
+     "head": [
+      "التعديل",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "علاوة سيطرة",
+       "فرق سعر السيطرة عن سعر الأقلية"
+      ],
+      [
+       "خصم انعدام السوق",
+       "لسهولة بيع السهم"
+      ],
+      [
+       "خصم أقلية",
+       "لغياب التأثير في القرار"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا تُضاف علاوة السيطرة وتُخصم علاوة الأقلية في نفس الحساب. كل تقييم يبدأ من مستوى السيطرة الذي يفترضه، ثم يُعدل مرة واحدة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Valuing an acquisition differs from valuing a traded share: the first includes a control premium and the second a minority valuation. A private company valuation includes a discount for lack of marketability, otherwise it looks dearer than its listed peer."
+    },
+    {
+     "type": "table",
+     "title": "Three adjustments",
+     "head": [
+      "Adjustment",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Control premium",
+       "The gap between control and minority price"
+      ],
+      [
+       "Discount for lack of marketability",
+       "For the ease of selling the share"
+      ],
+      [
+       "Minority discount",
+       "For the absence of influence over decisions"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: never add a control premium and deduct a minority discount in the same calculation. Each valuation starts from the level of control it assumes, then adjusts once."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مضاعفات الصفقات تُجمع من معاملات مشابهة في القطاع والحجم والتاريخ، وتُعدل للظروف. ومضاعف الصفقة أعلى عادة من مضاعف السوق بسبب السيطرة والتآزر."
+    },
+    {
+     "type": "table",
+     "title": "التسلسل الصحيح",
+     "head": [
+      "الخطوة",
+      "المعالجة"
+     ],
+     "rows": [
+      [
+       "١",
+       "قيمة أقلية من مضاعف السوق"
+      ],
+      [
+       "٢",
+       "إضافة علاوة سيطرة"
+      ],
+      [
+       "٣",
+       "خصم انعدام السوق إن كانت خاصة"
+      ],
+      [
+       "٤",
+       "مقارنة الناتج بمضاعفات الصفقات"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتآزر لا يُدفع للمالك بلا مقابل: المشتري يدفع جزءًا منه ويتحفظ على الباقي. والنموذج الجيد يفصل قيمة الشركة القائمة عن قيمة التآزر."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل خصم انعدام السوق يُطبق على شركة تُباع بالكامل؟ أقل، لأن البيع الكامل يزيل مشكلة السيولة، ويبقى الخصم للتقييم كأصل محتفظ به."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Transaction multiples are gathered from comparable deals by sector, size and date, and adjusted for circumstances. A transaction multiple usually exceeds a market multiple because of control and synergies."
+    },
+    {
+     "type": "table",
+     "title": "The correct sequence",
+     "head": [
+      "Step",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "1",
+       "A minority value from the market multiple"
+      ],
+      [
+       "2",
+       "Add a control premium"
+      ],
+      [
+       "3",
+       "Apply a marketability discount where private"
+      ],
+      [
+       "4",
+       "Compare the result with transaction multiples"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Synergy is not paid to the owner without limit: the buyer pays part of it and keeps the rest. A good model separates the value of the standalone company from the value of synergy."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is the marketability discount applied to a company sold outright? Less so, because an outright sale removes the liquidity problem; the discount remains for a valuation as a held asset."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مضاعف سوقي ١٠ مرات، علاوة سيطرة ٢٥٪، شركة خاصة بخصم انعدام سوق ٢٠٪، EBITDA ٢٬٠٠٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "التسلسل",
+     "lines": [
+      [
+       "قيمة أقلية = ١٠ × ٢٬٠٠٠٬٠٠٠",
+       "٢٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "+ علاوة سيطرة ٢٥٪ = × ١٫٢٥",
+       "٢٥٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "− خصم انعدام السوق ٢٠٪ = × ٠٫٨٠",
+       "٢٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "النتيجة",
+       "٢٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الملاحظة",
+       "العلاوتان تعادلتا في هذا المثال"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو كان الخصم ٣٠٪ بدلًا من ٢٠٪، لكانت النتيجة ٢٥٬٠٠٠٬٠٠٠ × ٠٫٧ = ١٧٬٥٠٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "حساسية الخصم",
+     "lines": [
+      [
+       "خصم ٢٠٪",
+       "٢٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "خصم ٣٠٪",
+       "١٧٬٥٠٠٬٠٠٠"
+      ],
+      [
+       "الفرق",
+       "٢٬٥٠٠٬٠٠٠"
+      ],
+      [
+       "نسبته من القيمة",
+       "١٢٫٥٪"
+      ],
+      [
+       "السبب",
+       "خصم يُطبق على رقم كبير"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ١٠ نقاط في الخصم غيّرت القيمة ١٢٫٥٪. ولهذا يُوثق أساس كل خصم، وإلا أصبح التقييم قابلًا للتحريك بلا حد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A market multiple of 10 times, a control premium of 25%, a private company with a 20% marketability discount, and EBITDA of 2,000,000."
+    },
+    {
+     "type": "calc",
+     "title": "The sequence",
+     "lines": [
+      [
+       "Minority value = 10 x 2,000,000",
+       "20,000,000"
+      ],
+      [
+       "+ A 25% control premium = x 1.25",
+       "25,000,000"
+      ],
+      [
+       "- A 20% marketability discount = x 0.80",
+       "20,000,000"
+      ],
+      [
+       "The result",
+       "20,000,000"
+      ],
+      [
+       "The note",
+       "The two adjustments offset in this example"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Had the discount been 30% rather than 20%, the result would be 25,000,000 x 0.7 = 17,500,000."
+    },
+    {
+     "type": "calc",
+     "title": "Discount sensitivity",
+     "lines": [
+      [
+       "A 20% discount",
+       "20,000,000"
+      ],
+      [
+       "A 30% discount",
+       "17,500,000"
+      ],
+      [
+       "The difference",
+       "2,500,000"
+      ],
+      [
+       "As a share of value",
+       "12.5%"
+      ],
+      [
+       "The cause",
+       "A discount applied to a large number"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 10 points of discount moved the value by 12.5%. That is why the basis of every discount is documented, otherwise the valuation becomes adjustable without limit."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "علاوة وخصم في نفس الحساب",
+       "تعديل واحد بترتيب"
+      ],
+      [
+       "مضاعف صفقة كمضاعف سوق",
+       "مختلفان بالسيطرة"
+      ],
+      [
+       "خصم سيولة بلا أساس",
+       "أساس موثق"
+      ],
+      [
+       "خلط التآزر بقيمة الشركة",
+       "فصل واضح"
+      ],
+      [
+       "خصم أقلية بعد علاوة سيطرة",
+       "تناقض"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ الترتيب: قيمة أقلية، فعلاوة سيطرة، فخصم سيولة، ثم مقارنة بمضاعفات الصفقات. أي قفز بين الخطوات ينتج رقمًا لا يمكن الدفاع عنه."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "A premium and a discount in one calculation",
+       "One adjustment, in sequence"
+      ],
+      [
+       "A transaction multiple as a market multiple",
+       "They differ by control"
+      ],
+      [
+       "A liquidity discount with no basis",
+       "A documented basis"
+      ],
+      [
+       "Mixing synergy with company value",
+       "A clear separation"
+      ],
+      [
+       "A minority discount after a control premium",
+       "Contradictory"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Keep the order: a minority value, then a control premium, then a marketability discount, then a comparison with transaction multiples. Skipping a step produces a number you cannot defend."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المضاعفات السوقية واختيار الأقران",
+  "sub": "EV مع EBITDA، والوسيط، وتعديل الاختلافات",
+  "tree": [
+   {
+    "t": "المضاعفات",
+    "kids": [
+     "EV/EBITDA",
+     "EV/EBIT",
+     "P/E",
+     "EV/Revenue"
+    ]
+   },
+   {
+    "t": "الأقران",
+    "kids": [
+     "قطاع",
+     "حجم",
+     "نمو",
+     "هامش"
+    ]
+   },
+   {
+    "t": "التعديل",
+    "kids": [
+     "شواذ",
+     "وسيط",
+     "علاوة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "EV يُقارن بـ:",
+    "opts": [
+     "EBITDA",
+     "صافي الدخل",
+     "الإيراد فقط",
+     "الأصول"
+    ],
+    "a": 0,
+    "why": "توافق البسط والمقام."
+   },
+   {
+    "q": "٧٫٥ × ٢٬٠٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "١٥٬٠٠٠٬٠٠٠",
+     "١٢٬٦٢٥٬٠٠٠",
+     "١٧٬٥٠٠٬٠٠٠",
+     "١٣٬٥٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "قيمة المنشأة."
+   },
+   {
+    "q": "١٥٬٠٠٠٬٠٠٠ − ٣٬٠٠٠٬٠٠٠ + ٦٢٥٬٠٠٠ يساوي:",
+    "opts": [
+     "١٢٬٦٢٥٬٠٠٠",
+     "١٢٬٠٠٠٬٠٠٠",
+     "١٨٬٦٢٥٬٠٠٠",
+     "١١٬٣٧٥٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "قيمة الحقوق."
+   },
+   {
+    "q": "١٢٬٦٢٥٬٠٠٠ ÷ ١٬٠٠٠٬٠٠٠ سهم يساوي:",
+    "opts": [
+     "١٢٫٦٣",
+     "١٥٫٠٠",
+     "١١٫٣٨",
+     "١٣٫٥٠"
+    ],
+    "a": 0,
+    "why": "سعر السهم."
+   },
+   {
+    "q": "الوسيط أفضل من المتوسط لأن المضاعفات:",
+    "opts": [
+     "تتوزع بميل",
+     "متساوية",
+     "ثابتة",
+     "بلا شواذ"
+    ],
+    "a": 0,
+    "why": "مقاومة الشذوذ."
+   },
+   {
+    "q": "علاوة السيطرة تُضاف في:",
+    "opts": [
+     "صفقة استحواذ",
+     "مضاعف السوق",
+     "القيمة الدفترية",
+     "لا تُضاف"
+    ],
+    "a": 0,
+    "why": "فرق الغرض."
+   },
+   {
+    "q": "قرين بقطاع مختلف:",
+    "opts": [
+     "غير صالح",
+     "صالح دائمًا",
+     "أفضل",
+     "محايد"
+    ],
+    "a": 0,
+    "why": "القطاع أول خاصية."
+   },
+   {
+    "q": "المضاعف أداة:",
+    "opts": [
+     "تحقق من مدى",
+     "يقين نهائي",
+     "تحديد التدفق",
+     "حساب WACC"
+    ],
+    "a": 0,
+    "why": "مدى لا يقين."
+   }
+  ]
+ },
+ "en": {
+  "title": "Market multiples and peer selection",
+  "sub": "EV with EBITDA, the median, and adjusting for differences",
+  "tree": [
+   {
+    "t": "Multiples",
+    "kids": [
+     "EV/EBITDA",
+     "EV/EBIT",
+     "P/E",
+     "EV/Revenue"
+    ]
+   },
+   {
+    "t": "Peers",
+    "kids": [
+     "Sector",
+     "Size",
+     "Growth",
+     "Margin"
+    ]
+   },
+   {
+    "t": "Adjustment",
+    "kids": [
+     "Outliers",
+     "Median",
+     "Premium"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "EV is compared with:",
+    "opts": [
+     "EBITDA",
+     "Net income",
+     "Revenue only",
+     "Assets"
+    ],
+    "a": 0,
+    "why": "Numerator and denominator must match."
+   },
+   {
+    "q": "7.5 x 2,000,000 equals:",
+    "opts": [
+     "15,000,000",
+     "12,625,000",
+     "17,500,000",
+     "13,500,000"
+    ],
+    "a": 0,
+    "why": "Enterprise value."
+   },
+   {
+    "q": "15,000,000 - 3,000,000 + 625,000 equals:",
+    "opts": [
+     "12,625,000",
+     "12,000,000",
+     "18,625,000",
+     "11,375,000"
+    ],
+    "a": 0,
+    "why": "Equity value."
+   },
+   {
+    "q": "12,625,000 / 1,000,000 shares equals:",
+    "opts": [
+     "12.63",
+     "15.00",
+     "11.38",
+     "13.50"
+    ],
+    "a": 0,
+    "why": "Price per share."
+   },
+   {
+    "q": "The median beats the mean because multiples are:",
+    "opts": [
+     "Skewed",
+     "Equal",
+     "Fixed",
+     "Free of outliers"
+    ],
+    "a": 0,
+    "why": "Resisting outliers."
+   },
+   {
+    "q": "A control premium is added in:",
+    "opts": [
+     "An acquisition",
+     "A market multiple",
+     "Book value",
+     "Never"
+    ],
+    "a": 0,
+    "why": "A different purpose."
+   },
+   {
+    "q": "A peer from another sector is:",
+    "opts": [
+     "Invalid",
+     "Always valid",
+     "Better",
+     "Neutral"
+    ],
+    "a": 0,
+    "why": "Sector comes first."
+   },
+   {
+    "q": "A multiple is a tool for:",
+    "opts": [
+     "Checking a range",
+     "Final certainty",
+     "Deriving the flow",
+     "Computing WACC"
+    ],
+    "a": 0,
+    "why": "A range, not certainty."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — المضاعفات السوقية واختيار الأقران. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - market multiples and peer selection. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}
