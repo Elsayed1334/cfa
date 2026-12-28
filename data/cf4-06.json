@@ -1,0 +1,639 @@
+{
+ "slug": "cf4-06",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الميزانية صورة في لحظة: ما تملكه، وما عليك، وما يبقى للمالك. وفي النموذج تُبنى كدورة رأس مال عامل وأصول ثابتة ودين، لا كأرقام تُكتب."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث دوائر تُبنى",
+     "head": [
+      "الدائرة",
+      "المكوّنات"
+     ],
+     "rows": [
+      [
+       "رأس المال العامل",
+       "مدينون، مخزون، دائنون"
+      ],
+      [
+       "الأصول الثابتة",
+       "رصيد افتتاحي، إنفاق، إهلاك"
+      ],
+      [
+       "الدين وحقوق الملكية",
+       "سحب وسداد، أرباح محتجزة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الميزانية لا تُوازن نفسها. توازنها نتيجة أن كل رقم مبني على محرك، وأي «بند موازنة» يُدس لإغلاق الفرق يخفي الخطأ ولا يحله."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The balance sheet is a snapshot: what you own, what you owe, and what remains for the owner. In a model it is built as a working capital cycle, fixed assets and debt, not as typed figures."
+    },
+    {
+     "type": "table",
+     "title": "Three circles to build",
+     "head": [
+      "Circle",
+      "Components"
+     ],
+     "rows": [
+      [
+       "Working capital",
+       "Receivables, inventory, payables"
+      ],
+      [
+       "Fixed assets",
+       "Opening balance, capex, depreciation"
+      ],
+      [
+       "Debt and equity",
+       "Drawdowns and repayments, retained earnings"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: the balance sheet does not balance itself. Its balance is the result of every figure being driven, and a \"balancing line\" slipped in to close a gap hides the error without solving it."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "رأس المال العامل يُبنى بأيام لا بأرقام: أيام التحصيل، وأيام المخزون، وأيام السداد. ومنها تُشتق الأرصدة من الإيراد والتكلفة، فيتحرك النموذج مع النشاط."
+    },
+    {
+     "type": "table",
+     "title": "الحسابات",
+     "head": [
+      "المقياس",
+      "المعادلة"
+     ],
+     "rows": [
+      [
+       "أيام التحصيل",
+       "المدينون ÷ الإيراد × ٣٦٥"
+      ],
+      [
+       "أيام المخزون",
+       "المخزون ÷ التكلفة × ٣٦٥"
+      ],
+      [
+       "أيام السداد",
+       "الدائنون ÷ التكلفة × ٣٦٥"
+      ],
+      [
+       "دورة التحويل النقدي",
+       "تحصيل + مخزون − سداد"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والأرباح المحتجزة دورة أيضًا: رصيد افتتاحي + صافي الدخل − توزيعات = رصيد ختامي. وأي قفزة فيها بلا توزيعات أو خسارة تعني خطأ في مكان آخر."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: لماذا لا تُبنى المدينون كنسبة من الإيراد فقط؟ لأن النسبة تفترض أيام تحصيل ثابتة، وهي تتغير بقرار الائتمان. الأيام أوضح وأقرب إلى الواقع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Working capital is built in days rather than figures: collection days, inventory days and payment days. The balances are then derived from revenue and cost, so the model moves with activity."
+    },
+    {
+     "type": "table",
+     "title": "The computations",
+     "head": [
+      "Measure",
+      "Formula"
+     ],
+     "rows": [
+      [
+       "Collection days",
+       "Receivables / revenue x 365"
+      ],
+      [
+       "Inventory days",
+       "Inventory / cost x 365"
+      ],
+      [
+       "Payment days",
+       "Payables / cost x 365"
+      ],
+      [
+       "Cash conversion cycle",
+       "Collection + inventory - payment"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Retained earnings are a roll-forward too: opening balance + net income - distributions = closing balance. A jump with no distribution or loss means an error elsewhere."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: why not build receivables as a percentage of revenue only? Because a percentage assumes constant collection days, which change with credit policy. Days are clearer and closer to reality."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "إيراد ١٠٬٠٠٠٬٠٠٠، تكلفة ٦٬٠٠٠٬٠٠٠، مدينون ١٬٥٠٠٬٠٠٠، مخزون ١٬٢٠٠٬٠٠٠، دائنون ٩٠٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "الأيام",
+     "lines": [
+      [
+       "أيام التحصيل = ١٬٥٠٠ ÷ ١٠٬٠٠٠ × ٣٦٥",
+       "٥٤٫٧٥ يومًا"
+      ],
+      [
+       "أيام المخزون = ١٬٢٠٠ ÷ ٦٬٠٠٠ × ٣٦٥",
+       "٧٣ يومًا"
+      ],
+      [
+       "أيام السداد = ٩٠٠ ÷ ٦٬٠٠٠ × ٣٦٥",
+       "٥٤٫٧٥ يومًا"
+      ],
+      [
+       "دورة التحويل = ٥٤٫٧٥ + ٧٣ − ٥٤٫٧٥",
+       "٧٣ يومًا"
+      ],
+      [
+       "المعنى",
+       "النقد يخرج ٧٣ يومًا قبل أن يعود"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو قررت الشركة تقصير أيام التحصيل إلى ٤٥ يومًا، فإن المدينين تنخفض إلى ١٬٢٣٢٬٨٧٧ (٤٥ ÷ ٣٦٥ × ١٠٬٠٠٠٬٠٠٠)، فيتحرر نقد قدره ٢٦٧٬١٢٣."
+    },
+    {
+     "type": "calc",
+     "title": "أثر تقصير التحصيل",
+     "lines": [
+      [
+       "المدينون قبل",
+       "١٬٥٠٠٬٠٠٠"
+      ],
+      [
+       "المدينون بعد ٤٥ يومًا",
+       "١٬٢٣٢٬٨٧٧"
+      ],
+      [
+       "النقد المتحرر",
+       "٢٦٧٬١٢٣"
+      ],
+      [
+       "دورة التحويل الجديدة",
+       "٦٣ يومًا"
+      ],
+      [
+       "الأثر",
+       "سيولة أفضل بلا تمويل جديد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ٢٦٧٬١٢٣ نقدًا محررًا من إدارة التحصيل لا من زيادة مبيعات. ومن يبني المدينين بنسبة ثابتة لا يرى هذه الفرصة أبدًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Revenue 10,000,000, cost 6,000,000, receivables 1,500,000, inventory 1,200,000 and payables 900,000."
+    },
+    {
+     "type": "calc",
+     "title": "The days",
+     "lines": [
+      [
+       "Collection days = 1,500 / 10,000 x 365",
+       "54.75 days"
+      ],
+      [
+       "Inventory days = 1,200 / 6,000 x 365",
+       "73 days"
+      ],
+      [
+       "Payment days = 900 / 6,000 x 365",
+       "54.75 days"
+      ],
+      [
+       "The cycle = 54.75 + 73 - 54.75",
+       "73 days"
+      ],
+      [
+       "Meaning",
+       "Cash leaves 73 days before it returns"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "If the company shortened collection to 45 days, receivables would fall to 1,232,877 (45 / 365 x 10,000,000), releasing cash of 267,123."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of faster collection",
+     "lines": [
+      [
+       "Receivables before",
+       "1,500,000"
+      ],
+      [
+       "Receivables at 45 days",
+       "1,232,877"
+      ],
+      [
+       "Cash released",
+       "267,123"
+      ],
+      [
+       "The new cycle",
+       "63 days"
+      ],
+      [
+       "The effect",
+       "Better liquidity with no new funding"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 267,123 of cash released by managing collection rather than by selling more. A model that builds receivables on a fixed percentage never sees that opportunity."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "بند موازنة لإغلاق الفرق",
+       "البحث عن الخطأ"
+      ],
+      [
+       "مدينون بنسبة ثابتة",
+       "أيام تحصيل"
+      ],
+      [
+       "الأرباح المحتجزة رقم مكتوب",
+       "دورة افتتاحي + ربح − توزيع"
+      ],
+      [
+       "الإهلاك يُنسى في الأصول",
+       "دورة كاملة"
+      ],
+      [
+       "الدين بلا جدول سداد",
+       "جدول سحب وسداد"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ أن توازن الميزانية اختبار لا هدف: إن لم تتوازن فثمة خطأ في الربط أو في دورة، والبحث عنه هو العمل لا إخفاؤه."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "A balancing line to close the gap",
+       "Find the error"
+      ],
+      [
+       "Receivables on a fixed percentage",
+       "Collection days"
+      ],
+      [
+       "Retained earnings typed",
+       "Opening + profit - distributions"
+      ],
+      [
+       "Depreciation forgotten in assets",
+       "A full roll-forward"
+      ],
+      [
+       "Debt with no repayment schedule",
+       "A drawdown and repayment schedule"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember that a balanced sheet is a test rather than a goal: if it does not balance there is an error in a link or a roll-forward, and finding it is the work rather than hiding it."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الميزانية: رأس المال العامل والأصول والالتزامات",
+  "sub": "الأيام لا النسب، ودورة الأرباح المحتجزة، وتوازن كاختبار",
+  "tree": [
+   {
+    "t": "الدوائر",
+    "kids": [
+     "رأس مال عامل",
+     "أصول ثابتة",
+     "دين",
+     "حقوق"
+    ]
+   },
+   {
+    "t": "الأيام",
+    "kids": [
+     "تحصيل",
+     "مخزون",
+     "سداد",
+     "دورة"
+    ]
+   },
+   {
+    "t": "الاختبار",
+    "kids": [
+     "توازن",
+     "لا بند موازنة",
+     "ربط"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الميزانية تُبنى كـ:",
+    "opts": [
+     "دوائر محركة",
+     "أرقام مكتوبة",
+     "نسب فقط",
+     "صور"
+    ],
+    "a": 0,
+    "why": "محركات لا أرقام."
+   },
+   {
+    "q": "أيام التحصيل = ١٬٥٠٠ ÷ ١٠٬٠٠٠ × ٣٦٥ تساوي:",
+    "opts": [
+     "٥٤٫٧٥",
+     "٧٣",
+     "٤٥",
+     "٦٠"
+    ],
+    "a": 0,
+    "why": "مدينون ÷ إيراد × ٣٦٥."
+   },
+   {
+    "q": "أيام المخزون = ١٬٢٠٠ ÷ ٦٬٠٠٠ × ٣٦٥ تساوي:",
+    "opts": [
+     "٧٣",
+     "٥٤٫٧٥",
+     "٦٠",
+     "٩٠"
+    ],
+    "a": 0,
+    "why": "مخزون ÷ تكلفة."
+   },
+   {
+    "q": "دورة التحويل = ٥٤٫٧٥ + ٧٣ − ٥٤٫٧٥ تساوي:",
+    "opts": [
+     "٧٣",
+     "٥٤٫٧٥",
+     "١٢٧",
+     "٦٣"
+    ],
+    "a": 0,
+    "why": "المجموع."
+   },
+   {
+    "q": "المدينون بعد ٤٥ يومًا على إيراد ١٠٬٠٠٠٬٠٠٠:",
+    "opts": [
+     "١٬٢٣٢٬٨٧٧",
+     "١٬٥٠٠٬٠٠٠",
+     "٩٠٠٬٠٠٠",
+     "١٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٤٥ ÷ ٣٦٥ × ١٠ مليون."
+   },
+   {
+    "q": "النقد المتحرر من تقصير التحصيل:",
+    "opts": [
+     "٢٦٧٬١٢٣",
+     "١٥٠٬٠٠٠",
+     "٥٠٠٬٠٠٠",
+     "٧٣٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الفرق."
+   },
+   {
+    "q": "بند موازنة لإغلاق الفرق:",
+    "opts": [
+     "يخفي الخطأ",
+     "يحل الخطأ",
+     "مطلوب",
+     "يزيد الدقة"
+    ],
+    "a": 0,
+    "why": "يجب البحث عن السبب."
+   },
+   {
+    "q": "الأرباح المحتجزة تُبنى كـ:",
+    "opts": [
+     "دورة افتتاحي + ربح − توزيع",
+     "رقم مكتوب",
+     "نسبة من الإيراد",
+     "بند موازنة"
+    ],
+    "a": 0,
+    "why": "دورة كاملة."
+   }
+  ]
+ },
+ "en": {
+  "title": "The balance sheet: working capital, assets and liabilities",
+  "sub": "Days rather than percentages, the retained earnings roll-forward, and balance as a test",
+  "tree": [
+   {
+    "t": "Circles",
+    "kids": [
+     "Working capital",
+     "Fixed assets",
+     "Debt",
+     "Equity"
+    ]
+   },
+   {
+    "t": "Days",
+    "kids": [
+     "Collection",
+     "Inventory",
+     "Payment",
+     "Cycle"
+    ]
+   },
+   {
+    "t": "The test",
+    "kids": [
+     "Balance",
+     "No plug",
+     "Linking"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The balance sheet is built as:",
+    "opts": [
+     "Driven circles",
+     "Typed figures",
+     "Percentages only",
+     "Images"
+    ],
+    "a": 0,
+    "why": "Drivers, not figures."
+   },
+   {
+    "q": "Collection days = 1,500 / 10,000 x 365 equals:",
+    "opts": [
+     "54.75",
+     "73",
+     "45",
+     "60"
+    ],
+    "a": 0,
+    "why": "Receivables / revenue x 365."
+   },
+   {
+    "q": "Inventory days = 1,200 / 6,000 x 365 equals:",
+    "opts": [
+     "73",
+     "54.75",
+     "60",
+     "90"
+    ],
+    "a": 0,
+    "why": "Inventory / cost."
+   },
+   {
+    "q": "The cycle = 54.75 + 73 - 54.75 equals:",
+    "opts": [
+     "73",
+     "54.75",
+     "127",
+     "63"
+    ],
+    "a": 0,
+    "why": "The sum."
+   },
+   {
+    "q": "Receivables at 45 days on revenue of 10,000,000 are:",
+    "opts": [
+     "1,232,877",
+     "1,500,000",
+     "900,000",
+     "1,000,000"
+    ],
+    "a": 0,
+    "why": "45 / 365 x 10 million."
+   },
+   {
+    "q": "The cash released by faster collection is:",
+    "opts": [
+     "267,123",
+     "150,000",
+     "500,000",
+     "730,000"
+    ],
+    "a": 0,
+    "why": "The difference."
+   },
+   {
+    "q": "A balancing line to close a gap:",
+    "opts": [
+     "Hides the error",
+     "Solves it",
+     "Is required",
+     "Improves accuracy"
+    ],
+    "a": 0,
+    "why": "Find the cause."
+   },
+   {
+    "q": "Retained earnings are built as:",
+    "opts": [
+     "Opening + profit - distributions",
+     "A typed figure",
+     "A share of revenue",
+     "A balancing line"
+    ],
+    "a": 0,
+    "why": "A full roll-forward."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — الميزانية: رأس المال العامل والأصول والالتزامات. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - the balance sheet: working capital, assets and liabilities. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}
