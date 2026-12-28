@@ -111,6 +111,8 @@ PARTS = [
      ('cf2-01','أساسيات الانحدار المتعدد وافتراضاته','Basics of multiple regression and underlying assumptions')
    ]},
    {'k':'C','ar':'الاقتصاد والتقارير','en':'Economics and reporting','pct':'—','topics':[
+     ('cf2-09','النمو الاقتصادي','Economic growth'),
+     ('cf2-10','الاستثمارات بين الشركات','Intercorporate investments')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
