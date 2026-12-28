@@ -5,6 +5,9 @@ import build as B, topics
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = 'https://cfa.itqan-ifrs.com'
+def AR(n):
+    return str(n).translate(str.maketrans('0123456789','٠١٢٣٤٥٦٧٨٩'))
+
 SRC = 'https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf'
 AREAS = ['Ethical and Professional Standards','Quantitative Methods','Economics','Corporate Issuers','Financial Statement Analysis','Equity Investments','Fixed Income','Derivatives','Alternative Investments','Portfolio Management']
 AREA_AR = {'Ethical and Professional Standards':'الأخلاقيات والمعايير المهنية','Quantitative Methods':'الأدوات الكمية','Economics':'الاقتصاد','Corporate Issuers':'جهات الإصدار المؤسسية','Financial Statement Analysis':'تحليل القوائم المالية','Equity Investments':'الأسهم','Fixed Income':'الدخل الثابت','Derivatives':'المشتقات','Alternative Investments':'البدائل','Portfolio Management':'إدارة المحافظ'}
@@ -82,7 +85,7 @@ for (area,title),slug in zip(R,MAP):
     body.append('<tr><td>%s</td><td><a href="%s.html">%s<br><span class="en">%s</span></a></td></tr>'%(title,slug,tar,ten))
 body.append('</tbody></table></div></section>')
 _gaps=[t for (a,t),sl in zip(R,MAP) if not os.path.exists(os.path.join(ROOT,sl+'.html'))]
-body.append('<p class="fine"><span class="ar">عدد القراءات الرسمية المغطاة: %d من ١٠٢. قراءات رسمية بدون موضوع: %d%s.</span><span class="en">Official readings covered: %d of 102. Official readings without a topic: %d%s.</span></p>'%(total,len(_gaps),(' (' + '، '.join(_gaps) + ')') if _gaps else '',total,len(_gaps),(' (' + '; '.join(_gaps) + ')') if _gaps else ''))
+body.append('<p class="fine"><span class="ar">عدد القراءات الرسمية المغطاة: %s من ١٠٢. قراءات رسمية بدون موضوع: %s%s.</span><span class="en">Official readings covered: %s of 102. Official readings without a topic: %s%s.</span></p>'%(AR(total),AR(len(_gaps)),(' (' + '، '.join(_gaps) + ')') if _gaps else '',AR(total),AR(len(_gaps)),(' (' + '; '.join(_gaps) + ')') if _gaps else ''))
 R2 = readings2()
 body.append('<section class="sec"><h2><span class="ar">المستوى الثاني — ٥١ قراءة رسمية</span><span class="en">Level II - 51 official readings</span></h2>'
  '<p class="sub"><span class="ar">مخطط المستوى الثاني الرسمي (نسخة ٢٠٢٧) فيه ٥١ قراءة في عشرة مجالات. كل قراءة معروضة باسمها الرسمي، وأمامها الموضوع المنشور الذي يغطيها، أو علامة صريحة «بلا موضوع بعد» إن لم يُكتب — فلا تختفي قراءة من الصفحة.</span>'
@@ -100,7 +103,7 @@ for (area,title),slug in zip(R2,MAP2):
         cell='<b class="gapn"><span class="ar">بلا موضوع بعد</span><span class="en">No topic yet</span></b>'
     body.append('<tr><td>%s</td><td>%s</td></tr>'%(title,cell))
 body.append('</tbody></table></div></section>')
-body.append('<p class="fine"><span class="ar">قراءات المستوى الثاني الرسمية المغطاة: %d من ٥١، وبلا موضوع: %d من ٥١.</span><span class="en">Level II official readings covered: %d of 51; with no topic: %d of 51.</span></p>'%(total2,51-total2,total2,51-total2))
+body.append('<p class="fine"><span class="ar">قراءات المستوى الثاني الرسمية المغطاة: %s من ٥١، وبلا موضوع: %s من ٥١.</span><span class="en">Level II official readings covered: %s of 51; with no topic: %s of 51.</span></p>'%(AR(total2),AR(51-total2),AR(total2),AR(51-total2)))
 
 body.append('<section class="sec"><h2><span class="ar">المصدر</span><span class="en">Source</span></h2><p class="fine"><span class="ar">معهد CFA — مخطط المستوى الأول ٢٠٢٧: <a href="%s" target="_blank" rel="noopener">Level I topic outline 2027 (PDF)</a>، ومخطط المستوى الثاني ٢٠٢٧: <a href="%s" target="_blank" rel="noopener">Level II topic outline 2027 (PDF)</a>. الأسماء الرسمية للقراءات منقولة كما هي، والشرح والأسئلة من تأليفنا.</span><span class="en">CFA Institute, 2027 Level I and Level II topic outlines: <a href="%s" target="_blank" rel="noopener">official Level I PDF</a> and <a href="%s" target="_blank" rel="noopener">official Level II PDF</a>. Reading names are verbatim from the outlines; explanations and questions are ours.</span></p></section>'%(SRC,SRC2,SRC,SRC2))
 open(os.path.join(ROOT,'coverage.html'),'w',encoding='utf-8').write(B.page('تغطية المنهج الرسمي — CFA المستويان الأول والثاني','Official coverage of the 2027 CFA Level I and Level II topic outlines: every official reading and the published topic covering it.',SITE+'/coverage.html',''.join(body)))
