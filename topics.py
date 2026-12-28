@@ -116,7 +116,8 @@ PARTS = [
      ('cf2-11','مزايا العاملين بعد الخدمة والمزايا بالأسهم','Post-employment and share-based benefits'),
      ('cf2-12','العمليات المتعددة الجنسيات','Multinational operations'),
      ('cf2-13','تحليل المؤسسات المالية','Analysis of financial institutions'),
-     ('cf2-14','تقييم جودة التقارير المالية','Evaluating the quality of financial reports')
+     ('cf2-14','تقييم جودة التقارير المالية','Evaluating the quality of financial reports'),
+     ('cf2-15','تكامل تقنيات تحليل القوائم المالية','Integration of financial statement analysis techniques')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
