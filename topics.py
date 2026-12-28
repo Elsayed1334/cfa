@@ -101,7 +101,7 @@ PARTS = [
    {'k':'A','ar':'الأخلاقيات','en':'Ethics','pct':'10–15','topics':[
      ('cf2-01','تطبيق الأخلاقيات على المواقف المهنية','Applying ethics to professional situations')]},
    {'k':'B','ar':'الأدوات الكمية','en':'Quantitative methods','pct':'5–10','topics':[
-     ('cf2-02','الانحدار وتحليل متعدد المتغيرات','Regression and multivariate analysis'),
+     ('cf2-02','تقييم جودة نموذج الانحدار وتفسير نتائجه','Evaluating regression model fit and interpreting results'),
      ('cf2-01','أساسيات الانحدار المتعدد وافتراضاته','Basics of multiple regression and underlying assumptions')
    ]},
    {'k':'C','ar':'الاقتصاد والتقارير','en':'Economics and reporting','pct':'—','topics':[
