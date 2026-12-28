@@ -151,7 +151,8 @@ PARTS = [
      ('cf2-46','دليل المعيار الثالث: الواجبات تجاه العملاء','Guidance for Standard III: duties to clients'),
      ('cf2-47','دليل المعيار الرابع: الواجبات تجاه صاحب العمل','Guidance for Standard IV: duties to employers'),
      ('cf2-48','دليل المعيار الخامس: التحليل والتوصيات','Guidance for Standard V: investment analysis, recommendations and actions'),
-     ('cf2-49','دليل المعيار السادس: تضارب المصالح','Guidance for Standard VI: conflicts of interest')
+     ('cf2-49','دليل المعيار السادس: تضارب المصالح','Guidance for Standard VI: conflicts of interest'),
+     ('cf2-50','دليل المعيار السابع: مسؤوليات العضو والمرشح','Guidance for Standard VII: responsibilities as a member or candidate')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
