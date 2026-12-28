@@ -1,0 +1,635 @@
+{
+ "slug": "cf4-15",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الانحراف يُقاس بمقارنة الفعلي بالميزانية المرنة لا بالثابتة. الميزانية المرنة تعيد حساب الميزانية على الحجم الفعلي، وبذلك تعزل أثر الحجم عن أثر السعر وأثر التكلفة."
+    },
+    {
+     "type": "table",
+     "title": "ثلاثة انحرافات",
+     "head": [
+      "الانحراف",
+      "المصدر"
+     ],
+     "rows": [
+      [
+       "الحجم",
+       "الفرق بين الكمية المخططة والكمية الفعلية"
+      ],
+      [
+       "السعر",
+       "الفرق بين السعر المخطط والسعر الفعلي"
+      ],
+      [
+       "الإنفاق",
+       "الفرق في التكلفة عند نفس الحجم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا تُقارن تكلفة فعلية بتكلفة مخططة لحجم مختلف. المقارنة العادلة تحتاج إعادة حساب الميزانية على الحجم الفعلي أولًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A variance is measured against the flexible budget rather than the static one. The flexible budget recalculates the plan at the actual volume, isolating the volume effect from the price and cost effects."
+    },
+    {
+     "type": "table",
+     "title": "Three variances",
+     "head": [
+      "Variance",
+      "Source"
+     ],
+     "rows": [
+      [
+       "Volume",
+       "The gap between planned and actual quantity"
+      ],
+      [
+       "Price",
+       "The gap between planned and actual price"
+      ],
+      [
+       "Spending",
+       "The cost gap at the same volume"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: never compare an actual cost with a planned cost for a different volume. A fair comparison requires recalculating the budget at the actual volume first."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التوقعات المستمرة (rolling forecast) تُحدَّث كل ربع أو كل شهر لتبقى ١٢ شهرًا إلى الأمام. وهي لا تلغي الميزانية بل تُكملها: الميزانية مرجع، والتوقع صورة حالية."
+    },
+    {
+     "type": "table",
+     "title": "الفرق",
+     "head": [
+      "الأداة",
+      "الوظيفة"
+     ],
+     "rows": [
+      [
+       "الميزانية",
+       "مرجع مثبت للمساءلة"
+      ],
+      [
+       "التوقع المستمر",
+       "صورة محدثة للقرار"
+      ],
+      [
+       "الانحراف",
+       "شرح الفرق"
+      ],
+      [
+       "خطة التصحيح",
+       "إجراء للمعالجة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والانحراف بلا إجراء مكتوب لا قيمة له. التقرير الجيد يقول: ما الفرق، ولماذا، ومن المسؤول، وما الإجراء، ومتى يُراجع أثره."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل الانحراف الإيجابي جيد دائمًا؟ لا. مبيعات أعلى من المخطط قد تعني خصومات زائدة أو تحصيلًا أسوأ، وهي ليست نجاحًا تلقائيًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A rolling forecast is updated each quarter or month to stay twelve months ahead. It does not replace the budget but completes it: the budget is the reference and the forecast is the current picture."
+    },
+    {
+     "type": "table",
+     "title": "The difference",
+     "head": [
+      "Tool",
+      "Function"
+     ],
+     "rows": [
+      [
+       "The budget",
+       "A frozen reference for accountability"
+      ],
+      [
+       "The rolling forecast",
+       "An updated picture for decisions"
+      ],
+      [
+       "The variance",
+       "An explanation of the gap"
+      ],
+      [
+       "The corrective plan",
+       "An action to address it"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A variance with no written action is worthless. A good report says: what the gap is, why, who owns it, what the action is, and when its effect will be reviewed."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is a positive variance always good? No. Sales above plan may mean excess discounting or worse collection, which is not automatically a success."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الميزانية: ١٠٬٠٠٠ وحدة بسعر ١٠٠. الفعلي: ١١٬٠٠٠ وحدة بسعر ٩٨."
+    },
+    {
+     "type": "calc",
+     "title": "تفكيك الانحراف",
+     "lines": [
+      [
+       "الميزانية = ١٠٬٠٠٠ × ١٠٠",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الفعلي = ١١٬٠٠٠ × ٩٨",
+       "١٬٠٧٨٬٠٠٠"
+      ],
+      [
+       "انحراف الحجم = (١١٬٠٠٠ − ١٠٬٠٠٠) × ١٠٠",
+       "+١٠٠٬٠٠٠"
+      ],
+      [
+       "انحراف السعر = (٩٨ − ١٠٠) × ١١٬٠٠٠",
+       "(٢٢٬٠٠٠)"
+      ],
+      [
+       "الإجمالي",
+       "+٧٨٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو أضفنا التكلفة: الميزانية ٦٠ للوحدة والفعلي ٦٢ على ١١٬٠٠٠ وحدة."
+    },
+    {
+     "type": "calc",
+     "title": "انحراف التكلفة",
+     "lines": [
+      [
+       "الميزانية المرنة = ١١٬٠٠٠ × ٦٠",
+       "٦٦٠٬٠٠٠"
+      ],
+      [
+       "الفعلي = ١١٬٠٠٠ × ٦٢",
+       "٦٨٢٬٠٠٠"
+      ],
+      [
+       "انحراف الإنفاق",
+       "(٢٢٬٠٠٠)"
+      ],
+      [
+       "صافي أثر الإيراد والتكلفة",
+       "+٧٨٬٠٠٠ − ٢٢٬٠٠٠ = ٥٦٬٠٠٠"
+      ],
+      [
+       "القراءة",
+       "الحجم غطى ضعف السعر والتكلفة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ١٠٠٬٠٠٠ من الحجم قابلتها ٢٢٬٠٠٠ خسارة سعر و٢٢٬٠٠٠ زيادة تكلفة. التقرير الذي يقول «تجاوزنا الميزانية» فقط يخفي أن السبب خصومات."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The budget: 10,000 units at 100. The actual: 11,000 units at 98."
+    },
+    {
+     "type": "calc",
+     "title": "Decomposing the variance",
+     "lines": [
+      [
+       "Budget = 10,000 x 100",
+       "1,000,000"
+      ],
+      [
+       "Actual = 11,000 x 98",
+       "1,078,000"
+      ],
+      [
+       "Volume variance = (11,000 - 10,000) x 100",
+       "+100,000"
+      ],
+      [
+       "Price variance = (98 - 100) x 11,000",
+       "(22,000)"
+      ],
+      [
+       "The total",
+       "+78,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Adding cost: the budget is 60 a unit and the actual 62 on 11,000 units."
+    },
+    {
+     "type": "calc",
+     "title": "The cost variance",
+     "lines": [
+      [
+       "Flexible budget = 11,000 x 60",
+       "660,000"
+      ],
+      [
+       "Actual = 11,000 x 62",
+       "682,000"
+      ],
+      [
+       "The spending variance",
+       "(22,000)"
+      ],
+      [
+       "Net effect of revenue and cost",
+       "+78,000 - 22,000 = 56,000"
+      ],
+      [
+       "The reading",
+       "Volume covered twice the price and cost gaps"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 100,000 from volume offset by 22,000 of lost price and 22,000 of higher cost. A report that only says \"we beat the budget\" hides that the cause was discounting."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "مقارنة بتكلفة ميزانية حجم مختلف",
+       "ميزانية مرنة"
+      ],
+      [
+       "انحراف إيجابي يعني نجاحًا",
+       "قد يكون خصمًا"
+      ],
+      [
+       "انحراف بلا إجراء",
+       "إجراء ومسؤول وموعد"
+      ],
+      [
+       "توقع مستمر يلغي الميزانية",
+       "يكملها"
+      ],
+      [
+       "تفسير واحد لكل الفروق",
+       "تفكيك إلى حجم وسعر وتكلفة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ المعادلة: انحراف الإيراد = أثر الحجم + أثر السعر، وانحراف التكلفة = أثر الحجم + أثر الإنفاق. التفكيك هو ما يحول الرقم إلى قرار."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "Comparing with a budget cost at a different volume",
+       "A flexible budget"
+      ],
+      [
+       "A positive variance means success",
+       "It may be discounting"
+      ],
+      [
+       "A variance with no action",
+       "An action, an owner and a date"
+      ],
+      [
+       "A rolling forecast replaces the budget",
+       "It completes it"
+      ],
+      [
+       "One explanation for every gap",
+       "Split into volume, price and cost"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember the equation: revenue variance = volume effect + price effect, and cost variance = volume effect + spending effect. The split is what turns a number into a decision."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تحليل الانحرافات والتوقعات المرنة",
+  "sub": "الميزانية المرنة، وتفكيك الحجم والسعر والإنفاق",
+  "tree": [
+   {
+    "t": "الانحرافات",
+    "kids": [
+     "حجم",
+     "سعر",
+     "إنفاق"
+    ]
+   },
+   {
+    "t": "الأدوات",
+    "kids": [
+     "ميزانية مرنة",
+     "توقع مستمر",
+     "تصحيح"
+    ]
+   },
+   {
+    "t": "القراءة",
+    "kids": [
+     "سبب",
+     "مسؤول",
+     "إجراء"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "المقارنة العادلة تكون مع:",
+    "opts": [
+     "الميزانية المرنة",
+     "الميزانية الثابتة",
+     "السنة السابقة",
+     "المنافس"
+    ],
+    "a": 0,
+    "why": "على الحجم الفعلي."
+   },
+   {
+    "q": "١١٬٠٠٠ × ٩٨ يساوي:",
+    "opts": [
+     "١٬٠٧٨٬٠٠٠",
+     "١٬١٠٠٬٠٠٠",
+     "١٬٠٥٠٬٠٠٠",
+     "١٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الإيراد الفعلي."
+   },
+   {
+    "q": "انحراف الحجم = (١١٬٠٠٠ − ١٠٬٠٠٠) × ١٠٠ يساوي:",
+    "opts": [
+     "+١٠٠٬٠٠٠",
+     "−٢٢٬٠٠٠",
+     "+٧٨٬٠٠٠",
+     "+٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "أثر الكمية."
+   },
+   {
+    "q": "انحراف السعر = (٩٨ − ١٠٠) × ١١٬٠٠٠ يساوي:",
+    "opts": [
+     "(٢٢٬٠٠٠)",
+     "+٢٢٬٠٠٠",
+     "(٢٠٬٠٠٠)",
+     "+٧٨٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "أثر السعر."
+   },
+   {
+    "q": "الإجمالي في المثال:",
+    "opts": [
+     "+٧٨٬٠٠٠",
+     "+١٠٠٬٠٠٠",
+     "+٥٦٬٠٠٠",
+     "(٢٢٬٠٠٠)"
+    ],
+    "a": 0,
+    "why": "١٬٠٧٨ − ١٬٠٠٠."
+   },
+   {
+    "q": "انحراف الإنفاق في التكلفة:",
+    "opts": [
+     "(٢٢٬٠٠٠)",
+     "+٢٢٬٠٠٠",
+     "صفر",
+     "+٥٦٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٦٨٢ − ٦٦٠."
+   },
+   {
+    "q": "التوقع المستمر:",
+    "opts": [
+     "يكمل الميزانية",
+     "يلغيها",
+     "بديل عن المساءلة",
+     "غير مفيد"
+    ],
+    "a": 0,
+    "why": "مرجع وتوقع."
+   },
+   {
+    "q": "انحراف إيجابي في الإيراد:",
+    "opts": [
+     "قد يكون خصمًا",
+     "نجاح دائمًا",
+     "خطأ دائمًا",
+     "لا يُفسر"
+    ],
+    "a": 0,
+    "why": "يحتاج تفكيكًا."
+   }
+  ]
+ },
+ "en": {
+  "title": "Variance analysis and rolling forecasts",
+  "sub": "The flexible budget, and splitting volume, price and spending",
+  "tree": [
+   {
+    "t": "Variances",
+    "kids": [
+     "Volume",
+     "Price",
+     "Spending"
+    ]
+   },
+   {
+    "t": "Tools",
+    "kids": [
+     "Flexible budget",
+     "Rolling forecast",
+     "Correction"
+    ]
+   },
+   {
+    "t": "Reading",
+    "kids": [
+     "Cause",
+     "Owner",
+     "Action"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A fair comparison is against:",
+    "opts": [
+     "The flexible budget",
+     "The static budget",
+     "Last year",
+     "The competitor"
+    ],
+    "a": 0,
+    "why": "At the actual volume."
+   },
+   {
+    "q": "11,000 x 98 equals:",
+    "opts": [
+     "1,078,000",
+     "1,100,000",
+     "1,050,000",
+     "1,000,000"
+    ],
+    "a": 0,
+    "why": "Actual revenue."
+   },
+   {
+    "q": "Volume variance = (11,000 - 10,000) x 100 equals:",
+    "opts": [
+     "+100,000",
+     "-22,000",
+     "+78,000",
+     "+50,000"
+    ],
+    "a": 0,
+    "why": "The quantity effect."
+   },
+   {
+    "q": "Price variance = (98 - 100) x 11,000 equals:",
+    "opts": [
+     "(22,000)",
+     "+22,000",
+     "(20,000)",
+     "+78,000"
+    ],
+    "a": 0,
+    "why": "The price effect."
+   },
+   {
+    "q": "The total in the example is:",
+    "opts": [
+     "+78,000",
+     "+100,000",
+     "+56,000",
+     "(22,000)"
+    ],
+    "a": 0,
+    "why": "1,078 - 1,000."
+   },
+   {
+    "q": "The spending variance on cost is:",
+    "opts": [
+     "(22,000)",
+     "+22,000",
+     "Zero",
+     "+56,000"
+    ],
+    "a": 0,
+    "why": "682 - 660."
+   },
+   {
+    "q": "A rolling forecast:",
+    "opts": [
+     "Completes the budget",
+     "Replaces it",
+     "Removes accountability",
+     "Is not useful"
+    ],
+    "a": 0,
+    "why": "A reference and a forecast."
+   },
+   {
+    "q": "A positive revenue variance:",
+    "opts": [
+     "May be discounting",
+     "Is always success",
+     "Is always an error",
+     "Is not explained"
+    ],
+    "a": 0,
+    "why": "It needs a split."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — تحليل الانحرافات والتوقعات المرنة. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - variance analysis and rolling forecasts. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}
