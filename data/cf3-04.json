@@ -1,0 +1,661 @@
+{
+ "slug": "cf3-04",
+ "crumb_ar": "المستوى الثالث · إدارة المحافظ",
+ "crumb_en": "Level III · Portfolio management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأدوات",
+   "The tools"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "إدارة المخاطر في المحفظة ليست تجنب الخسارة، بل معرفة الخسارة المحتملة قبل حدوثها، وتحديد ما يُقبل منها وما يُغطى وما يُترك. والمشتقات أداة لتغيير شكل الخطر لا لإلغائه."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث خطوات",
+     "head": [
+      "الخطوة",
+      "الأداة"
+     ],
+     "rows": [
+      [
+       "قياس الخطر",
+       "قيمة معرضة للخطر، تتبع أثر، تحليل سيناريو"
+      ],
+      [
+       "تحديد الحد",
+       "حد أقصى للخسارة أو للانحراف"
+      ],
+      [
+       "الاستجابة",
+       "تغطية بمشتقات، تنويع، تقليل حجم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: التغطية الكاملة تلغي الخطر الخاص بالسعر وتترك خطرًا آخر: أساسي أو سيولة أو طرف مقابل. لا توجد حالة بلا خطر، بل تبديل بين أنواعه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Risk management in a portfolio is not the avoidance of loss but knowing the likely loss before it happens, and deciding what is accepted, what is hedged and what is left. Derivatives change the shape of risk rather than remove it."
+    },
+    {
+     "type": "table",
+     "title": "Three steps",
+     "head": [
+      "Step",
+      "Tool"
+     ],
+     "rows": [
+      [
+       "Measure the risk",
+       "Value at risk, tracking error, scenario analysis"
+      ],
+      [
+       "Set the limit",
+       "A maximum loss or deviation"
+      ],
+      [
+       "Respond",
+       "Hedge with derivatives, diversify, reduce size"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: a full hedge removes price risk and leaves another risk: basis, liquidity or counterparty. There is no risk-free state, only a swap between kinds of risk."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأدوات",
+   "h_en": "The tools",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قيمة معرضة للخطر تجيب على سؤال واحد: بأي خسارة قد أُفاجأ في يوم عادي عند مستوى ثقة محدد؟ وهي لا تقول شيئًا عن حجم الخسارة في يوم غير عادي، ولهذا تُستكمل بتحليل السيناريو والاختبارات الحادة."
+    },
+    {
+     "type": "table",
+     "title": "أدوات وأدوارها",
+     "head": [
+      "الأداة",
+      "ما تقوله",
+      "حدها"
+     ],
+     "rows": [
+      [
+       "قيمة معرضة للخطر",
+       "خسارة عند مستوى ثقة",
+       "تفترض توزيعًا وتُخفي الذيل"
+      ],
+      [
+       "تتبع أثر",
+       "انحراف عن المعيار",
+       "لا يقيس الخطر المطلق"
+      ],
+      [
+       "تحليل سيناريو",
+       "أثر صدمة محددة",
+       "يعتمد على اختيار السيناريو"
+      ],
+      [
+       "العقود الآجلة",
+       "تثبيت سعر أو تعديل بيتا",
+       "خطر أساسي وهامش"
+      ],
+      [
+       "المقايضة",
+       "تبديل نوع التدفق",
+       "خطر طرف مقابل"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وعدد العقود اللازم لتعديل حساسية المحفظة يُحسب من بيتا المحفظة وقيمتها وقيمة العقد. وإن كانت بيتا أعلى من المستهدف، يُباع عدد عقود، وإن كانت أقل، يُشترى."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل التغطية تحسن العائد؟ لا بالضرورة. التغطية تُحسّن التوافق بين الخطر الذي تتحمله والخطر الذي وافق عليه العميل، وهذا هو المطلوب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Value at risk answers one question: what loss might surprise me on an ordinary day at a given confidence level? It says nothing about the size of a loss on an extraordinary day, so it is supplemented with scenario analysis and stress tests."
+    },
+    {
+     "type": "table",
+     "title": "Tools and their roles",
+     "head": [
+      "Tool",
+      "What it says",
+      "Its limit"
+     ],
+     "rows": [
+      [
+       "Value at risk",
+       "A loss at a confidence level",
+       "Assumes a distribution and hides the tail"
+      ],
+      [
+       "Tracking error",
+       "Deviation from the benchmark",
+       "Does not measure absolute risk"
+      ],
+      [
+       "Scenario analysis",
+       "The effect of a defined shock",
+       "Depends on the scenario chosen"
+      ],
+      [
+       "Futures",
+       "Fixing a price or adjusting beta",
+       "Basis and margin risk"
+      ],
+      [
+       "Swaps",
+       "Exchanging the type of cash flow",
+       "Counterparty risk"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The number of contracts needed to adjust a portfolio's sensitivity is derived from the portfolio's beta, its value and the contract value. Where beta is above target, contracts are sold; where it is below, bought."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: does hedging improve return? Not necessarily. Hedging aligns the risk borne with the risk the client agreed to, and that is the objective."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "محفظة قيمتها ١٠٠٬٠٠٠٬٠٠٠، وتقلب يومي ١٫٢٪، ومستوى الثقة ٩٥٪ يعني معامل ١٫٦٥."
+    },
+    {
+     "type": "calc",
+     "title": "قيمة معرضة للخطر",
+     "lines": [
+      [
+       "قيمة المحفظة",
+       "١٠٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "التقلب اليومي",
+       "١٫٢٪"
+      ],
+      [
+       "المعامل عند ٩٥٪",
+       "١٫٦٥"
+      ],
+      [
+       "القيمة المعرضة = ١٠٠ × ١٫٢٪ × ١٫٦٥",
+       "١٬٩٨٠٬٠٠٠"
+      ],
+      [
+       "المعنى",
+       "خسارة يومية محتملة تُتجاوز في ٥٪ من الأيام"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولتعديل حساسية المحفظة: بيتا الحالية ١٫٢ والمستهدفة ٠٫٨، وقيمة العقد الآجل ٢٥٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "عدد العقود",
+     "lines": [
+      [
+       "الفرق في بيتا = ١٫٢ − ٠٫٨",
+       "٠٫٤"
+      ],
+      [
+       "قيمة المحفظة × الفرق = ١٠٠٬٠٠٠٬٠٠٠ × ٠٫٤",
+       "٤٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "قيمة العقد",
+       "٢٥٠٬٠٠٠"
+      ],
+      [
+       "عدد العقود = ٤٠٬٠٠٠٬٠٠٠ ÷ ٢٥٠٬٠٠٠",
+       "١٦٠ عقدًا تُباع"
+      ],
+      [
+       "الأثر",
+       "خفض الحساسية إلى ٠٫٨"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ١٬٩٨٠٬٠٠٠ خسارة يومية محتملة و١٦٠ عقدًا لتعديل الحساسية. الرقمان لا يلغيان الخطر بل يحددان مقداره وما يُفعل به."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A portfolio worth 100,000,000 with daily volatility of 1.2%; a 95% confidence level corresponds to a factor of 1.65."
+    },
+    {
+     "type": "calc",
+     "title": "Value at risk",
+     "lines": [
+      [
+       "Portfolio value",
+       "100,000,000"
+      ],
+      [
+       "Daily volatility",
+       "1.2%"
+      ],
+      [
+       "The factor at 95%",
+       "1.65"
+      ],
+      [
+       "VaR = 100 x 1.2% x 1.65",
+       "1,980,000"
+      ],
+      [
+       "Meaning",
+       "A daily loss likely to be exceeded on 5% of days"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "To adjust sensitivity: current beta 1.2, target 0.8, and the futures contract value is 250,000."
+    },
+    {
+     "type": "calc",
+     "title": "The number of contracts",
+     "lines": [
+      [
+       "Change in beta = 1.2 - 0.8",
+       "0.4"
+      ],
+      [
+       "Portfolio value x the change = 100,000,000 x 0.4",
+       "40,000,000"
+      ],
+      [
+       "Contract value",
+       "250,000"
+      ],
+      [
+       "Contracts = 40,000,000 / 250,000",
+       "160 contracts sold"
+      ],
+      [
+       "The effect",
+       "Sensitivity reduced to 0.8"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 1,980,000 of likely daily loss and 160 contracts to adjust sensitivity. Neither number removes risk; they define its size and what to do with it."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "قيمة معرضة للخطر تقيس أسوأ حالة",
+       "تقيس حالة عند مستوى ثقة"
+      ],
+      [
+       "التغطية تلغي الخطر",
+       "تبدل نوعه"
+      ],
+      [
+       "بيتا المستهدفة تُهمل في عدد العقود",
+       "أساس الحساب"
+      ],
+      [
+       "العقود الآجلة بلا مخاطر",
+       "هامش وخطر أساسي"
+      ],
+      [
+       "الاختبارات الحادة بديل عن القياس",
+       "مكملة له"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ التسلسل: قِس، حدّد، استجب، ثم راقب. وأي استجابة بلا قياس هي قرار بلا أساس، وأي قياس بلا حد هو معلومة بلا أثر."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "VaR measures the worst case",
+       "It measures a case at a confidence level"
+      ],
+      [
+       "Hedging removes risk",
+       "It swaps its type"
+      ],
+      [
+       "Target beta is ignored in the contract count",
+       "It is the basis of the calculation"
+      ],
+      [
+       "Futures carry no risk",
+       "Margin and basis risk"
+      ],
+      [
+       "Stress tests replace measurement",
+       "They supplement it"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Learn the sequence: measure, set a limit, respond, then monitor. A response without measurement is a decision without a basis, and a measurement without a limit is information with no effect."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "إدارة المخاطر والمشتقات في المحفظة",
+  "sub": "قيمة معرضة للخطر، وتعديل الحساسية، وحدود التغطية",
+  "tree": [
+   {
+    "t": "الخطوات",
+    "kids": [
+     "قياس",
+     "حد",
+     "استجابة",
+     "متابعة"
+    ]
+   },
+   {
+    "t": "الأدوات",
+    "kids": [
+     "VaR",
+     "تتبع أثر",
+     "سيناريو",
+     "آجلة",
+     "مقايضة"
+    ]
+   },
+   {
+    "t": "المخاطر الباقية",
+    "kids": [
+     "أساسي",
+     "سيولة",
+     "طرف مقابل"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "قيمة معرضة للخطر تعني:",
+    "opts": [
+     "خسارة محتملة عند مستوى ثقة",
+     "أسوأ خسارة ممكنة",
+     "العائد المتوقع",
+     "الأتعاب"
+    ],
+    "a": 0,
+    "why": "مستوى ثقة لا أسوأ حالة."
+   },
+   {
+    "q": "١٠٠٬٠٠٠٬٠٠٠ × ١٫٢٪ × ١٫٦٥ يساوي:",
+    "opts": [
+     "١٬٩٨٠٬٠٠٠",
+     "١٬٢٠٠٬٠٠٠",
+     "١٬٦٥٠٬٠٠٠",
+     "١٩٨٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "حاصل الضرب."
+   },
+   {
+    "q": "فرق بيتا ٠٫٤ على ١٠٠٬٠٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٤٠٬٠٠٠٬٠٠٠",
+     "٤٬٠٠٠٬٠٠٠",
+     "٤٠٠٬٠٠٠",
+     "١٠٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الفرق × القيمة."
+   },
+   {
+    "q": "٤٠٬٠٠٠٬٠٠٠ ÷ ٢٥٠٬٠٠٠ يعني:",
+    "opts": [
+     "١٦٠ عقدًا",
+     "١٦ عقدًا",
+     "١٦٠٠ عقد",
+     "٤٠ عقدًا"
+    ],
+    "a": 0,
+    "why": "قيمة العقد."
+   },
+   {
+    "q": "التغطية الكاملة:",
+    "opts": [
+     "تبدل نوع الخطر",
+     "تلغي الخطر",
+     "تزيد العائد",
+     "تلغي السيولة"
+    ],
+    "a": 0,
+    "why": "خطر أساسي وطرف مقابل."
+   },
+   {
+    "q": "تتبع أثر يقيس:",
+    "opts": [
+     "الانحراف عن المعيار",
+     "الخطر المطلق",
+     "السيولة",
+     "الأتعاب"
+    ],
+    "a": 0,
+    "why": "انحراف نسبي."
+   },
+   {
+    "q": "الاختبارات الحادة:",
+    "opts": [
+     "مكملة لقيمة معرضة للخطر",
+     "بديل عنها",
+     "غير لازمة",
+     "تقيس العائد"
+    ],
+    "a": 0,
+    "why": "تكشف الذيل."
+   },
+   {
+    "q": "بيع عقود آجلة يخفض:",
+    "opts": [
+     "الحساسية للسوق",
+     "السيولة",
+     "الأتعاب",
+     "التنويع"
+    ],
+    "a": 0,
+    "why": "تعديل بيتا."
+   }
+  ]
+ },
+ "en": {
+  "title": "Risk management and derivatives in the portfolio",
+  "sub": "Value at risk, adjusting sensitivity, and the limits of hedging",
+  "tree": [
+   {
+    "t": "Steps",
+    "kids": [
+     "Measure",
+     "Limit",
+     "Respond",
+     "Monitor"
+    ]
+   },
+   {
+    "t": "Tools",
+    "kids": [
+     "VaR",
+     "Tracking error",
+     "Scenarios",
+     "Futures",
+     "Swaps"
+    ]
+   },
+   {
+    "t": "Residual risks",
+    "kids": [
+     "Basis",
+     "Liquidity",
+     "Counterparty"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Value at risk means:",
+    "opts": [
+     "A likely loss at a confidence level",
+     "The worst possible loss",
+     "The expected return",
+     "The fee"
+    ],
+    "a": 0,
+    "why": "A confidence level, not the worst case."
+   },
+   {
+    "q": "100,000,000 x 1.2% x 1.65 equals:",
+    "opts": [
+     "1,980,000",
+     "1,200,000",
+     "1,650,000",
+     "198,000"
+    ],
+    "a": 0,
+    "why": "The product."
+   },
+   {
+    "q": "A beta change of 0.4 on 100,000,000 equals:",
+    "opts": [
+     "40,000,000",
+     "4,000,000",
+     "400,000",
+     "10,000,000"
+    ],
+    "a": 0,
+    "why": "The change times the value."
+   },
+   {
+    "q": "40,000,000 / 250,000 means:",
+    "opts": [
+     "160 contracts",
+     "16 contracts",
+     "1,600 contracts",
+     "40 contracts"
+    ],
+    "a": 0,
+    "why": "The contract value."
+   },
+   {
+    "q": "A full hedge:",
+    "opts": [
+     "Swaps the type of risk",
+     "Removes risk",
+     "Raises return",
+     "Removes liquidity"
+    ],
+    "a": 0,
+    "why": "Basis and counterparty risk remain."
+   },
+   {
+    "q": "Tracking error measures:",
+    "opts": [
+     "Deviation from the benchmark",
+     "Absolute risk",
+     "Liquidity",
+     "Fees"
+    ],
+    "a": 0,
+    "why": "A relative deviation."
+   },
+   {
+    "q": "Stress tests:",
+    "opts": [
+     "Supplement value at risk",
+     "Replace it",
+     "Are unnecessary",
+     "Measure return"
+    ],
+    "a": 0,
+    "why": "They reveal the tail."
+   },
+   {
+    "q": "Selling futures reduces:",
+    "opts": [
+     "Sensitivity to the market",
+     "Liquidity",
+     "Fees",
+     "Diversification"
+    ],
+    "a": 0,
+    "why": "It adjusts beta."
+   }
+  ]
+ },
+ "source_ar": "منهج CFA Institute الرسمي — المستوى الثالث، إدارة المخاطر والمشتقات في المحفظة. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل نصوص المعهد ولا أسئلة امتحاناته. وأي رقم رسمي يُقرأ من صفحة المعهد الرسمية: https://www.cfainstitute.org/programs/cfa-program",
+ "source_en": "Official CFA Institute curriculum, Level III, risk management and derivatives in the portfolio. Explanations, examples and questions are ours, with no Institute text or exam question reproduced. Any official figure is read from the Institute page: https://www.cfainstitute.org/programs/cfa-program"
+}
