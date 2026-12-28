@@ -145,7 +145,8 @@ PARTS = [
      ('cf2-40','استخدام النماذج متعددة العوامل','Using multifactor models'),
      ('cf2-41','قياس وإدارة مخاطر السوق','Measuring and managing market risk'),
      ('cf2-42','الاختبار الخلفي والمحاكاة','Backtesting and simulation'),
-     ('cf2-43','مدونة الأخلاقيات ومعايير السلوك المهني','Code of ethics and standards of professional conduct')
+     ('cf2-43','مدونة الأخلاقيات ومعايير السلوك المهني','Code of ethics and standards of professional conduct'),
+     ('cf2-44','دليل المعيار الأول: المهنية','Guidance for Standard I: professionalism')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
