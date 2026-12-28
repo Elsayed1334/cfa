@@ -72,7 +72,7 @@ R=readings()
 print('readings parsed',len(R),'map',len(MAP))
 assert len(R)==len(MAP)
 missing=[m for m in set(MAP) if not os.path.exists(os.path.join(ROOT,m+'.html'))]
-body=['<h1><span class="ar">تغطية المنهج الرسمي — المستويان الأول والثاني</span><span class="en">Official syllabus coverage, Levels I and II</span></h1>',
+body=['<h1><span class="ar">تغطية المنهج الرسمي — المستويات الأول والثاني والثالث ومسار FMVA</span><span class="en">Official syllabus coverage - Levels I, II and III and the FMVA path</span></h1>',
  '<p class="sub"><span class="ar">مخطط المستوى الأول الرسمي لمعهد CFA (نسخة ٢٠٢٧) فيه ١٠٢ قراءة موزعة على عشرة مجالات. هذا الجدول يعرض كل قراءة رسمية باسمها الرسمي، ومقابلها الموضوع المنشور الذي يغطيها. كل قراءة لها موضوع مكتوب، وبعض الموضوعات تجمع قراءتين أو ثلاثًا من مجال واحد.</span>'
  '<span class="en">The official CFA Institute Level I topic outline (2027) has 102 readings across ten areas. The table lists every official reading by its official name and the published topic that covers it. Every reading has a written topic; some topics group two or three readings from the same area.</span></p>']
 cur=None; total=0
@@ -105,6 +105,8 @@ for (area,title),slug in zip(R2,MAP2):
 body.append('</tbody></table></div></section>')
 body.append('<p class="fine"><span class="ar">قراءات المستوى الثاني الرسمية المغطاة: %s من ٥١، وبلا موضوع: %s من ٥١.</span><span class="en">Level II official readings covered: %s of 51; with no topic: %s of 51.</span></p>'%(AR(total2),AR(51-total2),AR(total2),AR(51-total2)))
 
+import cov_extra
+body += cov_extra.extra(T, AR, ROOT, topics)
 body.append('<section class="sec"><h2><span class="ar">المصدر</span><span class="en">Source</span></h2><p class="fine"><span class="ar">معهد CFA — مخطط المستوى الأول ٢٠٢٧: <a href="%s" target="_blank" rel="noopener">Level I topic outline 2027 (PDF)</a>، ومخطط المستوى الثاني ٢٠٢٧: <a href="%s" target="_blank" rel="noopener">Level II topic outline 2027 (PDF)</a>. الأسماء الرسمية للقراءات منقولة كما هي، والشرح والأسئلة من تأليفنا.</span><span class="en">CFA Institute, 2027 Level I and Level II topic outlines: <a href="%s" target="_blank" rel="noopener">official Level I PDF</a> and <a href="%s" target="_blank" rel="noopener">official Level II PDF</a>. Reading names are verbatim from the outlines; explanations and questions are ours.</span></p></section>'%(SRC,SRC2,SRC,SRC2))
-open(os.path.join(ROOT,'coverage.html'),'w',encoding='utf-8').write(B.page('تغطية المنهج الرسمي — CFA المستويان الأول والثاني','Official coverage of the 2027 CFA Level I and Level II topic outlines: every official reading and the published topic covering it.',SITE+'/coverage.html',''.join(body)))
+open(os.path.join(ROOT,'coverage.html'),'w',encoding='utf-8').write(B.page('تغطية المنهج الرسمي — CFA المستويان الأول والثاني','Official coverage of the 2027 CFA Level I, II and III outlines and the FMVA path: every official reading and the published topic covering it.',SITE+'/coverage.html',''.join(body)))
 print('coverage.html rows',total,'missing',missing)

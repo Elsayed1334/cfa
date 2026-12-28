@@ -43,7 +43,7 @@ def from_qbank():
 
 def write_banks(items):
     os.makedirs(OUT, exist_ok=True)
-    for p in (1, 2, 3):
+    for p in (1, 2, 3, 4):
         sub = [q for q in items if q['p'] == p]
         path = os.path.join(OUT, 'bank-p%d.js' % p)
         with open(path, 'w', encoding='utf-8') as fh:
@@ -52,7 +52,7 @@ def write_banks(items):
             fh.write(';\n')
         print('bank-p%d.js' % p, len(sub), 'questions', os.path.getsize(path), 'bytes')
     # فهرس للعدادات
-    counts = {p: len([q for q in items if q['p'] == p]) for p in (1, 2, 3)}
+    counts = {p: len([q for q in items if q['p'] == p]) for p in (1, 2, 3, 4)}
     meta = {'counts': counts, 'total': len(items)}
     with open(os.path.join(OUT, 'bank-meta.js'), 'w', encoding='utf-8') as fh:
         fh.write('window.BANK_META = ' + json.dumps(meta, ensure_ascii=False) + ';\n')

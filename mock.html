@@ -49,7 +49,7 @@ html[lang="en"] #mock .opt, html[lang="en"] #mock .qtext{text-align:left}
 </style>
 <script src="assets/bank-meta.js"></script><script>
 (function(){
-  var META = {1:{q:125,min:150},2:{q:100,min:120},3:{q:100,min:120}};
+  var META = {1:{q:125,min:150},2:{q:100,min:120},3:{q:100,min:120},4:{q:100,min:120}};
   var T = {
     ar:{start:'ابدأ الامتحان', part:'اختر الجزء', count:'عدد الأسئلة', time:'الوقت المتبقي', q:'سؤال',
         next:'التالي', prev:'السابق', flag:'علّم للمراجعة', unflag:'إلغاء التعليم', submit:'تسليم وإنهاء',
@@ -99,7 +99,7 @@ html[lang="en"] #mock .opt, html[lang="en"] #mock .qtext{text-align:left}
     root.innerHTML =
       '<div class="sec"><h2><span class="ar">إعداد المحاكي</span><span class="en">Simulator setup</span></h2>' +
       '<div class="chips" id="partpick">' +
-        [1,2,3].map(function(n){ return '<button class="chip'+(n===p?' on':'')+'" data-p="'+n+'">'+META[n].q+' · '+ (n===1?'الجزء ١':(n===2?'الجزء ٢':'الجزء ٣')) +'</button>'; }).join('') +
+        [1,2,3,4].map(function(n){ var lb={1:'الجزء ١',2:'الجزء ٢',3:'الجزء ٣',4:'قسم FMVA'}[n]; return '<button class="chip'+(n===p?' on':'')+'" data-p="'+n+'">'+META[n].q+' · '+ lb +'</button>'; }).join('') +
       '</div>' +
       '<p class="sub" id="banknote"></p>' +
       '<p><button class="chip on" id="go">'+t('start')+'</button></p>' +
