@@ -105,6 +105,7 @@ PARTS = [
      ('cf2-03','تشوه بناء النموذج: التباين غير المتجانس والارتباط الذاتي والتعدد الخطي','Model misspecification: heteroskedasticity, serial correlation and multicollinearity'),
      ('cf2-04','امتدادات الانحدار المتعدد: التأثير والمتغيرات الوهمية واللوجستي','Extensions of multiple regression: influence, dummies and logistic'),
      ('cf2-05','تحليل السلاسل الزمنية','Time-series analysis'),
+     ('cf2-06','التعلّم الآلي في التمويل','Machine learning in finance'),
      ('cf2-01','أساسيات الانحدار المتعدد وافتراضاته','Basics of multiple regression and underlying assumptions')
    ]},
    {'k':'C','ar':'الاقتصاد والتقارير','en':'Economics and reporting','pct':'—','topics':[
