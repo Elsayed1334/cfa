@@ -107,6 +107,7 @@ PARTS = [
      ('cf2-05','تحليل السلاسل الزمنية','Time-series analysis'),
      ('cf2-06','التعلّم الآلي في التمويل','Machine learning in finance'),
      ('cf2-07','مشاريع البيانات الكبيرة','Big data projects'),
+     ('cf2-08','أسعار الصرف: فهم القيمة التوازنية','Exchange rates: understanding equilibrium value'),
      ('cf2-01','أساسيات الانحدار المتعدد وافتراضاته','Basics of multiple regression and underlying assumptions')
    ]},
    {'k':'C','ar':'الاقتصاد والتقارير','en':'Economics and reporting','pct':'—','topics':[
