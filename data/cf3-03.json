@@ -1,0 +1,655 @@
+{
+ "slug": "cf3-03",
+ "crumb_ar": "المستوى الثالث · إدارة المحافظ",
+ "crumb_en": "Level III · Portfolio management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الالتزامات",
+   "The duties"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "بناء المحفظة هو الانتقال من الأوزان المستهدفة إلى مراكز فعلية: أي أوراق، وبأي حجم، وبأي سرعة، وبأي تكلفة. والتنفيذ جزء من العائد لا عمل إداري بعده."
+    },
+    {
+     "type": "table",
+     "title": "قرارات البناء",
+     "head": [
+      "القرار",
+      "أثره"
+     ],
+     "rows": [
+      [
+       "عدد المراكز",
+       "تركيز أعلى يعني خطرًا خاصًا أعلى"
+      ],
+      [
+       "حجم المركز",
+       "حدود الوزن تحمي من خطأ واحد"
+      ],
+      [
+       "سرعة التنفيذ",
+       "أسرع يعني تكلفة أعلى"
+      ],
+      [
+       "إعادة التوازن",
+       "حدود انحراف تُحدد متى"
+      ],
+      [
+       "السيولة",
+       "مركز كبير في سهم رقيق يحرك السعر"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: تكلفة التنفيذ عائد سالب مؤكد مقابل عائد متوقع غير مؤكد. من يتجاهلها في التقدير يبالغ في صافي العائد دائمًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Portfolio construction is the move from target weights to actual positions: which securities, in what size, at what speed and at what cost. Implementation is part of the return rather than administrative work after it."
+    },
+    {
+     "type": "table",
+     "title": "Construction decisions",
+     "head": [
+      "Decision",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Number of holdings",
+       "More concentration means more specific risk"
+      ],
+      [
+       "Position size",
+       "Weight limits protect against one error"
+      ],
+      [
+       "Execution speed",
+       "Faster means higher cost"
+      ],
+      [
+       "Rebalancing",
+       "Deviation bands decide when"
+      ],
+      [
+       "Liquidity",
+       "A large position in a thin stock moves the price"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: implementation cost is a certain negative return against an uncertain expected return. Ignoring it in the estimate always overstates net return."
+    }
+   ]
+  },
+  {
+   "h_ar": "الالتزامات",
+   "h_en": "The constraints",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أشهر مقياس لتكلفة التنفيذ هو فجوة التنفيذ: الفرق بين سعر القرار وسعر التنفيذ الفعلي، وتشمل فرق السعر والتأثير السعري والعمولة وفرصة فائتة."
+    },
+    {
+     "type": "table",
+     "title": "مكونات الفجوة",
+     "head": [
+      "المكوّن",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "فرق السعر",
+       "بين سعر القرار والتنفيذ"
+      ],
+      [
+       "التأثير السعري",
+       "أثر الأمر على السعر"
+      ],
+      [
+       "العمولة",
+       "تكلفة الوسيط"
+      ],
+      [
+       "الفرصة الفائتة",
+       "أوامر لم تُنفذ وسعرها تحرك"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإعادة التوازن تُدار بحدود لا بتوقيت عاطفي: إما حدود انحراف تُفعّل عند تجاوزها، أو تقويم دوري. والحدود أرخص لأنها تتحرك عند الحاجة فقط."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل إعادة التوازن تزيد العائد؟ ليست كذلك دائمًا، لكنها تعيد المحفظة إلى مستوى الخطر الذي وافق عليه العميل، وهذا سبب كافٍ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The most common measure of implementation cost is implementation shortfall: the difference between the decision price and the executed price, covering spread, market impact, commission and opportunity cost."
+    },
+    {
+     "type": "table",
+     "title": "The components",
+     "head": [
+      "Component",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Spread",
+       "Between the decision price and execution"
+      ],
+      [
+       "Market impact",
+       "The order's effect on the price"
+      ],
+      [
+       "Commission",
+       "The broker's charge"
+      ],
+      [
+       "Opportunity cost",
+       "Unfilled orders whose price moved"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Rebalancing is managed by bands rather than emotional timing: either deviation bands that trigger when breached, or a calendar review. Bands are cheaper because they act only when needed."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: does rebalancing raise return? Not always, but it returns the portfolio to the risk level the client agreed to, and that is reason enough."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مدير يريد شراء ٥٠٠٬٠٠٠ سهم، سعر القرار ٢٠٫٠٠، ونُفذ ٤٠٠٬٠٠٠ سهم بمتوسط ٢٠٫١٥، ولم يُنفذ ١٠٠٬٠٠٠ سهم وارتفع السعر إلى ٢٠٫٦٠."
+    },
+    {
+     "type": "calc",
+     "title": "فجوة التنفيذ",
+     "lines": [
+      [
+       "سعر القرار",
+       "٢٠٫٠٠"
+      ],
+      [
+       "المنفذ ٤٠٠٬٠٠٠ × ٢٠٫١٥",
+       "تكلفة ٦٠٬٠٠٠"
+      ],
+      [
+       "غير المنفذ ١٠٠٬٠٠٠ × (٢٠٫٦٠ − ٢٠٫٠٠)",
+       "تكلفة ٦٠٬٠٠٠"
+      ],
+      [
+       "إجمالي التكلفة",
+       "١٢٠٬٠٠٠"
+      ],
+      [
+       "نسبتها إلى قيمة الأمر = ١٢٠ ÷ ١٠٬٠٠٠٬٠٠٠",
+       "١٫٢٪"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والقيمة الكلية للأمر ٥٠٠٬٠٠٠ × ٢٠٫٠٠ = ١٠٬٠٠٠٬٠٠٠، فالتكلفة ١٫٢٪ من قيمة القرار."
+    },
+    {
+     "type": "calc",
+     "title": "القراءة",
+     "lines": [
+      [
+       "تكلفة التنفيذ الجزئي",
+       "٠٫٦٪"
+      ],
+      [
+       "تكلفة الفرصة الفائتة",
+       "٠٫٦٪"
+      ],
+      [
+       "المجموع",
+       "١٫٢٪"
+      ],
+      [
+       "الأثر على عائد متوقع ٨٪",
+       "ينخفض إلى ٦٫٨٪ في السنة الأولى"
+      ],
+      [
+       "الإجراء",
+       "تقسيم الأمر أو تقليل الحجم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: نصف التكلفة جاء من عدم التنفيذ لا من السعر. من يقيس التنفيذ بالسعر وحده يفوّت نصف المشكلة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A manager wants to buy 500,000 shares with a decision price of 20.00. Of these, 400,000 execute at an average of 20.15, and 100,000 go unfilled while the price rises to 20.60."
+    },
+    {
+     "type": "calc",
+     "title": "Implementation shortfall",
+     "lines": [
+      [
+       "Decision price",
+       "20.00"
+      ],
+      [
+       "Executed 400,000 x 20.15",
+       "A cost of 60,000"
+      ],
+      [
+       "Unfilled 100,000 x (20.60 - 20.00)",
+       "A cost of 60,000"
+      ],
+      [
+       "Total cost",
+       "120,000"
+      ],
+      [
+       "As a share of order value = 120 / 10,000,000",
+       "1.2%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The total order value is 500,000 x 20.00 = 10,000,000, so the cost is 1.2% of the decision value."
+    },
+    {
+     "type": "calc",
+     "title": "Reading it",
+     "lines": [
+      [
+       "Cost of partial execution",
+       "0.6%"
+      ],
+      [
+       "Opportunity cost",
+       "0.6%"
+      ],
+      [
+       "Total",
+       "1.2%"
+      ],
+      [
+       "Effect on an expected 8% return",
+       "Falls to 6.8% in the first year"
+      ],
+      [
+       "The response",
+       "Slice the order or reduce its size"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: half the cost came from not executing rather than from the price. Measuring implementation by price alone misses half the problem."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "تكلفة التنفيذ خارج حساب العائد",
+       "تُخصم من العائد المتوقع"
+      ],
+      [
+       "إعادة التوازن بالتوقيت العاطفي",
+       "حدود انحراف أو تقويم"
+      ],
+      [
+       "التركيز يزيد العائد دائمًا",
+       "يزيد الخطر الخاص"
+      ],
+      [
+       "السيولة مسألة تداول فقط",
+       "تحدد حجم المركز"
+      ],
+      [
+       "الفرصة الفائتة ليست تكلفة",
+       "جزء من فجوة التنفيذ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ أن البناء الجيد يُقاس بثلاثة: هل الأوزان في حدود السياسة؟ هل التكلفة مقاسة؟ هل الخطر الناتج هو الخطر الذي وافق عليه العميل؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "Implementation cost is outside the return calculation",
+       "It is deducted from expected return"
+      ],
+      [
+       "Rebalancing on emotional timing",
+       "Deviation bands or a calendar"
+      ],
+      [
+       "Concentration always raises return",
+       "It raises specific risk"
+      ],
+      [
+       "Liquidity is only a trading matter",
+       "It sets the position size"
+      ],
+      [
+       "Opportunity cost is not a cost",
+       "It is part of implementation shortfall"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember that good construction is measured by three things: are the weights within policy, is the cost measured, and is the resulting risk the risk the client agreed to?"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "بناء المحفظة وتنفيذ القرار",
+  "sub": "التركيز والحجم والسيولة، وفجوة التنفيذ، وإعادة التوازن",
+  "tree": [
+   {
+    "t": "القرارات",
+    "kids": [
+     "عدد المراكز",
+     "الحجم",
+     "السرعة",
+     "إعادة توازن"
+    ]
+   },
+   {
+    "t": "التكلفة",
+    "kids": [
+     "فرق سعر",
+     "تأثير سعري",
+     "عمولة",
+     "فرصة فائتة"
+    ]
+   },
+   {
+    "t": "الحدود",
+    "kids": [
+     "وزن",
+     "سيولة",
+     "دوران"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "بناء المحفظة يعني:",
+    "opts": [
+     "الانتقال من الأوزان إلى مراكز فعلية",
+     "تحديد الأهداف فقط",
+     "قياس الأداء",
+     "إعداد التقارير"
+    ],
+    "a": 0,
+    "why": "المراكز الفعلية."
+   },
+   {
+    "q": "فجوة التنفيذ تقيس:",
+    "opts": [
+     "الفرق بين سعر القرار وسعر التنفيذ",
+     "الأتعاب",
+     "العائد السنوي",
+     "الخطر"
+    ],
+    "a": 0,
+    "why": "تكلفة التنفيذ."
+   },
+   {
+    "q": "تكلفة ٦٠٬٠٠٠ + ٦٠٬٠٠٠ على أمر قيمته ١٠٬٠٠٠٬٠٠٠ تعني:",
+    "opts": [
+     "١٫٢٪",
+     "٠٫٦٪",
+     "٢٪",
+     "١٢٪"
+    ],
+    "a": 0,
+    "why": "١٢٠ ÷ ١٠ آلاف ألف."
+   },
+   {
+    "q": "الفرصة الفائتة:",
+    "opts": [
+     "جزء من تكلفة التنفيذ",
+     "ليست تكلفة",
+     "إيراد",
+     "عمولة"
+    ],
+    "a": 0,
+    "why": "جزء من الفجوة."
+   },
+   {
+    "q": "إعادة التوازن الأرخص:",
+    "opts": [
+     "بحدود انحراف",
+     "كل يوم",
+     "بالتوقيت العاطفي",
+     "بلا سياسة"
+    ],
+    "a": 0,
+    "why": "تتحرك عند الحاجة."
+   },
+   {
+    "q": "التركيز الزائد يزيد:",
+    "opts": [
+     "الخطر الخاص",
+     "العائد المؤكد",
+     "السيولة",
+     "الأتعاب"
+    ],
+    "a": 0,
+    "why": "خطر الورقة الواحدة."
+   },
+   {
+    "q": "مركز كبير في سهم رقيق:",
+    "opts": [
+     "يحرك السعر ويُكلف أكثر",
+     "لا أثر",
+     "يقلل التكلفة",
+     "يزيد السيولة"
+    ],
+    "a": 0,
+    "why": "التأثير السعري."
+   },
+   {
+    "q": "تكلفة التنفيذ في التقدير:",
+    "opts": [
+     "تُخصم من العائد المتوقع",
+     "تُضاف",
+     "تُهمل",
+     "تؤجل"
+    ],
+    "a": 0,
+    "why": "عائد سالب مؤكد."
+   }
+  ]
+ },
+ "en": {
+  "title": "Portfolio construction and implementation",
+  "sub": "Concentration, size and liquidity, implementation shortfall, and rebalancing",
+  "tree": [
+   {
+    "t": "Decisions",
+    "kids": [
+     "Holdings",
+     "Size",
+     "Speed",
+     "Rebalancing"
+    ]
+   },
+   {
+    "t": "Cost",
+    "kids": [
+     "Spread",
+     "Impact",
+     "Commission",
+     "Opportunity"
+    ]
+   },
+   {
+    "t": "Limits",
+    "kids": [
+     "Weight",
+     "Liquidity",
+     "Turnover"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Portfolio construction means:",
+    "opts": [
+     "Moving from weights to actual positions",
+     "Only setting objectives",
+     "Measuring performance",
+     "Preparing reports"
+    ],
+    "a": 0,
+    "why": "Actual positions."
+   },
+   {
+    "q": "Implementation shortfall measures:",
+    "opts": [
+     "The gap between decision price and execution price",
+     "Fees",
+     "Annual return",
+     "Risk"
+    ],
+    "a": 0,
+    "why": "Implementation cost."
+   },
+   {
+    "q": "Costs of 60,000 plus 60,000 on an order worth 10,000,000 are:",
+    "opts": [
+     "1.2%",
+     "0.6%",
+     "2%",
+     "12%"
+    ],
+    "a": 0,
+    "why": "120 / 10,000,000."
+   },
+   {
+    "q": "Opportunity cost is:",
+    "opts": [
+     "Part of implementation cost",
+     "Not a cost",
+     "Revenue",
+     "A commission"
+    ],
+    "a": 0,
+    "why": "Part of the shortfall."
+   },
+   {
+    "q": "The cheaper rebalancing approach:",
+    "opts": [
+     "Deviation bands",
+     "Daily",
+     "Emotional timing",
+     "No policy"
+    ],
+    "a": 0,
+    "why": "It acts when needed."
+   },
+   {
+    "q": "Excess concentration raises:",
+    "opts": [
+     "Specific risk",
+     "Certain return",
+     "Liquidity",
+     "Fees"
+    ],
+    "a": 0,
+    "why": "Single security risk."
+   },
+   {
+    "q": "A large position in a thin stock:",
+    "opts": [
+     "Moves the price and costs more",
+     "Has no effect",
+     "Lowers cost",
+     "Raises liquidity"
+    ],
+    "a": 0,
+    "why": "Market impact."
+   },
+   {
+    "q": "Implementation cost in an estimate:",
+    "opts": [
+     "Is deducted from expected return",
+     "Is added",
+     "Is ignored",
+     "Is deferred"
+    ],
+    "a": 0,
+    "why": "A certain negative return."
+   }
+  ]
+ },
+ "source_ar": "منهج CFA Institute الرسمي — المستوى الثالث، بناء المحفظة وتنفيذ القرار. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل نصوص المعهد ولا أسئلة امتحاناته. وأي رقم رسمي (رسوم، مواعيد، أوزان) يُقرأ من صفحة المعهد الرسمية: https://www.cfainstitute.org/programs/cfa-program",
+ "source_en": "Official CFA Institute curriculum, Level III, portfolio construction and implementation. Explanations, examples and questions are ours, with no Institute text or exam question reproduced. Any official figure (fees, dates, weights) is read from the Institute page: https://www.cfainstitute.org/programs/cfa-program"
+}

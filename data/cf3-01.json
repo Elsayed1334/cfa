@@ -1,0 +1,653 @@
+{
+ "slug": "cf3-01",
+ "crumb_ar": "المستوى الثالث · إدارة المحافظ",
+ "crumb_en": "Level III · Portfolio management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الالتزامات",
+   "The duties"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مدير المحفظة يتعامل بمال غيره، فمسؤوليته المهنية أوسع من مهارة الحساب: ولاء لمن ينتفع بالمال، وعناية بمستوى أمين، وإفصاح يمنع أي التباس."
+    },
+    {
+     "type": "table",
+     "title": "ثلاثة التزامات أساسية",
+     "head": [
+      "الالتزام",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "الولاء",
+       "مصلحة العميل قبل مصلحة المدير أو الشركة"
+      ],
+      [
+       "العناية",
+       "اجتهاد وخبرة بمستوى الشخص الحكيم في الظروف نفسها"
+      ],
+      [
+       "الإفصاح",
+       "كل ما يلزم لفهم الخدمة والتكلفة والتعارض"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ويُقاس الالتزام بالسلوك لا بالنية: تخصيص صفقة، أو ترتيب أولوية تنفيذ، أو إخفاء تكلفة، كلها مواضع يُختبر فيها الولاء قبل أي عائد."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا يوجد «تعارض صغير». التعارض إما يُدار بإفصاح وإجراء، أو يُرفض. ومن يعمل بلا إفصاح يخالف الولاء حتى لو لم يتحقق له نفع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A portfolio manager handles other people's money, so the professional duty is wider than computational skill: loyalty to the beneficiary, the care of a prudent person, and disclosure that prevents misunderstanding."
+    },
+    {
+     "type": "table",
+     "title": "Three core duties",
+     "head": [
+      "Duty",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Loyalty",
+       "The client's interest before the manager's or the firm's"
+      ],
+      [
+       "Care",
+       "Diligence and competence at the level of a prudent person in the same circumstances"
+      ],
+      [
+       "Disclosure",
+       "Everything needed to understand the service, the cost and any conflict"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The duty is measured by conduct rather than intention: trade allocation, execution priority, or a hidden cost are all places where loyalty is tested before any return is produced."
+    },
+    {
+     "type": "note",
+     "t": "The rule: there is no \"small conflict\". A conflict is either managed with disclosure and a procedure, or declined. Acting without disclosure breaches loyalty even where no benefit was gained."
+    }
+   ]
+  },
+  {
+   "h_ar": "الالتزامات",
+   "h_en": "The duties",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في إدارة المحافظ تظهر الالتزامات في مواضع محددة، وأشهرها تخصيص الصفقات وتوزيعها، والتعامل العادل بين العملاء، وترتيب الأولوية عند تجمع الطلبات."
+    },
+    {
+     "type": "table",
+     "title": "الموضع والإجراء",
+     "head": [
+      "الموضع",
+      "الإجراء الصحيح"
+     ],
+     "rows": [
+      [
+       "تجميع الطلبات",
+       "سياسة مكتوبة وتوزيع عادل بسعر موحد"
+      ],
+      [
+       "الاكتتابات",
+       "تخصيص نسبي لا انتقائي"
+      ],
+      [
+       "أتعاب الأداء",
+       "إفصاح عن الأساس والفترة"
+      ],
+      [
+       "عرض الأداء",
+       "بيانات كاملة وقابلة للمقارنة"
+      ],
+      [
+       "هدايا من الوسطاء",
+       "سياسة وقيمة وإفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتعامل العادل لا يعني معاملة متطابقة: العميل الذي وضع قيودًا أو أهدافًا مختلفة يُعامل بما يناسب ملفه، لكن لا يُعطى معلومات أو تنفيذًا أفضل بلا سبب معلن."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال يتكرر: هل يجوز تقديم عميل على آخر في التنفيذ؟ يجوز إذا كان ترتيبًا معلنًا ومبنيًا على معيار (حجم، قيد استثماري)، لا على العلاقة الشخصية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In portfolio management the duties appear in specific places, most notably the allocation of trades, fair dealing between clients, and priority when orders are aggregated."
+    },
+    {
+     "type": "table",
+     "title": "The situation and the procedure",
+     "head": [
+      "Situation",
+      "Correct procedure"
+     ],
+     "rows": [
+      [
+       "Order aggregation",
+       "A written policy and fair allocation at a uniform price"
+      ],
+      [
+       "Initial public offerings",
+       "Pro rata allocation, never selective"
+      ],
+      [
+       "Performance fees",
+       "Disclosure of the basis and the period"
+      ],
+      [
+       "Performance presentation",
+       "Complete and comparable data"
+      ],
+      [
+       "Broker gifts",
+       "A policy, a value limit and disclosure"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Fair dealing does not mean identical treatment: a client with different constraints or objectives is served according to that mandate, but is not given better information or execution without a disclosed reason."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: may one client be given priority in execution? Yes, where the order is disclosed and based on a criterion (size, investment constraint) rather than a personal relationship."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مدير جمع طلبات ثلاثة عملاء في أمر واحد بقيمة ٣٬٠٠٠٬٠٠٠ سهم، ثم نُفذ الأمر على ثلاث دفعات بأسعار ١٠٫٠٠ و١٠٫٢٠ و١٠٫٤٠."
+    },
+    {
+     "type": "calc",
+     "title": "التوزيع العادل",
+     "lines": [
+      [
+       "إجمالي الكمية",
+       "٣٬٠٠٠٬٠٠٠ سهم"
+      ],
+      [
+       "الأسعار المنفذة",
+       "١٠٫٠٠ و١٠٫٢٠ و١٠٫٤٠"
+      ],
+      [
+       "المتوسط المرجح",
+       "١٠٫٢٠"
+      ],
+      [
+       "التوزيع",
+       "كل عميل بمتوسط السعر لا بسعر الدفعة التي نالها"
+      ],
+      [
+       "السبب",
+       "السعر ليس اختيارًا للمدير"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو خُصص العميل الأول بدفعة السعر الأقل ١٠٫٠٠ والثالث بالأعلى ١٠٫٤٠، لكان الفرق على ١٬٠٠٠٬٠٠٠ سهم ٤٠٠٬٠٠٠ لصالح الأول بلا سبب معلن."
+    },
+    {
+     "type": "calc",
+     "title": "حجم الظلم المحتمل",
+     "lines": [
+      [
+       "فرق السعر بين الدفعتين",
+       "٠٫٤٠"
+      ],
+      [
+       "الكمية",
+       "١٬٠٠٠٬٠٠٠ سهم"
+      ],
+      [
+       "أثر التخصيص",
+       "٤٠٠٬٠٠٠"
+      ],
+      [
+       "الحكم",
+       "تخصيص غير عادل بلا معيار معلن"
+      ],
+      [
+       "الإجراء",
+       "سياسة توزيع بمتوسط السعر وتوثيق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: المشكلة لم تكن في السعر بل في التخصيص. ومن يوثق السياسة قبل التنفيذ يحمي العميل ويحمي نفسه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A manager aggregated orders from three clients into one order for 3,000,000 shares, executed in three tranches at 10.00, 10.20 and 10.40."
+    },
+    {
+     "type": "calc",
+     "title": "Fair allocation",
+     "lines": [
+      [
+       "Total quantity",
+       "3,000,000 shares"
+      ],
+      [
+       "Execution prices",
+       "10.00, 10.20 and 10.40"
+      ],
+      [
+       "Weighted average",
+       "10.20"
+      ],
+      [
+       "The allocation",
+       "Each client at the average, not at the tranche they happened to receive"
+      ],
+      [
+       "The reason",
+       "The price is not the manager's to choose"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Had the first client been given the 10.00 tranche and the third the 10.40 tranche, the difference on 1,000,000 shares would be 400,000 in favour of the first with no disclosed reason."
+    },
+    {
+     "type": "calc",
+     "title": "The size of the potential harm",
+     "lines": [
+      [
+       "Price difference between tranches",
+       "0.40"
+      ],
+      [
+       "Quantity",
+       "1,000,000 shares"
+      ],
+      [
+       "Effect of the allocation",
+       "400,000"
+      ],
+      [
+       "Judgement",
+       "An unfair allocation with no disclosed criterion"
+      ],
+      [
+       "The remedy",
+       "An average price allocation policy, documented"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: the problem was not the price but the allocation. Documenting the policy before execution protects both the client and the manager."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "الإفصاح وحده يكفي لكل تعارض",
+       "بعض التعارضات تُرفض لا تُفصح"
+      ],
+      [
+       "التعامل العادل يعني التطابق",
+       "يعني الإنصاف بحسب الملف"
+      ],
+      [
+       "أتعاب الأداء بلا تفصيل",
+       "الأساس والفترة والمقارنة إلزامية"
+      ],
+      [
+       "عرض أداء بأفضل السنوات",
+       "العرض الكامل والمقارن"
+      ],
+      [
+       "الهدية الصغيرة لا تُحسب",
+       "سياسة وقيمة وإفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ التسلسل: عرّف التعارض، أبلغ، احصل على موافقة حيث تلزم، ووثّق. الإفصاح ليس نهاية الإجراء بل بدايته."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "Disclosure alone cures every conflict",
+       "Some conflicts are declined, not disclosed"
+      ],
+      [
+       "Fair dealing means identical treatment",
+       "It means fairness according to the mandate"
+      ],
+      [
+       "A performance fee with no detail",
+       "The basis, the period and the comparison are required"
+      ],
+      [
+       "Presenting the best years only",
+       "A complete and comparable presentation"
+      ],
+      [
+       "A small gift does not count",
+       "A policy, a value limit and disclosure"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Learn the sequence: identify the conflict, disclose it, obtain consent where required, and document. Disclosure starts the process rather than ending it."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الأخلاقيات في إدارة المحافظ",
+  "sub": "الولاء والعناية والإفصاح، وتخصيص الصفقات، وعرض الأداء",
+  "tree": [
+   {
+    "t": "الالتزامات",
+    "kids": [
+     "ولاء",
+     "عناية",
+     "إفصاح"
+    ]
+   },
+   {
+    "t": "المواضع",
+    "kids": [
+     "تخصيص",
+     "أولوية",
+     "أتعاب",
+     "هدايا"
+    ]
+   },
+   {
+    "t": "الاختبار",
+    "kids": [
+     "تعارض",
+     "إفصاح",
+     "توثيق"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "التزام الولاء يعني:",
+    "opts": [
+     "مصلحة العميل قبل المدير والشركة",
+     "مصلحة الشركة أولًا",
+     "مصلحة المدير",
+     "لا التزام"
+    ],
+    "a": 0,
+    "why": "العميل أولًا."
+   },
+   {
+    "q": "معيار العناية يُقاس بـ:",
+    "opts": [
+     "الشخص الحكيم في الظروف نفسها",
+     "أعلى عائد",
+     "عدد العملاء",
+     "حجم الأصول"
+    ],
+    "a": 0,
+    "why": "معيار أمين."
+   },
+   {
+    "q": "تجميع الطلبات يستلزم:",
+    "opts": [
+     "سياسة مكتوبة وتوزيع بمتوسط السعر",
+     "توزيعًا انتقائيًا",
+     "لا سياسة",
+     "توزيعًا بالأقدمية فقط"
+    ],
+    "a": 0,
+    "why": "عدالة التوزيع."
+   },
+   {
+    "q": "متوسط ثلاث دفعات ١٠٫٠٠ و١٠٫٢٠ و١٠٫٤٠ بالتساوي:",
+    "opts": [
+     "١٠٫٢٠",
+     "١٠٫٠٠",
+     "١٠٫٤٠",
+     "١٠٫٣٠"
+    ],
+    "a": 0,
+    "why": "المتوسط."
+   },
+   {
+    "q": "تخصيص الدفعة الأرخص لعميل بلا معيار:",
+    "opts": [
+     "غير عادل",
+     "عادل",
+     "مسموح",
+     "واجب"
+    ],
+    "a": 0,
+    "why": "لا معيار معلن."
+   },
+   {
+    "q": "التعامل العادل يعني:",
+    "opts": [
+     "الإنصاف بحسب ملف كل عميل",
+     "المعاملة المتطابقة",
+     "الأفضلية للأكبر",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "الإنصاف لا التطابق."
+   },
+   {
+    "q": "تعارض المصالح:",
+    "opts": [
+     "يُدار بإفصاح وإجراء أو يُرفض",
+     "يُفصح عنه فقط دائمًا",
+     "يُهمل",
+     "سرّي"
+    ],
+    "a": 0,
+    "why": "إدارة أو رفض."
+   },
+   {
+    "q": "عرض الأداء يجب أن يكون:",
+    "opts": [
+     "كاملًا وقابلًا للمقارنة",
+     "أفضل السنوات",
+     "بلا تكلفة",
+     "بلا فترة"
+    ],
+    "a": 0,
+    "why": "الكمال والمقارنة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Ethics in portfolio management",
+  "sub": "Loyalty, care and disclosure, trade allocation, and performance presentation",
+  "tree": [
+   {
+    "t": "Duties",
+    "kids": [
+     "Loyalty",
+     "Care",
+     "Disclosure"
+    ]
+   },
+   {
+    "t": "Situations",
+    "kids": [
+     "Allocation",
+     "Priority",
+     "Fees",
+     "Gifts"
+    ]
+   },
+   {
+    "t": "The test",
+    "kids": [
+     "Conflict",
+     "Disclosure",
+     "Documentation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The duty of loyalty means:",
+    "opts": [
+     "The client's interest before the manager and the firm",
+     "The firm's interest first",
+     "The manager's interest",
+     "No duty"
+    ],
+    "a": 0,
+    "why": "Client first."
+   },
+   {
+    "q": "The standard of care is measured against:",
+    "opts": [
+     "A prudent person in the same circumstances",
+     "The highest return",
+     "The number of clients",
+     "Assets under management"
+    ],
+    "a": 0,
+    "why": "A fiduciary standard."
+   },
+   {
+    "q": "Aggregating orders requires:",
+    "opts": [
+     "A written policy and allocation at the average price",
+     "Selective allocation",
+     "No policy",
+     "Allocation by seniority only"
+    ],
+    "a": 0,
+    "why": "Fair allocation."
+   },
+   {
+    "q": "The average of three equal tranches at 10.00, 10.20 and 10.40 is:",
+    "opts": [
+     "10.20",
+     "10.00",
+     "10.40",
+     "10.30"
+    ],
+    "a": 0,
+    "why": "The average."
+   },
+   {
+    "q": "Giving the cheapest tranche to one client with no criterion is:",
+    "opts": [
+     "Unfair",
+     "Fair",
+     "Permitted",
+     "Required"
+    ],
+    "a": 0,
+    "why": "No disclosed criterion."
+   },
+   {
+    "q": "Fair dealing means:",
+    "opts": [
+     "Fairness according to each mandate",
+     "Identical treatment",
+     "Priority to the largest client",
+     "Nothing"
+    ],
+    "a": 0,
+    "why": "Fairness, not sameness."
+   },
+   {
+    "q": "A conflict of interest:",
+    "opts": [
+     "Is managed with disclosure and a procedure, or declined",
+     "Is always cured by disclosure",
+     "Is ignored",
+     "Is confidential"
+    ],
+    "a": 0,
+    "why": "Manage or decline."
+   },
+   {
+    "q": "Performance presentation must be:",
+    "opts": [
+     "Complete and comparable",
+     "The best years only",
+     "Free of costs",
+     "Without a period"
+    ],
+    "a": 0,
+    "why": "Completeness and comparability."
+   }
+  ]
+ },
+ "source_ar": "منهج CFA Institute الرسمي — المستوى الثالث، الأخلاقيات في إدارة المحافظ. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل نصوص المعهد ولا أسئلة امتحاناته. وأي رقم رسمي (رسوم، مواعيد، أوزان) يُقرأ من صفحة المعهد الرسمية: https://www.cfainstitute.org/programs/cfa-program",
+ "source_en": "Official CFA Institute curriculum, Level III, ethics in portfolio management. Explanations, examples and questions are ours, with no Institute text or exam question reproduced. Any official figure (fees, dates, weights) is read from the Institute page: https://www.cfainstitute.org/programs/cfa-program"
+}

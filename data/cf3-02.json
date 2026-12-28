@@ -1,0 +1,665 @@
+{
+ "slug": "cf3-02",
+ "crumb_ar": "المستوى الثالث · إدارة المحافظ",
+ "crumb_en": "Level III · Portfolio management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الالتزامات",
+   "The duties"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تخصيص الأصول هو القرار الذي يحدد الوزن طويل الأجل لكل فئة، وهو أكبر محدد لخطر المحفظة وعائدها المتوقع. والتكتيكي تعديل مؤقت حول هذه الأوزان لا تغيير لها."
+    },
+    {
+     "type": "table",
+     "title": "استراتيجي وتكتيكي",
+     "head": [
+      "الوجه",
+      "الاستراتيجي",
+      "التكتيكي"
+     ],
+     "rows": [
+      [
+       "الأفق",
+       "طويل الأجل",
+       "قصير ومحدود"
+      ],
+      [
+       "الأساس",
+       "ملف العميل وأهدافه",
+       "تقييم نسبي للسوق"
+      ],
+      [
+       "الحدود",
+       "أوزان مستهدفة",
+       "انحرافات مسموحة"
+      ],
+      [
+       "الخطر",
+       "يحدد هيكل الخطر",
+       "محدود بالانحراف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: التكتيكي بلا حدود انحراف يتحول إلى مقامرة، والاستراتيجي بلا مراجعة يتحول إلى عادة. الاثنان يحتاجان سياسة مكتوبة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Asset allocation is the decision that sets the long-run weight of each asset class, and it is the largest determinant of a portfolio's risk and expected return. Tactical moves are temporary deviations around those weights, not changes to them."
+    },
+    {
+     "type": "table",
+     "title": "Strategic and tactical",
+     "head": [
+      "Aspect",
+      "Strategic",
+      "Tactical"
+     ],
+     "rows": [
+      [
+       "Horizon",
+       "Long run",
+       "Short and bounded"
+      ],
+      [
+       "Basis",
+       "The client's mandate and objectives",
+       "Relative valuation of markets"
+      ],
+      [
+       "Limits",
+       "Target weights",
+       "Permitted deviations"
+      ],
+      [
+       "Risk",
+       "Sets the risk structure",
+       "Bounded by the deviation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: tactical calls with no deviation limits become speculation, and a strategic mix never reviewed becomes habit. Both need a written policy."
+    }
+   ]
+  },
+  {
+   "h_ar": "الالتزامات",
+   "h_en": "The constraints",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ملف السياسة الاستثمارية يحمل هدف العائد ودرجة تحمل الخطر، مع خمسة قيود تُفحص قبل أي وزن: السيولة، والأفق الزمني، والضرائب، والقانون، والظروف الخاصة."
+    },
+    {
+     "type": "table",
+     "title": "القيود الخمسة",
+     "head": [
+      "القيد",
+      "أثره على التخصيص"
+     ],
+     "rows": [
+      [
+       "السيولة",
+       "نقد أو أصول سريعة التحويل"
+      ],
+      [
+       "الأفق الزمني",
+       "أسهم أكثر لأفق طويل"
+      ],
+      [
+       "الضرائب",
+       "تفضيل الأصول المؤجلة الضريبة"
+      ],
+      [
+       "القانون والتنظيم",
+       "حدود إلزامية على فئات"
+      ],
+      [
+       "ظروف خاصة",
+       "استثناءات أخلاقية أو وظيفية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وبعد القيود يأتي بناء الأوزان: تحسين متوسط التباين يحتاج تقديرات عائد وخطر وارتباط، وهو حساس جدًا لخطأ التقدير. لذلك تُستخدم قيود على الأوزان لتفادي محافظ متطرفة."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل يصلح تحسين متوسط التباين وحده؟ نادرًا، لأنه يعطي أوزانًا متطرفة عند أخطاء صغيرة في التقديرات. القيود على الوزن والدوران جزء من الحل لا استثناء منه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The investment policy statement carries the return objective and risk tolerance, with five constraints tested before any weight: liquidity, time horizon, tax, legal and regulatory, and unique circumstances."
+    },
+    {
+     "type": "table",
+     "title": "The five constraints",
+     "head": [
+      "Constraint",
+      "Effect on allocation"
+     ],
+     "rows": [
+      [
+       "Liquidity",
+       "Cash or readily realisable assets"
+      ],
+      [
+       "Time horizon",
+       "More equity for a longer horizon"
+      ],
+      [
+       "Tax",
+       "Preference for tax-deferred assets"
+      ],
+      [
+       "Legal and regulatory",
+       "Binding limits on classes"
+      ],
+      [
+       "Unique circumstances",
+       "Ethical or employment restrictions"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "After the constraints come the weights: mean-variance optimisation needs return, risk and correlation estimates, and is highly sensitive to estimation error. Weight constraints are therefore used to avoid extreme portfolios."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is mean-variance optimisation enough on its own? Rarely, because small estimation errors produce extreme weights. Weight and turnover constraints are part of the solution, not an exception to it."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "محفظة مستهدفة: ٦٠٪ أسهم بعائد متوقع ٨٪، و٣٠٪ سندات بعائد ٣٪، و١٠٪ نقد بعائد ١٪."
+    },
+    {
+     "type": "calc",
+     "title": "العائد المتوقع للمحفظة",
+     "lines": [
+      [
+       "الأسهم ٦٠٪ × ٨٪",
+       "٤٫٨٠٪"
+      ],
+      [
+       "السندات ٣٠٪ × ٣٪",
+       "٠٫٩٠٪"
+      ],
+      [
+       "النقد ١٠٪ × ١٪",
+       "٠٫١٠٪"
+      ],
+      [
+       "الإجمالي",
+       "٥٫٨٠٪"
+      ],
+      [
+       "تحقق",
+       "مجموع الأوزان ١٠٠٪"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو قرر المدير تكتيكيًا رفع الأسهم إلى ٧٠٪ وتخفيض النقد إلى صفر، مع حد انحراف ١٠ نقاط، فإن هذا داخل الحد."
+    },
+    {
+     "type": "calc",
+     "title": "أثر القرار التكتيكي",
+     "lines": [
+      [
+       "الوزن الجديد للأسهم",
+       "٧٠٪ بدل ٦٠٪"
+      ],
+      [
+       "العائد المتوقع الجديد = ٠٫٧ × ٨ + ٠٫٣ × ٣",
+       "٦٫٥٠٪"
+      ],
+      [
+       "الفرق عن الاستراتيجي",
+       "٠٫٧٠٪ سنويًا"
+      ],
+      [
+       "الخطر الإضافي",
+       "يرتفع بانحراف الأسهم"
+      ],
+      [
+       "الحد المسموح",
+       "١٠ نقاط — القرار داخل الحد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ٠٫٧٠٪ عائد إضافي متوقع مقابل خطر أعلى. القرار مقبول لأنه داخل حدود السياسة، ولو تجاوزها لكان تغييرًا في الاستراتيجية لا تعديلًا تكتيكيًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A target portfolio: 60% equity with an expected return of 8%, 30% bonds at 3%, and 10% cash at 1%."
+    },
+    {
+     "type": "calc",
+     "title": "The portfolio's expected return",
+     "lines": [
+      [
+       "Equity 60% x 8%",
+       "4.80%"
+      ],
+      [
+       "Bonds 30% x 3%",
+       "0.90%"
+      ],
+      [
+       "Cash 10% x 1%",
+       "0.10%"
+      ],
+      [
+       "Total",
+       "5.80%"
+      ],
+      [
+       "Check",
+       "The weights sum to 100%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Suppose the manager tactically raises equity to 70% and cuts cash to zero, with a permitted deviation of 10 percentage points. The move is within the limit."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of the tactical call",
+     "lines": [
+      [
+       "The new equity weight",
+       "70% instead of 60%"
+      ],
+      [
+       "New expected return = 0.7 x 8 + 0.3 x 3",
+       "6.50%"
+      ],
+      [
+       "Difference from strategic",
+       "0.70% a year"
+      ],
+      [
+       "The added risk",
+       "Rises with equity volatility"
+      ],
+      [
+       "The permitted limit",
+       "10 points, so the call is inside it"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 0.70% more expected return against higher risk. The call is acceptable because it is inside the policy limits; beyond them it would be a change of strategy, not a tactical move."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "التخصيص الاستراتيجي يُراجع كل شهر",
+       "يُراجع عند تغير الهدف لا العاطفة"
+      ],
+      [
+       "التكتيكي بلا حدود",
+       "حدود انحراف مكتوبة"
+      ],
+      [
+       "التحسين يعطي أوزانًا دقيقة",
+       "حساس لخطأ التقدير"
+      ],
+      [
+       "السيولة قيد ثانوي",
+       "قيد أساسي قد يغيّر التخصيص"
+      ],
+      [
+       "الأفق الزمني واحد لكل الأهداف",
+       "قد يكون متعددًا داخل ملف واحد"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ الترتيب: أهداف وقيود، ثم أوزان مستهدفة، ثم انحرافات مسموحة، ثم إعادة توازن. أي قفز فوق خطوة ينتج محفظة لا تشبه العميل."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "The strategic mix is reviewed monthly",
+       "Reviewed when objectives change, not on emotion"
+      ],
+      [
+       "Tactical calls with no limits",
+       "Written deviation limits"
+      ],
+      [
+       "Optimisation gives precise weights",
+       "It is sensitive to estimation error"
+      ],
+      [
+       "Liquidity is a secondary constraint",
+       "A primary constraint that can change the allocation"
+      ],
+      [
+       "One horizon covers every objective",
+       "A single mandate may carry several"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Learn the order: objectives and constraints, then target weights, then permitted deviations, then rebalancing. Skipping a step produces a portfolio that does not resemble the client."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تخصيص الأصول والأطر الاستراتيجية",
+  "sub": "ملف السياسة، والقيود الخمسة، والاستراتيجي مقابل التكتيكي",
+  "tree": [
+   {
+    "t": "الخطوات",
+    "kids": [
+     "أهداف",
+     "قيود",
+     "أوزان",
+     "انحرافات"
+    ]
+   },
+   {
+    "t": "القيود",
+    "kids": [
+     "سيولة",
+     "أفق",
+     "ضرائب",
+     "قانون",
+     "خاصة"
+    ]
+   },
+   {
+    "t": "الأنواع",
+    "kids": [
+     "استراتيجي",
+     "تكتيكي"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "التخصيص الاستراتيجي يحدد:",
+    "opts": [
+     "الأوزان طويلة الأجل",
+     "أسعار السوق",
+     "الأتعاب",
+     "السيولة اليومية"
+    ],
+    "a": 0,
+    "why": "الأوزان المستهدفة."
+   },
+   {
+    "q": "التكتيكي يعني:",
+    "opts": [
+     "انحرافًا مؤقتًا داخل حدود",
+     "تغيير الأوزان نهائيًا",
+     "إلغاء السياسة",
+     "زيادة الأتعاب"
+    ],
+    "a": 0,
+    "why": "انحراف محدود."
+   },
+   {
+    "q": "٦٠٪ × ٨٪ + ٣٠٪ × ٣٪ + ١٠٪ × ١٪ يساوي:",
+    "opts": [
+     "٥٫٨٠٪",
+     "٦٫٠٠٪",
+     "٥٫٠٠٪",
+     "٤٫٨٠٪"
+    ],
+    "a": 0,
+    "why": "مجموع المرجحات."
+   },
+   {
+    "q": "رفع الأسهم إلى ٧٠٪ وإلغاء النقد يعطي:",
+    "opts": [
+     "٦٫٥٠٪",
+     "٥٫٨٠٪",
+     "٧٫٠٠٪",
+     "٦٫٠٠٪"
+    ],
+    "a": 0,
+    "why": "٠٫٧ × ٨ + ٠٫٣ × ٣."
+   },
+   {
+    "q": "حد الانحراف في المثال:",
+    "opts": [
+     "١٠ نقاط",
+     "٥ نقاط",
+     "بلا حد",
+     "٢٠ نقطة"
+    ],
+    "a": 0,
+    "why": "حسب المثال."
+   },
+   {
+    "q": "القيود الخمسة تشمل:",
+    "opts": [
+     "السيولة والأفق والضرائب والقانون والظروف الخاصة",
+     "الأتعاب فقط",
+     "العائد فقط",
+     "الخطر فقط"
+    ],
+    "a": 0,
+    "why": "خمسة قيود."
+   },
+   {
+    "q": "تحسين متوسط التباين حساس لـ:",
+    "opts": [
+     "خطأ التقدير",
+     "الأتعاب",
+     "عدد العملاء",
+     "العملة فقط"
+    ],
+    "a": 0,
+    "why": "تقديرات العائد والخطر."
+   },
+   {
+    "q": "السيولة قيد:",
+    "opts": [
+     "أساسي قد يغيّر التخصيص",
+     "ثانوي",
+     "شكلي",
+     "غير مطلوب"
+    ],
+    "a": 0,
+    "why": "قد يحد الأوزان."
+   }
+  ]
+ },
+ "en": {
+  "title": "Asset allocation and strategic frameworks",
+  "sub": "The policy statement, the five constraints, and strategic versus tactical",
+  "tree": [
+   {
+    "t": "Steps",
+    "kids": [
+     "Objectives",
+     "Constraints",
+     "Weights",
+     "Deviations"
+    ]
+   },
+   {
+    "t": "Constraints",
+    "kids": [
+     "Liquidity",
+     "Horizon",
+     "Tax",
+     "Legal",
+     "Unique"
+    ]
+   },
+   {
+    "t": "Types",
+    "kids": [
+     "Strategic",
+     "Tactical"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Strategic allocation sets:",
+    "opts": [
+     "Long-run weights",
+     "Market prices",
+     "Fees",
+     "Daily liquidity"
+    ],
+    "a": 0,
+    "why": "Target weights."
+   },
+   {
+    "q": "Tactical means:",
+    "opts": [
+     "A temporary deviation within limits",
+     "A permanent change of weights",
+     "Abandoning the policy",
+     "Raising fees"
+    ],
+    "a": 0,
+    "why": "A bounded deviation."
+   },
+   {
+    "q": "60% x 8% + 30% x 3% + 10% x 1% equals:",
+    "opts": [
+     "5.80%",
+     "6.00%",
+     "5.00%",
+     "4.80%"
+    ],
+    "a": 0,
+    "why": "The weighted sum."
+   },
+   {
+    "q": "Raising equity to 70% and cutting cash gives:",
+    "opts": [
+     "6.50%",
+     "5.80%",
+     "7.00%",
+     "6.00%"
+    ],
+    "a": 0,
+    "why": "0.7 x 8 + 0.3 x 3."
+   },
+   {
+    "q": "The deviation limit in the example is:",
+    "opts": [
+     "10 points",
+     "5 points",
+     "No limit",
+     "20 points"
+    ],
+    "a": 0,
+    "why": "As stated."
+   },
+   {
+    "q": "The five constraints include:",
+    "opts": [
+     "Liquidity, horizon, tax, legal and unique circumstances",
+     "Fees only",
+     "Return only",
+     "Risk only"
+    ],
+    "a": 0,
+    "why": "Five constraints."
+   },
+   {
+    "q": "Mean-variance optimisation is sensitive to:",
+    "opts": [
+     "Estimation error",
+     "Fees",
+     "Client count",
+     "Currency only"
+    ],
+    "a": 0,
+    "why": "Return and risk estimates."
+   },
+   {
+    "q": "Liquidity is:",
+    "opts": [
+     "A primary constraint that can change the allocation",
+     "Secondary",
+     "Formal",
+     "Not required"
+    ],
+    "a": 0,
+    "why": "It can bind the weights."
+   }
+  ]
+ },
+ "source_ar": "منهج CFA Institute الرسمي — المستوى الثالث، تخصيص الأصول والأطر الاستراتيجية. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل نصوص المعهد ولا أسئلة امتحاناته. وأي رقم رسمي (رسوم، مواعيد، أوزان) يُقرأ من صفحة المعهد الرسمية: https://www.cfainstitute.org/programs/cfa-program",
+ "source_en": "Official CFA Institute curriculum, Level III, asset allocation and strategic frameworks. Explanations, examples and questions are ours, with no Institute text or exam question reproduced. Any official figure (fees, dates, weights) is read from the Institute page: https://www.cfainstitute.org/programs/cfa-program"
+}
