@@ -1,0 +1,591 @@
+{
+ "slug": "cf4-22",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العرض ليس سردًا لما فعلته، بل جواب على سؤال القرار: ماذا نفعل؟ وبكم؟ وما الذي يقلب الجواب؟"
+    },
+    {
+     "type": "table",
+     "title": "بنية العرض",
+     "head": [
+      "الشريحة",
+      "المحتوى"
+     ],
+     "rows": [
+      [
+       "١",
+       "التوصية في سطر"
+      ],
+      [
+       "٢",
+       "ثلاثة أرقام تحملها"
+      ],
+      [
+       "٣",
+       "ما يقلبها (الحساسية)"
+      ],
+      [
+       "٤",
+       "الافتراضات والمصدر"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: إن لم تستطع كتابة التوصية في سطر واحد بلا مقدمة، فأنت لم تحسم التحليل بعد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A presentation is not a story of what you did; it answers the decision question: what do we do, at what price, and what would flip the answer?"
+    },
+    {
+     "type": "table",
+     "title": "Presentation structure",
+     "head": [
+      "Slide",
+      "Content"
+     ],
+     "rows": [
+      [
+       "1",
+       "The recommendation in one line"
+      ],
+      [
+       "2",
+       "The three numbers that carry it"
+      ],
+      [
+       "3",
+       "What flips it (sensitivity)"
+      ],
+      [
+       "4",
+       "Assumptions and sources"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: if you cannot write the recommendation in one line with no preamble, the analysis is not settled yet."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "لكل جمهور مستوى: مجلس الإدارة يريد القرار والمخاطرة، والمدير المالي يريد الأرقام والافتراضات، والفريق التشغيلي يريد ما يتغير في عمله. نفس التحليل بثلاثة عروض."
+    },
+    {
+     "type": "table",
+     "title": "الجمهور",
+     "head": [
+      "الجمهور",
+      "ما يهمه"
+     ],
+     "rows": [
+      [
+       "مجلس الإدارة",
+       "القرار والحدود"
+      ],
+      [
+       "الإدارة المالية",
+       "الافتراضات والحساسية"
+      ],
+      [
+       "التشغيل",
+       "ما يُنفذ ومن يملكه"
+      ],
+      [
+       "المدقق",
+       "المصدر والتوافق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وأفصح عن الحدود: رقم بلا مدى يبدو يقينًا، واليقين الكاذب أسوأ من الاعتراف بعدم اليقين. قل «١٤٫٥ للسهم، والمدى ١٢٫٩ إلى ١٧٫٨ حسب WACC»."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل تُعرض الافتراضات في الملحق أم في المتن؟ في المتن إن كانت تحمل القرار، وفي الملحق إن كانت تفصيلية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Each audience has a level: the board wants the decision and the risk, the CFO wants the numbers and assumptions, the operating team wants what changes in their work. One analysis, three presentations."
+    },
+    {
+     "type": "table",
+     "title": "The audience",
+     "head": [
+      "Audience",
+      "What matters"
+     ],
+     "rows": [
+      [
+       "The board",
+       "The decision and its limits"
+      ],
+      [
+       "Finance leadership",
+       "Assumptions and sensitivity"
+      ],
+      [
+       "Operations",
+       "What is executed and who owns it"
+      ],
+      [
+       "The auditor",
+       "Source and consistency"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "State the limits: a number with no range looks like certainty, and false certainty is worse than admitting uncertainty. Say \"14.5 a share, with a range of 12.9 to 17.8 depending on WACC\"."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: do assumptions go in the appendix or the body? In the body when they carry the decision, in the appendix when they are detail."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التوصية: «نوصي بالمضي في الاستحواذ حتى ١٤٫٥ للسهم؛ وفوق ١٧٫٨ يُهدم قيمة للمشتري»."
+    },
+    {
+     "type": "calc",
+     "title": "من التحليل إلى الجملة",
+     "lines": [
+      [
+       "القيمة عند WACC ١١٪",
+       "١٤٫٥٢ للسهم"
+      ],
+      [
+       "القيمة عند WACC ١٠٪",
+       "١٧٫٨٢ للسهم"
+      ],
+      [
+       "سعر الطلب من البائع",
+       "١٦٫٠٠"
+      ],
+      [
+       "الفارق عن التقييم الأساسي",
+       "+١٫٤٨ (١٠٫٢٪)"
+      ],
+      [
+       "الحكم",
+       "داخل المدى، فوق الأساسي"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الرسالة هنا ليست «التقييم ١٤٫٥» بل «١٦ داخل المدى لكن فوق تقييمنا الأساسي، والقرار يعتمد على التآزر». وهذه جملة يستطيع المجلس أن يقرر عليها."
+    },
+    {
+     "type": "note",
+     "t": "والقاعدة: كل رقم في العرض يجب أن يُطابق الملف المنشور، لأن أول سؤال بعد العرض سيكون «من أين جاء هذا الرقم؟»."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The recommendation: \"we recommend proceeding with the acquisition up to 14.5 a share; above 17.8 it destroys value for the buyer\"."
+    },
+    {
+     "type": "calc",
+     "title": "From the analysis to the sentence",
+     "lines": [
+      [
+       "The value at an 11% WACC",
+       "14.52 a share"
+      ],
+      [
+       "The value at a 10% WACC",
+       "17.82 a share"
+      ],
+      [
+       "The seller's asking price",
+       "16.00"
+      ],
+      [
+       "The gap to the base valuation",
+       "+1.48 (10.2%)"
+      ],
+      [
+       "The judgement",
+       "Inside the range, above the base case"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The message here is not \"the valuation is 14.5\" but \"16 is inside the range yet above our base case, and the decision rests on synergy\". That is a sentence a board can decide on."
+    },
+    {
+     "type": "note",
+     "t": "The rule: every number in the presentation must match the published file, because the first question after it will be where the number came from."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "عرض بلا توصية",
+       "توصية في السطر الأول"
+      ],
+      [
+       "رقم بلا مدى",
+       "مدى وحساسية"
+      ],
+      [
+       "شريحة بعشر نقاط",
+       "نقطة واحدة لكل شريحة"
+      ],
+      [
+       "افتراض مخفي",
+       "افتراض معلن"
+      ],
+      [
+       "رقم لا يُطابق الملف",
+       "مطابقة كاملة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وأخيرًا: العرض الجيد يجعل القرار أسهل، لا يجعلك تبدو أذكى. إن خرج الحاضرون وهم يعرفون ماذا يفعلون ومتى يتوقفون، فقد نجح العرض."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "A presentation with no recommendation",
+       "The recommendation on line one"
+      ],
+      [
+       "A number with no range",
+       "A range and a sensitivity"
+      ],
+      [
+       "A slide with ten points",
+       "One point a slide"
+      ],
+      [
+       "A hidden assumption",
+       "A stated assumption"
+      ],
+      [
+       "A number that does not match the file",
+       "Exact consistency"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Last: a good presentation makes the decision easier, not you look cleverer. If people leave knowing what to do and when to stop, it worked."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "عرض النتائج على أصحاب القرار",
+  "sub": "رسالة أولًا، ثم الأدلة، ثم التوصية بحدودها",
+  "tree": [
+   {
+    "t": "البنية",
+    "kids": [
+     "الرسالة",
+     "الأدلة",
+     "التوصية"
+    ]
+   },
+   {
+    "t": "العرض",
+    "kids": [
+     "شريحة واحدة",
+     "مخطط واحد",
+     "رقم واحد"
+    ]
+   },
+   {
+    "t": "الأسئلة",
+    "kids": [
+     "الحساسية",
+     "الافتراضات",
+     "المصدر"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الشريحة الأولى تحمل:",
+    "opts": [
+     "التوصية",
+     "المقدمة",
+     "الشكر",
+     "المنهج"
+    ],
+    "a": 0,
+    "why": "القرار أولًا."
+   },
+   {
+    "q": "الرقم بلا مدى يبدو:",
+    "opts": [
+     "يقينًا",
+     "خطأ",
+     "ناقصًا",
+     "قديمًا"
+    ],
+    "a": 0,
+    "why": "اليقين الكاذب."
+   },
+   {
+    "q": "١٧٫٨٢ − ١٤٫٥٢ يساوي:",
+    "opts": [
+     "٣٫٣٠",
+     "٢٫٤٠",
+     "٣٫٩٠",
+     "٢٫٨٠"
+    ],
+    "a": 0,
+    "why": "فرق المدى."
+   },
+   {
+    "q": "١٦٫٠٠ − ١٤٫٥٢ يساوي:",
+    "opts": [
+     "١٫٤٨",
+     "١٫٥٢",
+     "١٫٦٠",
+     "١٫٣٨"
+    ],
+    "a": 0,
+    "why": "الفارق عن الأساسي."
+   },
+   {
+    "q": "افتراض يحمل القرار يُعرض في:",
+    "opts": [
+     "المتن",
+     "الملحق",
+     "لا يُعرض",
+     "المراجع"
+    ],
+    "a": 0,
+    "why": "يؤثر في القرار."
+   },
+   {
+    "q": "مجلس الإدارة يريد أساسًا:",
+    "opts": [
+     "القرار والحدود",
+     "تفاصيل الحساب",
+     "الكود",
+     "المراجع"
+    ],
+    "a": 0,
+    "why": "مستوى الجمهور."
+   },
+   {
+    "q": "التوصية تُكتب في:",
+    "opts": [
+     "سطر واحد",
+     "ثلاث صفحات",
+     "الملحق",
+     "لا تُكتب"
+    ],
+    "a": 0,
+    "why": "حسم التحليل."
+   },
+   {
+    "q": "رقم في العرض لا يُطابق الملف:",
+    "opts": [
+     "خطأ جوهري",
+     "مقبول",
+     "تفصيل",
+     "تحسين"
+    ],
+    "a": 0,
+    "why": "فقدان المصداقية."
+   }
+  ]
+ },
+ "en": {
+  "title": "Presenting results to stakeholders",
+  "sub": "The message first, then the evidence, then the recommendation with its limits",
+  "tree": [
+   {
+    "t": "Structure",
+    "kids": [
+     "Message",
+     "Evidence",
+     "Recommendation"
+    ]
+   },
+   {
+    "t": "Delivery",
+    "kids": [
+     "One slide",
+     "One chart",
+     "One number"
+    ]
+   },
+   {
+    "t": "Questions",
+    "kids": [
+     "Sensitivity",
+     "Assumptions",
+     "Source"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The first slide carries:",
+    "opts": [
+     "The recommendation",
+     "The introduction",
+     "Thanks",
+     "The method"
+    ],
+    "a": 0,
+    "why": "The decision first."
+   },
+   {
+    "q": "A number with no range looks:",
+    "opts": [
+     "Certain",
+     "Wrong",
+     "Incomplete",
+     "Old"
+    ],
+    "a": 0,
+    "why": "False certainty."
+   },
+   {
+    "q": "17.82 - 14.52 equals:",
+    "opts": [
+     "3.30",
+     "2.40",
+     "3.90",
+     "2.80"
+    ],
+    "a": 0,
+    "why": "The range width."
+   },
+   {
+    "q": "16.00 - 14.52 equals:",
+    "opts": [
+     "1.48",
+     "1.52",
+     "1.60",
+     "1.38"
+    ],
+    "a": 0,
+    "why": "The gap to the base case."
+   },
+   {
+    "q": "An assumption that carries the decision goes in:",
+    "opts": [
+     "The body",
+     "The appendix",
+     "Nothing",
+     "References"
+    ],
+    "a": 0,
+    "why": "It affects the decision."
+   },
+   {
+    "q": "A board mainly wants:",
+    "opts": [
+     "The decision and its limits",
+     "Calculation detail",
+     "The code",
+     "References"
+    ],
+    "a": 0,
+    "why": "Audience level."
+   },
+   {
+    "q": "A recommendation is written in:",
+    "opts": [
+     "One line",
+     "Three pages",
+     "The appendix",
+     "Nowhere"
+    ],
+    "a": 0,
+    "why": "Settling the analysis."
+   },
+   {
+    "q": "A number that does not match the file is:",
+    "opts": [
+     "A material error",
+     "Acceptable",
+     "Detail",
+     "An improvement"
+    ],
+    "a": 0,
+    "why": "Loss of credibility."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — عرض النتائج على أصحاب القرار. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - presenting results to stakeholders. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}
