@@ -130,7 +130,8 @@ PARTS = [
      ('cf2-25','تقييم الشركات الخاصة','Private company valuation'),
      ('cf2-26','هيكل المهلة وديناميكية أسعار الفائدة','The term structure and interest rate dynamics'),
      ('cf2-27','الإطار الخالي من المراجحة','The arbitrage-free valuation framework'),
-     ('cf2-28','تقييم السندات ذات الخيارات المدمجة','Valuation and analysis of bonds with embedded options')
+     ('cf2-28','تقييم السندات ذات الخيارات المدمجة','Valuation and analysis of bonds with embedded options'),
+     ('cf2-29','نماذج تحليل الائتمان','Credit analysis models')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
