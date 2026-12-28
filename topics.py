@@ -134,7 +134,8 @@ PARTS = [
      ('cf2-29','نماذج تحليل الائتمان','Credit analysis models'),
      ('cf2-30','مقايضات العجز عن السداد','Credit default swaps'),
      ('cf2-31','تسعير وتقييم الالتزامات الآجلة','Pricing and valuation of forward commitments'),
-     ('cf2-32','تقييم الحقوق المشروطة','Valuation of contingent claims')
+     ('cf2-32','تقييم الحقوق المشروطة','Valuation of contingent claims'),
+     ('cf2-33','مقدمة في السلع ومشتقاتها','Introduction to commodities and commodity derivatives')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
