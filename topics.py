@@ -139,7 +139,8 @@ PARTS = [
      ('cf2-34','مدخل إلى أنواع الاستثمار العقاري','Overview of types of real estate investment'),
      ('cf2-35','الاستثمار العقاري عبر أوراق مالية متداولة','Investments in real estate through publicly traded securities'),
      ('cf2-36','استراتيجيات صناديق التحوط','Hedge fund strategies'),
-     ('cf2-37','الاقتصاد وأسواق الاستثمار','Economics and investment markets')
+     ('cf2-37','الاقتصاد وأسواق الاستثمار','Economics and investment markets'),
+     ('cf2-38','تحليل الإدارة النشطة للمحافظ','Analysis of active portfolio management')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
