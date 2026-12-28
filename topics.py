@@ -141,7 +141,8 @@ PARTS = [
      ('cf2-36','استراتيجيات صناديق التحوط','Hedge fund strategies'),
      ('cf2-37','الاقتصاد وأسواق الاستثمار','Economics and investment markets'),
      ('cf2-38','تحليل الإدارة النشطة للمحافظ','Analysis of active portfolio management'),
-     ('cf2-39','الصناديق المتداولة: الآلية والتطبيقات','Exchange-traded funds: mechanics and applications')
+     ('cf2-39','الصناديق المتداولة: الآلية والتطبيقات','Exchange-traded funds: mechanics and applications'),
+     ('cf2-40','استخدام النماذج متعددة العوامل','Using multifactor models')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
