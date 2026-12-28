@@ -146,7 +146,8 @@ PARTS = [
      ('cf2-41','قياس وإدارة مخاطر السوق','Measuring and managing market risk'),
      ('cf2-42','الاختبار الخلفي والمحاكاة','Backtesting and simulation'),
      ('cf2-43','مدونة الأخلاقيات ومعايير السلوك المهني','Code of ethics and standards of professional conduct'),
-     ('cf2-44','دليل المعيار الأول: المهنية','Guidance for Standard I: professionalism')
+     ('cf2-44','دليل المعيار الأول: المهنية','Guidance for Standard I: professionalism'),
+     ('cf2-45','دليل المعيار الثاني: سلامة أسواق المال','Guidance for Standard II: integrity of capital markets')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
