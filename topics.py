@@ -142,7 +142,8 @@ PARTS = [
      ('cf2-37','الاقتصاد وأسواق الاستثمار','Economics and investment markets'),
      ('cf2-38','تحليل الإدارة النشطة للمحافظ','Analysis of active portfolio management'),
      ('cf2-39','الصناديق المتداولة: الآلية والتطبيقات','Exchange-traded funds: mechanics and applications'),
-     ('cf2-40','استخدام النماذج متعددة العوامل','Using multifactor models')
+     ('cf2-40','استخدام النماذج متعددة العوامل','Using multifactor models'),
+     ('cf2-41','قياس وإدارة مخاطر السوق','Measuring and managing market risk')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
