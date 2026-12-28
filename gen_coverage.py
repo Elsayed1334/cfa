@@ -47,7 +47,7 @@ SRC2 = 'https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-progr
 AREAS2 = ['Quantitative Methods','Economics','Financial Statement Analysis','Corporate Issuers','Equity Valuation','Fixed Income','Derivatives','Alternative Investments','Portfolio Management','Ethics']
 AREA2_AR = {'Quantitative Methods':'الأدوات الكمية','Economics':'الاقتصاد','Financial Statement Analysis':'تحليل القوائم المالية','Corporate Issuers':'جهات الإصدار المؤسسية','Equity Valuation':'تقييم الأسهم','Fixed Income':'الدخل الثابت','Derivatives':'المشتقات','Alternative Investments':'البدائل','Portfolio Management':'إدارة المحافظ','Ethics':'الأخلاقيات والمعايير المهنية'}
 COUNT2 = [7,2,6,4,6,5,2,4,6,9]
-MAP2 = ['cf2-01','cf2-02','cf2-03','cf2-04','cf2-05','cf2-06','cf2-07','cf2-08','cf2-09','cf2-10','cf2-11','cf2-12','cf2-13','cf2-14','cf2-15','cf2-16','cf2-17','cf2-18','cf2-19','cf2-20','cf2-21','cf2-22','cf2-23','cf2-24','cf2-25','cf2-26','cf2-27','cf2-28','cf2-29','cf2-30','cf2-31','cf2-32','cf2-33'] + [None]*18
+MAP2 = ['cf2-01','cf2-02','cf2-03','cf2-04','cf2-05','cf2-06','cf2-07','cf2-08','cf2-09','cf2-10','cf2-11','cf2-12','cf2-13','cf2-14','cf2-15','cf2-16','cf2-17','cf2-18','cf2-19','cf2-20','cf2-21','cf2-22','cf2-23','cf2-24','cf2-25','cf2-26','cf2-27','cf2-28','cf2-29','cf2-30','cf2-31','cf2-32','cf2-33','cf2-34'] + [None]*17
 
 def readings2():
     lines=[l.rstrip() for l in open(os.path.join(ROOT,'ref','level2-outline-2027.txt'),encoding='utf-8')]
