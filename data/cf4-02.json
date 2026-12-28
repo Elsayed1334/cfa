@@ -1,0 +1,661 @@
+{
+ "slug": "cf4-02",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "النموذج المالي الجيد ليس الذي يعطي رقمًا، بل الذي يستطيع شخص آخر أن يتبعه ويصححه. والبنية والتنسيق ليسا تجميلًا بل جزءًا من الدقة."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث ركائز",
+     "head": [
+      "الركيزة",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "بنية",
+       "أوراق بترتيب منطقي: افتراضات، بيانات، حسابات، مخرجات"
+      ],
+      [
+       "تنسيق",
+       "ألوان وأرقام ووحدات متسقة"
+      ],
+      [
+       "تحكم",
+       "خانات تحقق وسياسة أخطاء"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: النموذج الذي لا يعرف قارئه من أين يبدأ ليس نموذجًا، بل جدولًا كبيرًا. ورقة الافتراضات أولًا هي ما يجعل النموذج قابلًا للنقاش."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A good financial model is not the one that produces a number but the one another person can follow and correct. Structure and formatting are part of accuracy, not decoration."
+    },
+    {
+     "type": "table",
+     "title": "Three pillars",
+     "head": [
+      "Pillar",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Structure",
+       "Sheets in a logical order: assumptions, data, calculations, outputs"
+      ],
+      [
+       "Formatting",
+       "Consistent colours, numbers and units"
+      ],
+      [
+       "Control",
+       "Check cells and an error policy"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: a model whose reader does not know where to start is not a model but a large table. An assumptions sheet first is what makes it discussable."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الألوان في النماذج ليست ذوقًا: أزرق للإدخال، أسود للصيغة، أخضر للربط بين الأوراق. من يفتح النموذج يعرف فورًا ما يمكن تغييره وما لا يُلمس."
+    },
+    {
+     "type": "table",
+     "title": "معايير عملية",
+     "head": [
+      "المعيار",
+      "التطبيق"
+     ],
+     "rows": [
+      [
+       "لون الإدخال",
+       "أزرق وخط رفيع"
+      ],
+      [
+       "لون الصيغة",
+       "أسود"
+      ],
+      [
+       "الربط بين الأوراق",
+       "أخضر"
+      ],
+      [
+       "الأرقام",
+       "وحدات موحدة وآلاف أو ملايين"
+      ],
+      [
+       "الوقت",
+       "سنة في العمود أو في الصف لا الاثنان"
+      ],
+      [
+       "التحقق",
+       "سطر أعلى الورقة يظهر صفرًا"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والقاعدة الأهم: لا صيغة تُكتب مرتين. إن احتجت الحساب نفسه في ورقتين، فاكتبه في ورقة الحسابات واربط به. النسخ المزدوج هو مصدر كل تناقض لاحق."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل التنسيق الشرطي مطلوب؟ ليس إلزاميًا لكنه يكشف الأخطاء بصريًا: خانة تحقق حمراء عند الفرق، وحدود إنفاق حمراء عند التجاوز."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Colours in a model are not taste: blue for input, black for formula, green for a link between sheets. Whoever opens the model immediately knows what may be changed and what must not be touched."
+    },
+    {
+     "type": "table",
+     "title": "Practical standards",
+     "head": [
+      "Standard",
+      "Application"
+     ],
+     "rows": [
+      [
+       "Input colour",
+       "Blue, thin font"
+      ],
+      [
+       "Formula colour",
+       "Black"
+      ],
+      [
+       "Cross-sheet link",
+       "Green"
+      ],
+      [
+       "Numbers",
+       "Consistent units, thousands or millions"
+      ],
+      [
+       "Time",
+       "Years in columns or in rows, never both"
+      ],
+      [
+       "Check",
+       "A line at the top of the sheet showing zero"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The most important rule: never write the same formula twice. If the calculation is needed on two sheets, write it on the calculations sheet and link to it. Duplicated logic is the source of every later inconsistency."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is conditional formatting required? Not compulsory, but it exposes errors visually: a red check cell when a difference appears, red limits when spending is breached."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نموذج بسيط: إيراد ٢٬٠٠٠٬٠٠٠، تكلفة متغيرة ٦٠٪، تكاليف ثابتة ٥٠٠٬٠٠٠، وإهلاك ١٠٠٬٠٠٠، وفوائد ٥٠٬٠٠٠، ومعدل ضريبة ٢٢٫٥٪."
+    },
+    {
+     "type": "calc",
+     "title": "من الافتراضات إلى صافي الدخل",
+     "lines": [
+      [
+       "الإيراد",
+       "٢٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "التكلفة المتغيرة ٦٠٪",
+       "(١٬٢٠٠٬٠٠٠)"
+      ],
+      [
+       "الهامش الإجمالي",
+       "٨٠٠٬٠٠٠"
+      ],
+      [
+       "التكاليف الثابتة",
+       "(٥٠٠٬٠٠٠)"
+      ],
+      [
+       "EBITDA",
+       "٣٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "تكملة القائمة",
+     "lines": [
+      [
+       "الإهلاك",
+       "(١٠٠٬٠٠٠)"
+      ],
+      [
+       "EBIT",
+       "٢٠٠٬٠٠٠"
+      ],
+      [
+       "الفوائد",
+       "(٥٠٬٠٠٠)"
+      ],
+      [
+       "الربح قبل الضريبة",
+       "١٥٠٬٠٠٠"
+      ],
+      [
+       "الضريبة ٢٢٫٥٪",
+       "(٣٣٬٧٥٠)"
+      ],
+      [
+       "صافي الدخل",
+       "١١٦٬٢٥٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وخانة التحقق: مجموع بنود قائمة الدخل ناقص صافي الدخل = صفر. ولو تغيّر أي افتراض في ورقة الافتراضات، تتغير النتيجة كلها بلا تعديل صيغة."
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ١١٦٬٢٥٠ ناتج سلسلة كاملة، وأي رقم فيها مكتوب يدويًا يقطع السلسلة. النموذج الجيد يجعل تغيير الافتراض هو الطريقة الوحيدة للتغيير."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A simple model: revenue 2,000,000, variable cost 60%, fixed costs 500,000, depreciation 100,000, interest 50,000 and a tax rate of 22.5%."
+    },
+    {
+     "type": "calc",
+     "title": "From assumptions to net income",
+     "lines": [
+      [
+       "Revenue",
+       "2,000,000"
+      ],
+      [
+       "Variable cost at 60%",
+       "(1,200,000)"
+      ],
+      [
+       "Gross margin",
+       "800,000"
+      ],
+      [
+       "Fixed costs",
+       "(500,000)"
+      ],
+      [
+       "EBITDA",
+       "300,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Completing the statement",
+     "lines": [
+      [
+       "Depreciation",
+       "(100,000)"
+      ],
+      [
+       "EBIT",
+       "200,000"
+      ],
+      [
+       "Interest",
+       "(50,000)"
+      ],
+      [
+       "Profit before tax",
+       "150,000"
+      ],
+      [
+       "Tax at 22.5%",
+       "(33,750)"
+      ],
+      [
+       "Net income",
+       "116,250"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "And the check cell: the sum of the income statement lines less net income equals zero. If an assumption changes on the assumptions sheet, the whole result changes with no formula edited."
+    },
+    {
+     "type": "note",
+     "t": "The reading: 116,250 is the product of a complete chain, and any figure typed by hand breaks it. A good model makes changing the assumption the only way to change the answer."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "حساب مكرر في ورقتين",
+       "حساب واحد وربط"
+      ],
+      [
+       "ألوان بلا معنى",
+       "أزرق إدخال وأسود صيغة وأخضر ربط"
+      ],
+      [
+       "وحدات مختلطة",
+       "وحدة واحدة في النموذج"
+      ],
+      [
+       "سنة في العمود والصف معًا",
+       "اتجاه زمني واحد"
+      ],
+      [
+       "لا خانة تحقق",
+       "تحقق إلزامي"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ أن التنسيق جزء من الدقة: رقم بلا وحدة أو بآلاف في مكان وملايين في آخر يُنتج قرارًا خاطئًا حتى لو كانت الصيغة صحيحة."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "The same calculation on two sheets",
+       "One calculation and a link"
+      ],
+      [
+       "Colours with no meaning",
+       "Blue input, black formula, green link"
+      ],
+      [
+       "Mixed units",
+       "One unit across the model"
+      ],
+      [
+       "Years in both columns and rows",
+       "One time direction"
+      ],
+      [
+       "No check cell",
+       "A mandatory check"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember that formatting is part of accuracy: a figure with no unit, or thousands in one place and millions in another, produces a wrong decision even where the formula is right."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "أفضل ممارسات النمذجة: البنية والتنسيق والألوان",
+  "sub": "ترتيب الأوراق، وشيفرة الألوان، ومنع تكرار الحساب",
+  "tree": [
+   {
+    "t": "البنية",
+    "kids": [
+     "افتراضات",
+     "بيانات",
+     "حسابات",
+     "مخرجات"
+    ]
+   },
+   {
+    "t": "التنسيق",
+    "kids": [
+     "ألوان",
+     "وحدات",
+     "اتجاه زمني"
+    ]
+   },
+   {
+    "t": "التحكم",
+    "kids": [
+     "تحقق",
+     "حماية",
+     "مراجعة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "ترتيب الأوراق المنطقي يبدأ بـ:",
+    "opts": [
+     "الافتراضات",
+     "المخرجات",
+     "الرسوم",
+     "الملخص"
+    ],
+    "a": 0,
+    "why": "الافتراضات أولًا."
+   },
+   {
+    "q": "لون الإدخال في النماذج:",
+    "opts": [
+     "أزرق",
+     "أسود",
+     "أخضر",
+     "أحمر"
+    ],
+    "a": 0,
+    "why": "شيفرة الألوان."
+   },
+   {
+    "q": "لون الربط بين الأوراق:",
+    "opts": [
+     "أخضر",
+     "أزرق",
+     "أسود",
+     "أصفر"
+    ],
+    "a": 0,
+    "why": "الربط أخضر."
+   },
+   {
+    "q": "إيراد ٢٬٠٠٠٬٠٠٠ وتكلفة ٦٠٪ تعني هامشًا إجماليًا:",
+    "opts": [
+     "٨٠٠٬٠٠٠",
+     "١٬٢٠٠٬٠٠٠",
+     "٦٠٠٬٠٠٠",
+     "١٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٤٠٪ من ٢ مليون."
+   },
+   {
+    "q": "EBITDA في المثال:",
+    "opts": [
+     "٣٠٠٬٠٠٠",
+     "٨٠٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "١٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٨٠٠ − ٥٠٠."
+   },
+   {
+    "q": "صافي الدخل في المثال:",
+    "opts": [
+     "١١٦٬٢٥٠",
+     "١٥٠٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "١٢٥٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٥٠ − ٣٣٬٧٥٠."
+   },
+   {
+    "q": "تكرار الحساب في ورقتين:",
+    "opts": [
+     "مصدر تناقض",
+     "مطلوب",
+     "محايد",
+     "يزيد الدقة"
+    ],
+    "a": 0,
+    "why": "حساب واحد وربط."
+   },
+   {
+    "q": "خانة التحقق توضع:",
+    "opts": [
+     "أعلى الورقة",
+     "في نهاية الملف",
+     "خارج الملف",
+     "لا توضع"
+    ],
+    "a": 0,
+    "why": "لتكشف الخطأ مبكرًا."
+   }
+  ]
+ },
+ "en": {
+  "title": "Modeling best practice: structure, formatting and colour code",
+  "sub": "Sheet order, the colour code, and never duplicating a calculation",
+  "tree": [
+   {
+    "t": "Structure",
+    "kids": [
+     "Assumptions",
+     "Data",
+     "Calculations",
+     "Outputs"
+    ]
+   },
+   {
+    "t": "Formatting",
+    "kids": [
+     "Colours",
+     "Units",
+     "Time direction"
+    ]
+   },
+   {
+    "t": "Control",
+    "kids": [
+     "Checks",
+     "Protection",
+     "Review"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The logical sheet order starts with:",
+    "opts": [
+     "Assumptions",
+     "Outputs",
+     "Charts",
+     "The summary"
+    ],
+    "a": 0,
+    "why": "Assumptions first."
+   },
+   {
+    "q": "The input colour in models is:",
+    "opts": [
+     "Blue",
+     "Black",
+     "Green",
+     "Red"
+    ],
+    "a": 0,
+    "why": "The colour code."
+   },
+   {
+    "q": "The colour for a cross-sheet link is:",
+    "opts": [
+     "Green",
+     "Blue",
+     "Black",
+     "Yellow"
+    ],
+    "a": 0,
+    "why": "Links are green."
+   },
+   {
+    "q": "Revenue of 2,000,000 at a 60% variable cost gives gross margin of:",
+    "opts": [
+     "800,000",
+     "1,200,000",
+     "600,000",
+     "1,000,000"
+    ],
+    "a": 0,
+    "why": "40% of 2 million."
+   },
+   {
+    "q": "EBITDA in the example is:",
+    "opts": [
+     "300,000",
+     "800,000",
+     "200,000",
+     "100,000"
+    ],
+    "a": 0,
+    "why": "800 - 500."
+   },
+   {
+    "q": "Net income in the example is:",
+    "opts": [
+     "116,250",
+     "150,000",
+     "100,000",
+     "125,000"
+    ],
+    "a": 0,
+    "why": "150 - 33,750."
+   },
+   {
+    "q": "Duplicating a calculation on two sheets is:",
+    "opts": [
+     "A source of inconsistency",
+     "Required",
+     "Neutral",
+     "More accurate"
+    ],
+    "a": 0,
+    "why": "One calculation and a link."
+   },
+   {
+    "q": "The check cell goes:",
+    "opts": [
+     "At the top of the sheet",
+     "At the end of the file",
+     "Outside the file",
+     "Nowhere"
+    ],
+    "a": 0,
+    "why": "To catch the error early."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — أفضل ممارسات النمذجة: البنية والتنسيق والألوان. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - modeling best practice: structure, formatting and colour code. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}
