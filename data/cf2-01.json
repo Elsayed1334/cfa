@@ -1,0 +1,543 @@
+{
+ "slug": "cf2-01",
+ "crumb_ar": "المستوى الثاني · الأدوات الكمية",
+ "crumb_en": "Level II · Quantitative methods",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الافتراضات",
+   "Assumptions"
+  ],
+  [
+   "القراءة العملية",
+   "Reading the output"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الانحدار المتعدد يفسّر متغيرًا تابعًا (عائد سهم مثلًا) بمجموعة متغيرات مستقلة (السوق، القطاع، الحجم). وهو أداة قياس لا أداة إثبات سببية."
+    },
+    {
+     "type": "p",
+     "t": "والمعادلة: Y = b0 + b1X1 + b2X2 + … + خطأ. والمعامل b1 هو التغير المتوقع في Y عند زيادة X1 بوحدة مع ثبات الباقي."
+    },
+    {
+     "type": "note",
+     "t": "ثبات الباقي هو جوهر التفسير المتعدد، وهو أكثر ما يُخطئ فيه القارئ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Multiple regression explains a dependent variable with several independent variables; a coefficient is the effect of one variable holding the others constant."
+    },
+    {
+     "type": "note",
+     "t": "Holding others constant is the core of the interpretation."
+    }
+   ]
+  },
+  {
+   "h_ar": "الافتراضات",
+   "h_en": "Assumptions",
+   "ar": [
+    {
+     "type": "table",
+     "title": "الافتراض",
+     "head": "",
+     "rows": [
+      [
+       "الافتراض",
+       "المعنى",
+       "أثر الخرق"
+      ],
+      [
+       "خطية في المعاملات",
+       "العلاقة خطية",
+       "تقدير مشوه"
+      ],
+      [
+       "عدم وجود ارتباط خطي تام بين المتغيرات",
+       "لا تعدد خطي تام",
+       "المعادلة لا تُحل"
+      ],
+      [
+       "عدم ارتباط الخطأ بالمتغيرات",
+       "شرط أساسي",
+       "تقدير متحيز"
+      ],
+      [
+       "تباين ثابت للخطأ",
+       "عدم تغايره",
+       "أخطاء معيارية خاطئة"
+      ],
+      [
+       "عدم ارتباط الأخطاء ببعضها",
+       "استقلال",
+       "استدلال مضلل"
+      ],
+      [
+       "طبيعية الخطأ",
+       "للاستدلال",
+       "اختبارات ضعيفة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التباين غير المتجانس لا يبطل المعاملات، بل يبطل الأخطاء المعيارية والاختبارات."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Assumption",
+     "head": "",
+     "rows": [
+      [
+       "Assumption",
+       "Meaning",
+       "If violated"
+      ],
+      [
+       "Linearity in parameters",
+       "Linear relation",
+       "Distorted estimate"
+      ],
+      [
+       "No perfect multicollinearity",
+       "No exact collinearity",
+       "Cannot solve"
+      ],
+      [
+       "Zero correlation with the error",
+       "Basic condition",
+       "Biased estimate"
+      ],
+      [
+       "Constant error variance",
+       "Homoskedasticity",
+       "Wrong standard errors"
+      ],
+      [
+       "Independent errors",
+       "No autocorrelation",
+       "Misleading inference"
+      ],
+      [
+       "Normal errors",
+       "For inference",
+       "Weak tests"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Heteroskedasticity does not bias coefficients; it breaks the standard errors."
+    }
+   ]
+  },
+  {
+   "h_ar": "القراءة العملية",
+   "h_en": "Reading the output",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "مفاهيم",
+     "lines": [
+      [
+       "المعامل = أثر وحدة في X على Y مع ثبات الباقي",
+       "تفسير"
+      ],
+      [
+       "القيمة الاحتمالية الصغيرة ⇒ المعامل معنوي",
+       "اختبار"
+      ],
+      [
+       "R² = نسبة التباين المفسر",
+       "جودة التملّق"
+      ],
+      [
+       "R² المعدل يعاقب إضافة متغيرات بلا قيمة",
+       "مقارنة نماذج"
+      ],
+      [
+       "مثال: معامل ١٫٥ يعني زيادة ١٫٥ في Y لكل وحدة X",
+       "مثال"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "R² المرتفع لا يعني نموذجًا صحيحًا: قد يكون تعددًا خطيًا أو تلاعبًا في المتغيرات."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Concepts",
+     "lines": [
+      [
+       "A coefficient is the effect of one unit of X on Y, others constant",
+       "Interpretation"
+      ],
+      [
+       "A small p-value supports significance",
+       "Test"
+      ],
+      [
+       "R-squared is the share of variance explained",
+       "Fit"
+      ],
+      [
+       "Adjusted R-squared penalises useless variables",
+       "Model comparison"
+      ],
+      [
+       "Example: a coefficient of 1.5 means Y rises 1.5 per unit of X",
+       "Example"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A high R-squared does not prove a correct model."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خطأ",
+     "head": "",
+     "rows": [
+      [
+       "الخطأ",
+       "الصواب"
+      ],
+      [
+       "الانحدار يثبت السببية",
+       "يثبت ارتباطًا"
+      ],
+      [
+       "R² الأعلى أفضل دائمًا",
+       "ليس بالضرورة"
+      ],
+      [
+       "المعامل غير المعنوي يعني صفرًا",
+       "قد يكون عدم دقة"
+      ],
+      [
+       "تعدد خطي بسيط يبطل النموذج",
+       "يضخم الأخطاء فقط"
+      ],
+      [
+       "التباين غير المتجانس يبطل المعامل",
+       "يبطل الاختبار"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس نقاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Mistake",
+     "head": "",
+     "rows": [
+      [
+       "Mistake",
+       "Correct"
+      ],
+      [
+       "Regression proves causation",
+       "It shows association"
+      ],
+      [
+       "Higher R-squared is always better",
+       "Not necessarily"
+      ],
+      [
+       "An insignificant coefficient means zero",
+       "It may be imprecision"
+      ],
+      [
+       "Mild multicollinearity ruins the model",
+       "It inflates standard errors"
+      ],
+      [
+       "Heteroskedasticity biases the coefficient",
+       "It biases the test"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five staples."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "أساسيات الانحدار المتعدد وافتراضاته",
+  "sub": "المستوى الثاني · الأدوات الكمية — معادلة الانحدار المتعدد وتفسير المعاملات، والافتراضات الستة وأثر خرق كل منها، وقراءة المخرجات وأخطاء التفسير.",
+  "tree": [
+   {
+    "t": "المعادلة",
+    "kids": [
+     "معاملات",
+     "خطأ"
+    ]
+   },
+   {
+    "t": "افتراضات",
+    "kids": [
+     "خطية",
+     "تعدد خطي",
+     "تباين ثابت",
+     "استقلال"
+    ]
+   },
+   {
+    "t": "مخرجات",
+    "kids": [
+     "معامل",
+     "قيمة احتمالية",
+     "R²"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "المعامل b1 يعني:",
+    "opts": [
+     "أثر وحدة في X1 مع ثبات الباقي",
+     "أثر كل المتغيرات",
+     "الارتباط الكلي",
+     "الخطأ المعياري"
+    ],
+    "a": 0,
+    "why": "تفسير."
+   },
+   {
+    "q": "التعدد الخطي التام:",
+    "opts": [
+     "يمنع حل المعادلة",
+     "يزيد R² فقط",
+     "لا أثر",
+     "يصحح الأخطاء"
+    ],
+    "a": 0,
+    "why": "افتراض."
+   },
+   {
+    "q": "التباين غير المتجانس يؤثر على:",
+    "opts": [
+     "الأخطاء المعيارية والاختبارات",
+     "المعاملات",
+     "المتغير التابع",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "أثر."
+   },
+   {
+    "q": "R² يقيس:",
+    "opts": [
+     "نسبة التباين المفسر",
+     "السببية",
+     "حجم العينة",
+     "عدد المتغيرات"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "R² المعدل يُستخدم لـ:",
+    "opts": [
+     "مقارنة نماذج",
+     "قياس السببية",
+     "حساب الخطأ",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "الانحدار يثبت:",
+    "opts": [
+     "ارتباطًا لا سببية",
+     "السببية",
+     "الحتمية",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "حذر."
+   },
+   {
+    "q": "قيمة احتمالية صغيرة تعني:",
+    "opts": [
+     "معامل معنوي",
+     "معامل صفري",
+     "خطأ في البيانات",
+     "لا معنى"
+    ],
+    "a": 0,
+    "why": "اختبار."
+   },
+   {
+    "q": "معامل ١٫٥ يعني:",
+    "opts": [
+     "Y يزيد ١٫٥ لكل وحدة X",
+     "Y يزيد ١٫٥٪",
+     "X يزيد ١٫٥",
+     "لا علاقة"
+    ],
+    "a": 0,
+    "why": "تفسير."
+   }
+  ]
+ },
+ "en": {
+  "title": "Basics of multiple regression and underlying assumptions",
+  "sub": "Level II, quantitative methods - the multiple regression equation and coefficient interpretation, the six assumptions and the effect of violating each, and reading the output.",
+  "tree": [
+   {
+    "t": "Equation",
+    "kids": [
+     "Coefficients",
+     "Error"
+    ]
+   },
+   {
+    "t": "Assumptions",
+    "kids": [
+     "Linearity",
+     "Multicollinearity",
+     "Homoskedasticity",
+     "Independence"
+    ]
+   },
+   {
+    "t": "Output",
+    "kids": [
+     "Coefficient",
+     "p-value",
+     "R-squared"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Coefficient b1 is:",
+    "opts": [
+     "the effect of one unit of X1, others constant",
+     "the effect of all variables",
+     "total correlation",
+     "the standard error"
+    ],
+    "a": 0,
+    "why": "Interpretation."
+   },
+   {
+    "q": "Perfect multicollinearity:",
+    "opts": [
+     "prevents solving the equation",
+     "only raises R-squared",
+     "has no effect",
+     "corrects the errors"
+    ],
+    "a": 0,
+    "why": "Assumption."
+   },
+   {
+    "q": "Heteroskedasticity affects:",
+    "opts": [
+     "standard errors and tests",
+     "the coefficients",
+     "the dependent variable",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Effect."
+   },
+   {
+    "q": "R-squared measures:",
+    "opts": [
+     "the share of variance explained",
+     "causation",
+     "sample size",
+     "variable count"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Adjusted R-squared is used for:",
+    "opts": [
+     "comparing models",
+     "measuring causation",
+     "computing error",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Regression proves:",
+    "opts": [
+     "association, not causation",
+     "causation",
+     "determinism",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Caution."
+   },
+   {
+    "q": "A small p-value means:",
+    "opts": [
+     "a significant coefficient",
+     "a zero coefficient",
+     "a data error",
+     "no meaning"
+    ],
+    "a": 0,
+    "why": "Test."
+   },
+   {
+    "q": "A coefficient of 1.5 means:",
+    "opts": [
+     "Y rises 1.5 per unit of X",
+     "Y rises 1.5%",
+     "X rises 1.5",
+     "no relation"
+    ],
+    "a": 0,
+    "why": "Interpretation."
+   }
+  ]
+ }
+}
