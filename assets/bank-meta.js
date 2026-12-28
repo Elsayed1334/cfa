@@ -1,1 +1,1 @@
-window.BANK_META = {"counts": {"1": 572, "2": 276, "3": 0}, "total": 848};
+window.BANK_META = {"counts": {"1": 572, "2": 288, "3": 0}, "total": 860};
