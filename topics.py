@@ -128,7 +128,8 @@ PARTS = [
      ('cf2-23','التقييم بالمضاعفات: الربح وقيمة المنشأة','Market-based valuation: price and enterprise value multiples'),
      ('cf2-24','تقييم الأسهم بالدخل المتبقي','Residual income valuation'),
      ('cf2-25','تقييم الشركات الخاصة','Private company valuation'),
-     ('cf2-26','هيكل المهلة وديناميكية أسعار الفائدة','The term structure and interest rate dynamics')
+     ('cf2-26','هيكل المهلة وديناميكية أسعار الفائدة','The term structure and interest rate dynamics'),
+     ('cf2-27','الإطار الخالي من المراجحة','The arbitrage-free valuation framework')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
