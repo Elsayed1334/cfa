@@ -99,7 +99,7 @@ PARTS = [
   ]},
  {'n':2,'ar':'المستوى الثاني: التحليل والتقييم','en':'Level II: analysis and valuation','sections':[
    {'k':'A','ar':'الأخلاقيات','en':'Ethics','pct':'10–15','topics':[
-     ('cf2-01','تطبيق الأخلاقيات على المواقف المهنية','Applying ethics to professional situations')]},
+]},
    {'k':'B','ar':'الأدوات الكمية','en':'Quantitative methods','pct':'5–10','topics':[
      ('cf2-02','تقييم جودة نموذج الانحدار وتفسير نتائجه','Evaluating regression model fit and interpreting results'),
      ('cf2-03','تشوه بناء النموذج: التباين غير المتجانس والارتباط الذاتي والتعدد الخطي','Model misspecification: heteroskedasticity, serial correlation and multicollinearity'),
@@ -115,12 +115,9 @@ PARTS = [
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
    {'k':'E','ar':'تقييم الأدوات','en':'Asset valuation','pct':'—','topics':[
-     ('cf2-06','تقييم الأسهم: التدفقات والمضاعفات','Equity valuation: cash flows and multiples'),
-     ('cf2-07','الدخل الثابت: مخاطر الائتمان والهيكل','Fixed income: credit risk and term structure'),
-     ('cf2-08','المشتقات: تسعير واستراتيجيات','Derivatives: pricing and strategies'),
-     ('cf2-09','البدائل والعقارات والصناديق','Alternatives, real estate and funds')]},
+]},
    {'k':'F','ar':'المحافظ','en':'Portfolio management','pct':'10–15','topics':[
-     ('cf2-10','بناء المحفظة ونماذج العائد','Portfolio construction and return models')]},
+]},
   ]},
  {'n':3,'ar':'المستوى الثالث: إدارة المحافظ','en':'Level III: portfolio management','sections':[
    {'k':'A','ar':'الأخلاقيات','en':'Ethics','pct':'10–15','topics':[
