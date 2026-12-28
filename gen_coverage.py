@@ -89,7 +89,7 @@ body.append('<p class="fine"><span class="ar">عدد القراءات الرسم
 R2 = readings2()
 body.append('<section class="sec"><h2><span class="ar">المستوى الثاني — ٥١ قراءة رسمية</span><span class="en">Level II - 51 official readings</span></h2>'
  '<p class="sub"><span class="ar">مخطط المستوى الثاني الرسمي (نسخة ٢٠٢٧) فيه ٥١ قراءة في عشرة مجالات. كل قراءة معروضة باسمها الرسمي، وأمامها الموضوع المنشور الذي يغطيها، أو علامة صريحة «بلا موضوع بعد» إن لم يُكتب — فلا تختفي قراءة من الصفحة.</span>'
- '<span class="en">The official Level II outline (2027) has 51 readings across ten areas. Each reading is listed by its official name with the published topic covering it, or an explicit no-topic marker where nothing is written yet, so no reading disappears from the page.</span></p>')
+ '<span class="en">The official Level II outline (2027) has 51 readings across ten areas. Each reading is listed by its official name with the published topic covering it, or an explicit no-topic marker where nothing is written yet, so no reading disappears from the page.</span></p>' + '</section>')
 cur2=None; total2=0
 for (area,title),slug in zip(R2,MAP2):
     if area!=cur2:
