@@ -124,7 +124,8 @@ PARTS = [
      ('cf2-19','إعادة هيكلة الشركات','Corporate restructuring'),
      ('cf2-20','تقييم الأسهم: التطبيقات والعمليات','Equity valuation: applications and processes'),
      ('cf2-21','تقييم الأسهم بخصم التوزيعات','Discounted dividend valuation'),
-     ('cf2-22','تقييم الأسهم بالتدفق النقدي الحر','Free cash flow valuation')
+     ('cf2-22','تقييم الأسهم بالتدفق النقدي الحر','Free cash flow valuation'),
+     ('cf2-23','التقييم بالمضاعفات: الربح وقيمة المنشأة','Market-based valuation: price and enterprise value multiples')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
