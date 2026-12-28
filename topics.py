@@ -126,7 +126,8 @@ PARTS = [
      ('cf2-21','تقييم الأسهم بخصم التوزيعات','Discounted dividend valuation'),
      ('cf2-22','تقييم الأسهم بالتدفق النقدي الحر','Free cash flow valuation'),
      ('cf2-23','التقييم بالمضاعفات: الربح وقيمة المنشأة','Market-based valuation: price and enterprise value multiples'),
-     ('cf2-24','تقييم الأسهم بالدخل المتبقي','Residual income valuation')
+     ('cf2-24','تقييم الأسهم بالدخل المتبقي','Residual income valuation'),
+     ('cf2-25','تقييم الشركات الخاصة','Private company valuation')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
