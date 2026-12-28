@@ -1,0 +1,657 @@
+{
+ "slug": "cf2-07",
+ "crumb_ar": "المستوى الثاني · الأدوات الكمية",
+ "crumb_en": "Level II · Quantitative methods",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "دورة المشروع",
+   "The workflow"
+  ],
+  [
+   "التحديات",
+   "The challenges"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مشروع البيانات الكبيرة يبدأ من سؤال قرار لا من ملف بيانات. فالسؤال هو الذي يحدد ما يُجمع وكيف يُنظَّف وكيف يُقاس النجاح. والمشروع الذي يبدأ بـ«عندنا بيانات كثيرة، ماذا نفعل بها؟» ينتهي بجدول جميل لا يغيّر قرارًا."
+    },
+    {
+     "type": "p",
+     "t": "والحقيقة العملية التي تُسأل في الامتحان: أغلب وقت المشروع يذهب إلى التنظيف والتحقق من الجودة، لا إلى النمذجة. والبيانات الكبيرة لا تُصلح عيبًا في التصميم: عينة متحيزة تبقى متحيزة ولو كانت مليون صف."
+    },
+    {
+     "type": "note",
+     "t": "القاعدة: الجودة تغلب الكمية. سؤال واضح مع بيانات متواضعة نظيفة أنفع من مليون صف مغشوش."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A big data project starts from a decision question, not from a data file. The question decides what is collected, how it is cleaned and how success is measured. A project that starts with we have lots of data, what shall we do with it ends with a handsome table that changes no decision."
+    },
+    {
+     "type": "p",
+     "t": "The practical truth the exam tests: most of the project's time goes to cleaning and checking quality, not to modelling. Big data does not cure a design flaw: a biased sample stays biased at a million rows."
+    },
+    {
+     "type": "note",
+     "t": "The rule: quality beats quantity. A clear question with modest clean data is more useful than a million dirty rows."
+    }
+   ]
+  },
+  {
+   "h_ar": "دورة المشروع",
+   "h_en": "The project workflow",
+   "ar": [
+    {
+     "type": "table",
+     "title": "المراحل",
+     "head": [
+      "المرحلة",
+      "السؤال الحاكم",
+      "الخطر"
+     ],
+     "rows": [
+      [
+       "تحديد السؤال",
+       "أي قرار سيتغير بهذا التحليل؟",
+       "سؤال بلا قرار"
+      ],
+      [
+       "جمع البيانات",
+       "هل المصدر يمثل الحالة المراد تفسيرها؟",
+       "تحيز الاختيار"
+      ],
+      [
+       "التنظيف",
+       "القيم المفقودة والمكررة والشاذة",
+       "حذف بلا توثيق"
+      ],
+      [
+       "الاستكشاف",
+       "ما الشكل والتوزيع والعلاقات؟",
+       "الاكتفاء بالرسوم"
+      ],
+      [
+       "النمذجة",
+       "أي نموذج يناسب نوع البيانات؟",
+       "تعقيد بلا مبرر"
+      ],
+      [
+       "التقييم",
+       "هل يعمل على بيانات لم يرها؟",
+       "الاعتماد على بيانات التدريب"
+      ],
+      [
+       "النشر والمتابعة",
+       "هل يبقى صالحًا مع تغير البيانات؟",
+       "تدهور النموذج بصمت"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وأنواع البيانات في المشاريع المالية: منظمة (معاملات، أسعار، قوائم)، وغير منظمة (نصوص التقارير، أخبار، صور الأقمار الصناعية، بيانات بديلة كحركة الزوار وبطاقات الائتمان). والبيانات البديلة تُستخدم كمعلومة إضافية لا كبديل عن التحقق."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "The stages",
+     "head": [
+      "Stage",
+      "The governing question",
+      "The risk"
+     ],
+     "rows": [
+      [
+       "Define the question",
+       "Which decision changes with this analysis?",
+       "A question with no decision"
+      ],
+      [
+       "Collect",
+       "Does the source represent the case being explained?",
+       "Selection bias"
+      ],
+      [
+       "Clean",
+       "Missing, duplicated and extreme values",
+       "Deleting with no record"
+      ],
+      [
+       "Explore",
+       "What are the shape, the distribution, the relations?",
+       "Stopping at charts"
+      ],
+      [
+       "Model",
+       "Which model suits the data type?",
+       "Complexity with no reason"
+      ],
+      [
+       "Evaluate",
+       "Does it work on data it has not seen?",
+       "Trusting training data"
+      ],
+      [
+       "Deploy and monitor",
+       "Does it stay valid as data changes?",
+       "Silent model decay"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Data types in financial projects: structured (transactions, prices, statements) and unstructured (report text, news, satellite images, alternative data such as footfall and card spending). Alternative data is additional information, not a replacement for verification."
+    }
+   ]
+  },
+  {
+   "h_ar": "التحديات وأخطاء التصميم",
+   "h_en": "Challenges and design errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "تحيز الاختيار: العينة مأخوذة من مجموعة لا تمثل المجتمع، كالاعتماد على عملاء متجر واحد لوصف السوق.",
+      "بقاء الناجين: تحليل الشركات الموجودة فقط وتجاهل المفلسة، فتظهر النتائج أفضل من الحقيقة.",
+      "البيانات المفقودة: حذف الصفوف بلا فحص قد يحذف فئة كاملة ويُحدث تحيزًا.",
+      "القيم الشاذة: تُفحص قبل الحذف، فقد تكون معلومة حقيقية.",
+      "التوفيق الزائف: ارتباط بلا تفسير اقتصادي، ويكثر في البيانات الكبيرة بحكم الحجم.",
+      "الخصوصية والامتثال: بيانات شخصية تحتاج أساسًا قانونيًا وحماية، والاستخدام الخاطئ مخالفة لا خطأ فني.",
+      "تدهور النموذج: العلاقة تتغير مع السوق فيتدهور النموذج بلا إنذار، فيلزم رصد دوري."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "علامة مشروع سليم: كل خطوة تنظيف موثقة، وكل قرار حذف له سبب مكتوب، والنموذج مُختبَر على فترة لم تُستخدم في التقدير."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Selection bias: the sample comes from a group that does not represent the population, such as using one store's customers to describe the market.",
+      "Survivorship bias: analysing only the firms still listed and ignoring the failed ones, which makes results look better than reality.",
+      "Missing data: deleting rows without inspection can remove a whole category and create bias.",
+      "Extreme values: inspect before deleting, since they may be real information.",
+      "Spurious correlation: a relation with no economic explanation, common in big data simply because of size.",
+      "Privacy and compliance: personal data needs a legal basis and protection, and misuse is a violation, not a technical slip.",
+      "Model decay: the relation shifts with the market and the model degrades with no alarm, so monitoring is required."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A sound project shows a record of every cleaning step, a written reason for every deletion, and a model tested on a period not used in estimation."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مشروع لتحليل سلوك عملاء: ١٠٬٠٠٠ صف، منها ٨٠٠ بقيم مفقودة في الحقل الأساسي، و٣٠٠ صف مكرر، و١٠٠ قيمة شاذة في حقل المبلغ."
+    },
+    {
+     "type": "calc",
+     "title": "أثر التنظيف على العينة",
+     "lines": [
+      [
+       "البداية",
+       "١٠٬٠٠٠"
+      ],
+      [
+       "− قيم مفقودة في الحقل الأساسي",
+       "(٨٠٠) → ٩٬٢٠٠"
+      ],
+      [
+       "− صفوف مكررة",
+       "(٣٠٠) → ٨٬٩٠٠"
+      ],
+      [
+       "− قيم شاذة بعد الفحص (مُقيَّدة لا محذوفة)",
+       "١٠٠ مُقيَّدة"
+      ],
+      [
+       "العينة الصالحة",
+       "٨٬٨٠٠ = ٨٨٪ من الأصل"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو كانت الصفوف المفقودة تتركز في عملاء جدد فقط، فحذفها يحذف فئة كاملة ويجعل النتيجة تصف العملاء القدامى وتُعمَّم على الكل. وهنا يصبح التحقق من نمط الفقد أهم من نسبة الفقد نفسها."
+    },
+    {
+     "type": "calc",
+     "title": "أثر التحيز",
+     "lines": [
+      [
+       "عينة من متجر واحد في مدينة واحدة",
+       "لا تمثل السوق"
+      ],
+      [
+       "مضاعفة حجم العينة لا تُصلح التحيز",
+       "الحجم لا يعالج التصميم"
+      ],
+      [
+       "العلاج",
+       "عينة ممثلة أو أوزان أو إفصاح عن حدود التعميم"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A project analysing customer behaviour: 10,000 rows, of which 800 have missing values in the key field, 300 are duplicates, and 100 are extreme values in the amount field."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of cleaning on the sample",
+     "lines": [
+      [
+       "Start",
+       "10,000"
+      ],
+      [
+       "Less missing key values",
+       "(800), leaving 9,200"
+      ],
+      [
+       "Less duplicates",
+       "(300), leaving 8,900"
+      ],
+      [
+       "Less extreme values after inspection (capped, not deleted)",
+       "100 capped"
+      ],
+      [
+       "The usable sample",
+       "8,800, or 88% of the original"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "If the missing rows were concentrated among new customers, deleting them removes a whole category, so the result describes old customers and is generalised to all. Checking the pattern of missingness then matters more than the missing percentage itself."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of bias",
+     "lines": [
+      [
+       "A sample from one store in one city",
+       "does not represent the market"
+      ],
+      [
+       "Doubling the sample size does not cure the bias",
+       "size does not fix design"
+      ],
+      [
+       "The remedy",
+       "a representative sample, weights, or disclosed limits on generalisation"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "السؤال أولًا، والبيانات بعده.",
+      "أغلب الوقت في التنظيف لا في النمذجة.",
+      "الحجم لا يُصلح تحيز التصميم.",
+      "بقاء الناجين يبالغ في النتائج.",
+      "نمط الفقد أهم من نسبته.",
+      "القيم الشاذة تُفحص قبل الحذف.",
+      "الخصوصية والامتثال جزء من المشروع لا ملحق.",
+      "النموذج يتحلل بصمت، فالرصد مستمر."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "خلاصة المثال",
+     "head": [
+      "المرحلة",
+      "العدد"
+     ],
+     "rows": [
+      [
+       "البداية",
+       "١٠٬٠٠٠"
+      ],
+      [
+       "بعد استبعاد المفقود",
+       "٩٬٢٠٠"
+      ],
+      [
+       "بعد استبعاد المكرر",
+       "٨٬٨٠٠ مع تقييد الشاذ"
+      ],
+      [
+       "نسبة العينة الصالحة",
+       "٨٨٪"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The question first, the data after.",
+      "Most time goes to cleaning, not modelling.",
+      "Size does not cure a design bias.",
+      "Survivorship bias exaggerates results.",
+      "The pattern of missingness matters more than its rate.",
+      "Extreme values are inspected before deletion.",
+      "Privacy and compliance are part of the project, not an appendix.",
+      "A model decays silently, so monitoring is continuous."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Stage",
+      "Count"
+     ],
+     "rows": [
+      [
+       "Start",
+       "10,000"
+      ],
+      [
+       "After removing missing values",
+       "9,200"
+      ],
+      [
+       "After removing duplicates",
+       "8,800 with extremes capped"
+      ],
+      [
+       "Usable share",
+       "88%"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "مشاريع البيانات الكبيرة",
+  "sub": "المستوى الثاني · الأدوات الكمية — دورة المشروع من السؤال إلى النشر، وأنواع البيانات، وتحديات الجودة والخصوصية، وأخطاء التصميم كتحيز الاختيار وبقاء الناجين.",
+  "tree": [
+   {
+    "t": "الدورة",
+    "kids": [
+     "السؤال",
+     "الجمع",
+     "التنظيف",
+     "الاستكشاف",
+     "النمذجة",
+     "التقييم",
+     "النشر"
+    ]
+   },
+   {
+    "t": "البيانات",
+    "kids": [
+     "منظمة",
+     "غير منظمة",
+     "بديلة",
+     "مصادرها"
+    ]
+   },
+   {
+    "t": "المخاطر",
+    "kids": [
+     "تحيز الاختيار",
+     "بقاء الناجين",
+     "الفقد",
+     "الخصوصية",
+     "تدهور النموذج"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أهم خطوة في مشروع بيانات كبيرة هي:",
+    "opts": [
+     "اختيار أداة برمجية",
+     "تحديد السؤال والقرار المرتبط به",
+     "جمع أكبر قدر من البيانات",
+     "بناء شبكة عصبية"
+    ],
+    "a": 1,
+    "why": "بلا سؤال قرار لا قيمة للتحليل."
+   },
+   {
+    "q": "أكبر جزء من وقت المشروع يذهب عادةً إلى:",
+    "opts": [
+     "النمذجة",
+     "التنظيف والتحقق من الجودة",
+     "عرض النتائج",
+     "كتابة التقرير"
+    ],
+    "a": 1,
+    "why": "جودة البيانات تستهلك أغلب الوقت."
+   },
+   {
+    "q": "مضاعفة حجم العينة:",
+    "opts": [
+     "تُصلح تحيز الاختيار",
+     "لا تُصلح تحيز التصميم",
+     "تُلغي الحاجة للتنظيف",
+     "ترفع الدقة دائمًا"
+    ],
+    "a": 1,
+    "why": "الحجم لا يعالج التصميم."
+   },
+   {
+    "q": "تحليل الشركات المدرجة فقط وتجاهل المفلسة مثال على:",
+    "opts": [
+     "تحيز بقاء الناجين",
+     "تسريب البيانات",
+     "توفيق زائف",
+     "خطأ قياس"
+    ],
+    "a": 0,
+    "why": "العينة استبعدت الفاشلة."
+   },
+   {
+    "q": "القيم الشاذة:",
+    "opts": [
+     "تُحذف فورًا",
+     "تُفحص قبل القرار",
+     "تُستبدل بالمتوسط دائمًا",
+     "تُهمل"
+    ],
+    "a": 1,
+    "why": "قد تكون معلومة حقيقية."
+   },
+   {
+    "q": "نمط القيم المفقودة:",
+    "opts": [
+     "لا يهم",
+     "أهم من نسبتها",
+     "يُهمل إن كانت النسبة صغيرة",
+     "يُعالج بالحذف دائمًا"
+    ],
+    "a": 1,
+    "why": "تركّز الفقد في فئة يحذف الفئة كلها."
+   },
+   {
+    "q": "تدهور النموذج يعني:",
+    "opts": [
+     "خطأ في الكود",
+     "تراجع الأداء مع تغير العلاقة في السوق",
+     "زيادة البيانات",
+     "تغير المقاييس"
+    ],
+    "a": 1,
+    "why": "يلزم رصد دوري."
+   },
+   {
+    "q": "البيانات البديلة تُستخدم:",
+    "opts": [
+     "بديلًا عن التحقق",
+     "معلومة إضافية مع التحقق",
+     "بديلًا عن القوائم",
+     "بلا قيود"
+    ],
+    "a": 1,
+    "why": "تكمل المعلومة ولا تستبدل التحقق."
+   }
+  ]
+ },
+ "en": {
+  "title": "Big data projects",
+  "sub": "Level II · Quantitative methods — the project workflow from question to deployment, data types, quality and privacy challenges, and design errors such as selection and survivorship bias.",
+  "tree": [
+   {
+    "t": "Workflow",
+    "kids": [
+     "Question",
+     "Collection",
+     "Cleaning",
+     "Exploration",
+     "Modelling",
+     "Evaluation",
+     "Deployment"
+    ]
+   },
+   {
+    "t": "Data",
+    "kids": [
+     "Structured",
+     "Unstructured",
+     "Alternative",
+     "Sources"
+    ]
+   },
+   {
+    "t": "Risks",
+    "kids": [
+     "Selection bias",
+     "Survivorship",
+     "Missingness",
+     "Privacy",
+     "Model decay"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The most important step in a big data project is:",
+    "opts": [
+     "Choosing a software tool",
+     "Defining the question and the decision attached to it",
+     "Collecting as much data as possible",
+     "Building a neural network"
+    ],
+    "a": 1,
+    "why": "Without a decision question the analysis has no value."
+   },
+   {
+    "q": "Most of the project's time usually goes to:",
+    "opts": [
+     "Modelling",
+     "Cleaning and checking quality",
+     "Presenting results",
+     "Writing the report"
+    ],
+    "a": 1,
+    "why": "Data quality consumes most of the time."
+   },
+   {
+    "q": "Doubling the sample size:",
+    "opts": [
+     "Cures selection bias",
+     "Does not cure a design bias",
+     "Removes the need to clean",
+     "Always raises accuracy"
+    ],
+    "a": 1,
+    "why": "Size does not fix design."
+   },
+   {
+    "q": "Analysing only listed firms and ignoring failed ones is an example of:",
+    "opts": [
+     "Survivorship bias",
+     "Data leakage",
+     "Spurious correlation",
+     "Measurement error"
+    ],
+    "a": 0,
+    "why": "The sample excluded the failures."
+   },
+   {
+    "q": "Extreme values are:",
+    "opts": [
+     "Deleted at once",
+     "Inspected before deciding",
+     "Always replaced by the mean",
+     "Ignored"
+    ],
+    "a": 1,
+    "why": "They may be real information."
+   },
+   {
+    "q": "The pattern of missing values:",
+    "opts": [
+     "Does not matter",
+     "Matters more than the rate",
+     "Is ignored if the rate is small",
+     "Is always handled by deletion"
+    ],
+    "a": 1,
+    "why": "Concentration in one category deletes the whole category."
+   },
+   {
+    "q": "Model decay means:",
+    "opts": [
+     "A coding error",
+     "Performance falling as the relation shifts in the market",
+     "More data",
+     "A change in measures"
+    ],
+    "a": 1,
+    "why": "It requires periodic monitoring."
+   },
+   {
+    "q": "Alternative data is used:",
+    "opts": [
+     "Instead of verification",
+     "As additional information alongside verification",
+     "Instead of financial statements",
+     "With no limits"
+    ],
+    "a": 1,
+    "why": "It complements information and does not replace verification."
+   }
+  ]
+ }
+}
