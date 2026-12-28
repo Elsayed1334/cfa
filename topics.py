@@ -149,7 +149,8 @@ PARTS = [
      ('cf2-44','دليل المعيار الأول: المهنية','Guidance for Standard I: professionalism'),
      ('cf2-45','دليل المعيار الثاني: سلامة أسواق المال','Guidance for Standard II: integrity of capital markets'),
      ('cf2-46','دليل المعيار الثالث: الواجبات تجاه العملاء','Guidance for Standard III: duties to clients'),
-     ('cf2-47','دليل المعيار الرابع: الواجبات تجاه صاحب العمل','Guidance for Standard IV: duties to employers')
+     ('cf2-47','دليل المعيار الرابع: الواجبات تجاه صاحب العمل','Guidance for Standard IV: duties to employers'),
+     ('cf2-48','دليل المعيار الخامس: التحليل والتوصيات','Guidance for Standard V: investment analysis, recommendations and actions')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
