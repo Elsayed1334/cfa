@@ -1,0 +1,633 @@
+{
+ "slug": "cf4-18",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القيمة النهائية تمثل معظم قيمة أي شركة في التقييم، لأن التدفقات بعد سنة الخامسة لا تنتهي. وهي أيضًا أكثر موضع يُخطئ فيه المبتدئ لأنه يكتب رقمًا بلا أساس."
+    },
+    {
+     "type": "table",
+     "title": "طريقتان",
+     "head": [
+      "الطريقة",
+      "الأساس"
+     ],
+     "rows": [
+      [
+       "نمو دائم",
+       "تدفق ÷ (معدل الخصم − النمو)"
+      ],
+      [
+       "مضاعف خروج",
+       "تدفق × مضاعف سوقي"
+      ],
+      [
+       "الفرق",
+       "الأولى تعتمد على النمو والثانية على السوق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: النمو الدائم لا يتجاوز نمو الاقتصاد على المدى الطويل. من يفترض ٦٪ دائمًا يفترض شركة تكبر أسرع من اقتصادها إلى الأبد، وهذا مستحيل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The terminal value carries most of any company's value in a valuation, because cash flows after year five do not stop. It is also where beginners err most, by typing a number with no basis."
+    },
+    {
+     "type": "table",
+     "title": "Two methods",
+     "head": [
+      "Method",
+      "Basis"
+     ],
+     "rows": [
+      [
+       "Perpetual growth",
+       "Flow / (discount rate - growth)"
+      ],
+      [
+       "Exit multiple",
+       "Flow x a market multiple"
+      ],
+      [
+       "The difference",
+       "The first rests on growth, the second on the market"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: perpetual growth does not exceed long-run economic growth. Assuming 6% for ever assumes a company outgrowing its economy indefinitely, which is impossible."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الخصم يعني سحب كل تدفق إلى اليوم بمعامله: ١ ÷ (١ + المعدل)^عدد السنوات. والتاريخ الذي تخصم عنده يحدد النتيجة، ولهذا يُستخدم منتصف السنة في التدفقات المنتظمة."
+    },
+    {
+     "type": "table",
+     "title": "قواعد الخصم",
+     "head": [
+      "القاعدة",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "معامل السنة n",
+       "١ ÷ (١+WACC)^n"
+      ],
+      [
+       "منتصف السنة",
+       "معامل أقصر بنصف سنة"
+      ],
+      [
+       "القيمة النهائية",
+       "تُخصم بعدد سنوات كامل"
+      ],
+      [
+       "النقد الزائد",
+       "يُضاف بعد الخصم"
+      ],
+      [
+       "الديون",
+       "تُطرح للوصول لقيمة الحقوق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ومن القيمة النهائية إلى قيمة الحقوق: تُخصم الديون وتُضاف النقدية، ثم تُقسم على عدد الأسهم. الخطأ في هذه الخطوة الأخيرة يغيّر السعر للسهم بلا أن يغيّر قيمة المنشأة."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل تُستخدم الطريقتان معًا؟ نعم كاختبار: إن اختلفتا كثيرًا فالنمو المفترض أو المضاعف غير معقول، والمراجعة واجبة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Discounting means pulling each flow back to today with its factor: 1 / (1 + rate)^n. The date at which you discount sets the result, which is why mid-year is used for flows received through the year."
+    },
+    {
+     "type": "table",
+     "title": "Discounting rules",
+     "head": [
+      "Rule",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "The factor for year n",
+       "1 / (1 + WACC)^n"
+      ],
+      [
+       "Mid-year",
+       "A factor half a year shorter"
+      ],
+      [
+       "The terminal value",
+       "Discounted by the full number of years"
+      ],
+      [
+       "Excess cash",
+       "Added after discounting"
+      ],
+      [
+       "Debt",
+       "Deducted to reach the equity value"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "From the terminal value to the equity value: deduct debt, add cash, then divide by the share count. An error in that last step changes the price per share without changing the enterprise value."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: are both methods used together? Yes, as a cross-check: if they diverge widely, the assumed growth or the multiple is unreasonable and a review is required."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تدفق السنة الخامسة ١٬٠٠٠٬٠٠٠، نمو دائم ٢٫٥٪، ومعدل خصم ١١٫٨٧٪ (WACC من البند السابق)."
+    },
+    {
+     "type": "calc",
+     "title": "القيمة النهائية",
+     "lines": [
+      [
+       "تدفق السنة السادسة = ١٬٠٠٠٬٠٠٠ × ١٫٠٢٥",
+       "١٬٠٢٥٬٠٠٠"
+      ],
+      [
+       "المقام = ١١٫٨٧٪ − ٢٫٥٪",
+       "٩٫٣٧٪"
+      ],
+      [
+       "القيمة النهائية = ١٬٠٢٥٬٠٠٠ ÷ ٠٫٠٩٣٧",
+       "١٠٬٩٣٩٬١٦٨"
+      ],
+      [
+       "مضاعف ضمني على تدفق السنة الخامسة",
+       "١٠٫٩ مرة"
+      ],
+      [
+       "الاختبار",
+       "هل المضاعف معقول لقطاع الشركة؟"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الخصم",
+     "lines": [
+      [
+       "معامل ٥ سنوات = ١ ÷ ١٫١١٨٧^٥",
+       "٠٫٥٧٠٧"
+      ],
+      [
+       "القيمة الحالية للقيمة النهائية",
+       "٦٬٢٤٣٬٠٠٠ تقريبًا"
+      ],
+      [
+       "+ التدفقات من سنة ١ إلى ٥ (مفترضة ٤٬٠٠٠٬٠٠٠)",
+       "٤٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "قيمة المنشأة",
+       "١٠٬٢٤٣٬٠٠٠"
+      ],
+      [
+       "− الدين ٣٬٠٠٠٬٠٠٠ + النقد ٦٢٥٬٠٠٠",
+       "قيمة الحقوق ٧٬٨٦٨٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ٦١٪ من قيمة المنشأة جاءت من القيمة النهائية. هذا طبيعي في التقييم بالخصم، لكنه يعني أن افتراض النمو هو أهم افتراض في النموذج كله."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Year five flow of 1,000,000, perpetual growth of 2.5%, and a discount rate of 11.87% (the WACC from the previous item)."
+    },
+    {
+     "type": "calc",
+     "title": "The terminal value",
+     "lines": [
+      [
+       "Year six flow = 1,000,000 x 1.025",
+       "1,025,000"
+      ],
+      [
+       "The denominator = 11.87% - 2.5%",
+       "9.37%"
+      ],
+      [
+       "Terminal value = 1,025,000 / 0.0937",
+       "10,939,168"
+      ],
+      [
+       "The implied multiple on year five flow",
+       "10.9 times"
+      ],
+      [
+       "The test",
+       "Is that multiple reasonable for the sector?"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Discounting",
+     "lines": [
+      [
+       "Five-year factor = 1 / 1.1187^5",
+       "0.5707"
+      ],
+      [
+       "Present value of the terminal value",
+       "about 6,243,000"
+      ],
+      [
+       "+ Flows for years 1 to 5 (assumed 4,000,000)",
+       "4,000,000"
+      ],
+      [
+       "Enterprise value",
+       "10,243,000"
+      ],
+      [
+       "- Debt of 3,000,000 + cash of 625,000",
+       "Equity value 7,868,000"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 61% of the enterprise value came from the terminal value. That is normal in a discounted valuation, but it means the growth assumption is the most important assumption in the whole model."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "نمو دائم أعلى من الاقتصاد",
+       "لا يتجاوزه"
+      ],
+      [
+       "خصم القيمة النهائية بعدد سنوات أقل",
+       "بعدد سنوات كامل"
+      ],
+      [
+       "نسيان طرح الدين",
+       "قيمة الحقوق بعد الطرح"
+      ],
+      [
+       "مضاعف خروج بلا اختبار",
+       "يُختبر بالقطاع"
+      ],
+      [
+       "طريقة واحدة",
+       "طريقتان للتحقق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ أن القيمة النهائية ليست ملحقًا، بل الجزء الأكبر. ومن يكتبها بلا اختبار يبني ٦٠٪ من تقييمه على رقم لم يفكر فيه."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "Perpetual growth above the economy",
+       "It does not exceed it"
+      ],
+      [
+       "Discounting the terminal value over fewer years",
+       "Over the full number of years"
+      ],
+      [
+       "Forgetting to deduct debt",
+       "Equity value after the deduction"
+      ],
+      [
+       "An exit multiple with no test",
+       "Test it against the sector"
+      ],
+      [
+       "One method only",
+       "Two for a cross-check"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember that the terminal value is not an appendix but the larger part. Whoever types it without a test builds 60% of the valuation on a number they never thought about."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "القيمة النهائية ومعاملات الخصم",
+  "sub": "النمو الدائم ومضاعف الخروج، والخصم، ومن قيمة المنشأة إلى قيمة الحقوق",
+  "tree": [
+   {
+    "t": "الطرق",
+    "kids": [
+     "نمو دائم",
+     "مضاعف خروج"
+    ]
+   },
+   {
+    "t": "الخصم",
+    "kids": [
+     "معامل",
+     "منتصف السنة",
+     "سنوات كاملة"
+    ]
+   },
+   {
+    "t": "الجسر",
+    "kids": [
+     "دين",
+     "نقد",
+     "سعر السهم"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "القيمة النهائية تمثل:",
+    "opts": [
+     "معظم قيمة الشركة",
+     "جزءًا صغيرًا",
+     "لا قيمة",
+     "الدين"
+    ],
+    "a": 0,
+    "why": "التدفقات لا تنتهي."
+   },
+   {
+    "q": "١٬٠٠٠٬٠٠٠ × ١٫٠٢٥ يساوي:",
+    "opts": [
+     "١٬٠٢٥٬٠٠٠",
+     "١٬٠٥٠٬٠٠٠",
+     "٩٧٥٬٠٠٠",
+     "١٬٢٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "تدفق السنة السادسة."
+   },
+   {
+    "q": "١١٫٨٧٪ − ٢٫٥٪ يساوي:",
+    "opts": [
+     "٩٫٣٧٪",
+     "١٤٫٣٧٪",
+     "٩٫٨٧٪",
+     "٢٫٥٪"
+    ],
+    "a": 0,
+    "why": "المقام."
+   },
+   {
+    "q": "١٬٠٢٥٬٠٠٠ ÷ ٠٫٠٩٣٧ يساوي تقريبًا:",
+    "opts": [
+     "١٠٬٩٣٩٬٠٠٠",
+     "١٬٠٩٣٬٩٠٠",
+     "٦٬٢٤٣٬٠٠٠",
+     "٩٬٣٧٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "القيمة النهائية."
+   },
+   {
+    "q": "النمو الدائم يجب ألا يتجاوز:",
+    "opts": [
+     "نمو الاقتصاد طويل الأجل",
+     "التضخم فقط",
+     "الفائدة",
+     "مضاعف السوق"
+    ],
+    "a": 0,
+    "why": "قيد منطقي."
+   },
+   {
+    "q": "قيمة الحقوق = قيمة المنشأة:",
+    "opts": [
+     "− الدين + النقد",
+     "+ الدين − النقد",
+     "بلا تعديل",
+     "÷ الأسهم"
+    ],
+    "a": 0,
+    "why": "الجسر."
+   },
+   {
+    "q": "معامل الخصم لخمس سنوات = ١ ÷ ١٫١١٨٧^٥ يساوي تقريبًا:",
+    "opts": [
+     "٠٫٥٧",
+     "٠٫٨٨",
+     "١٫٧٥",
+     "٠٫٤٠"
+    ],
+    "a": 0,
+    "why": "معامل الخصم."
+   },
+   {
+    "q": "استخدام طريقتين للقيمة النهائية:",
+    "opts": [
+     "اختبار للاتساق",
+     "خطأ",
+     "تكرار",
+     "ممنوع"
+    ],
+    "a": 0,
+    "why": "التحقق المتبادل."
+   }
+  ]
+ },
+ "en": {
+  "title": "Terminal value and discounting",
+  "sub": "Perpetual growth and the exit multiple, discounting, and from enterprise to equity value",
+  "tree": [
+   {
+    "t": "Methods",
+    "kids": [
+     "Perpetual growth",
+     "Exit multiple"
+    ]
+   },
+   {
+    "t": "Discounting",
+    "kids": [
+     "Factor",
+     "Mid-year",
+     "Full years"
+    ]
+   },
+   {
+    "t": "The bridge",
+    "kids": [
+     "Debt",
+     "Cash",
+     "Share price"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The terminal value represents:",
+    "opts": [
+     "Most of the company's value",
+     "A small part",
+     "No value",
+     "The debt"
+    ],
+    "a": 0,
+    "why": "Flows do not stop."
+   },
+   {
+    "q": "1,000,000 x 1.025 equals:",
+    "opts": [
+     "1,025,000",
+     "1,050,000",
+     "975,000",
+     "1,250,000"
+    ],
+    "a": 0,
+    "why": "The year six flow."
+   },
+   {
+    "q": "11.87% - 2.5% equals:",
+    "opts": [
+     "9.37%",
+     "14.37%",
+     "9.87%",
+     "2.5%"
+    ],
+    "a": 0,
+    "why": "The denominator."
+   },
+   {
+    "q": "1,025,000 / 0.0937 is approximately:",
+    "opts": [
+     "10,939,000",
+     "1,093,900",
+     "6,243,000",
+     "9,370,000"
+    ],
+    "a": 0,
+    "why": "The terminal value."
+   },
+   {
+    "q": "Perpetual growth must not exceed:",
+    "opts": [
+     "Long-run economic growth",
+     "Inflation only",
+     "Interest",
+     "The market multiple"
+    ],
+    "a": 0,
+    "why": "A logical constraint."
+   },
+   {
+    "q": "Equity value = enterprise value:",
+    "opts": [
+     "- Debt + cash",
+     "+ Debt - cash",
+     "Unchanged",
+     "/ Shares"
+    ],
+    "a": 0,
+    "why": "The bridge."
+   },
+   {
+    "q": "The five-year factor 1 / 1.1187^5 is approximately:",
+    "opts": [
+     "0.57",
+     "0.88",
+     "1.75",
+     "0.40"
+    ],
+    "a": 0,
+    "why": "The discount factor."
+   },
+   {
+    "q": "Using two methods for the terminal value is:",
+    "opts": [
+     "A consistency check",
+     "An error",
+     "Duplication",
+     "Prohibited"
+    ],
+    "a": 0,
+    "why": "A cross-check."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — القيمة النهائية ومعاملات الخصم. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - terminal value and discounting. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}

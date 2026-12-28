@@ -1,0 +1,629 @@
+{
+ "slug": "cf4-16",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السيناريو ليس تخمينًا، بل مجموعة افتراضات متسقة تُختبر معًا. والحساسية سؤال مختلف: ماذا يحدث للنتيجة إذا تحرك افتراض واحد بنسبة محددة؟"
+    },
+    {
+     "type": "table",
+     "title": "أداتان مختلفتان",
+     "head": [
+      "الأداة",
+      "السؤال"
+     ],
+     "rows": [
+      [
+       "سيناريو",
+       "ماذا لو تغيرت الدنيا كلها في اتجاه واحد؟"
+      ],
+      [
+       "حساسية",
+       "ماذا لو تحرك افتراض واحد؟"
+      ],
+      [
+       "نقطة التعادل",
+       "عند أي حجم لا ربح ولا خسارة؟"
+      ],
+      [
+       "التورنادو",
+       "أي افتراض يحرك النتيجة أكثر؟"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: السيناريو المتسق هو الذي تتحرك فيه الافتراضات معًا بمنطق: انخفاض السعر مع انخفاض الحجم، وارتفاع التكلفة مع ارتفاع التضخم. من يحرك افتراضًا واحدًا يسميه حساسية لا سيناريو."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A scenario is not a guess but a consistent set of assumptions tested together. Sensitivity is a different question: what happens to the result if one assumption moves by a defined amount?"
+    },
+    {
+     "type": "table",
+     "title": "Two different tools",
+     "head": [
+      "Tool",
+      "The question"
+     ],
+     "rows": [
+      [
+       "Scenario",
+       "What if the world moves together in one direction?"
+      ],
+      [
+       "Sensitivity",
+       "What if one assumption moves?"
+      ],
+      [
+       "Break-even",
+       "At what volume is there neither profit nor loss?"
+      ],
+      [
+       "Tornado",
+       "Which assumption moves the result most?"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: a consistent scenario moves assumptions together with logic: a lower price with lower volume, a higher cost with higher inflation. Moving one assumption is sensitivity, not a scenario."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مفتاح السيناريو في صفحة الافتراضات يجعل التبديل بنقرة واحدة. والأهم أن كل سيناريو يحمل سببًا: ما الذي يجعل هذا السيناريو معقولًا؟"
+    },
+    {
+     "type": "table",
+     "title": "ثلاثة سيناريوهات نموذجية",
+     "head": [
+      "السيناريو",
+      "الافتراضات"
+     ],
+     "rows": [
+      [
+       "أساسي",
+       "نمو معتدل وهوامش مستقرة"
+      ],
+      [
+       "متحفظ",
+       "نمو أقل وهامش أدنى"
+      ],
+      [
+       "متفائل",
+       "نمو أعلى مع استثمار إضافي"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ونقطة التعادل تُحسب من هامش المساهمة: التكاليف الثابتة ÷ (١ − نسبة التكلفة المتغيرة). وهي أول رقم يجب أن يعرفه أي قارئ للنموذج."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل تحليل الحساسية يعني إعادة بناء النموذج؟ لا، بل جدول بمدخلين يعطي النتيجة عند تقاطعهما، ويُبنى مرة واحدة ويُقرأ دائمًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A scenario switch on the assumptions sheet makes the change one click away. More importantly, every scenario carries a reason: what makes this scenario reasonable?"
+    },
+    {
+     "type": "table",
+     "title": "Three typical scenarios",
+     "head": [
+      "Scenario",
+      "Assumptions"
+     ],
+     "rows": [
+      [
+       "Base",
+       "Moderate growth and stable margins"
+      ],
+      [
+       "Conservative",
+       "Lower growth and a lower margin"
+      ],
+      [
+       "Optimistic",
+       "Higher growth with added investment"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Break-even comes from the contribution margin: fixed costs / (1 - the variable cost ratio). It is the first number any reader of the model should know."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: does sensitivity mean rebuilding the model? No; a two-input table gives the result at their intersection, built once and read thereafter."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأساس: إيراد ١٠٬٠٠٠٬٠٠٠، تكلفة متغيرة ٦٠٪، تكاليف ثابتة ٢٬٢٠٠٬٠٠٠، EBITDA ٢٬٠٠٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "حساسية السعر −١٠٪",
+     "lines": [
+      [
+       "الإيراد الجديد",
+       "٩٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "التكلفة المتغيرة ٦٠٪",
+       "(٥٬٤٠٠٬٠٠٠)"
+      ],
+      [
+       "التكاليف الثابتة",
+       "(٢٬٢٠٠٬٠٠٠)"
+      ],
+      [
+       "EBITDA",
+       "١٬٤٠٠٬٠٠٠"
+      ],
+      [
+       "التغير",
+       "−٦٠٠٬٠٠٠ أي −٣٠٪"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "نقطة التعادل",
+     "lines": [
+      [
+       "هامش المساهمة = ١ − ٦٠٪",
+       "٤٠٪"
+      ],
+      [
+       "نقطة التعادل = ٢٬٢٠٠٬٠٠٠ ÷ ٠٫٤",
+       "٥٬٥٠٠٬٠٠٠ إيرادًا"
+      ],
+      [
+       "أي ٥٥٪ من الإيراد الحالي",
+       "هامش أمان ٤٥٪"
+      ],
+      [
+       "معنى ذلك",
+       "انخفاض الإيراد ٤٥٪ يصل بالربح إلى الصفر"
+      ],
+      [
+       "الاستخدام",
+       "حد أدنى للتحذير المبكر"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: انخفاض السعر ١٠٪ خفض EBITDA ٣٠٪، والهامش الآمن ٤٥٪. الرقمان معًا يحددان مقدار الخطر الذي يتحمله النموذج قبل أن يصبح خسارة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The base: revenue 10,000,000, variable cost 60%, fixed costs 2,200,000, EBITDA 2,000,000."
+    },
+    {
+     "type": "calc",
+     "title": "A price sensitivity of -10%",
+     "lines": [
+      [
+       "The new revenue",
+       "9,000,000"
+      ],
+      [
+       "Variable cost at 60%",
+       "(5,400,000)"
+      ],
+      [
+       "Fixed costs",
+       "(2,200,000)"
+      ],
+      [
+       "EBITDA",
+       "1,400,000"
+      ],
+      [
+       "The change",
+       "-600,000, which is -30%"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Break-even",
+     "lines": [
+      [
+       "Contribution margin = 1 - 60%",
+       "40%"
+      ],
+      [
+       "Break-even = 2,200,000 / 0.4",
+       "5,500,000 of revenue"
+      ],
+      [
+       "That is 55% of current revenue",
+       "A margin of safety of 45%"
+      ],
+      [
+       "What it means",
+       "A 45% fall in revenue takes profit to zero"
+      ],
+      [
+       "Its use",
+       "An early warning threshold"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: a 10% price cut reduced EBITDA by 30%, and the safety margin is 45%. Together the two numbers define how much risk the model carries before it becomes a loss."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "سيناريو بافتراض واحد",
+       "حساسية لا سيناريو"
+      ],
+      [
+       "افتراضات متعارضة",
+       "حركة متسقة"
+      ],
+      [
+       "حساسية بلا نقطة تعادل",
+       "الاثنان معًا"
+      ],
+      [
+       "سيناريو بلا سبب",
+       "سبب معقول"
+      ],
+      [
+       "إعادة بناء النموذج لكل حالة",
+       "مفتاح وجدول حساسية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ أن قيمة التحليل ليست في الرقم المتوقع، بل في معرفة ما يحرك النتيجة: أي افتراض يغيّرها ١٠٪ وأيها لا يحركها إلا ١٪."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "A scenario with one assumption",
+       "That is sensitivity, not a scenario"
+      ],
+      [
+       "Contradictory assumptions",
+       "A consistent movement"
+      ],
+      [
+       "Sensitivity with no break-even",
+       "Both together"
+      ],
+      [
+       "A scenario with no reason",
+       "A reasonable cause"
+      ],
+      [
+       "Rebuilding the model per case",
+       "A switch and a sensitivity table"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember that the value of the analysis is not the expected number but knowing what moves the result: which assumption changes it by 10% and which barely moves it by 1%."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "مفتاح السيناريو وتحليل الحساسية",
+  "sub": "الفرق بين السيناريو والحساسية، ونقطة التعادل، وهامش الأمان",
+  "tree": [
+   {
+    "t": "الأدوات",
+    "kids": [
+     "سيناريو",
+     "حساسية",
+     "تعادل",
+     "تورنادو"
+    ]
+   },
+   {
+    "t": "السيناريو",
+    "kids": [
+     "أساسي",
+     "متحفظ",
+     "متفائل"
+    ]
+   },
+   {
+    "t": "التعادل",
+    "kids": [
+     "هامش مساهمة",
+     "نقطة",
+     "هامش أمان"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "السيناريو يعني:",
+    "opts": [
+     "مجموعة افتراضات متسقة تتحرك معًا",
+     "افتراضًا واحدًا",
+     "رقمًا عشوائيًا",
+     "نتيجة نهائية"
+    ],
+    "a": 0,
+    "why": "حركة متسقة."
+   },
+   {
+    "q": "الإيراد ١٠٬٠٠٠٬٠٠٠ بانخفاض سعر ١٠٪ يصبح:",
+    "opts": [
+     "٩٬٠٠٠٬٠٠٠",
+     "١١٬٠٠٠٬٠٠٠",
+     "٨٬٠٠٠٬٠٠٠",
+     "٩٬٥٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "−١٠٪."
+   },
+   {
+    "q": "التكلفة المتغيرة ٦٠٪ من ٩٬٠٠٠٬٠٠٠ تساوي:",
+    "opts": [
+     "٥٬٤٠٠٬٠٠٠",
+     "٦٬٠٠٠٬٠٠٠",
+     "٤٬٥٠٠٬٠٠٠",
+     "٥٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٦٠٪."
+   },
+   {
+    "q": "٩٬٠٠٠٬٠٠٠ − ٥٬٤٠٠٬٠٠٠ − ٢٬٢٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "١٬٤٠٠٬٠٠٠",
+     "٢٬٠٠٠٬٠٠٠",
+     "١٬٨٠٠٬٠٠٠",
+     "٦٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "EBITDA الجديد."
+   },
+   {
+    "q": "نقطة التعادل = ٢٬٢٠٠٬٠٠٠ ÷ ٠٫٤ تساوي:",
+    "opts": [
+     "٥٬٥٠٠٬٠٠٠",
+     "٤٬٤٠٠٬٠٠٠",
+     "٦٬٠٠٠٬٠٠٠",
+     "٢٬٢٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "ثابت ÷ هامش المساهمة."
+   },
+   {
+    "q": "هامش الأمان في المثال:",
+    "opts": [
+     "٤٥٪",
+     "٥٥٪",
+     "٦٠٪",
+     "٤٠٪"
+    ],
+    "a": 0,
+    "why": "١ − ٥٥٪."
+   },
+   {
+    "q": "حساسية بافتراض واحد تُسمى:",
+    "opts": [
+     "حساسية لا سيناريو",
+     "سيناريو",
+     "تعادلًا",
+     "تورنادو"
+    ],
+    "a": 0,
+    "why": "تمييز المصطلح."
+   },
+   {
+    "q": "جدول الحساسية يُبنى:",
+    "opts": [
+     "مرة ويُقرأ دائمًا",
+     "كل مرة من جديد",
+     "بلا نموذج",
+     "باليد فقط"
+    ],
+    "a": 0,
+    "why": "أداة قابلة لإعادة الاستخدام."
+   }
+  ]
+ },
+ "en": {
+  "title": "Scenario switch and sensitivity analysis",
+  "sub": "The difference between scenario and sensitivity, break-even, and the margin of safety",
+  "tree": [
+   {
+    "t": "Tools",
+    "kids": [
+     "Scenario",
+     "Sensitivity",
+     "Break-even",
+     "Tornado"
+    ]
+   },
+   {
+    "t": "The scenario",
+    "kids": [
+     "Base",
+     "Conservative",
+     "Optimistic"
+    ]
+   },
+   {
+    "t": "Break-even",
+    "kids": [
+     "Contribution",
+     "The point",
+     "Safety margin"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A scenario means:",
+    "opts": [
+     "A consistent set of assumptions moving together",
+     "One assumption",
+     "A random number",
+     "A final result"
+    ],
+    "a": 0,
+    "why": "A consistent movement."
+   },
+   {
+    "q": "Revenue of 10,000,000 with a 10% price cut becomes:",
+    "opts": [
+     "9,000,000",
+     "11,000,000",
+     "8,000,000",
+     "9,500,000"
+    ],
+    "a": 0,
+    "why": "-10%."
+   },
+   {
+    "q": "Variable cost at 60% of 9,000,000 is:",
+    "opts": [
+     "5,400,000",
+     "6,000,000",
+     "4,500,000",
+     "5,000,000"
+    ],
+    "a": 0,
+    "why": "60%."
+   },
+   {
+    "q": "9,000,000 - 5,400,000 - 2,200,000 equals:",
+    "opts": [
+     "1,400,000",
+     "2,000,000",
+     "1,800,000",
+     "600,000"
+    ],
+    "a": 0,
+    "why": "The new EBITDA."
+   },
+   {
+    "q": "Break-even = 2,200,000 / 0.4 equals:",
+    "opts": [
+     "5,500,000",
+     "4,400,000",
+     "6,000,000",
+     "2,200,000"
+    ],
+    "a": 0,
+    "why": "Fixed / contribution margin."
+   },
+   {
+    "q": "The margin of safety in the example is:",
+    "opts": [
+     "45%",
+     "55%",
+     "60%",
+     "40%"
+    ],
+    "a": 0,
+    "why": "1 - 55%."
+   },
+   {
+    "q": "Sensitivity on one assumption is called:",
+    "opts": [
+     "Sensitivity, not a scenario",
+     "A scenario",
+     "Break-even",
+     "Tornado"
+    ],
+    "a": 0,
+    "why": "The terminology."
+   },
+   {
+    "q": "A sensitivity table is built:",
+    "opts": [
+     "Once and read thereafter",
+     "Anew each time",
+     "Without a model",
+     "By hand only"
+    ],
+    "a": 0,
+    "why": "A reusable tool."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — مفتاح السيناريو وتحليل الحساسية. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - scenario switch and sensitivity analysis. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}

@@ -1,0 +1,649 @@
+{
+ "slug": "cf4-17",
+ "crumb_ar": "مسار FMVA · النمذجة المالية",
+ "crumb_en": "FMVA path · Financial modeling",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القواعد",
+   "The rules"
+  ],
+  [
+   "مثال تطبيقي",
+   "Applied example"
+  ],
+  [
+   "أخطاء شائعة",
+   "Common mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقييم يقوم على رقمين: تدفق نقدي حر ومعدل خصم. الأول يقيس ما تولده الشركة بعد كل ما تحتاجه لتعيش وتنمو، والثاني يقيس تكلفة الأموال التي مولتها."
+    },
+    {
+     "type": "table",
+     "title": "معدلان وتدفقان",
+     "head": [
+      "المصطلح",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "FCFF",
+       "تدفق حر للمنشأة قبل خدمة الدين"
+      ],
+      [
+       "FCFE",
+       "تدفق حر للمساهمين بعد خدمة الدين"
+      ],
+      [
+       "WACC",
+       "متوسط مرجح لتكلفة الدين والحقوق"
+      ],
+      [
+       "Ke",
+       "تكلفة حقوق الملكية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا تخصم FCFF بـKe ولا FCFE بـWACC. الخلط بين التدفق ومعدل الخصم هو أكثر خطأ يغيّر نتيجة التقييم بلا أن يُلاحظ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Valuation rests on two numbers: a free cash flow and a discount rate. The first measures what the company generates after everything it needs to survive and grow, and the second measures the cost of the money that funded it."
+    },
+    {
+     "type": "table",
+     "title": "Two rates and two flows",
+     "head": [
+      "Term",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "FCFF",
+       "Free cash flow to the firm before debt service"
+      ],
+      [
+       "FCFE",
+       "Free cash flow to equity after debt service"
+      ],
+      [
+       "WACC",
+       "The weighted average cost of debt and equity"
+      ],
+      [
+       "Ke",
+       "The cost of equity"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: never discount FCFF at Ke or FCFE at WACC. Mixing the flow with the rate is the error that changes a valuation result without being noticed."
+    }
+   ]
+  },
+  {
+   "h_ar": "القواعد",
+   "h_en": "The rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "FCFF = EBIT × (١ − الضريبة) + الإهلاك − الإنفاق الرأسمالي − التغير في رأس المال العامل. وWACC يُرجّح بحصة كل مصدر من رأس المال بعد أثر الضريبة على الدين."
+    },
+    {
+     "type": "table",
+     "title": "الحسابات",
+     "head": [
+      "المقياس",
+      "المعادلة"
+     ],
+     "rows": [
+      [
+       "WACC",
+       "(E÷V)×Ke + (D÷V)×Kd×(١−t)"
+      ],
+      [
+       "FCFF",
+       "EBIT(١−t) + D&A − Capex − ΔNWC"
+      ],
+      [
+       "تكلفة الدين بعد الضريبة",
+       "Kd × (١−t)"
+      ],
+      [
+       "الأوزان",
+       "بالتكلفة السوقية لا الدفترية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والأوزان تُؤخذ من القيم السوقية لأنها تعكس التمويل الفعلي اليوم. والأوزان الدفترية القديمة تشوه المعدل وتُخفي تغير الهيكل."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: لماذا يُخصم الدين بعد الضريبة؟ لأن الفائدة مصروف يخفض الضريبة، فتكلفته الحقيقية أقل من سعره المعلن."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "FCFF = EBIT x (1 - tax) + depreciation - capital expenditure - the change in working capital. WACC weights each source of capital by its share after the tax effect on debt."
+    },
+    {
+     "type": "table",
+     "title": "The computations",
+     "head": [
+      "Measure",
+      "Formula"
+     ],
+     "rows": [
+      [
+       "WACC",
+       "(E/V) x Ke + (D/V) x Kd x (1 - t)"
+      ],
+      [
+       "FCFF",
+       "EBIT(1 - t) + D&A - Capex - change in NWC"
+      ],
+      [
+       "After-tax cost of debt",
+       "Kd x (1 - t)"
+      ],
+      [
+       "The weights",
+       "At market value, not book value"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Weights come from market values because they reflect the funding in place today. Old book weights distort the rate and hide a change in structure."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: why is debt discounted after tax? Because interest is an expense that reduces tax, so its real cost is below its stated price."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال تطبيقي",
+   "h_en": "An applied example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قيمة حقوق الملكية السوقية ٨٬٠٠٠٬٠٠٠، الدين ٣٬٠٠٠٬٠٠٠، تكلفة الحقوق ١٤٪، تكلفة الدين ٨٪، الضريبة ٢٢٫٥٪."
+    },
+    {
+     "type": "calc",
+     "title": "WACC",
+     "lines": [
+      [
+       "وزن الحقوق = ٨ ÷ ١١",
+       "٧٢٫٧٣٪"
+      ],
+      [
+       "وزن الدين = ٣ ÷ ١١",
+       "٢٧٫٢٧٪"
+      ],
+      [
+       "تكلفة الدين بعد الضريبة = ٨٪ × ٠٫٧٧٥",
+       "٦٫٢٪"
+      ],
+      [
+       "٧٢٫٧٣٪ × ١٤٪",
+       "١٠٫١٨٪"
+      ],
+      [
+       "٢٧٫٢٧٪ × ٦٫٢٪",
+       "١٫٦٩٪"
+      ],
+      [
+       "WACC",
+       "١١٫٨٧٪"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وللتدفق الحر: EBIT ١٬٣٠٠٬٠٠٠، إهلاك ٥٠٠٬٠٠٠، إنفاق رأسمالي ١٬٢٠٠٬٠٠٠، تغير رأس المال العامل ١٦٩٬٥٥٩."
+    },
+    {
+     "type": "calc",
+     "title": "FCFF",
+     "lines": [
+      [
+       "EBIT بعد الضريبة = ١٬٣٠٠٬٠٠٠ × ٠٫٧٧٥",
+       "١٬٠٠٧٬٥٠٠"
+      ],
+      [
+       "+ إهلاك",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "− إنفاق رأسمالي",
+       "(١٬٢٠٠٬٠٠٠)"
+      ],
+      [
+       "− تغير رأس المال العامل",
+       "(١٦٩٬٥٥٩)"
+      ],
+      [
+       "FCFF",
+       "١٣٧٬٩٤١"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: FCFF ١٣٧٬٩٤١ فقط لأن الإنفاق الرأسمالي ورأس المال العامل استهلكا معظم التدفق. السنة الأولى في النمو لا تعطي نقدًا، وهذا ليس خطأً بل نتيجة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Market value of equity 8,000,000, debt 3,000,000, cost of equity 14%, cost of debt 8%, and tax 22.5%."
+    },
+    {
+     "type": "calc",
+     "title": "WACC",
+     "lines": [
+      [
+       "Equity weight = 8 / 11",
+       "72.73%"
+      ],
+      [
+       "Debt weight = 3 / 11",
+       "27.27%"
+      ],
+      [
+       "After-tax cost of debt = 8% x 0.775",
+       "6.2%"
+      ],
+      [
+       "72.73% x 14%",
+       "10.18%"
+      ],
+      [
+       "27.27% x 6.2%",
+       "1.69%"
+      ],
+      [
+       "WACC",
+       "11.87%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "And for the free flow: EBIT 1,300,000, depreciation 500,000, capital expenditure 1,200,000, and a working capital change of 169,559."
+    },
+    {
+     "type": "calc",
+     "title": "FCFF",
+     "lines": [
+      [
+       "After-tax EBIT = 1,300,000 x 0.775",
+       "1,007,500"
+      ],
+      [
+       "+ Depreciation",
+       "500,000"
+      ],
+      [
+       "- Capital expenditure",
+       "(1,200,000)"
+      ],
+      [
+       "- The change in working capital",
+       "(169,559)"
+      ],
+      [
+       "FCFF",
+       "137,941"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: FCFF of only 137,941 because capital expenditure and working capital consumed most of the flow. A first growth year produces no cash, which is an outcome rather than an error."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة",
+   "h_en": "Common mistakes",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "FCFF يُخصم بـKe",
+       "بـWACC"
+      ],
+      [
+       "أوزان دفترية",
+       "أوزان سوقية"
+      ],
+      [
+       "الدين بسعره المعلن",
+       "بعد أثر الضريبة"
+      ],
+      [
+       "إغلاف رأس المال العامل",
+       "يُخصم"
+      ],
+      [
+       "الإهلاك يُهمل",
+       "يُضاف لأنه غير نقدي"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ التوافق: تدفق للمنشأة مع معدل للمنشأة، وتدفق للمساهم مع تكلفة الحقوق. التوافق هو ما يجعل النتيجة قابلة للدفاع."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "Discounting FCFF at Ke",
+       "At WACC"
+      ],
+      [
+       "Book weights",
+       "Market weights"
+      ],
+      [
+       "Debt at its stated price",
+       "After the tax effect"
+      ],
+      [
+       "Ignoring working capital",
+       "Deduct it"
+      ],
+      [
+       "Ignoring depreciation",
+       "Add it back as non-cash"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember the matching: a flow to the firm with a rate for the firm, and a flow to equity with the cost of equity. That matching is what makes the result defensible."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التدفق النقدي الحر وتكلفة رأس المال",
+  "sub": "FCFF وFCFE، وحساب WACC، وتوافق التدفق مع المعدل",
+  "tree": [
+   {
+    "t": "التدفقات",
+    "kids": [
+     "FCFF",
+     "FCFE"
+    ]
+   },
+   {
+    "t": "المعدلات",
+    "kids": [
+     "WACC",
+     "Ke",
+     "Kd بعد الضريبة"
+    ]
+   },
+   {
+    "t": "الشروط",
+    "kids": [
+     "أوزان سوقية",
+     "توافق",
+     "ضريبة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "FCFF يُخصم بـ:",
+    "opts": [
+     "WACC",
+     "Ke",
+     "Kd",
+     "لا يُخصم"
+    ],
+    "a": 0,
+    "why": "توافق التدفق والمعدل."
+   },
+   {
+    "q": "وزن الحقوق = ٨ ÷ ١١ يساوي:",
+    "opts": [
+     "٧٢٫٧٣٪",
+     "٢٧٫٢٧٪",
+     "٦٦٫٦٪",
+     "٨٠٪"
+    ],
+    "a": 0,
+    "why": "الحصة السوقية."
+   },
+   {
+    "q": "تكلفة الدين ٨٪ بعد ضريبة ٢٢٫٥٪ تساوي:",
+    "opts": [
+     "٦٫٢٪",
+     "٨٪",
+     "١٫٨٪",
+     "١٠٪"
+    ],
+    "a": 0,
+    "why": "٨ × ٠٫٧٧٥."
+   },
+   {
+    "q": "٧٢٫٧٣٪ × ١٤٪ تساوي:",
+    "opts": [
+     "١٠٫١٨٪",
+     "١٫٦٩٪",
+     "١١٫٨٧٪",
+     "٨٪"
+    ],
+    "a": 0,
+    "why": "مساهمة الحقوق."
+   },
+   {
+    "q": "WACC في المثال:",
+    "opts": [
+     "١١٫٨٧٪",
+     "١٠٫١٨٪",
+     "١٤٪",
+     "٨٪"
+    ],
+    "a": 0,
+    "why": "مجموع المساهمتين."
+   },
+   {
+    "q": "١٬٣٠٠٬٠٠٠ × ٠٫٧٧٥ تساوي:",
+    "opts": [
+     "١٬٠٠٧٬٥٠٠",
+     "١٬٣٠٠٬٠٠٠",
+     "٩٧٥٬٠٠٠",
+     "١٬١٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "EBIT بعد الضريبة."
+   },
+   {
+    "q": "FCFF في المثال:",
+    "opts": [
+     "١٣٧٬٩٤١",
+     "٥٠٠٬٠٠٠",
+     "١٬٢٠٠٬٠٠٠",
+     "١٬٠٠٧٬٥٠٠"
+    ],
+    "a": 0,
+    "why": "بعد الإنفاق ورأس المال العامل."
+   },
+   {
+    "q": "الأوزان في WACC تكون:",
+    "opts": [
+     "سوقية",
+     "دفترية",
+     "تاريخية",
+     "تقديرية"
+    ],
+    "a": 0,
+    "why": "تعكس التمويل الحالي."
+   }
+  ]
+ },
+ "en": {
+  "title": "Free cash flow and the cost of capital",
+  "sub": "FCFF and FCFE, computing WACC, and matching the flow to the rate",
+  "tree": [
+   {
+    "t": "Flows",
+    "kids": [
+     "FCFF",
+     "FCFE"
+    ]
+   },
+   {
+    "t": "Rates",
+    "kids": [
+     "WACC",
+     "Ke",
+     "After-tax Kd"
+    ]
+   },
+   {
+    "t": "Conditions",
+    "kids": [
+     "Market weights",
+     "Matching",
+     "Tax"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "FCFF is discounted at:",
+    "opts": [
+     "WACC",
+     "Ke",
+     "Kd",
+     "Nothing"
+    ],
+    "a": 0,
+    "why": "Flow and rate must match."
+   },
+   {
+    "q": "The equity weight 8 / 11 equals:",
+    "opts": [
+     "72.73%",
+     "27.27%",
+     "66.6%",
+     "80%"
+    ],
+    "a": 0,
+    "why": "The market share."
+   },
+   {
+    "q": "A cost of debt of 8% after a 22.5% tax is:",
+    "opts": [
+     "6.2%",
+     "8%",
+     "1.8%",
+     "10%"
+    ],
+    "a": 0,
+    "why": "8 x 0.775."
+   },
+   {
+    "q": "72.73% x 14% equals:",
+    "opts": [
+     "10.18%",
+     "1.69%",
+     "11.87%",
+     "8%"
+    ],
+    "a": 0,
+    "why": "The equity contribution."
+   },
+   {
+    "q": "WACC in the example is:",
+    "opts": [
+     "11.87%",
+     "10.18%",
+     "14%",
+     "8%"
+    ],
+    "a": 0,
+    "why": "The sum of the two contributions."
+   },
+   {
+    "q": "1,300,000 x 0.775 equals:",
+    "opts": [
+     "1,007,500",
+     "1,300,000",
+     "975,000",
+     "1,100,000"
+    ],
+    "a": 0,
+    "why": "After-tax EBIT."
+   },
+   {
+    "q": "FCFF in the example is:",
+    "opts": [
+     "137,941",
+     "500,000",
+     "1,200,000",
+     "1,007,500"
+    ],
+    "a": 0,
+    "why": "After capex and working capital."
+   },
+   {
+    "q": "The weights in WACC are:",
+    "opts": [
+     "Market values",
+     "Book values",
+     "Historic",
+     "Estimated"
+    ],
+    "a": 0,
+    "why": "They reflect current funding."
+   }
+  ]
+ },
+ "source_ar": "مسار FMVA لشهادة CFI — التدفق النقدي الحر وتكلفة رأس المال. الشرح والأمثلة والأسئلة من تأليفنا، ولا ننقل مواد CFI ولا أسئلتها، ولا ندّعي أننا نمنح شهادة CFI. تفاصيل المسار والرسوم تُقرأ من موقع CFI الرسمي: https://corporatefinanceinstitute.com/",
+ "source_en": "The CFI FMVA path - free cash flow and the cost of capital. Explanations, examples and questions are ours; we reproduce no CFI material or questions and we do not award the CFI certificate. Path details and fees are read from CFI's official site: https://corporatefinanceinstitute.com/"
+}
