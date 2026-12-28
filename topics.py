@@ -123,7 +123,8 @@ PARTS = [
      ('cf2-18','تكلفة رأس المال: موضوعات متقدمة','Cost of capital: advanced topics'),
      ('cf2-19','إعادة هيكلة الشركات','Corporate restructuring'),
      ('cf2-20','تقييم الأسهم: التطبيقات والعمليات','Equity valuation: applications and processes'),
-     ('cf2-21','تقييم الأسهم بخصم التوزيعات','Discounted dividend valuation')
+     ('cf2-21','تقييم الأسهم بخصم التوزيعات','Discounted dividend valuation'),
+     ('cf2-22','تقييم الأسهم بالتدفق النقدي الحر','Free cash flow valuation')
 ]},
    {'k':'D','ar':'تحليل الشركات','en':'Corporate analysis','pct':'—','topics':[
 ]},
