@@ -244,6 +244,166 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "بيان السياسة الاستثمارية يُكتب قبل بناء المحفظة ويُحدَّث سنويًا أو عند تغير جوهري في حياة المستثمر. وما لا يكون مكتوبًا لا يكون مُلزمًا: بند المخاطرة الشفهي يُنسى في أول هبوط."
+    },
+    {
+     "type": "table",
+     "title": "بنود لا يُستغنى عنها",
+     "head": [
+      "البند",
+      "السؤال"
+     ],
+     "rows": [
+      [
+       "العائد المطلوب",
+       "اسمي أم حقيقي؟ ولماذا هذا الرقم"
+      ],
+      [
+       "تحمل المخاطرة",
+       "قدرة ورغبة، وأيهما أقل"
+      ],
+      [
+       "السيولة",
+       "كم يلزم نقدًا وفي أي أفق"
+      ],
+      [
+       "الأفق",
+       "متى يُحتاج المال"
+      ],
+      [
+       "القيود",
+       "قانونية وضريبية وأخلاقية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: عند تعارض القدرة على تحمل المخاطرة مع الرغبة، تُؤخذ الأقل ويُشرح الفرق للمستثمر مكتوبًا. الرغبة وحدها ليست أساسًا للمحفظة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The investment policy statement is written before the portfolio is built and updated yearly or on a material change in the investor's life. What is not written is not binding: a verbal risk statement is forgotten at the first drawdown."
+    },
+    {
+     "type": "table",
+     "title": "Clauses that cannot be dropped",
+     "head": [
+      "Clause",
+      "The question"
+     ],
+     "rows": [
+      [
+       "Required return",
+       "Nominal or real, and why that number"
+      ],
+      [
+       "Risk tolerance",
+       "Ability and willingness, and which is lower"
+      ],
+      [
+       "Liquidity",
+       "How much cash is needed, and by when"
+      ],
+      [
+       "Horizon",
+       "When the money is needed"
+      ],
+      [
+       "Constraints",
+       "Legal, tax and ethical"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: where ability and willingness conflict, the lower is taken and the gap is explained to the investor in writing. Willingness alone is not a basis for a portfolio."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مستثمر عمره ٤٥ سنة، محفظته ١٬٠٠٠٬٠٠٠ جنيه، أفق ٢٠ سنة، عائد مطلوب ٧٪ اسميًا، والتضخم المتوقع ٣٪، ويحتاج ٩٠٬٠٠٠ جنيه سائلة لأي طارئ."
+    },
+    {
+     "type": "calc",
+     "title": "من الهدف إلى التخصيص",
+     "lines": [
+      [
+       "العائد الحقيقي المطلوب = ٧٪ − ٣٪",
+       "٤٪ تقريبًا"
+      ],
+      [
+       "السيولة المطلوبة = ٦ أشهر مصاريف",
+       "٩٠٬٠٠٠ جنيه أي ٩٪ من المحفظة"
+      ],
+      [
+       "التخصيص المقترح بعد السيولة",
+       "٧٠٪ أصول إنتاجية و٣٠٪ دخل ثابت"
+      ],
+      [
+       "أقصى هبوط مقبول مكتوب",
+       "٢٥٪ من قيمة المحفظة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "لو كان التقلب المتوقع للمحفظة ١٢٪ سنويًا، فالهبوط في سنة سيئة (نحو انحرافين) يقارب ٢٤٪، وهو داخل الحد المكتوب ٢٥٪. لو أراد المستثمر عائدًا ٩٪ حقيقيًا لكان عليه رفع المخاطرة فوق الحد، وهنا يُشرح التعارض ويُوثَّق قراره: إما خفض الهدف أو رفع الحد."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: الـIPS يحوّل الرغبات إلى حدود قابلة للقياس، والاختبار هو: هل التخصيص المقترح يبقى داخل الحد في سنة سيئة؟ إن لا، يُعدَّل التخصيص لا الحد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An investor aged 45 with 1,000,000, a 20-year horizon, a required nominal return of 7%, expected inflation of 3%, and a need for 90,000 in liquid cash for emergencies."
+    },
+    {
+     "type": "calc",
+     "title": "From objective to allocation",
+     "lines": [
+      [
+       "Required real return = 7% - 3%",
+       "about 4%"
+      ],
+      [
+       "Liquidity needed = 6 months of expenses",
+       "90,000, or 9% of the portfolio"
+      ],
+      [
+       "Proposed allocation after liquidity",
+       "70% growth assets and 30% fixed income"
+      ],
+      [
+       "Written maximum acceptable drawdown",
+       "25% of portfolio value"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "With expected portfolio volatility of 12% a year, a bad year (about two standard deviations) is close to 24%, inside the written 25% limit. If the investor wanted a 9% real return, risk would have to rise above the limit; the conflict is then explained and the decision documented: either lower the objective or raise the limit."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: the IPS turns wishes into measurable limits, and the test is whether the proposed allocation stays inside the limit in a bad year. If not, the allocation is adjusted, not the limit."
+    }
+   ]
+  },
+  {
    "h_ar": "نقاط للحفظ وأخطاء شائعة",
    "h_en": "Memory points and common mistakes",
    "ar": [

@@ -54,6 +54,158 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التنويع يعمل بالارتباط لا بعدد الأصول: عشرون سهمًا في قطاع واحد مخاطرتها قريبة من سهم واحد. والأثر الحقيقي يظهر عند إضافة أصول منخفضة الارتباط (سندات، أصول حقيقية) لا عند تكرار نفس التعرض."
+    },
+    {
+     "type": "table",
+     "title": "ماذا يفعل الارتباط",
+     "head": [
+      "الارتباط",
+      "أثر التنويع"
+     ],
+     "rows": [
+      [
+       "+١",
+       "لا فائدة: المخاطرة متوسط مرجح"
+      ],
+      [
+       "+٠٫٥",
+       "خفض محدود"
+      ],
+      [
+       "صفر",
+       "خفض واضح"
+      ],
+      [
+       "−١",
+       "إلغاء المخاطرة نظريًا"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: عدد الأصول لا يقيس التنويع. اثنان بارتباط منخفض أفضل من عشرين بارتباط مرتفع. وفي الأزمات ترتفع الارتباطات فتنخفض فائدة التنويع وقت الحاجة إليها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Diversification works through correlation rather than the number of assets: twenty stocks in one sector carry risk close to a single stock. The real effect appears when low-correlation assets are added (bonds, real assets), not when the same exposure is repeated."
+    },
+    {
+     "type": "table",
+     "title": "What correlation does",
+     "head": [
+      "Correlation",
+      "The effect of diversification"
+     ],
+     "rows": [
+      [
+       "+1",
+       "None: risk is the weighted average"
+      ],
+      [
+       "+0.5",
+       "Limited reduction"
+      ],
+      [
+       "Zero",
+       "A clear reduction"
+      ],
+      [
+       "-1",
+       "Risk eliminated in theory"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: counting assets does not measure diversification. Two low-correlation assets beat twenty highly correlated ones. In a crisis correlations rise, so diversification weakens exactly when it is needed."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أصلان: الأول عائده المتوقع ٨٪ وتقلبه ١٥٪، والثاني عائده ٥٪ وتقلبه ٨٪، والارتباط بينهما ٠٫٢. الأوزان ٦٠٪ و٤٠٪."
+    },
+    {
+     "type": "calc",
+     "title": "العائد والمخاطرة",
+     "lines": [
+      [
+       "العائد = ٠٫٦ × ٨٪ + ٠٫٤ × ٥٪",
+       "٦٫٨٪"
+      ],
+      [
+       "التباين = ٠٫٣٦×٢٢٥ + ٠٫١٦×٦٤ + ٢×٠٫٦×٠٫٤×٠٫٢×١٥×٨ (بالنقاط المربعة)",
+       "١٠٥٦٫٤"
+      ],
+      [
+       "الانحراف المعياري = √١٠٥٦٫٤",
+       "١٠٫٢٨٪"
+      ],
+      [
+       "المتوسط المرجح للتقلب = ٠٫٦×١٥ + ٠٫٤×٨",
+       "١٢٫٢٪"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "التنويع خفض التقلب من ١٢٫٢٪ إلى ١٠٫٢٨٪ أي ١٫٩ نقطة، مع بقاء العائد كما هو ٦٫٨٪. ولو كان الارتباط ٠٫٨ بدل ٠٫٢، لصار التقلب نحو ١٢٫٠٪ أي أن الفائدة تكاد تختفي: الارتباط هو ما يحدد قيمة التنويع لا عدد الأصول."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: العائد متوسط مرجح، والمخاطرة ليست كذلك. والحدود الكفؤة تعرض أفضل تبادل ممكن بين الاثنين، وما تحتها اختيار غير كفؤ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Two assets: the first with an expected return of 8% and volatility of 15%, the second 5% and 8%, correlation 0.2. Weights of 60% and 40%."
+    },
+    {
+     "type": "calc",
+     "title": "Return and risk",
+     "lines": [
+      [
+       "Return = 0.6 x 8% + 0.4 x 5%",
+       "6.8%"
+      ],
+      [
+       "Variance = 0.36x225 + 0.16x64 + 2x0.6x0.4x0.2x15x8 (squared points)",
+       "1,056.4"
+      ],
+      [
+       "Standard deviation = root 1,056.4",
+       "10.28%"
+      ],
+      [
+       "Weighted average volatility = 0.6x15 + 0.4x8",
+       "12.2%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Diversification cut volatility from 12.2% to 10.28%, about 1.9 points, with the return unchanged at 6.8%. Had correlation been 0.8 instead of 0.2, volatility would be near 12.0% and the benefit nearly gone: correlation, not the count of assets, sets the value of diversification."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: return is a weighted average and risk is not. The efficient frontier shows the best available trade between the two, and anything below it is an inefficient choice."
+    }
+   ]
+  },
+  {
    "h_ar": "المعادلات",
    "h_en": "Formulas",
    "ar": [

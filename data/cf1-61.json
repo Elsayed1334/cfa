@@ -202,6 +202,166 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قبل شراء عقار أو أصل بنية تحتية يُقاس العائد من مصدره: عائد الإيجار على القيمة السوقية، ثم صافي الدخل بعد المصروفات والتمويل، ثم العائد على حقوق الملكية. والرفع لا يخلق عائدًا، بل يضخّمه في الاتجاهين."
+    },
+    {
+     "type": "table",
+     "title": "ثلاثة عوائد مختلفة",
+     "head": [
+      "المقياس",
+      "المعادلة",
+      "ما يقيسه"
+     ],
+     "rows": [
+      [
+       "عائد الإيجار",
+       "الإيجار ÷ قيمة العقار",
+       "دخل الأصل قبل التمويل"
+      ],
+      [
+       "صافي دخل التشغيل",
+       "الإيجار − المصروفات",
+       "جودة الأصل"
+      ],
+      [
+       "العائد على حقوق الملكية",
+       "صافي الدخل ÷ حقوق الملكية",
+       "أثر الرفع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: العائد على حقوق الملكية المرتفع بسبب الرفع ليس عائدًا أفضل، بل مخاطرة أعلى. يُقرأ مع نسبة الدين إلى قيمة الأصل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Before buying property or infrastructure, the return is measured at its source: the rent yield on market value, then net operating income after expenses and financing, then the return on equity. Leverage creates no return; it magnifies it both ways."
+    },
+    {
+     "type": "table",
+     "title": "Three different returns",
+     "head": [
+      "Measure",
+      "The equation",
+      "What it measures"
+     ],
+     "rows": [
+      [
+       "Rent yield",
+       "Rent / property value",
+       "Asset income before financing"
+      ],
+      [
+       "Net operating income",
+       "Rent - expenses",
+       "The asset's quality"
+      ],
+      [
+       "Return on equity",
+       "Net income / equity",
+       "The effect of leverage"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: a high return on equity produced by leverage is not a better return but a higher risk. It is read alongside the debt-to-value ratio."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عقار قيمته ٨٠٠٬٠٠٠ جنيه يُدرّ إيجارًا سنويًا ٥٦٬٠٠٠ (٧٪). يُمول بـ٦٠٪ دينًا أي ٤٨٠٬٠٠٠ بتكلفة ٦٪ سنويًا."
+    },
+    {
+     "type": "calc",
+     "title": "قبل الرفع وبعده",
+     "lines": [
+      [
+       "عائد الإيجار = ٥٦٬٠٠٠ ÷ ٨٠٠٬٠٠٠",
+       "٧٪"
+      ],
+      [
+       "فائدة الدين = ٤٨٠٬٠٠٠ × ٦٪",
+       "٢٨٬٨٠٠"
+      ],
+      [
+       "صافي الدخل = ٥٦٬٠٠٠ − ٢٨٬٨٠٠",
+       "٢٧٬٢٠٠"
+      ],
+      [
+       "حقوق الملكية = ٨٠٠٬٠٠٠ − ٤٨٠٬٠٠٠",
+       "٣٢٠٬٠٠٠"
+      ],
+      [
+       "العائد على الحقوق = ٢٧٬٢٠٠ ÷ ٣٢٠٬٠٠٠",
+       "٨٫٥٪"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الرفع رفع العائد من ٧٪ إلى ٨٫٥٪. لكن لو هبطت قيمة العقار ١٠٪ إلى ٧٢٠٬٠٠٠، فحقوق الملكية تصبح ٢٤٠٬٠٠٠ أي خسارة ٨٠٬٠٠٠ = ٢٥٪ من حقوق الملكية مقابل هبوط ١٠٪ في الأصل. هذا هو معنى أن الرفع يضخّم في الاتجاهين."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: ٨٫٥٪ عائدًا مقابل ٢٥٪ خسارة محتملة عند هبوط ١٠٪. والسلعة تختلف: لا إيجار ولا دخل، وتكلفة الحمل تُخصم من العائد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A property worth 800,000 generating 56,000 of annual rent (7%), financed 60% with 480,000 of debt at 6%."
+    },
+    {
+     "type": "calc",
+     "title": "Before and after leverage",
+     "lines": [
+      [
+       "Rent yield = 56,000 / 800,000",
+       "7%"
+      ],
+      [
+       "Interest = 480,000 x 6%",
+       "28,800"
+      ],
+      [
+       "Net income = 56,000 - 28,800",
+       "27,200"
+      ],
+      [
+       "Equity = 800,000 - 480,000",
+       "320,000"
+      ],
+      [
+       "Return on equity = 27,200 / 320,000",
+       "8.5%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Leverage lifted the return from 7% to 8.5%. But if the property falls 10% to 720,000, equity becomes 240,000, a loss of 80,000, or 25% of equity against a 10% fall in the asset. That is what leverage magnifying both ways means."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: 8.5% against a possible 25% loss on a 10% fall. A commodity differs: no rent and no income, with carrying cost deducted from the return."
+    }
+   ]
+  },
+  {
    "h_ar": "نقاط للحفظ وأخطاء شائعة",
    "h_en": "Memory points and common mistakes",
    "ar": [

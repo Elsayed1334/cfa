@@ -200,6 +200,158 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المدة تُستخدم لتقدير الأثر قبل حدوثه: مدير المحفظة يعرف مدة محفظته، فيحسب كم تخسر إذا تحرك العائد نقطة، ويقرر هل يخفض المدة أم يتحوط. والمدة المعدلة هي الرقم العملي، ومدة ماكولي هي متوسط الوقت المرجّح قبلها."
+    },
+    {
+     "type": "table",
+     "title": "أي مدة لأي سؤال",
+     "head": [
+      "السؤال",
+      "المقياس"
+     ],
+     "rows": [
+      [
+       "كم يتغير السعر لنقطة عائد",
+       "المدة المعدلة"
+      ],
+      [
+       "ما متوسط وقت استلام التدفقات",
+       "مدة ماكولي"
+      ],
+      [
+       "كم يخطئ التقدير الخطي في الحركات الكبيرة",
+       "التحدب"
+      ],
+      [
+       "أثر تغير نقطة واحدة على المنحنى",
+       "مدة السعر الأساسي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: التقدير بالمدة خطي، والعلاقة الحقيقية منحنية. في الحركات الصغيرة يكفي، وفي الحركات الكبيرة يُضاف التحدب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Duration is used to estimate the effect before it happens: a manager knows the portfolio's duration, computes the loss for a one-point move in yield, and decides whether to shorten duration or hedge. Modified duration is the working number; Macaulay duration is the weighted average time that precedes it."
+    },
+    {
+     "type": "table",
+     "title": "Which duration for which question",
+     "head": [
+      "The question",
+      "The measure"
+     ],
+     "rows": [
+      [
+       "How much price moves per point of yield",
+       "Modified duration"
+      ],
+      [
+       "The average time to receive cash flows",
+       "Macaulay duration"
+      ],
+      [
+       "How far the linear estimate errs on large moves",
+       "Convexity"
+      ],
+      [
+       "The effect of a one-point move on the curve",
+       "Key rate duration"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: the duration estimate is linear while the true relation is curved. It suffices for small moves; on large ones convexity is added."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "محفظة سندات قيمتها ٥٬٠٠٠٬٠٠٠ جنيه، مدتها المعدلة ٦٫٥ وتحدبها ٦٠. العائد الحالي ٨٪ ويرتفع ٥٠ نقطة أساس إلى ٨٫٥٠٪."
+    },
+    {
+     "type": "calc",
+     "title": "التقدير بالخطي وبالتحدب",
+     "lines": [
+      [
+       "التغير ≈ −٦٫٥ × ٠٫٥٪",
+       "−٣٫٢٥٪"
+      ],
+      [
+       "تعديل التحدب = ٠٫٥ × ٦٠ × (٠٫٠٠٥)²",
+       "+٠٫٠٧٥٪"
+      ],
+      [
+       "التقدير المعدل",
+       "−٣٫١٧٥٪"
+      ],
+      [
+       "الخسارة على ٥٬٠٠٠٬٠٠٠",
+       "١٦٢٬٥٠٠ جنيه تقريبًا"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "لو تحرك العائد ٢٠٠ نقطة بدل ٥٠، لاتسع خطأ التقدير الخطي: الخطي يعطي −١٣٪، والتحدب يضيف نحو +١٫٢٪، فيكون التقدير المعدل −١١٫٨٪. الفرق ١٫٢٪ على ٥٬٠٠٠٬٠٠٠ يساوي ٦٠٬٠٠٠ جنيه — وهو سبب عدم الاعتماد على الخطي في الحركات الكبيرة."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: المدة تعطي الحجم السريع، والتحدب يصحح الاتجاه. وكلاهما يفترض تغيرًا متوازيًا على المنحنى، وهو ما لا يحدث دائمًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A bond portfolio of 5,000,000 with modified duration 6.5 and convexity 60. The yield is 8% and rises 50 basis points to 8.50%."
+    },
+    {
+     "type": "calc",
+     "title": "Linear and convexity estimates",
+     "lines": [
+      [
+       "Change ≈ -6.5 x 0.5%",
+       "-3.25%"
+      ],
+      [
+       "Convexity adjustment = 0.5 x 60 x (0.005)^2",
+       "+0.075%"
+      ],
+      [
+       "The adjusted estimate",
+       "-3.175%"
+      ],
+      [
+       "The loss on 5,000,000",
+       "about 162,500"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "For a 200 basis point move the linear error widens: the linear estimate gives -13%, convexity adds about +1.2%, so the adjusted estimate is -11.8%. The 1.2% gap on 5,000,000 is 60,000, which is why the linear estimate is not relied on for large moves."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: duration gives the quick magnitude and convexity corrects direction. Both assume a parallel curve shift, which does not always happen."
+    }
+   ]
+  },
+  {
    "h_ar": "نقاط للحفظ وأخطاء شائعة",
    "h_en": "Memory points and common mistakes",
    "ar": [
