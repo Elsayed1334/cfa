@@ -212,6 +212,166 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تحليل الائتمان يُبنى من أعلى لأسفل: بيئة القطاع، ثم موقع المُصدر فيه، ثم الأرقام، ثم الشروط القانونية للسند (الضمانات، التبعية، قيود الإصدار الإضافي). والتصنيف يجمع كل ذلك في رمز، لكنه رأي بتاريخ، وليس ضمانًا للمستقبل."
+    },
+    {
+     "type": "table",
+     "title": "ما يحرك التصنيف",
+     "head": [
+      "العامل",
+      "أثره"
+     ],
+     "rows": [
+      [
+       "الرفع",
+       "ارتفاعه يخفض التصنيف"
+      ],
+      [
+       "تغطية الفائدة",
+       "انخفاضها يخفض التصنيف"
+      ],
+      [
+       "استقرار التدفق",
+       "التذبذب يخفض التصنيف"
+      ],
+      [
+       "الضمانات والتبعية",
+       "الضمان يرفع، والتبعية تخفض"
+      ],
+      [
+       "حوكمة وإفصاح",
+       "الضعف يخفض"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: التصنيف ليس بديلًا عن التحليل. وكالة التصنيف قد تتأخر عن السوق، والمستثمر يقرأ الأرقام والتغطية بنفسه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Credit analysis runs top-down: the sector's environment, the issuer's place in it, the numbers, then the bond's legal terms (security, subordination, limits on further issuance). A rating gathers all of that into a symbol, but it is an opinion dated to a moment, not a guarantee."
+    },
+    {
+     "type": "table",
+     "title": "What moves a rating",
+     "head": [
+      "Factor",
+      "Its effect"
+     ],
+     "rows": [
+      [
+       "Leverage",
+       "Higher lowers the rating"
+      ],
+      [
+       "Interest coverage",
+       "Lower lowers the rating"
+      ],
+      [
+       "Cash flow stability",
+       "Volatility lowers it"
+      ],
+      [
+       "Security and subordination",
+       "Security raises it, subordination lowers it"
+      ],
+      [
+       "Governance and disclosure",
+       "Weakness lowers it"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: a rating is not a substitute for analysis. Agencies can lag the market, and the investor reads the numbers and coverage directly."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة: EBITDA ٣٠٠٬٠٠٠ جنيه، فائدة سنوية ١٠٠٬٠٠٠، دين ١٬٠٠٠٬٠٠٠، وتدفق حر ١٢٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "المقاييس",
+     "lines": [
+      [
+       "الرفع = ١٬٠٠٠٬٠٠٠ ÷ ٣٠٠٬٠٠٠",
+       "٣٫٣٣ مرة"
+      ],
+      [
+       "التغطية = ٣٠٠٬٠٠٠ ÷ ١٠٠٬٠٠٠",
+       "٣٫٠ مرة"
+      ],
+      [
+       "التدفق الحر ÷ الدين = ١٢٠٬٠٠٠ ÷ ١٬٠٠٠٬٠٠٠",
+       "١٢٪"
+      ],
+      [
+       "لو هبط EBITDA ٢٠٪ إلى ٢٤٠٬٠٠٠",
+       "التغطية ٢٫٤ والرفع ٤٫١٧"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الأرقام الحالية تقع في نطاق الفئة الاستثمارية المتوسطة. لكن اختبار الضغط يكشف الهشاشة: هبوط ٢٠٪ في EBITDA يرفع الرفع إلى ٤٫١٧ ويخفض التغطية إلى ٢٫٤، وهو ما يضع المُصدر عند حدّ الفئتين. ولهذا يُقاس الائتمان بسيناريو هبوط لا بالرقم الحالي وحده."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: الرفع والتغطية يُقرآن معًا ومع سيناريو ضغط. رقم واحد في سنة جيدة لا يصف قدرة السداد في سنة سيئة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company with EBITDA of 300,000, annual interest of 100,000, debt of 1,000,000 and free cash flow of 120,000."
+    },
+    {
+     "type": "calc",
+     "title": "The measures",
+     "lines": [
+      [
+       "Leverage = 1,000,000 / 300,000",
+       "3.33 times"
+      ],
+      [
+       "Coverage = 300,000 / 100,000",
+       "3.0 times"
+      ],
+      [
+       "Free cash flow / debt = 120,000 / 1,000,000",
+       "12%"
+      ],
+      [
+       "If EBITDA falls 20% to 240,000",
+       "Coverage 2.4 and leverage 4.17"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Today's figures sit in the middle investment-grade range. A stress test exposes the fragility: a 20% fall in EBITDA lifts leverage to 4.17 and cuts coverage to 2.4, putting the issuer at the boundary between the two categories. Credit is therefore measured under a downside scenario, not on the current number alone."
+    },
+    {
+     "note": "",
+     "t": "The takeaway: leverage and coverage are read together and alongside a stress scenario. One number in a good year does not describe repayment capacity in a bad one."
+    }
+   ]
+  },
+  {
    "h_ar": "نقاط للحفظ وأخطاء شائعة",
    "h_en": "Memory points and common mistakes",
    "ar": [

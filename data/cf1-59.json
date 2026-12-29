@@ -234,6 +234,176 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "اليونانيون أدوات إدارة لا أرقامًا للحفظ: دلتا تحوّل مركز الخيار إلى مكافئ في الأصل، وجاما تخبرك بأن الدلتا نفسها ستتغير، وفيجا تقيس التعرض للتقلب، وثيتا تقيس تكلفة الوقت، ورو تقيس التعرض لسعر الفائدة. مدير المحفظة يستخدمها لبناء تحوط متوازن لا ليتنبأ بالاتجاه."
+    },
+    {
+     "type": "table",
+     "title": "من يتحمل ماذا",
+     "head": [
+      "اليوناني",
+      "المشتري",
+      "البائع (الكاتب)"
+     ],
+     "rows": [
+      [
+       "دلتا",
+       "موجب في الشراء وسالب في البيع",
+       "معاكس"
+      ],
+      [
+       "جاما",
+       "موجب",
+       "سالب"
+      ],
+      [
+       "ثيتا",
+       "سالب: يدفع الوقت",
+       "موجب: يقبض الوقت"
+      ],
+      [
+       "فيجا",
+       "موجب",
+       "سالب"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: التحوط بالدلتا وحده يفقد توازنه كلما تحرك الأصل، لأن الجاما تغيّر الدلتا. التحوط يحتاج إعادة موازنة لا ضبطًا واحدًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The Greeks are management tools rather than numbers to memorise: delta turns an option position into an equivalent position in the underlying, gamma says the delta itself will move, vega measures exposure to volatility, theta the cost of time, and rho exposure to the interest rate. A portfolio manager uses them to build a balanced hedge, not to forecast direction."
+    },
+    {
+     "type": "table",
+     "title": "Who carries what",
+     "head": [
+      "Greek",
+      "Buyer",
+      "Writer"
+     ],
+     "rows": [
+      [
+       "Delta",
+       "Positive on a call, negative on a put",
+       "The opposite"
+      ],
+      [
+       "Gamma",
+       "Positive",
+       "Negative"
+      ],
+      [
+       "Theta",
+       "Negative: pays for time",
+       "Positive: collects time"
+      ],
+      [
+       "Vega",
+       "Positive",
+       "Negative"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: a delta hedge loses balance as soon as the underlying moves, because gamma changes the delta. Hedging needs rebalancing, not one setting."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "سهم بسعر ١٠٠ جنيه، وخيار شراء بسعر تنفيذ ١٠٠ وعلاوة ٥ جنيهات، ودلتا ٠٫٥٥ وجاما ٠٫٠٤ وفيجا ٠٫١٢ وثيتا −٠٫٠٣ يوميًا."
+    },
+    {
+     "type": "calc",
+     "title": "ما يحدث في يوم",
+     "lines": [
+      [
+       "السهم يرتفع ٢ جنيه",
+       "١٠٢"
+      ],
+      [
+       "أثر دلتا: ٠٫٥٥ × ٢",
+       "+١٫١٠ جنيه للخيار"
+      ],
+      [
+       "الدلتا الجديدة = ٠٫٥٥ + ٠٫٠٤ × ٢",
+       "٠٫٦٣"
+      ],
+      [
+       "تقلب يرتفع ١٪: ٠٫١٢ × ١",
+       "+٠٫١٢"
+      ],
+      [
+       "عشرة أيام ثيتا: −٠٫٠٣ × ١٠",
+       "−٠٫٣٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "لحماية مركز بيع ١٠٠ خيار، يحتاج البائع شراء ٥٥ سهمًا (١٠٠ × ٠٫٥٥) ليكون محايدًا بالدلتا. وبعد ارتفاع السهم إلى ١٠٢ صارت الدلتا ٠٫٦٣، فيلزمه ٦٣ سهمًا أي شراء ٨ أسهم إضافية. هذا هو معنى إعادة الموازنة: تكلفة متكررة تُدفع مقابل بقاء المركز محايدًا."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: الدلتا وحدها لا تكفي، والجاما تفسر تكلفة إعادة الموازنة، وثيتا تشرح لماذا يخسر مشتري الخيار إذا لم يتحرك السهم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A stock at 100, a call struck at 100 priced at 5, with delta 0.55, gamma 0.04, vega 0.12 and theta -0.03 a day."
+    },
+    {
+     "type": "calc",
+     "title": "What one day does",
+     "lines": [
+      [
+       "The stock rises 2",
+       "102"
+      ],
+      [
+       "Delta effect: 0.55 x 2",
+       "+1.10 on the call"
+      ],
+      [
+       "New delta = 0.55 + 0.04 x 2",
+       "0.63"
+      ],
+      [
+       "Volatility up 1%: 0.12 x 1",
+       "+0.12"
+      ],
+      [
+       "Ten days of theta: -0.03 x 10",
+       "-0.30"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "To hedge a short position in 100 calls the writer buys 55 shares (100 x 0.55) to be delta neutral. After the stock moves to 102 the delta is 0.63, so 63 shares are needed, an extra 8. That is what rebalancing means: a recurring cost paid to keep the position neutral."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: delta alone is not enough; gamma explains the cost of rebalancing, and theta explains why a call buyer loses when the stock does not move."
+    }
+   ]
+  },
+  {
    "h_ar": "نقاط للحفظ وأخطاء شائعة",
    "h_en": "Memory points and common mistakes",
    "ar": [

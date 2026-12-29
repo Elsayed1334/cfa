@@ -224,6 +224,168 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "اختيار الأداة يتبع الحاجة: من يريد تثبيت سعر يعرف اليوم يستخدم عقدًا آجلًا أو مستقبليًا، ومن يريد حماية من حركة سيئة مع الاحتفاظ بفائدة الحركة الجيدة يشتري خيارًا، ومن يريد تحويل فائدة متغيرة إلى ثابتة يستخدم مبادلة. والأداة الأرخص ليست دائمًا المناسبة."
+    },
+    {
+     "type": "table",
+     "title": "أي أداة لحاجة",
+     "head": [
+      "الحاجة",
+      "الأداة",
+      "الثمن"
+     ],
+     "rows": [
+      [
+       "تثبيت سعر صرف أو سلعة",
+       "عقد آجل أو مستقبلي",
+       "لا علاوة، لكن تُلزم بالسعر"
+      ],
+      [
+       "حماية من الهبوط مع الاحتفاظ بالصعود",
+       "خيار بيع",
+       "علاوة"
+      ],
+      [
+       "تحويل فائدة متغيرة إلى ثابتة",
+       "مبادلة فائدة",
+       "فرق يُدفع أو يُقبض"
+      ],
+      [
+       "مقايضة تدفقات عملتين",
+       "مبادلة عملات",
+       "فرق سعري"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: العقد الآجل يلغي التقلب في الاتجاهين، والخيار يقطعه من جهة واحدة بعلاوة. من يشتكي أن التحوط «خسّره» عند تحسن السعر اختار الأداة الخطأ لحاجته."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The tool follows the need: fixing a price known today calls for a forward or future, protection against an adverse move while keeping the favourable one calls for an option, and converting a floating rate to a fixed one calls for a swap. The cheapest instrument is not always the fitting one."
+    },
+    {
+     "type": "table",
+     "title": "Which tool for which need",
+     "head": [
+      "The need",
+      "The tool",
+      "Its price"
+     ],
+     "rows": [
+      [
+       "Fix a currency or commodity price",
+       "Forward or future",
+       "No premium, but the price binds"
+      ],
+      [
+       "Protect against a fall, keep the rise",
+       "Put option",
+       "A premium"
+      ],
+      [
+       "Turn a floating rate into fixed",
+       "Interest rate swap",
+       "A difference paid or received"
+      ],
+      [
+       "Exchange cash flows in two currencies",
+       "Currency swap",
+       "The rate differential"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: a forward removes volatility both ways, an option cuts it on one side for a premium. Someone who complains the hedge “cost them” when the price improved chose the wrong tool for their need."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة ستسدد ١٬٠٠٠٬٠٠٠ دولار بعد ثلاثة أشهر. السعر اليوم ٥٫٠٠ جنيهات للدولار، وتخشى ارتفاعه إلى ٥٫٢٠."
+    },
+    {
+     "type": "calc",
+     "title": "ثلاثة سيناريوهات",
+     "lines": [
+      [
+       "بدون تحوط والسعر ٥٫٢٠",
+       "٥٬٢٠٠٬٠٠٠ جنيه"
+      ],
+      [
+       "عقد آجل بسعر ٥٫٠٥",
+       "٥٬٠٥٠٬٠٠٠ جنيه ثابتة"
+      ],
+      [
+       "الوفر مقابل السيناريو الأول",
+       "١٥٠٬٠٠٠ جنيه"
+      ],
+      [
+       "لو هبط السعر إلى ٤٫٩٠",
+       "٥٬٠٥٠٬٠٠٠ مقابل ٤٬٩٠٠٬٠٠٠ أي تكلفة ١٥٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "العقد الآجل ثبّت التكلفة عند ٥٬٠٥٠٬٠٠٠ جنيه في الحالتين، فصار السعر معروفًا للميزانية. ولو أرادت الشركة الاحتفاظ بفائدة الهبوط، لاشترت خيار شراء بسعر تنفيذ ٥٫٠٥ بعلاوة (مثلًا ٠٫٠٦ جنيه للدولار أي ٦٠٬٠٠٠ جنيه): تدفع ٦٠٬٠٠٠ مقدمًا، وتحتفظ بفائدة أي هبوط تحت ٥٫٠٥."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: التحوط لا يضمن أفضل سعر، بل يضمن سعرًا معروفًا. والاختيار بين الآجل والخيار قرار سياسة مالية مكتوبة قبل الحدث لا بعده."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company will pay 1,000,000 dollars in three months. The rate today is 5.00 to the dollar, and it fears a rise to 5.20."
+    },
+    {
+     "type": "calc",
+     "title": "Three scenarios",
+     "lines": [
+      [
+       "No hedge at 5.20",
+       "5,200,000"
+      ],
+      [
+       "A forward at 5.05",
+       "5,050,000, fixed"
+      ],
+      [
+       "The saving against the first scenario",
+       "150,000"
+      ],
+      [
+       "If the rate falls to 4.90",
+       "5,050,000 against 4,900,000, a cost of 150,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The forward fixes the cost at 5,050,000 either way, so the budget knows the number. Had the company wanted to keep the benefit of a fall, it would buy a call struck at 5.05 for a premium (say 0.06 a dollar, or 60,000): pay 60,000 now and keep the benefit of any move below 5.05."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: hedging does not guarantee the best rate, it guarantees a known one. Choosing between a forward and an option is a written treasury policy decision taken before the event."
+    }
+   ]
+  },
+  {
    "h_ar": "نقاط للحفظ وأخطاء شائعة",
    "h_en": "Memory points and common mistakes",
    "ar": [

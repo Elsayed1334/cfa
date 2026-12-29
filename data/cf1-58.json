@@ -200,6 +200,176 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قبل شراء خيار يُحسب ثلاثة أرقام: أقصى خسارة (العلاوة)، ونقطة التعادل، والتكلفة اليومية للوقت. ومن يبيع الخيار يحسب العكس: أقصى ما يقبضه هو العلاوة، وأقصى ما يخسره مفتوح في خيار الشراء العاري."
+    },
+    {
+     "type": "table",
+     "title": "حساب سريع عند الاستحقاق",
+     "head": [
+      "المركز",
+      "الربح",
+      "نقطة التعادل"
+     ],
+     "rows": [
+      [
+       "شراء call",
+       "max(0، السعر − التنفيذ) − العلاوة",
+       "التنفيذ + العلاوة"
+      ],
+      [
+       "بيع call",
+       "العلاوة − max(0، السعر − التنفيذ)",
+       "التنفيذ + العلاوة"
+      ],
+      [
+       "شراء put",
+       "max(0، التنفيذ − السعر) − العلاوة",
+       "التنفيذ − العلاوة"
+      ],
+      [
+       "بيع put",
+       "العلاوة − max(0، التنفيذ − السعر)",
+       "التنفيذ − العلاوة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: العلاوة تُدفع مرة وتُستهلك بالوقت. خيار صحيح الاتجاه لكنه انتهى قبل الحركة خسارة كاملة، وليس «صفقة على وشك»."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Before buying an option, three numbers are computed: the maximum loss (the premium), the break-even, and the daily cost of time. A writer computes the reverse: the most to be collected is the premium, and the loss is open-ended on a naked call."
+    },
+    {
+     "type": "table",
+     "title": "Quick maths at expiry",
+     "head": [
+      "Position",
+      "Profit",
+      "Break-even"
+     ],
+     "rows": [
+      [
+       "Long call",
+       "max(0, price - strike) - premium",
+       "Strike + premium"
+      ],
+      [
+       "Short call",
+       "Premium - max(0, price - strike)",
+       "Strike + premium"
+      ],
+      [
+       "Long put",
+       "max(0, strike - price) - premium",
+       "Strike - premium"
+      ],
+      [
+       "Short put",
+       "Premium - max(0, strike - price)",
+       "Strike - premium"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: the premium is paid once and consumed by time. An option that was right on direction but expired before the move is a total loss, not a near miss."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "خيار شراء بسعر تنفيذ ٥٠ وعلاوة ٤ جنيهات، وخيار بيع بسعر تنفيذ ٥٠ وعلاوة ٣ جنيهات، والسهم عند ٥٥ جنيهًا."
+    },
+    {
+     "type": "calc",
+     "title": "الربح والقيمة",
+     "lines": [
+      [
+       "call: قيمة جوهرية = ٥٥ − ٥٠",
+       "٥ جنيهات"
+      ],
+      [
+       "call: ربح لو نُفذ الآن = ٥ − ٤",
+       "١ جنيه"
+      ],
+      [
+       "call: نقطة التعادل",
+       "٥٤ جنيهًا"
+      ],
+      [
+       "put عند ٥٥: جوهرية",
+       "صفر (خارج النقود)"
+      ],
+      [
+       "قيمة الخيار ٧ = جوهرية ٥ + زمنية ٢",
+       "٧ جنيهات"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "لو انتهى الخيار والسهم عند ٦٠، ربح حامل call = ٦ جنيهات (١٠ − ٤)، وربح كاتب الخيار = ٤ جنيهات كحد أقصى. ولو هبط السهم إلى ٤٠، خسر حامل call العلاوة ٤ كاملة، وربح حامل put = (٥٠ − ٤٠) − ٣ = ٧ جنيهات، ونقطة تعادله ٤٧."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: ٢ جنيه قيمة زمنية في هذا المثال تُدفع مقابل احتمال حركة قبل الاستحقاق؛ فإن لم تحدث، تُستهلك بالكامل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A call struck at 50 priced at 4, a put struck at 50 priced at 3, with the stock at 55."
+    },
+    {
+     "type": "calc",
+     "title": "Profit and value",
+     "lines": [
+      [
+       "Call intrinsic value = 55 - 50",
+       "5"
+      ],
+      [
+       "Call profit if exercised now = 5 - 4",
+       "1"
+      ],
+      [
+       "Call break-even",
+       "54"
+      ],
+      [
+       "Put at 55: intrinsic",
+       "Zero, out of the money"
+      ],
+      [
+       "An option at 7 = 5 intrinsic + 2 time value",
+       "7"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "If the option expires with the stock at 60, the call holder makes 6 (10 - 4) and the writer keeps 4 at most. If the stock falls to 40, the call holder loses the whole 4 premium, and the put holder makes (50 - 40) - 3 = 7, with a break-even of 47."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: the 2 of time value here is paid for the chance of a move before expiry; if it does not happen, it is consumed in full."
+    }
+   ]
+  },
+  {
    "h_ar": "نقاط للحفظ وأخطاء شائعة",
    "h_en": "Memory points and common mistakes",
    "ar": [
