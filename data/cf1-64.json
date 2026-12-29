@@ -204,6 +204,166 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تقييم شركة غير مدرجة يبدأ باختيار الطريقة المناسبة لا بأول طريقة تُذكر: خصم التدفقات لشركة بتدفق يمكن تقديره، والمضاعفات لشركة في قطاع فيه مقارنات، وقيمة الأصول لشركة قيمتها في أصولها لا في تدفقها. ثم تُطبَّق الخصوم بحسب الحصة: سيولة لكل حصة غير مدرجة، وانعدام سيطرة للحصة الأقلية."
+    },
+    {
+     "type": "table",
+     "title": "ترتيب التطبيق",
+     "head": [
+      "الخطوة",
+      "ما يُفعل"
+     ],
+     "rows": [
+      [
+       "١",
+       "بناء التدفق الحر ومعدل الخصم من مكوناته"
+      ],
+      [
+       "٢",
+       "حساب القيمة التشغيلية"
+      ],
+      [
+       "٣",
+       "خصم السيولة للحصة غير المدرجة"
+      ],
+      [
+       "٤",
+       "خصم انعدام السيطرة للأقلية"
+      ],
+      [
+       "٥",
+       "فحص المعقولية بمضاعف السوق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الخصوم تُطبَّق بالترتيب وتُوثَّق أسبابها؛ خصم السيولة وخصم انعدام السيطرة ليسا رقمًا واحدًا يُحفظ بل حكمًا يُبرَّر بحجم الشركة وسوقها وحقوق الحصة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Valuing a private company starts with choosing the fitting method rather than the first one that comes to mind: discounted cash flow where the cash flow can be estimated, multiples where the sector has comparables, and asset value where value sits in the assets rather than the flow. Discounts then follow the stake: illiquidity for any private stake, and lack of control for a minority one."
+    },
+    {
+     "type": "table",
+     "title": "The order of application",
+     "head": [
+      "Step",
+      "What is done"
+     ],
+     "rows": [
+      [
+       "1",
+       "Build free cash flow and the discount rate from their components"
+      ],
+      [
+       "2",
+       "Compute the operating value"
+      ],
+      [
+       "3",
+       "Apply an illiquidity discount for the private stake"
+      ],
+      [
+       "4",
+       "Apply a lack-of-control discount for a minority stake"
+      ],
+      [
+       "5",
+       "Sanity-check against a market multiple"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: discounts are applied in order and their reasons documented; illiquidity and lack of control are judgements justified by the company's size, its market and the stake's rights, not single numbers to memorise."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة غير مدرجة، تدفقها الحر ٨٠٠٬٠٠٠ جنيه، والنمو المتوقع ٣٪ سنويًا. العائد المطلوب بُني من مكوناته: ٤٪ بلا مخاطرة + ٥٪ سيولة + ٣٪ حجم + ٦٪ تنفيذ = ١٨٪."
+    },
+    {
+     "type": "calc",
+     "title": "القيمة قبل الخصوم وبعدها",
+     "lines": [
+      [
+       "التدفق الحر المعدّل = ٨٠٠٬٠٠٠ × ١٫٠٣",
+       "٨٢٤٬٠٠٠"
+      ],
+      [
+       "القيمة = ٨٢٤٬٠٠٠ ÷ (٠٫١٨ − ٠٫٠٣)",
+       "٥٬٤٩٣٬٣٣٣ جنيه"
+      ],
+      [
+       "خصم انعدام السيطرة ١٠٪ لحصة أقلية",
+       "٤٬٩٤٤٬٠٠٠ جنيه"
+      ],
+      [
+       "خصم سيولة إضافي ١٥٪",
+       "٤٬٢٠٢٬٤٠٠ جنيه"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "لو كانت حصة الأقلية ٢٥٪، فقيمتها = ٤٬٢٠٢٬٤٠٠ × ٢٥٪ = ١٬٠٥٠٬٦٠٠ جنيه. وللتحقق: مضاعف السوق لشركات مشابهة ٦ أضعاف الأرباح، فإذا كان ربح الشركة ٩٠٠٬٠٠٠ فالقيمة السوقية التقديرية ٥٬٤٠٠٬٠٠٠، وهي قريبة من القيمة قبل الخصوم ٥٬٤٩٣٬٣٣٣ — فرق ١٫٧٪ فقط، وهذا يعطي ثقة في البناء."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: التقييم تقدير مبني على افتراضات مكتوبة، وأقوى اختبار له أن تصل من طريقتين إلى رقم قريب. الخصوم تنزل بالقيمة ولا تُستخدم لتبرير رقم جاهز."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A private company has free cash flow of 800,000 and expected growth of 3% a year. The required return is built from its parts: 4% risk-free + 5% illiquidity + 3% size + 6% execution = 18%."
+    },
+    {
+     "type": "calc",
+     "title": "Value before and after discounts",
+     "lines": [
+      [
+       "Adjusted free cash flow = 800,000 x 1.03",
+       "824,000"
+      ],
+      [
+       "Value = 824,000 / (0.18 - 0.03)",
+       "5,493,333"
+      ],
+      [
+       "10% lack-of-control discount for a minority stake",
+       "4,944,000"
+      ],
+      [
+       "A further 15% illiquidity discount",
+       "4,202,400"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A 25% minority stake is worth 4,202,400 x 25% = 1,050,600. As a check, comparable companies trade at 6 times earnings; with earnings of 900,000 that implies 5,400,000, within 1.7% of the pre-discount value of 5,493,333, which gives confidence in the build."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: a valuation is an estimate built on written assumptions, and its strongest test is reaching a similar number two ways. Discounts reduce value; they are not used to justify a figure decided in advance."
+    }
+   ]
+  },
+  {
    "h_ar": "نقاط للحفظ وأخطاء شائعة",
    "h_en": "Memory points and common mistakes",
    "ar": [

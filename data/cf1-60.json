@@ -232,6 +232,166 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قبل الدخول في صندوق بديل يقرأ المحلل الرسوم وشروط السيولة قبل العائد: رسم إدارة على رأس المال، ورسم أداء على الزائد فوق عتبة، وبوابة سيولة تحدد متى يمكن الخروج، وفترة قفل. العائد المعلن قبل الرسوم لا يعني شيئًا للمستثمر."
+    },
+    {
+     "type": "table",
+     "title": "ما يُقرأ قبل التوقيع",
+     "head": [
+      "البند",
+      "السؤال"
+     ],
+     "rows": [
+      [
+       "الرسوم",
+       "إدارة وأداء وعتبة وأعلى قيمة تاريخية"
+      ],
+      [
+       "السيولة",
+       "بوابة؟ إشعار كم يوم؟ سقف خروج؟"
+      ],
+      [
+       "الأفق",
+       "فترة القفل وتمديدها"
+      ],
+      [
+       "التقييم",
+       "من يقيّم الأصول وبأي دورية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: صافي العائد بعد الرسوم والسيولة هو ما يُقارن، لا العائد الإجمالي. وصندوق بعائد ١٢٪ ورسوم ٢/٢٠ قد ينزل صافيه إلى ما يقارب ٩٪."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Before entering an alternative fund the analyst reads fees and liquidity terms before the return: a management fee on capital, a performance fee on the excess over a hurdle, a liquidity gate setting when exit is possible, and a lock-up. A return quoted before fees means nothing to the investor."
+    },
+    {
+     "type": "table",
+     "title": "What to read before signing",
+     "head": [
+      "Term",
+      "The question"
+     ],
+     "rows": [
+      [
+       "Fees",
+       "Management, performance, hurdle, high-water mark"
+      ],
+      [
+       "Liquidity",
+       "A gate? How much notice? A cap on redemptions?"
+      ],
+      [
+       "Horizon",
+       "The lock-up and its extension"
+      ],
+      [
+       "Valuation",
+       "Who values the assets, and how often"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: the net return after fees and liquidity is what gets compared, not the gross. A fund returning 12% on 2/20 fees may net closer to 9%."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "استثمار ١٠٬٠٠٠٬٠٠٠ جنيه في صندوق تحوط برسوم ٢٪ إدارة و٢٠٪ أداء، وعتبة ٨٪. العائد الإجمالي للسنة ١٢٪."
+    },
+    {
+     "type": "calc",
+     "title": "من الإجمالي إلى الصافي",
+     "lines": [
+      [
+       "العائد الإجمالي ١٢٪",
+       "١٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "رسم الإدارة ٢٪",
+       "٢٠٠٬٠٠٠"
+      ],
+      [
+       "الزائد فوق العتبة = ١٢٪ − ٨٪",
+       "٤٪ أي ٤٠٠٬٠٠٠"
+      ],
+      [
+       "رسم الأداء ٢٠٪ من الزائد",
+       "٨٠٬٠٠٠"
+      ],
+      [
+       "الصافي للمستثمر",
+       "٩٢٠٬٠٠٠ أي ٩٫٢٪"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو كان الصندوق بلا عتبة، لكان رسم الأداء ٢٤٠٬٠٠٠ والصافي ٧٦٠٬٠٠٠ أي ٧٫٦٪. ولو كان هناك شرط «أعلى قيمة تاريخية» بعد سنة خاسرة، فلا رسم أداء حتى يعود الصندوق فوق قمته السابقة. الفارق بين ٩٫٢٪ و٧٫٦٪ كله من بند واحد في العقد."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: الرسوم ليست تفصيلًا؛ بند العتبة وحده يفرق ١٫٦ نقطة في هذا المثال. والسيولة تُقاس بأيام الخروج الفعلية لا بما يقوله الملخص التسويقي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A 10,000,000 investment in a hedge fund with a 2% management fee and a 20% performance fee over an 8% hurdle. The gross return for the year is 12%."
+    },
+    {
+     "type": "calc",
+     "title": "From gross to net",
+     "lines": [
+      [
+       "Gross return 12%",
+       "1,200,000"
+      ],
+      [
+       "Management fee 2%",
+       "200,000"
+      ],
+      [
+       "Excess over the hurdle = 12% - 8%",
+       "4%, or 400,000"
+      ],
+      [
+       "Performance fee, 20% of the excess",
+       "80,000"
+      ],
+      [
+       "Net to the investor",
+       "920,000, or 9.2%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Without a hurdle the performance fee would be 240,000 and the net 760,000, or 7.6%. With a high-water mark after a losing year, no performance fee is charged until the fund regains its previous peak. The gap between 9.2% and 7.6% comes from one clause."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: fees are not a detail; the hurdle clause alone is worth 1.6 points here. And liquidity is measured in actual exit days, not in what the marketing summary says."
+    }
+   ]
+  },
+  {
    "h_ar": "نقاط للحفظ وأخطاء شائعة",
    "h_en": "Memory points and common mistakes",
    "ar": [

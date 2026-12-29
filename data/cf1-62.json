@@ -244,6 +244,158 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قبل أي تخصيص للأصول الرقمية يجيب المحلل عن ثلاثة أسئلة: ما نوع الأصل قانونًا (وسيلة تبادل أم ورقة مالية أم رمز منفعة)، ومن يحفظ المفاتيح وكيف، وما وزنه في المحفظة مقارنة بمساهمته في المخاطرة لا بحجمه فقط."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث طبقات للحفظ",
+     "head": [
+      "الطبقة",
+      "الوصف",
+      "الخطر المقابل"
+     ],
+     "rows": [
+      [
+       "محفظة باردة",
+       "مفاتيح غير متصلة بالشبكة",
+       "فقد المفاتيح وسوء إدارة النسخ"
+      ],
+      [
+       "محفظة ساخنة",
+       "متصلة للاستخدام اليومي",
+       "اختراق وسرقة"
+      ],
+      [
+       "تعدد التوقيع",
+       "موافقة عدة أطراف للتحويل",
+       "تعقيد تشغيلي وبطء"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الأصل الرقمي لا يُحفظ كالورقة المالية؛ لا جهة مركزية تعيد المفتاح المفقود أو تعكس تحويلًا. ولهذا تُقاس مخاطرته التشغيلية قبل مخاطرته السعرية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Before any allocation to digital assets the analyst answers three questions: what the asset is legally (a medium of exchange, a security, or a utility token), who holds the keys and how, and what its weight is compared with its contribution to risk rather than its size alone."
+    },
+    {
+     "type": "table",
+     "title": "Three layers of custody",
+     "head": [
+      "Layer",
+      "What it is",
+      "The matching risk"
+     ],
+     "rows": [
+      [
+       "Cold wallet",
+       "Keys held offline",
+       "Lost keys and poor backup management"
+      ],
+      [
+       "Hot wallet",
+       "Connected for daily use",
+       "Breach and theft"
+      ],
+      [
+       "Multisignature",
+       "Several parties must approve a transfer",
+       "Operational complexity and delay"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: a digital asset is not held like a security; no central party restores a lost key or reverses a transfer. Its operational risk is therefore measured before its price risk."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "محفظة ١٬٠٠٠٬٠٠٠ جنيه، وتخصيص مقترح ٥٪ لأصل رقمي أي ٥٠٬٠٠٠ جنيه. تقلب الأصل اليومي ٦٪ وتقلب المحفظة ١٫٢٪."
+    },
+    {
+     "type": "calc",
+     "title": "الوزن مقابل المساهمة في المخاطرة",
+     "lines": [
+      [
+       "وزن الأصل",
+       "٥٪ من القيمة"
+      ],
+      [
+       "مساهمة الأصل في التقلب اليومي: ٥٠٬٠٠٠ × ٦٪",
+       "٣٬٠٠٠ جنيه"
+      ],
+      [
+       "تقلب المحفظة اليومي: ١٬٠٠٠٬٠٠٠ × ١٫٢٪",
+       "١٢٬٠٠٠ جنيه"
+      ],
+      [
+       "نصيب الأصل من مخاطرة المحفظة",
+       "٢٥٪"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "خمسة بالمئة من القيمة تساوي ربع المخاطرة. ولو أراد المستثمر أن يبقى نصيب الأصل في المخاطرة عند ١٠٪ فقط، فالوزن الأقصى = ١٠٪ × ١٢٬٠٠٠ ÷ ٦٪ = ٢٠٬٠٠٠ جنيه أي ٢٪ من المحفظة. ويُضاف إلى ذلك خطر الحفظ: فقد المفتاح الخاص يعني خسارة كاملة ٥٠٬٠٠٠ جنيه لا خسارة جزئية."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: القرار يُبنى على مساهمة المخاطرة لا على الوزن، ويُبنى معه خطة حفظ (باردة وتعدد توقيع ونسخة احتياطية للمفاتيح) قبل الشراء لا بعده."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A portfolio of 1,000,000 with a proposed 5% allocation to a digital asset, or 50,000. The asset's daily volatility is 6% and the portfolio's is 1.2%."
+    },
+    {
+     "type": "calc",
+     "title": "Weight against risk contribution",
+     "lines": [
+      [
+       "The asset's weight",
+       "5% of value"
+      ],
+      [
+       "Its daily risk contribution: 50,000 x 6%",
+       "3,000"
+      ],
+      [
+       "Portfolio daily volatility: 1,000,000 x 1.2%",
+       "12,000"
+      ],
+      [
+       "The asset's share of portfolio risk",
+       "25%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Five percent of value is a quarter of the risk. If the investor wants the asset's share of risk capped at 10%, the maximum weight is 10% x 12,000 / 6% = 20,000, or 2% of the portfolio. Custody risk is added on top: a lost private key is a total loss of 50,000, not a partial one."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: the decision is built on risk contribution rather than weight, and it is paired with a custody plan (cold storage, multisignature, key backup) before the purchase, not after."
+    }
+   ]
+  },
+  {
    "h_ar": "نقاط للحفظ وأخطاء شائعة",
    "h_en": "Memory points and common mistakes",
    "ar": [

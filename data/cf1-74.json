@@ -210,6 +210,176 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "إدارة المخاطر في المحفظة تمر بأربع خطوات مكتوبة: حصر المخاطر، وقياس كل واحدة بمقياس يناسبها، وتحديد الشهية كرقم لا كوصف، ثم اختيار الأداة. والأداة تُختار بعد القياس: التنويع لما هو قابل للتشتيت، والتحوط لما هو سوقي ويمكن تسعيره، والتأمين لما هو نادر وكبير، والتجنب لما لا يُقاس."
+    },
+    {
+     "type": "table",
+     "title": "مقياس لكل مخاطرة",
+     "head": [
+      "المخاطرة",
+      "مقياسها",
+      "الأداة"
+     ],
+     "rows": [
+      [
+       "سوقية",
+       "تقلب، مدة، بيتا، VaR",
+       "تنويع أو تحوط"
+      ],
+      [
+       "ائتمانية",
+       "احتمال التعثر والخسارة عند التعثر",
+       "تنويع مصدرين وضمانات"
+      ],
+      [
+       "سيولة",
+       "أيام التسييل وحجم السوق",
+       "هامش سيولة نقدي"
+      ],
+      [
+       "تشغيلية",
+       "عدد الحوادث والفقد المحتمل",
+       "ضوابط وفصل مهام وتأمين"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الشهية تُكتب رقمًا (أقصى خسارة مقبولة في فترة) قبل القياس. الشهية المكتوبة بعد معرفة النتيجة ليست شهية بل تبرير."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Risk management in a portfolio runs four written steps: list the risks, measure each with a measure that fits it, set the appetite as a number rather than a description, then choose the tool. The tool follows the measurement: diversification for what can be spread, hedging for what is market-priced, insurance for what is rare and large, and avoidance for what cannot be measured."
+    },
+    {
+     "type": "table",
+     "title": "A measure for each risk",
+     "head": [
+      "Risk",
+      "Its measure",
+      "The tool"
+     ],
+     "rows": [
+      [
+       "Market",
+       "Volatility, duration, beta, VaR",
+       "Diversification or hedging"
+      ],
+      [
+       "Credit",
+       "Probability of default and loss given default",
+       "Diversify issuers and take collateral"
+      ],
+      [
+       "Liquidity",
+       "Days to liquidate and market depth",
+       "A cash liquidity buffer"
+      ],
+      [
+       "Operational",
+       "Incident count and potential loss",
+       "Controls, segregation of duties, insurance"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: appetite is written as a number (the most loss acceptable in a period) before the measurement. An appetite written after the result is known is not an appetite but a justification."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "محفظة ٢٬٠٠٠٬٠٠٠ جنيه، تقلبها اليومي ١٫٥٪، وشهيتها المكتوبة ألا تتجاوز الخسارة اليومية المتوقعة ٤٠٬٠٠٠ جنيه على مستوى ٩٥٪."
+    },
+    {
+     "type": "calc",
+     "title": "القياس ثم القرار",
+     "lines": [
+      [
+       "VaR = ٢٬٠٠٠٬٠٠٠ × ١٫٦٥ × ١٫٥٪",
+       "٤٩٬٥٠٠ جنيه"
+      ],
+      [
+       "الشهية",
+       "٤٠٬٠٠٠ جنيه"
+      ],
+      [
+       "التجاوز",
+       "٩٬٥٠٠ جنيه أي ٢٤٪ فوق الشهية"
+      ],
+      [
+       "التقلب المسموح = ٤٠٬٠٠٠ ÷ (١٫٦٥ × ٢٬٠٠٠٬٠٠٠)",
+       "١٫٢١٢٪"
+      ],
+      [
+       "نسبة التخفيض المطلوبة",
+       "١٩٪ من حجم المركز"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الخيارات ثلاثة: تقليل المركز ١٩٪ (من ٢٬٠٠٠٬٠٠٠ إلى ١٬٦٢٠٬٠٠٠)، أو تحوط بمؤشر يخفض التقلب الفعلي إلى ١٫٢١٪، أو قبول التجاوز بتوثيق قرار مكتوب. الأهم أن القرار يُوثَّق قبل التنفيذ وبسببه، لا بعد ظهور النتيجة."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: VaR أعطى رقمًا (٤٩٬٥٠٠)، والشهية أعطت حدًا (٤٠٬٠٠٠)، والفارق ٩٬٥٠٠ هو ما يستدعي قرارًا. وVaR لا يقول شيئًا عن حجم الخسارة بعد تجاوز الحد، ولهذا يُقرأ مع اختبار الضغط."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A portfolio of 2,000,000 with 1.5% daily volatility has a written appetite that expected daily loss should not exceed 40,000 at 95% confidence."
+    },
+    {
+     "type": "calc",
+     "title": "Measure, then decide",
+     "lines": [
+      [
+       "VaR = 2,000,000 x 1.65 x 1.5%",
+       "49,500"
+      ],
+      [
+       "The appetite",
+       "40,000"
+      ],
+      [
+       "The excess",
+       "9,500, or 24% above appetite"
+      ],
+      [
+       "Permitted volatility = 40,000 / (1.65 x 2,000,000)",
+       "1.212%"
+      ],
+      [
+       "Reduction required",
+       "19% of the position"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "There are three options: cut the position 19% (from 2,000,000 to 1,620,000), hedge with an index to bring actual volatility to 1.212%, or accept the excess with a documented written decision. What matters is that the decision is recorded before execution and with its reason, not after the result appears."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: VaR gave a number (49,500), the appetite gave a limit (40,000), and the 9,500 gap is what calls for a decision. VaR says nothing about the size of loss beyond the limit, which is why it is read with stress testing."
+    }
+   ]
+  },
+  {
    "h_ar": "المعادلات والقوانين",
    "h_en": "Formulas and rules",
    "ar": [
