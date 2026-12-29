@@ -355,7 +355,6 @@
       "الفكرة: المدة (duration) تقيس حساسية سعر السند لتغير صغير في العائد: هي متوسط الوقت المرجّح لاستلام التدفقات.",
       "الأمثلة محسوبة من المعادلة الخطية: ٥ × ١ = ٥٪، و٥ × ٠٫٥ = ٢٫٥٪.",
       "ارتفاع العائد يقلل المدة لأن القيمة الحالية للتدفقات البعيدة تنخفض أكثر.",
-      "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت.",
       "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
      ]
     }
@@ -367,7 +366,6 @@
       "The idea: Duration measures a bond price sensitivity to a small yield change, as the weighted average time to cash flows.",
       "5x1 = 5% and 5x0.5 = 2.5%.",
       "A higher yield shortens duration.",
-      "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as…",
       "Review the tree at the top before studying, then test yourself with the chapter questions below."
      ]
     }

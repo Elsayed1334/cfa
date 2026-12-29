@@ -50,6 +50,150 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المحلل يستخدم السند متغير السعر في محفظة يريد فيها حماية من تغير الفائدة مع قبول مخاطرة ائتمان المصدر. القرار العملي ثلاثة أسئلة: ما السعر المرجعي وفترته، وما الهامش المعلن مقابل الهامش المطلوب في السوق، وهل السند محمي بحد أدنى أو سقف للكوبون."
+    },
+    {
+     "type": "table",
+     "title": "أين تظهر المخاطرة",
+     "head": [
+      "المخاطرة",
+      "كيف تظهر في سند متغير السعر"
+     ],
+     "rows": [
+      [
+       "الفائدة",
+       "محدودة: الكوبون يُعاد تسعيره كل فترة مرجعية"
+      ],
+      [
+       "الائتمان",
+       "كاملة: اتساع الفرق المطلوب يخفض السعر حتى مع ثبات السعر المرجعي"
+      ],
+      [
+       "الأساس",
+       "فرق بين السعر المرجعي المستخدم في الكوبون والسعر الذي تُموّل به المحفظة"
+      ],
+      [
+       "السقف والحد الأدنى",
+       "سقف الكوبون يمنع الاستفادة الكاملة من صعود الفائدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا تُقارن سندين متغيري السعر بالكوبون وحده؛ قارن بالفارق بين الهامش المعلن والفرق المطلوب، واقرأ شروط السقف والحد الأدنى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An analyst uses a floating-rate note when the portfolio wants protection from rate changes while accepting the issuer's credit risk. The practical decision is three questions: which reference rate and reset period, how the quoted margin compares with the market's required margin, and whether a cap or floor applies."
+    },
+    {
+     "type": "table",
+     "title": "Where the risk sits",
+     "head": [
+      "Risk",
+      "How it shows in a floater"
+     ],
+     "rows": [
+      [
+       "Interest rate",
+       "Limited: the coupon resets each reference period"
+      ],
+      [
+       "Credit",
+       "Full: a wider required margin cuts the price even with the reference rate unchanged"
+      ],
+      [
+       "Basis",
+       "The gap between the reference rate in the coupon and the rate funding the portfolio"
+      ],
+      [
+       "Cap and floor",
+       "A coupon cap blocks the full benefit of rising rates"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: never compare two floaters on the coupon alone; compare the quoted margin against the required margin, and read the cap and floor terms."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "سند قيمته الاسمية ١٬٠٠٠٬٠٠٠ جنيه، السعر المرجعي ٤٫٠٠٪، والهامش المعلن ١٫٥٠٪، فالكوبون السنوي ٥٫٥٠٪ أي ٥٥٬٠٠٠ جنيه. بعد سنة صار السعر المرجعي ٥٫٠٠٪، فالكوبون الجديد ٦٫٥٠٪ أي ٦٥٬٠٠٠ جنيه."
+    },
+    {
+     "type": "calc",
+     "title": "الأرقام",
+     "lines": [
+      [
+       "الكوبون الأول = ٤٫٠٠٪ + ١٫٥٠٪",
+       "٥٫٥٠٪ = ٥٥٬٠٠٠"
+      ],
+      [
+       "الكوبون بعد إعادة التسعير = ٥٫٠٠٪ + ١٫٥٠٪",
+       "٦٫٥٠٪ = ٦٥٬٠٠٠"
+      ],
+      [
+       "الفرق في التدفق",
+       "١٠٬٠٠٠ جنيه"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو طلب السوق هامشًا ١٫٧٥٪ بدل ١٫٥٠٪، فالكوبون المعلن أقل من المطلوب بـ٠٫٢٥٪، فيُسعَّر السند تحت القيمة الاسمية ويقترب منها مع كل إعادة تسعير. ولو كان السند محميًا بسقف ٦٫٠٠٪، لكان الكوبون ٦٫٠٠٪ لا ٦٫٥٠٪، والفارق ٥٬٠٠٠ جنيه يتحمله حامل السند."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: ارتفاع السعر المرجعي رفع التدفق ١٠٬٠٠٠ جنيه، لكن السقف أو اتساع الفرق المطلوب قد يأكل جزءًا منه أو كله. السند المتغير يحمي من الفائدة لا من الائتمان."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A note with a par value of 1,000,000, a 4.00% reference rate and a 1.50% quoted margin pays a 5.50% coupon, or 55,000 a year. A year later the reference rate is 5.00%, so the new coupon is 6.50%, or 65,000."
+    },
+    {
+     "type": "calc",
+     "title": "The numbers",
+     "lines": [
+      [
+       "First coupon = 4.00% + 1.50%",
+       "5.50% = 55,000"
+      ],
+      [
+       "Coupon after the reset = 5.00% + 1.50%",
+       "6.50% = 65,000"
+      ],
+      [
+       "The change in cash flow",
+       "10,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "If the market demands a 1.75% margin instead of 1.50%, the quoted coupon is 0.25% short, so the note prices below par and moves back toward par at each reset. With a 6.00% cap the coupon would be 6.00% rather than 6.50%, and the holder absorbs the 5,000 difference."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: the higher reference rate lifted the cash flow by 10,000, but a cap or a wider required margin can take part or all of it back. A floater hedges rate risk, not credit risk."
+    }
+   ]
+  },
+  {
    "h_ar": "المعادلات والقياس",
    "h_en": "Formulas and measures",
    "ar": [

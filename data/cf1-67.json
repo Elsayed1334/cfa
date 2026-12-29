@@ -367,7 +367,6 @@
       "الفكرة: خط سوق رأس المال يعبّر عن المخاطرة الكلية، وخط سوق الأوراق المالية (SML) يعبّر عن المخاطرة المنتظمة (بيتا).",
       "SML أداة تسعير: العائد المتوقع = عائد بلا مخاطرة + β × علاوة السوق.",
       "شارب يستخدم المخاطرة الكلية، وتريسنور المخاطرة المنتظمة: اختيار المقياس يتبع نوع المحفظة.",
-      "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت.",
       "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
      ]
     }
@@ -378,7 +377,6 @@
      "items": [
       "The idea: The SML prices systematic risk through beta; a security above the line is undervalued.",
       "Sharpe uses total risk; Treynor systematic risk.",
-      "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as…",
       "Review the tree at the top before studying, then test yourself with the chapter questions below."
      ]
     }

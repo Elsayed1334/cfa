@@ -355,7 +355,6 @@
       "الفكرة: الخيار حق: خيار الشراء (call) يمنح حامله حق شراء الأصل بسعر التنفيذ، وخيار البيع (put) يمنحه حق البيع.",
       "حالة الخيار والقيمة: وقيمة الخيار = قيمة جوهرية (الربح لو نُفذ الآن) + قيمة زمنية.",
       "العلاوة هي سعر المخاطرة: محدودة الخسارة للمشتري، والتزام مفتوح للبائع.",
-      "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت.",
       "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
      ]
     }
@@ -366,7 +365,6 @@
      "items": [
       "The idea: A call gives the right to buy at the strike; a put the right to sell.",
       "Moneyness and value: Option value = intrinsic value + time value, and time value decays toward expiry.",
-      "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as…",
       "Review the tree at the top before studying, then test yourself with the chapter questions below."
      ]
     }

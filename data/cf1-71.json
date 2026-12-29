@@ -130,6 +130,168 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المقاييس القائمة على المنحنى (المدة والتحدب ومدة السعر الأساسي) تُقاس من منحنى العائد وتفترض أن العلاقة بين السعر والعائد مستقرة. والمقاييس التجريبية (التاريخية وشبه المعلمية والمحاكاة) تُقاس من توزيع الخسائر الفعلي ولا تفترض شكلًا معينًا، لكنها رهينة بالفترة المستخدمة."
+    },
+    {
+     "type": "table",
+     "title": "أي مقياس ومتى",
+     "head": [
+      "المقياس",
+      "يفيد في",
+      "حدّه"
+     ],
+     "rows": [
+      [
+       "المدة والتحدب",
+       "صدمة صغيرة موازية على المنحنى",
+       "يتجاهل تغير شكل المنحنى"
+      ],
+      [
+       "مدة السعر الأساسي",
+       "صدمة نقطة واحدة على المنحنى",
+       "يحتاج نقاطًا سائلة"
+      ],
+      [
+       "VaR تاريخي",
+       "قراءة سريعة من بيانات فعلية",
+       "لا يرى ما لم يحدث في العينة"
+      ],
+      [
+       "CVaR",
+       "حجم الخسارة بعد تجاوز الحد",
+       "أثقل حسابًا وأقل شيوعًا"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: كل مقياس يقيس ما بُني له. مقياس المنحنى لا يجيب عن سؤال «ماذا لو تغيّر شكل المنحنى»، والمقياس التاريخي لا يجيب عن سؤال «ماذا لو تكرر سيناريو لم يحدث بعد»."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Curve-based measures (duration, convexity, key rate duration) are computed from the yield curve and assume a stable price-yield relation. Empirical measures (historical, semi-parametric, simulation) come from the actual loss distribution, assume no shape, and depend on the window used."
+    },
+    {
+     "type": "table",
+     "title": "Which measure, when",
+     "head": [
+      "Measure",
+      "Useful for",
+      "Its limit"
+     ],
+     "rows": [
+      [
+       "Duration and convexity",
+       "A small parallel curve shock",
+       "Ignores changes in curve shape"
+      ],
+      [
+       "Key rate duration",
+       "A one-point shock along the curve",
+       "Needs liquid points"
+      ],
+      [
+       "Historical VaR",
+       "A quick read from real data",
+       "Cannot see what the sample never contained"
+      ],
+      [
+       "CVaR",
+       "Loss size beyond the threshold",
+       "Heavier to compute, less common"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: every measure answers the question it was built for. A curve measure does not answer “what if the shape changes”, and a historical measure does not answer “what if an unseen scenario repeats”."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "محفظة قيمتها ١٠٬٠٠٠٬٠٠٠ جنيه، والانحراف المعياري اليومي للعائد ١٫٢٪. على مستوى ثقة ٩٥٪ (معامل ١٫٦٥) يكون VaR المعلمي ١٩٨٬٠٠٠ جنيه في اليوم."
+    },
+    {
+     "type": "calc",
+     "title": "الحساب والاختبار",
+     "lines": [
+      [
+       "VaR = ١٠٬٠٠٠٬٠٠٠ × ١٫٦٥ × ١٫٢٪",
+       "١٩٨٬٠٠٠ جنيه"
+      ],
+      [
+       "عدد أيام التداول في السنة",
+       "٢٥٢"
+      ],
+      [
+       "عدد الاختراقات المتوقع (٥٪ × ٢٥٢)",
+       "١٢٫٦ ≈ ١٣ يومًا"
+      ],
+      [
+       "CVaR التقديري بعد الحد",
+       "أعلى من ١٩٨٬٠٠٠ ويُقاس من ذيل التوزيع"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "لو ظهر في سنة كاملة ٣٠ اختراقًا بدل ١٣، فالنموذج يقلّل المخاطرة: إما أن التقلب ارتفع، أو أن التوزيع ليس طبيعيًا (ذيول سميكة)، أو أن الارتباطات زادت في أيام الضغط. والعلاج ليس تعديل الرقم يدويًا، بل إعادة تقدير النموذج واختباره على فترة تشمل يوم ضغط."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: الرقم وحده لا يكفي؛ الاختبار الخلفي هو ما يكشف أن النموذج انفصل عن الواقع. الاختراقات المتتالية إشارة أقوى من اختراق واحد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A portfolio of 10,000,000 with a 1.2% daily return standard deviation has a parametric 95% VaR (1.65 multiplier) of 198,000 a day."
+    },
+    {
+     "type": "calc",
+     "title": "The calculation and the test",
+     "lines": [
+      [
+       "VaR = 10,000,000 x 1.65 x 1.2%",
+       "198,000"
+      ],
+      [
+       "Trading days in a year",
+       "252"
+      ],
+      [
+       "Expected breaches (5% x 252)",
+       "12.6, about 13 days"
+      ],
+      [
+       "Estimated CVaR beyond the threshold",
+       "Above 198,000, measured from the tail"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "If a full year shows 30 breaches rather than 13, the model understates risk: volatility rose, the distribution is not normal (fat tails), or correlations jumped in stress days. The fix is not a manual adjustment but re-estimating and testing the model on a window that includes a stress day."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: the number alone is not enough; backtesting shows when the model has drifted from reality. Clustered breaches are a stronger signal than a single one."
+    }
+   ]
+  },
+  {
    "h_ar": "نقاط للحفظ وأخطاء شائعة",
    "h_en": "Memory points and common mistakes",
    "ar": [
@@ -239,7 +401,6 @@
      "type": "ul",
      "items": [
       "الفكرة: المدة والتحدب يقيسان تغيرًا متوازيًا في المنحنى.",
-      "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة.",
       "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
      ]
     }
@@ -249,7 +410,6 @@
      "type": "ul",
      "items": [
       "The idea: Duration and convexity assume a parallel shift; curve-based measures handle non-parallel moves, and empirical measures estimate…",
-      "These are the chapter's rules as stated in its body, gathered in one place for a quick review.",
       "Review the tree at the top before studying, then test yourself with the chapter questions below."
      ]
     }

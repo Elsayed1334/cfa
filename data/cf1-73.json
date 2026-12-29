@@ -174,6 +174,166 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المستشار لا يعالج التحيز بالوعظ بل بالتصميم: بيان سياسة استثمار مكتوب يحدد الحدود مسبقًا، وقواعد إعادة توازن آلية، ومراجعة دورية للمحفظة مقابل السياسة لا مقابل السوق، وتسجيل سبب كل قرار وقت اتخاذه."
+    },
+    {
+     "type": "table",
+     "title": "تحيز مقابل إجراء",
+     "head": [
+      "التحيز",
+      "الإجراء المضاد"
+     ],
+     "rows": [
+      [
+       "كره الخسارة",
+       "قاعدة بيع مكتوبة مسبقًا بحد خسارة محدد"
+      ],
+      [
+       "التثبيت",
+       "مراجعة دورية بمعيار خارجي لا بسعر الشراء"
+      ],
+      [
+       "الثقة الزائدة",
+       "حد أقصى لوزن أي مركز فردي"
+      ],
+      [
+       "القطيع",
+       "قرار مكتوب بسبب مستقل قبل قراءة أخبار السوق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الإجراء المكتوب قبل القرار هو ما يحمي منه، لا معرفة اسم التحيز. من يعرف التحيز يقع فيه كما يقع غيره."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An adviser treats bias by design rather than by lecture: a written investment policy statement that fixes limits in advance, automatic rebalancing rules, periodic review of the portfolio against the policy rather than against the market, and a note of the reason for each decision at the time it is made."
+    },
+    {
+     "type": "table",
+     "title": "Bias against procedure",
+     "head": [
+      "Bias",
+      "The countermeasure"
+     ],
+     "rows": [
+      [
+       "Loss aversion",
+       "A pre-written sell rule with a set loss limit"
+      ],
+      [
+       "Anchoring",
+       "Periodic review against an external benchmark, not the purchase price"
+      ],
+      [
+       "Overconfidence",
+       "A cap on any single position"
+      ],
+      [
+       "Herding",
+       "A written reason for the decision before reading market news"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: the procedure written before the decision is what protects the investor, not knowing the bias's name. Someone who knows the bias falls for it just the same."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "محفظة ١٬٠٠٠٬٠٠٠ جنيه، فيها سهم كلف ١٠٠٬٠٠٠ جنيه وهبط ٤٠٪ فصار ٦٠٬٠٠٠. المستثمر يرفض البيع «حتى يعود لسعر الشراء»."
+    },
+    {
+     "type": "calc",
+     "title": "تكلفة الانتظار",
+     "lines": [
+      [
+       "سعر الشراء",
+       "١٠٠٬٠٠٠"
+      ],
+      [
+       "القيمة الحالية",
+       "٦٠٬٠٠٠"
+      ],
+      [
+       "الخسارة غير المحققة",
+       "٤٠٬٠٠٠ أي ٤٠٪"
+      ],
+      [
+       "العائد البديل ٨٪ على ٦٠٬٠٠٠",
+       "٤٬٨٠٠ سنويًا فرصة مفقودة"
+      ],
+      [
+       "الوزن في المحفظة",
+       "٦٪ في مركز واحد"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "التثبيت بسعر الشراء يجعل القرار معلقًا برقم لا علاقة له بالقيمة الحالية. السؤال الصحيح: لو لم أملك السهم اليوم، هل أشتريه بهذا السعر؟ ولو كانت الإجابة لا، فالاحتفاظ قرار شراء بالتكلفة الحالية. ولو بقيت الخسارة ٤٠٪ مفتوحة، فكل شهر انتظار يضيف تكلفة فرصة ٤٠٠ جنيه على هذا المركز."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: القاعدة المكتوبة مسبقًا (حد خسارة، أو مراجعة فصلية بأسباب مكتوبة) تمنع القرار من التحول إلى دفاع عن الذات. والأرقام تُقرأ من محفظة المستثمر الفعلية لا من شعوره."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A 1,000,000 portfolio holds a stock bought at 100,000 that fell 40% to 60,000. The investor refuses to sell “until it gets back to the purchase price”."
+    },
+    {
+     "type": "calc",
+     "title": "The cost of waiting",
+     "lines": [
+      [
+       "Purchase price",
+       "100,000"
+      ],
+      [
+       "Current value",
+       "60,000"
+      ],
+      [
+       "Unrealised loss",
+       "40,000, or 40%"
+      ],
+      [
+       "Alternative return of 8% on 60,000",
+       "4,800 a year of forgone opportunity"
+      ],
+      [
+       "Weight in the portfolio",
+       "6% in a single position"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Anchoring to the purchase price ties the decision to a number unrelated to present value. The right question is: if I did not own it today, would I buy at this price? If the answer is no, holding is a purchase decision at today's cost. With a 40% loss left open, each month of waiting adds about 400 of opportunity cost on this position."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: a rule written in advance (a loss limit, or a quarterly review with written reasons) keeps the decision from turning into self-defence. And the figures come from the actual portfolio, not from how the investor feels."
+    }
+   ]
+  },
+  {
    "h_ar": "المعادلات والقوانين",
    "h_en": "Formulas and rules",
    "ar": [
@@ -214,7 +374,6 @@
      "items": [
       "الفكرة: المستثمر ليس آلة حساب.",
       "التعامل معها: العلاج العملي: قواعد مكتوبة مسبقًا، ومراجعة دورية، وتحويل القرار إلى عملية تُفحص لا إلى حدس يُدافع عنه.",
-      "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة.",
       "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
      ]
     }
@@ -225,7 +384,6 @@
      "items": [
       "The idea: Behavioural biases are systematic errors of judgement and choice; cognitive biases concern interpretation, emotional biases…",
       "Handling them: Practical remedies: written rules in advance, periodic review, and a decision process that can be checked…",
-      "These are the chapter's rules as stated in its body, gathered in one place for a quick review.",
       "Review the tree at the top before studying, then test yourself with the chapter questions below."
      ]
     }

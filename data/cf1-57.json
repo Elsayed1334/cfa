@@ -365,7 +365,6 @@
       "الفكرة: سعر العقد الآجل ليس توقعًا للسعر المستقبلي، بل سعر يوازن بين شراء الأصل الآن وشرائه لاحقًا.",
       "الأساس والتقارب: الأساس = السعر الفوري − السعر الآجل.",
       "الانعكاس (backwardation) يظهر عندما يكون عائد الأصل أو ندرته أعلى من تكلفة التمويل.",
-      "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت.",
       "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
      ]
     }
@@ -377,7 +376,6 @@
       "The idea: A forward price is not a forecast; it balances buying now versus later, driven by the cost of carry.",
       "Basis and convergence: Basis is spot minus forward, and it shrinks to zero at delivery (convergence).",
       "Backwardation reflects a high asset yield or scarcity.",
-      "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as…",
       "Review the tree at the top before studying, then test yourself with the chapter questions below."
      ]
     }

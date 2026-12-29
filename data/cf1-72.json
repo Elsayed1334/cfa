@@ -210,6 +210,166 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في التوريق تُجمَّع أصول مُدرّة للتدفق (قروض أو رهون) في محفظة، وتُصدر ضدها سندات بشرائح متفاوتة في الأولوية. المستثمر يقيس ثلاثة أشياء: جودة الأصول الأصلية، وترتيب شريحته في الخسارة، وسلوك السداد المسبق."
+    },
+    {
+     "type": "table",
+     "title": "ترتيب الخسارة",
+     "head": [
+      "الشريحة",
+      "تتحمل الخسارة",
+      "عائدها"
+     ],
+     "rows": [
+      [
+       "الsenior",
+       "بعد الأخير",
+       "الأقل"
+      ],
+      [
+       "المتوسطة",
+       "بعد شريحة الملكية",
+       "أعلى"
+      ],
+      [
+       "شريحة الملكية",
+       "أولًا",
+       "المتبقي بعد الجميع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: العائد الأعلى في الشريحة الأدنى ثمن تحمّل الخسارة أولًا، لا مكافأة مجانية. وقراءة هيكل التوريق تبدأ من تعزيز الائتمان وليس من العائد المعلن."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In a securitisation, cash-flow assets (loans or mortgages) are pooled and bonds are issued against the pool in tranches with different seniority. The investor measures three things: the quality of the underlying assets, the tranche's place in the loss order, and prepayment behaviour."
+    },
+    {
+     "type": "table",
+     "title": "The loss order",
+     "head": [
+      "Tranche",
+      "Absorbs losses",
+      "Its yield"
+     ],
+     "rows": [
+      [
+       "Senior",
+       "Last",
+       "Lowest"
+      ],
+      [
+       "Mezzanine",
+       "After the equity tranche",
+       "Higher"
+      ],
+      [
+       "Equity",
+       "First",
+       "The residual after everyone else"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: the higher yield on a junior tranche is the price of absorbing losses first, not a free reward. Reading a securitisation starts from the credit enhancement, not the quoted yield."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "محفظة قروض ١٠٠٬٠٠٠٬٠٠٠ جنيه تُدرّ ٩٪ سنويًا أي ٩٬٠٠٠٬٠٠٠. أُصدرت ضدها ثلاث شرائح: senior ٨٠٪ بعائد ٨٪، ومتوسطة ١٥٪ بعائد ١١٪، وملكية ٥٪ تأخذ المتبقي."
+    },
+    {
+     "type": "calc",
+     "title": "توزيع التدفق",
+     "lines": [
+      [
+       "عائد الأصول",
+       "٩٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "senior: ٨٠٬٠٠٠٬٠٠٠ × ٨٪",
+       "٦٬٤٠٠٬٠٠٠"
+      ],
+      [
+       "المتوسطة: ١٥٬٠٠٠٬٠٠٠ × ١١٪",
+       "١٬٦٥٠٬٠٠٠"
+      ],
+      [
+       "المتبقي لشريحة الملكية",
+       "٩٥٠٬٠٠٠ أي ١٩٪ على ٥٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "المجموع",
+       "٩٬٠٠٠٬٠٠٠ ✓"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "لو بلغت الخسائر ٢٬٠٠٠٬٠٠٠ جنيه، تُحمَّل أولًا على شريحة الملكية فتنزل من ٥٬٠٠٠٬٠٠٠ إلى ٣٬٠٠٠٬٠٠٠، ولا يمس الخسارةَ شيءٌ من الشرائح الأعلى. ولو تجاوزت الخسائر ٥٬٠٠٠٬٠٠٠ يبدأ الضرر في المتوسطة."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: ١٩٪ عائدًا على شريحة الملكية يقابله أنها أول من يتحمل الخسارة. في MBS يُضاف عامل السداد المسبق: انخفاض الفائدة يسرّع السداد فيقصر عمر السند، وارتفاعها يبطئه فيطول."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A 100,000,000 loan pool yields 9%, or 9,000,000 a year. Three tranches are issued against it: 80% senior at 8%, 15% mezzanine at 11%, and 5% equity taking the residual."
+    },
+    {
+     "type": "calc",
+     "title": "Distributing the cash flow",
+     "lines": [
+      [
+       "Asset yield",
+       "9,000,000"
+      ],
+      [
+       "Senior: 80,000,000 x 8%",
+       "6,400,000"
+      ],
+      [
+       "Mezzanine: 15,000,000 x 11%",
+       "1,650,000"
+      ],
+      [
+       "Residual to equity",
+       "950,000, or 19% on 5,000,000"
+      ],
+      [
+       "Total",
+       "9,000,000, balances"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "If losses reach 2,000,000 they hit the equity tranche first, cutting it from 5,000,000 to 3,000,000, and nothing reaches the tranches above. Losses beyond 5,000,000 start to reach the mezzanine."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: 19% on equity is the price of absorbing losses first. In MBS there is a further factor: prepayment. Falling rates speed repayment and shorten the bond; rising rates slow it and lengthen it."
+    }
+   ]
+  },
+  {
    "h_ar": "المعادلات والقوانين",
    "h_en": "Formulas and rules",
    "ar": [
@@ -250,7 +410,6 @@
      "items": [
       "الفكرة: التوريق تجميع أصول مولّدة للتدفق (قروض أو رهون) في محفظة، وإصدار سندات مدعومة بها.",
       "مخاطرة السداد المبكر في MBS تخص المستثمر: يُعاد استثمار الأصل في سعر أقل.",
-      "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة.",
       "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
      ]
     }
@@ -261,7 +420,6 @@
      "items": [
       "The idea: Securitization pools cash-flow assets and issues bonds backed by them; tranching distributes losses by priority.",
       "Prepayment risk in MBS hits the investor.",
-      "These are the chapter's rules as stated in its body, gathered in one place for a quick review.",
       "Review the tree at the top before studying, then test yourself with the chapter questions below."
      ]
     }
