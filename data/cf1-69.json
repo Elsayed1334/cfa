@@ -164,6 +164,166 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قراءة التقرير تبدأ من أربعة أسئلة: ما الفرضية التي تخالف السوق، وما الدليل عليها، وما أكثر افتراض يحرك القيمة، وما الذي يُبطل الفرضية. تقرير لا يجيب عن الأربعة تقرير لا يُستخدم في قرار."
+    },
+    {
+     "type": "table",
+     "title": "ما يُفحص في كل مكوّن",
+     "head": [
+      "المكوّن",
+      "سؤال الفحص"
+     ],
+     "rows": [
+      [
+       "الفرضية",
+       "هل تخالف السوق بسبب محدد"
+      ],
+      [
+       "التوقعات",
+       "هل تتفق مع تاريخ الشركة ووحداتها"
+      ],
+      [
+       "التقييم",
+       "أي مضاعف أو نمو، ولماذا"
+      ],
+      [
+       "المخاطر",
+       "ما الذي يبطل الفكرة وكم الخسارة"
+      ],
+      [
+       "التوصية",
+       "هل هي قابلة للفحص بسعر ومدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: افتراض واحد غير معلن يفسد التقييم كله. اسأل دائمًا: كم تتغير القيمة المستهدفة إذا تغير هذا الافتراض وحده؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Reading a report starts from four questions: which thesis differs from the market, what evidence supports it, which assumption drives the value most, and what would break the thesis. A report that answers none of the four is not usable in a decision."
+    },
+    {
+     "type": "table",
+     "title": "What to check in each part",
+     "head": [
+      "Part",
+      "The check"
+     ],
+     "rows": [
+      [
+       "The thesis",
+       "Does it differ from the market for a specific reason"
+      ],
+      [
+       "Forecasts",
+       "Do they agree with the company's history and units"
+      ],
+      [
+       "Valuation",
+       "Which multiple or growth rate, and why"
+      ],
+      [
+       "Risks",
+       "What breaks the idea, and how large the loss"
+      ],
+      [
+       "Recommendation",
+       "Is it testable with a price and a horizon"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: one undisclosed assumption spoils the whole valuation. Always ask how much the target price moves if that assumption alone changes."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تقرير عن شركة إيرادها ٢٬٠٠٠٬٠٠٠ وسعرها ٣٨ جنيهًا، والسعر المستهدف ٤٥ (صعود ١٨٪). الفرضية: الهامش يرتفع من ١٢٪ إلى ١٥٪ خلال عامين بسبب «تحسين المزيج» دون تفصيل."
+    },
+    {
+     "type": "calc",
+     "title": "حساسية القيمة لافتراض واحد",
+     "lines": [
+      [
+       "كل نقطة هامش = ١٪ × ٢٬٠٠٠٬٠٠٠",
+       "٢٠٬٠٠٠ ربح تشغيلي إضافي"
+      ],
+      [
+       "٣ نقاط هامش (١٢٪ إلى ١٥٪)",
+       "٦٠٬٠٠٠"
+      ],
+      [
+       "بمضاعف ٨ أضعاف",
+       "٤٨٠٬٠٠٠ قيمة إضافية"
+      ],
+      [
+       "على عدد الأسهم المفترض",
+       "تفسر معظم الصعود البالغ ١٨٪"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "أي أن ٣ نقاط هامش وحدها تفسر معظم السعر المستهدف، وهي بالضبط الافتراض غير المعلن. الفحص العملي: هل تحسن المزيج في تاريخ الشركة بمثل هذه السرعة؟ وكم كان الهامش قبل ثلاث سنوات؟ ولو بقي الهامش ١٢٪، فالسعر المستهدف يقترب من السعر الحالي ولا يبقى صعود."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: التوصية بلا تفكيك للافتراض الحاكم ليست تحليلًا بل رأيًا مُرقَّمًا. القارئ يطلب الحساسية، والكاتب يذكرها قبل أن تُطلب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A report on a company with revenue of 2,000,000 and a share price of 38, target 45 (18% upside). The thesis: margin rises from 12% to 15% over two years through “mix improvement”, with no detail."
+    },
+    {
+     "type": "calc",
+     "title": "Value sensitivity to one assumption",
+     "lines": [
+      [
+       "Each margin point = 1% x 2,000,000",
+       "20,000 of extra operating profit"
+      ],
+      [
+       "Three points (12% to 15%)",
+       "60,000"
+      ],
+      [
+       "At 8 times",
+       "480,000 of added value"
+      ],
+      [
+       "Over the assumed share count",
+       "Explains most of the 18% upside"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Three margin points alone explain most of the target, and that is exactly the undisclosed assumption. The practical check: has mix improvement moved this fast before? What was the margin three years ago? If the margin stays at 12%, the target approaches the current price and the upside disappears."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: a recommendation without breaking down the governing assumption is not analysis but a numbered opinion. The reader asks for the sensitivity; the writer states it before being asked."
+    }
+   ]
+  },
+  {
    "h_ar": "نقاط للحفظ وأخطاء شائعة",
    "h_en": "Memory points and common mistakes",
    "ar": [

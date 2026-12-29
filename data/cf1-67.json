@@ -212,6 +212,168 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "اختيار مقياس الأداء يتبع سؤال العميل: هل يُقاس مدير محفظة كاملة أم مدير قسم داخل محفظة؟ المحفظة الكاملة تُقاس بالمخاطرة الكلية (شارب)، والقسم داخل محفظة مُنوَّعة يُقاس بالمخاطرة المنتظمة (تريسنور وألفا). ومقارنة مدير بمعيار غير مناسب ظلم أو مجاملة."
+    },
+    {
+     "type": "table",
+     "title": "المقياس والسؤال",
+     "head": [
+      "المقياس",
+      "يقسم على",
+      "يجيب عن"
+     ],
+     "rows": [
+      [
+       "شارب",
+       "الانحراف المعياري",
+       "عائد لكل وحدة مخاطرة كلية"
+      ],
+      [
+       "تريسنور",
+       "بيتا",
+       "عائد لكل وحدة مخاطرة منتظمة"
+      ],
+      [
+       "ألفا (جنسن)",
+       "لا يقسم",
+       "الفارق عن العائد المتوقع من CAPM"
+      ],
+      [
+       "نسبة المعلومات",
+       "تقلب الفارق عن المعيار",
+       "جودة الانحراف عن المعيار"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: ألفا موجبة تعني تفوقًا بعد استبعاد أثر المخاطرة المنتظمة، لا مجرد عائد مرتفع. العائد المرتفع مع بيتا مرتفعة قد يكون ألفا سالبة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Choosing a performance measure follows the client's question: is a whole-portfolio manager being measured, or a sleeve manager inside a portfolio? A whole portfolio is measured on total risk (Sharpe), a sleeve inside a diversified portfolio on systematic risk (Treynor and alpha). Judging a manager against the wrong benchmark is either unfair or flattering."
+    },
+    {
+     "type": "table",
+     "title": "The measure and the question",
+     "head": [
+      "Measure",
+      "Divides by",
+      "It answers"
+     ],
+     "rows": [
+      [
+       "Sharpe",
+       "Standard deviation",
+       "Return per unit of total risk"
+      ],
+      [
+       "Treynor",
+       "Beta",
+       "Return per unit of systematic risk"
+      ],
+      [
+       "Alpha (Jensen)",
+       "Nothing",
+       "The gap from the CAPM expected return"
+      ],
+      [
+       "Information ratio",
+       "Tracking error",
+       "The quality of deviation from the benchmark"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: positive alpha means outperformance after removing systematic risk, not merely a high return. A high return with high beta may carry negative alpha."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "محفظة حققت ١٢٪، والعائد بلا مخاطرة ٤٪، وانحرافها المعياري ١٨٪، وبيتا ١٫٢، وعائد السوق ١١٪."
+    },
+    {
+     "type": "calc",
+     "title": "ثلاثة مقاييس على نفس الأرقام",
+     "lines": [
+      [
+       "شارب = (١٢ − ٤) ÷ ١٨",
+       "٠٫٤٤٤"
+      ],
+      [
+       "تريسنور = (١٢ − ٤) ÷ ١٫٢",
+       "٦٫٦٧٪"
+      ],
+      [
+       "العائد المتوقع من CAPM = ٤٪ + ١٫٢ × (١١٪ − ٤٪)",
+       "١٢٫٤٪"
+      ],
+      [
+       "ألفا = ١٢٪ − ١٢٫٤٪",
+       "−٠٫٤٪"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "المدير حقق ١٢٪ وهو رقم يبدو جيدًا أمام السوق ١١٪، لكن ألفا سالبة: كان المتوقع منه ١٢٫٤٪ بمخاطرته المنتظمة. أي أن «التفوق» جاء من بيتا المرتفعة لا من اختيار أفضل. ولو كان بيتا ٠٫٩ لكان المتوقع ١٠٫٣٪ وألفا +١٫٧٪."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: نفس الأرقام تعطي حكمًا مختلفًا بحسب المقياس. وألفا هي المقياس الذي يجيب عن سؤال «هل أضاف المدير قيمة بعد المخاطرة؟»."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A portfolio returned 12%, the risk-free rate is 4%, its standard deviation 18%, beta 1.2, and the market returned 11%."
+    },
+    {
+     "type": "calc",
+     "title": "Three measures on the same numbers",
+     "lines": [
+      [
+       "Sharpe = (12 - 4) / 18",
+       "0.444"
+      ],
+      [
+       "Treynor = (12 - 4) / 1.2",
+       "6.67%"
+      ],
+      [
+       "CAPM expected = 4% + 1.2 x (11% - 4%)",
+       "12.4%"
+      ],
+      [
+       "Alpha = 12% - 12.4%",
+       "-0.4%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The manager made 12%, which looks good against an 11% market, but alpha is negative: 12.4% was expected given the systematic risk taken. The “outperformance” came from high beta, not from better selection. With a beta of 0.9 the expected return would be 10.3% and alpha +1.7%."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: the same numbers give a different verdict by measure. Alpha is the one that answers whether the manager added value after risk."
+    }
+   ]
+  },
+  {
    "h_ar": "نقاط للحفظ وأخطاء شائعة",
    "h_en": "Memory points and common mistakes",
    "ar": [

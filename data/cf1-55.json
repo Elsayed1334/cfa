@@ -192,6 +192,158 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "منحنى العائد يُقرأ أولًا كشكل ثم كنظرية: الصعودي الطبيعي يعني آجالًا أطول بعائد أعلى، والانقلابي يعني أن السوق يرى خفضًا قادمًا في الفائدة أو مخاطرة قريبة. والنظريات الثلاث تفسر الشكل ولا تتنبأ به."
+    },
+    {
+     "type": "table",
+     "title": "شكل المنحنى وما يعنيه",
+     "head": [
+      "الشكل",
+      "القراءة العملية"
+     ],
+     "rows": [
+      [
+       "صعودي",
+       "نمو متوقع ومخاطرة آجال"
+      ],
+      [
+       "مسطح",
+       "تحول متوقع في السياسة النقدية"
+      ],
+      [
+       "انقلابي",
+       "إشارة خفض فائدة أو ضغط سيولة"
+      ],
+      [
+       "مقوس",
+       "طلب مرتفع على آجال متوسطة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الفرق بين عائد سندين يُقاس بالنقاط الأساسية (١٠٠ نقطة = ١٪) ويُفكَّك إلى سبريد ائتماني وسبريد سيولة وسبريد آجال. جمعها في رقم واحد يخفي مصدر المخاطرة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A yield curve is read first as a shape and then as a theory: upward sloping is the normal case of longer maturities paying more, and inverted means the market sees a rate cut coming or near-term stress. The three theories explain the shape rather than predict it."
+    },
+    {
+     "type": "table",
+     "title": "The shape and what it says",
+     "head": [
+      "Shape",
+      "The practical reading"
+     ],
+     "rows": [
+      [
+       "Upward",
+       "Expected growth and term risk"
+      ],
+      [
+       "Flat",
+       "An expected shift in monetary policy"
+      ],
+      [
+       "Inverted",
+       "A signal of rate cuts or a liquidity squeeze"
+      ],
+      [
+       "Humped",
+       "Strong demand at intermediate maturities"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: the spread between two bonds is measured in basis points (100 points = 1%) and decomposed into credit, liquidity and term spreads. Lumping them into one number hides where the risk comes from."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "سند خزانة لسنتين بعائد ٤٫٢٠٪، وسند شركة بنفس الأجل بعائد ٦٫٤٠٪، وسند شركة أخرى أطول بخمس سنوات بعائد ٧٫٠٠٪."
+    },
+    {
+     "type": "calc",
+     "title": "تفكيك السبريد",
+     "lines": [
+      [
+       "سبريد الائتمان = ٦٫٤٠٪ − ٤٫٢٠٪",
+       "٢٢٠ نقطة أساس"
+      ],
+      [
+       "عائد الخزانة لخمس سنوات مفترض ٤٫٦٠٪",
+       "—"
+      ],
+      [
+       "سبريد الشركة الطويلة = ٧٫٠٠٪ − ٤٫٦٠٪",
+       "٢٤٠ نقطة أساس"
+      ],
+      [
+       "فرق الأجل بين السندين",
+       "٣ سنوات"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الشركة القصيرة تحمل سبريد ٢٢٠ نقطة، والطويلة ٢٤٠ نقطة. الفارق ٢٠ نقطة فقط مقابل ثلاث سنوات إضافية من المخاطرة: إما أن السوق يرى تحسنًا ائتمانيًا للمُصدر، أو أن التعويض عن الأجل غير كافٍ. والقراءة المهنية تطلب مقارنة بمُصدرين متشابهين لا بسند خزانة وحده."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: السبريد ليس رقمًا واحدًا؛ ٢٢٠ نقطة ائتمان مقابل ٢٠ نقطة آجال. ومن يقارن سندات بآجال مختلفة دون تفكيك السبريد يقارن أشياء مختلفة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A two-year Treasury at 4.20%, a corporate bond of the same maturity at 6.40%, and another corporate five-year bond at 7.00%."
+    },
+    {
+     "type": "calc",
+     "title": "Decomposing the spread",
+     "lines": [
+      [
+       "Credit spread = 6.40% - 4.20%",
+       "220 basis points"
+      ],
+      [
+       "An assumed five-year Treasury at 4.60%",
+       "-"
+      ],
+      [
+       "Spread on the longer corporate = 7.00% - 4.60%",
+       "240 basis points"
+      ],
+      [
+       "The maturity gap between the two corporates",
+       "three years"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The short corporate carries 220 points and the long one 240. Only 20 points of extra spread for three more years of risk: either the market sees credit improvement for the issuer, or the term compensation is thin. Professional reading compares against similar issuers, not against a Treasury alone."
+    },
+    {
+     "type": "note",
+     "t": "The takeaway: a spread is not one number; here 220 points are credit and 20 are term. Comparing bonds of different maturities without decomposing the spread compares different things."
+    }
+   ]
+  },
+  {
    "h_ar": "نقاط للحفظ وأخطاء شائعة",
    "h_en": "Memory points and common mistakes",
    "ar": [

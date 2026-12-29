@@ -150,6 +150,158 @@
    ]
   },
   {
+   "h_ar": "التطبيق المهني",
+   "h_en": "In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قبل الالتزام بصندوق بديل يُفحص الهيكل قبل الأداء: شراكة محدودة أم شركة، من الشريك العام ومن يتحمل المسؤولية، وما مدة القفل وشروط تمديدها، وكيف تُقيَّم الأصول غير المتداولة ومن يقيّمها وبأي دورية."
+    },
+    {
+     "type": "table",
+     "title": "أسئلة الهيكل",
+     "head": [
+      "البند",
+      "لماذا يهم"
+     ],
+     "rows": [
+      [
+       "الشريك العام",
+       "من يدير ومن يتحمل المسؤولية القانونية"
+      ],
+      [
+       "القفل والتمديد",
+       "متى يمكن الخروج فعلًا"
+      ],
+      [
+       "تقييم الأصول",
+       "أرقام تقديرية لا سوقية"
+      ],
+      [
+       "الرسوم",
+       "على رأس المال أم على الالتزام المدفوع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: قيمة صافي الأصول في صندوق بديل تقدير لا سعر. ومن يقارنها بأصل متداول يقارن تقديرًا بسعر لحظي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Before committing to an alternative fund, the structure is checked before performance: a limited partnership or a company, who the general partner is and who carries liability, the lock-up and its extension terms, and how illiquid assets are valued, by whom, and how often."
+    },
+    {
+     "type": "table",
+     "title": "Structure questions",
+     "head": [
+      "Term",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "The general partner",
+       "Who manages and who carries legal liability"
+      ],
+      [
+       "Lock-up and extension",
+       "When exit is actually possible"
+      ],
+      [
+       "Asset valuation",
+       "Estimates, not market prices"
+      ],
+      [
+       "Fees",
+       "On committed or on invested capital"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: a fund's net asset value is an estimate, not a price. Comparing it with a listed asset compares an estimate with a live price."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية موسّعة",
+   "h_en": "Extended practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التزام ١٬٠٠٠٬٠٠٠ جنيه في صندوق برسوم ٢٪ على رأس المال الملتزم به، وقفل ٣ سنوات قابل للتمديد سنتين، وتقييم ربع سنوي للأصول غير المتداولة."
+    },
+    {
+     "type": "calc",
+     "title": "تكلفة الالتزام",
+     "lines": [
+      [
+       "رسم الإدارة السنوي ٢٪ على الملتزم به",
+       "٢٠٬٠٠٠ سنويًا حتى لو لم يُستثمر"
+      ],
+      [
+       "خمس سنوات (٣ + تمديد ٢)",
+       "١٠٠٬٠٠٠ رسوم إدارة"
+      ],
+      [
+       "نسبة الرسوم من رأس المال",
+       "١٠٪ قبل رسم الأداء"
+      ],
+      [
+       "السيولة",
+       "لا خروج قبل ٣ سنوات"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الرسوم على رأس المال الملتزم به لا المستثمر تُحتسب حتى في سنوات ما قبل الاستثمار، ولهذا تُقرأ في العقد لا في الملخص. ولو أراد المستثمر الخروج في السنة الثانية، فلا سوق ثانوي مضمون، وقد يُبيع بخصم يتجاوز ١٠٪."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: ١٠٪ رسوم إدارة على خمس سنوات قبل رسم الأداء، مقابل سيولة معدومة. القرار يُبنى على قدرة المستثمر على تجميد هذا المبلغ لا على العائد المستهدف."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A 1,000,000 commitment to a fund with a 2% fee on committed capital, a three-year lock-up extendable by two, and quarterly valuation of illiquid assets."
+    },
+    {
+     "type": "calc",
+     "title": "The cost of the commitment",
+     "lines": [
+      [
+       "Annual management fee, 2% of committed",
+       "20,000 a year even before investment"
+      ],
+      [
+       "Five years (3 plus a 2-year extension)",
+       "100,000 of management fees"
+      ],
+      [
+       "Fees as a share of capital",
+       "10% before any performance fee"
+      ],
+      [
+       "Liquidity",
+       "No exit before three years"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Fees on committed rather than invested capital are charged even in the years before investment, which is why they are read in the contract rather than the summary. An investor wanting out in year two has no guaranteed secondary market and may sell at a discount above 10%."
+    },
+    {
+     "note": "",
+     "t": "The takeaway: 10% of management fees over five years before any performance fee, against no liquidity. The decision rests on whether the investor can freeze this amount, not on the target return."
+    }
+   ]
+  },
+  {
    "h_ar": "نقاط للحفظ وأخطاء شائعة",
    "h_en": "Memory points and common mistakes",
    "ar": [
