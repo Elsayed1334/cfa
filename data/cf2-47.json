@@ -584,6 +584,94 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قائمة تحقق قبل قبول منفعة",
+     "lines": [
+      [
+       "هل تعلم جهة عملك؟",
+       "إن لا فالإفصاح مطلوب"
+      ],
+      [
+       "هل المنفعة نقدية أم عينية؟",
+       "كلتاهما تُفصح"
+      ],
+      [
+       "هل تتعارض مع واجبك؟",
+       "إن نعم فالرفض"
+      ],
+      [
+       "هل لديك موافقة مكتوبة؟",
+       "شرط للبدء"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "A checklist before accepting a benefit",
+     "lines": [
+      [
+       "Does your employer know?",
+       "if not, disclosure is required"
+      ],
+      [
+       "Is it cash or in kind?",
+       "both are disclosed"
+      ],
+      [
+       "Does it conflict with your duty?",
+       "if so, decline"
+      ],
+      [
+       "Do you have written consent?",
+       "a condition before starting"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المعيار الرابع ينقل الالتزام من العميل إلى جهة العمل: الموظف يعمل لمصلحة صاحب العمل، ويُفصح عن أي منفعة إضافية، ويشرف على من…",
+      "الولاء والانتقال: والفرق بين المهارة والملكية هو الحد الفاصل: ما تعلّمته من خبرة يبقى معك، وما بنيته بأموال الجهة ووقتها…",
+      "الأجر الإضافي والإشراف: ومسؤولية المشرف لا تُقاس بالعلم فقط بل بوجود نظام معقول: سياسة مكتوبة، وتدريب، ومراجعة، وقناة إبلاغ.",
+      "قاعدة: الولاء لا يجعل الموظف شريكًا في المخالفة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Standard IV moves the duty from the client to the employer: an employee works for the employer's interest, discloses any…",
+      "Loyalty and leaving: The line between skill and property is the dividing point: what you learned from experience stays with you,…",
+      "Additional pay and supervision: Supervisory responsibility is measured not by knowledge alone but by whether a reasonable system exists: a…",
+      "The rule: loyalty does not make an employee a partner in a violation.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

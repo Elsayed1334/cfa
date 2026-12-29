@@ -194,6 +194,31 @@
      "t": "A wider required margin means the market demands more than the quoted margin."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: السند متغير السعر يعيد تسعير كوبونه كل فترة مرجعية (quoted margin فوق سعر مرجعي مثل SOFR).",
+      "سند متغير السعر يحمي من تغير الفائدة لكنه لا يحمي من مخاطرة الائتمان.",
+      "اتساع الفرق بعد إعادة التسعير يعني أن السوق يطالب بعائد أعلى من الهامش المعلن.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A floating-rate note resets its coupon each period at a reference rate plus a quoted margin, so its rate sensitivity is short.",
+      "A wider required margin means the market demands more than the quoted margin.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

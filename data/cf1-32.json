@@ -438,6 +438,70 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "ثلاثة أسئلة: من الفاعل؟ بأي أداة؟ وأي قناة تصل بها للمحفظة؟",
+      "العقوبات المالية أسرع أثرًا من العسكرية على المحفظة، لأنها تعمل على التسوية والتحويل.",
+      "علاوة المخاطرة قناة حقيقية: نفس التدفقات بقيمة أقل بسبب ارتفاع الخصم.",
+      "لا تُبنى القرارات على تنبؤ واحد: السيناريو يتعامل مع عدم اليقين بدلًا من إنكاره.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Actor, tool, channel.",
+      "Financial sanctions hit portfolios fastest.",
+      "The risk premium is a real channel.",
+      "Scenarios handle uncertainty rather than deny it.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الجيوسياسة في التحليل المالي ليست حديثًا سياسيًا، بل تحليل لطريقة تأثير الجغرافيا والسلطة على التدفقات الاقتصادية: التجارة، ورأس…",
+      "الفاعلون والأدوات: الفاعلون: دول، وتحالفات، وكيانات دون دولة، وشركات كبرى في قطاعات حساسة.",
+      "قنوات الانتقال: الأثر ينتقل عبر: التجارة (سلاسل التوريد والتكلفة)، والطاقة والسلع، ورأس المال (تدفقات وقيود)، والعملة (سعر…",
+      "التعامل مع المخاطر الجيوسياسية: الأداة العملية: تحليل سيناريو بثلاث حالات (تصعيد، استمرار، تهدئة) مع تقدير الأثر على التدفقات والخصم لكل…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Geopolitics for analysts is not political commentary but analysis of how geography and power affect trade, capital, energy and…",
+      "Actors and tools: Actors are states, alliances, non-state entities and large firms in sensitive sectors; tools are security,…",
+      "Transmission channels: Effects transmit through trade, energy and commodities, capital flows, currency and confidence.",
+      "Managing geopolitical risk: The practical tool is a three-scenario analysis (escalation, continuation, de-escalation) with estimated…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

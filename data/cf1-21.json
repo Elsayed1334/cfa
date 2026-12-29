@@ -450,6 +450,214 @@
    ]
   },
   {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "مثال: سهم بمئة ألف",
+     "lines": [
+      [
+       "شراء ١٠٠ ألف، بيع ١٠٨ آلاف، توزيع ٣ آلاف",
+       "بيانات"
+      ],
+      [
+       "عائد السعر = (١٠٨ − ١٠٠) ÷ ١٠٠ = ٨٪",
+       "سعري"
+      ],
+      [
+       "عائد التوزيع = ٣ ÷ ١٠٠ = ٣٪",
+       "توزيعات"
+      ],
+      [
+       "العائد الكلي = (١٠٨ − ١٠٠ + ٣) ÷ ١٠٠ = ١١٪",
+       "إجمالي"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "ثلاث سنوات: ١٠٪، −٥٪، ١٢٪",
+     "lines": [
+      [
+       "الحسابي = (١٠ − ٥ + ١٢) ÷ ٣ = ٥٫٦٧٪",
+       "متوسط فترة"
+      ],
+      [
+       "الهندسي = [(١٫١٠ × ٠٫٩٥ × ١٫١٢)^(١÷٣)] − ١ = ٥٫٣٩٪",
+       "نمو مركب"
+      ],
+      [
+       "١٠٠ ألف بعد ثلاث سنوات = ١١٧٫٠٤ ألف",
+       "التحقق"
+      ],
+      [
+       "معدل النمو السنوي المركب = ٥٫٣٩٪",
+       "النتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال يفرّق بين الاثنين",
+     "lines": [
+      [
+       "بداية: ١٠٠ ألف، السنة الأولى +٥٠٪ → ١٥٠ ألف",
+       "فترة ١"
+      ],
+      [
+       "العميل يودع ١٥٠ ألفًا → الرصيد ٣٠٠ ألف",
+       "تدفق"
+      ],
+      [
+       "السنة الثانية −٣٣٫٣٪ → ٢٠٠ ألف",
+       "فترة ٢"
+      ],
+      [
+       "المرجح بالزمن = [(١٫٥٠ × ٠٫٦٦٧)^(١÷٢)] − ١ = ٠٪",
+       "نتيجة"
+      ],
+      [
+       "المرجح بالمال ≈ −١٤٫٩٪ (تدفقات: −١٠٠، −١٥٠، +٢٠٠)",
+       "نتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أربعة تعديلات على رقم واحد",
+     "lines": [
+      [
+       "عائد ٥٪ في ٦ أشهر → (١٫٠٥)^٢ − ١ = ١٠٫٢٥٪ سنويًا",
+       "سنوية"
+      ],
+      [
+       "اسمي ٨٪ وتضخم ٣٪ → (١٫٠٨ ÷ ١٫٠٣) − ١ = ٤٫٨٥٪",
+       "حقيقي"
+      ],
+      [
+       "اسمي ٨٪ وضريبة ٢٥٪ → ٦٪ بعد الضريبة",
+       "ضريبة"
+      ],
+      [
+       "وحقيقي بعد الضريبة = (١٫٠٦ ÷ ١٫٠٣) − ١ = ٢٫٩١٪",
+       "مركّب"
+      ],
+      [
+       "رفع: حقوق ١٠٠، اقتراض ١٠٠ بـ٥٪، الأصل ٢٠٠ بعائد ١٠٪ → (٢٠ − ٥) ÷ ١٠٠ = ١٥٪",
+       "رفع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Example: a share bought at 100k",
+     "lines": [
+      [
+       "Bought at 100k, sold at 108k, distribution 3k",
+       "Data"
+      ],
+      [
+       "Price return = (108 - 100) / 100 = 8%",
+       "Price"
+      ],
+      [
+       "Distribution return = 3 / 100 = 3%",
+       "Income"
+      ],
+      [
+       "Total return = (108 - 100 + 3) / 100 = 11%",
+       "Total"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Three years: 10%, -5%, 12%",
+     "lines": [
+      [
+       "Arithmetic = (10 - 5 + 12) / 3 = 5.67%",
+       "Period average"
+      ],
+      [
+       "Geometric = [(1.10 x 0.95 x 1.12)^(1/3)] - 1 = 5.39%",
+       "Compounded growth"
+      ],
+      [
+       "100k after three years = 117.04k",
+       "Check"
+      ],
+      [
+       "Compound annual growth rate = 5.39%",
+       "Result"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "An example that separates them",
+     "lines": [
+      [
+       "Start 100k, year one +50% gives 150k",
+       "Period 1"
+      ],
+      [
+       "The client deposits 150k, so the balance is 300k",
+       "Flow"
+      ],
+      [
+       "Year two -33.3% gives 200k",
+       "Period 2"
+      ],
+      [
+       "Time-weighted = [(1.50 x 0.667)^(1/2)] - 1 = 0%",
+       "Result"
+      ],
+      [
+       "Money-weighted is about -14.9% (flows -100, -150, +200)",
+       "Result"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Four adjustments to one number",
+     "lines": [
+      [
+       "5% over six months gives (1.05)^2 - 1 = 10.25% a year",
+       "Annualising"
+      ],
+      [
+       "8% nominal with 3% inflation gives (1.08 / 1.03) - 1 = 4.85%",
+       "Real"
+      ],
+      [
+       "8% nominal with 25% tax gives 6% after tax",
+       "Tax"
+      ],
+      [
+       "Real after tax = (1.06 / 1.03) - 1 = 2.91%",
+       "Combined"
+      ],
+      [
+       "Leverage: equity 100, borrow 100 at 5%, assets 200 returning 10% gives (20 - 5) / 100 = 15%",
+       "Leverage"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
    "h_ar": "ملخص وقواعد",
    "h_en": "Summary and rules",
    "ar": [

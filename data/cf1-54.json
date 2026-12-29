@@ -288,6 +288,100 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "النسب",
+     "lines": [
+      [
+       "الرفع = الدين ÷ EBITDA",
+       "قدرة السداد"
+      ],
+      [
+       "التغطية = EBITDA ÷ الفائدة",
+       "خدمة الدين"
+      ],
+      [
+       "التدفق الحر ÷ الدين",
+       "مرونة"
+      ],
+      [
+       "مثال: EBITDA ١٠٠ والفائدة ٢٥ ⇒ تغطية ٤×",
+       "مثال"
+      ],
+      [
+       "مثال: دين ٣٠٠ وEBITDA ١٠٠ ⇒ رفع ٣×",
+       "مثال"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Metrics",
+     "lines": [
+      [
+       "Leverage = debt / EBITDA",
+       "Capacity"
+      ],
+      [
+       "Coverage = EBITDA / interest",
+       "Debt service"
+      ],
+      [
+       "Free cash flow / debt",
+       "Flexibility"
+      ],
+      [
+       "Example: EBITDA 100 and interest 25 gives 4x coverage",
+       "Example"
+      ],
+      [
+       "Example: debt 300 with EBITDA 100 is 3x leverage",
+       "Example"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: تحليل الائتمان يجيب: هل يستطيع المُصدر سداد الفائدة والأصل في مواعيدها؟",
+      "الفرق بين الفئتين ليس شكليًا: كثير من المستثمرين المؤسسيين لا يستطيعون حيازة غير الاستثماري.",
+      "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Credit analysis asks whether the issuer can pay coupons and principal on time, using cash flow, leverage, coverage and asset…",
+      "Many institutions cannot hold below investment grade.",
+      "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

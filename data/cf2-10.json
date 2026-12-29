@@ -1,84 +1,885 @@
-{"slug":"cf2-10","crumb_ar":"المستوى الثاني · تحليل القوائم المالية","crumb_en":"Level II · Financial statement analysis",
-"chips":[["الفكرة ببساطة","The idea"],["درجة التأثير","The degree of influence"],["حقوق الملكية","Equity method"],["التوحيد","Consolidation"]],
-"sections":[
-{"h_ar":"الفكرة ببساطة","h_en":"The idea",
-"ar":[{"type":"p","t":"الاستثمار في شركة أخرى يُعالج محاسبيًا بحسب درجة التأثير لا بحسب النية وحدها: تأثير ضعيف فيُقاس بالقيمة العادلة، وتأثير جوهري فيُعالج بطريقة حقوق الملكية، وسيطرة فيُوحَّد. والفرق بين الثلاثة ليس شكليًا: يغيّر الأصول والإيراد والنسب كلها."},
-{"type":"p","t":"والاختبار المبدئي في الامتحان هو النسبة المئوية: أقل من ٢٠٪ عادةً تأثير ضعيف، ومن ٢٠٪ إلى ٥٠٪ تأثير جوهري، وفوق ٥٠٪ سيطرة. لكن النسبة قرينة لا حكم: قد يوجد تأثير جوهري بأقل من ٢٠٪ بمقعد في المجلس، وقد يغيب مع ٢٥٪ إذا مُنع المستثمر من المشاركة."},
-{"type":"note","t":"قاعدة الحكم: اقرأ الوقائع لا النسبة. تمثيل في مجلس الإدارة أو مشاركة في القرار أو معاملات جوهرية = تأثير جوهري، ولو كانت النسبة صغيرة."}],
-"en":[{"type":"p","t":"An investment in another company is accounted for by degree of influence, not by intention alone: little influence is measured at fair value, significant influence uses the equity method, and control is consolidated. The difference is not presentational: it changes assets, revenue and every ratio."},
-{"type":"p","t":"The first test in the exam is the percentage: below 20% usually little influence, 20% to 50% significant influence, above 50% control. The percentage is evidence, not a verdict: significant influence can exist below 20% through a board seat, and can be absent at 25% where the investor is barred from participating."},
-{"type":"note","t":"The rule: read the facts, not the percentage. Board representation, participation in decisions or material transactions mean significant influence even at a small holding."}]},
-{"h_ar":"الطرق الثلاث وأثرها","h_en":"The three methods and their effects",
-"ar":[{"type":"table","title":"مقارنة","head":["الطريقة","في الميزانية","في قائمة الدخل","التوزيعات"],"rows":[
-["القيمة العادلة","بالقيمة العادلة","تغير القيمة (أو الدخل الشامل)","إيراد"],
-["حقوق الملكية","بالتكلفة معدلة بالحصة من الربح والخسارة","الحصة من ربح الشركة الزميلة بندًا واحدًا","تخفض القيمة الدفترية لا الإيراد"],
-["التوحيد","١٠٠٪ من أصول والتزامات التابعة","١٠٠٪ من الإيراد والمصروفات مع إلغاء البيني","تُلغى داخليًا"]]},
-{"type":"p","t":"في طريقة حقوق الملكية يُعترف بالحصة من ربح الزميلة في سطر واحد، ويُستهلك الفرق بين التكلفة والحصة من القيمة العادلة للأصول القابلة للاستهلاك (زيادة الإهلاك)، ولا تُستهلك الشهرة بل تبقى داخل القيمة الدفترية وتُختبر بالاضمحلال. والتوزيعات ليست إيرادًا لأنها استرداد جزء من الاستثمار."}],
-"en":[{"type":"table","title":"Comparison","head":["Method","Balance sheet","Profit or loss","Dividends"],"rows":[
-["Fair value","At fair value","The change in value (or in OCI)","Income"],
-["Equity method","Cost adjusted for the share of profit or loss","The share of the associate's profit as one line","Reduce the carrying amount, not income"],
-["Consolidation","100% of the subsidiary's assets and liabilities","100% of revenue and expenses with intragroup eliminations","Eliminated internally"]]},
-{"type":"p","t":"Under the equity method the share of the associate's profit is one line, the excess of cost over the share of fair value of depreciable assets is amortised as extra depreciation, and goodwill is not amortised but stays inside the carrying amount and is tested for impairment. Dividends are not income, since they recover part of the investment."}]},
-{"h_ar":"التوحيد وحقوق الأقلية","h_en":"Consolidation and non-controlling interest",
-"ar":[{"type":"p","t":"في التوحيد تُجمع بنود التابعة بالكامل (١٠٠٪) ولو كانت الملكية ٨٠٪، ويظهر الجزء العائد للغير في حقوق الملكية باسم حقوق الأقلية. والسبب المنطقي: السيطرة تعني التحكم في الأصول كلها، فتُعرض كلها، وحق الأقلية يبيّن من يملك جزءًا من صافي الأصول."},
-{"type":"calc","title":"قواعد التوحيد","lines":[["إلغاء الاستثمار في التابعة مقابل حقوق ملكيتها","elimination"],["إلغاء المعاملات والأرصدة البينية بالكامل","intragroup"],["أرباح بينية في المخزون تُلغى بحسب ملكية البائع","unrealised profit"],["حقوق الأقلية = نسبة الغير × صافي أصول التابعة المعدلة","NCI"]]},
-{"type":"note","t":"الأثر على النسب: التوحيد يرفع الأصول والإيراد معًا، فتنخفض نسب الدوران وترتفع الرفع عادةً، بينما طريقة حقوق الملكية تُبقي الأصول أصغر والإيراد أصغر. المقارنة بين شركتين بطريقتين مختلفتين بلا تعديل مقارنة مضللة."}],
-"en":[{"type":"p","t":"Consolidation adds the subsidiary's items in full, 100%, even at 80% ownership, and the other owners' part appears in equity as non-controlling interest. The logic: control means command over all the assets, so all are shown, while the minority interest shows who owns part of net assets."},
-{"type":"calc","title":"Consolidation rules","lines":[["Eliminate the investment against the subsidiary's equity","elimination"],["Eliminate intragroup balances and transactions in full","intragroup"],["Eliminate unrealised profit in inventory by the seller's ownership share","unrealised profit"],["Non-controlling interest = the other owners' share of adjusted net assets","NCI"]]},
-{"type":"note","t":"The effect on ratios: consolidation raises assets and revenue together, so turnover ratios usually fall and leverage rises, while the equity method keeps both smaller. Comparing two companies on different methods without adjustment misleads."}]},
-{"h_ar":"مثال رقمي كامل","h_en":"A full worked example",
-"ar":[{"type":"p","t":"اشترت المنشأة ٣٠٪ من شركة زميلة بـ٣٠٠٬٠٠٠، وحصتها من القيمة العادلة لصافي الأصول ٢٤٠٬٠٠٠ (أي أن ٦٠٬٠٠٠ شهرة). وفي السنة حققت الزميلة ربحًا ١٠٠٬٠٠٠ ووزعت ٤٠٬٠٠٠، والفرق القابل للاستهلاك في الأصول ١٠٠٬٠٠٠ على ١٠ سنوات."},
-{"type":"calc","title":"طريقة حقوق الملكية","lines":[["التكلفة","٣٠٠٬٠٠٠"],["+ الحصة من الربح = ١٠٠٬٠٠٠ × ٣٠٪","٣٠٬٠٠٠"],["− الحصة من التوزيعات = ٤٠٬٠٠٠ × ٣٠٪","(١٢٬٠٠٠)"],["− استهلاك الفرق = (١٠٠٬٠٠٠ ÷ ١٠) × ٣٠٪","(٣٬٠٠٠)"],["القيمة الدفترية نهاية السنة","٣١٥٬٠٠٠"],["صافي الأثر في قائمة الدخل = ٣٠٬٠٠٠ − ٣٬٠٠٠","٢٧٬٠٠٠"]]},
-{"type":"p","t":"القيد: من ح/ استثمار في زميلة ٢٧٬٠٠٠ إلى ح/ إيراد من زميلة ٢٧٬٠٠٠، وعند التوزيع من ح/ نقدية ١٢٬٠٠٠ إلى ح/ استثمار في زميلة ١٢٬٠٠٠. والشهرة ٦٠٬٠٠٠ باقية داخل القيمة الدفترية ولا تُستهلك."},
-{"type":"calc","title":"لو كانت الطريقة بالقيمة العادلة","lines":[["توزيعات ١٢٬٠٠٠","إيراد كامل"],["لا اعتراف بحصة الربح","لا يظهر في قائمة الدخل"],["لا استهلاك للفرق","لا أثر"],["الأصل","بالقيمة العادلة"]]},
-{"type":"note","t":"لاحظ أن التوزيعات في طريقة حقوق الملكية ليست إيرادًا: هي استرداد جزء من رأس المال المستثمر. ومن هنا يأتي أكثر خطأ في هذا البند."}],
-"en":[{"type":"p","t":"The entity buys 30% of an associate for 300,000, and its share of the fair value of net assets is 240,000, so goodwill is 60,000. During the year the associate earns 100,000 and pays dividends of 40,000, and the depreciable fair value excess is 100,000 over ten years."},
-{"type":"calc","title":"The equity method","lines":[["Cost","300,000"],["Add the share of profit, 100,000 x 30%","30,000"],["Less the share of dividends, 40,000 x 30%","(12,000)"],["Less amortisation of the excess, (100,000 / 10) x 30%","(3,000)"],["Carrying amount at year end","315,000"],["Net effect in profit or loss, 30,000 - 3,000","27,000"]]},
-{"type":"p","t":"Entry: debit investment in associate 27,000, credit income from associate 27,000; on the dividend, debit cash 12,000, credit the investment 12,000. The 60,000 goodwill stays inside the carrying amount and is not amortised."},
-{"type":"calc","title":"Under the fair value method","lines":[["Dividends of 12,000","full income"],["No recognition of the profit share","absent from profit or loss"],["No amortisation of the excess","no effect"],["The asset","at fair value"]]},
-{"type":"note","t":"Note that under the equity method the dividend is not income: it recovers part of the invested capital. That is the most common error in this item."}]},
-{"h_ar":"نقاط للحفظ","h_en":"Memory points",
-"ar":[{"type":"ul","items":["التصنيف بدرجة التأثير لا بالنسبة وحدها.","أقل من ٢٠٪ قيمة عادلة، ٢٠–٥٠٪ حقوق ملكية، فوق ٥٠٪ توحيد.","حقوق الملكية: حصة من الربح، وتوزيعات تخفض القيمة الدفترية.","الشهرة لا تُستهلك في طريقة حقوق الملكية، وتُختبر بالاضمحلال.","الفرق في القيمة العادلة للأصول القابلة للاستهلاك يُستهلك.","التوحيد يجمع ١٠٠٪ ولو كانت الملكية ٨٠٪، والأقلية في حقوق الملكية.","الأرباح البينية تُلغى بالكامل.","الطريقة تغيّر النسب، فالمقارنة بلا تعديل مضللة."]},
-{"type":"table","title":"أرقام المثال","head":["البند","الرقم"],"rows":[
-["التكلفة","٣٠٠٬٠٠٠"],
-["الشهرة","٦٠٬٠٠٠"],
-["الحصة من الربح","٣٠٬٠٠٠"],
-["التوزيعات المخفضة","١٢٬٠٠٠"],
-["استهلاك الفرق","٣٬٠٠٠"],
-["القيمة الدفترية نهاية السنة","٣١٥٬٠٠٠"],
-["صافي أثر قائمة الدخل","٢٧٬٠٠٠"]]}],
-"en":[{"type":"ul","items":["Classification follows the degree of influence, not the percentage alone.","Below 20% fair value, 20% to 50% equity method, above 50% consolidation.","Equity method: share of profit, with dividends reducing the carrying amount.","Goodwill is not amortised under the equity method and is tested for impairment.","The fair value excess on depreciable assets is amortised.","Consolidation adds 100% even at 80% ownership, with the minority in equity.","Unrealised intragroup profit is eliminated in full.","The method changes the ratios, so comparison without adjustment misleads."]},
-{"type":"table","title":"The example figures","head":["Item","Figure"],"rows":[
-["Cost","300,000"],
-["Goodwill","60,000"],
-["Share of profit","30,000"],
-["Dividends deducted","12,000"],
-["Amortisation of the excess","3,000"],
-["Carrying amount at year end","315,000"],
-["Net effect in profit or loss","27,000"]]}]}],
-"ar":{"title":"الاستثمارات بين الشركات","sub":"المستوى الثاني · تحليل القوائم المالية — تصنيف الاستثمار بحسب درجة التأثير، وطريقة حقوق الملكية والتوحيد وحقوق الأقلية، وأثر كل طريقة على القوائم والنسب.",
-"tree":[{"t":"التصنيف","kids":["أقل من ٢٠٪","٢٠–٥٠٪","فوق ٥٠٪","الوقائع قبل النسبة"]},
-{"t":"الطرق","kids":["القيمة العادلة","حقوق الملكية","التوحيد","حقوق الأقلية"]},
-{"t":"التفاصيل","kids":["الشهرة","استهلاك الفرق","الأرباح البينية","أثر النسب"]}],
-"mcq":[
-{"q":"ملكية ٣٠٪ مع مقعد في المجلس تُعالج بـ:","opts":["القيمة العادلة","طريقة حقوق الملكية","التوحيد","التكلفة"],"a":1,"why":"تأثير جوهري."},
-{"q":"في طريقة حقوق الملكية التوزيعات:","opts":["إيراد","تخفض القيمة الدفترية للاستثمار","تزيد الاستثمار","لا تُسجل"],"a":1,"why":"استرداد جزء من الاستثمار."},
-{"q":"الشهرة في طريقة حقوق الملكية:","opts":["تُستهلك سنويًا","تبقى داخل القيمة الدفترية وتُختبر بالاضمحلال","تُشطب فورًا","تُعرض أصلًا منفصلًا"],"a":1,"why":"لا تُستهلك ولا تُفصل."},
-{"q":"التوحيد يجمع أصول التابعة:","opts":["بنسبة الملكية","١٠٠٪ مع حقوق أقلية","صفرًا","٥٠٪ دائمًا"],"a":1,"why":"السيطرة تعني السيطرة على كل الأصول."},
-{"q":"تكلفة ٣٠٠٬٠٠٠ وحصة القيمة العادلة ٢٤٠٬٠٠٠. الشهرة:","opts":["صفر","٦٠٬٠٠٠","٢٤٠٬٠٠٠","٣٠٠٬٠٠٠"],"a":1,"why":"٣٠٠٬٠٠٠ − ٢٤٠٬٠٠٠ = ٦٠٬٠٠٠."},
-{"q":"حصة الربح ٣٠٬٠٠٠ واستهلاك الفرق ٣٬٠٠٠. أثر قائمة الدخل:","opts":["٣٠٬٠٠٠","٢٧٬٠٠٠","٣٣٬٠٠٠","٦٠٬٠٠٠"],"a":1,"why":"٣٠٬٠٠٠ − ٣٬٠٠٠ = ٢٧٬٠٠٠."},
-{"q":"الأرباح البينية في المخزون تُلغى:","opts":["بالكامل","بنسبة الملكية فقط","لا تُلغى","في سنة البيع فقط"],"a":0,"why":"الإلغاء كامل في التوحيد."},
-{"q":"أثر التوحيد على نسب الدوران عادةً:","opts":["ترتفع","تنخفض","لا تتغير","تصبح صفرًا"],"a":1,"why":"الأصول والإيراد يكبران معًا."}]},
-"en":{"title":"Intercorporate investments","sub":"Level II · Financial statement analysis — classifying an investment by degree of influence, the equity method and consolidation with non-controlling interest, and the effect of each method on statements and ratios.",
-"tree":[{"t":"Classification","kids":["Below 20%","20% to 50%","Above 50%","Facts before percentages"]},
-{"t":"Methods","kids":["Fair value","Equity method","Consolidation","Non-controlling interest"]},
-{"t":"Details","kids":["Goodwill","Amortising the excess","Intragroup profit","Ratio effects"]}],
-"mcq":[
-{"q":"A 30% holding with a board seat is accounted for using:","opts":["Fair value","The equity method","Consolidation","Cost"],"a":1,"why":"Significant influence."},
-{"q":"Under the equity method, dividends are:","opts":["Income","A reduction of the investment's carrying amount","An increase in the investment","Not recorded"],"a":1,"why":"They recover part of the investment."},
-{"q":"Goodwill under the equity method is:","opts":["Amortised annually","Kept inside the carrying amount and tested for impairment","Written off at once","Shown as a separate asset"],"a":1,"why":"It is neither amortised nor separated."},
-{"q":"Consolidation adds the subsidiary's assets:","opts":["In proportion to ownership","100%, with non-controlling interest","Not at all","Always 50%"],"a":1,"why":"Control means command over all assets."},
-{"q":"Cost 300,000 and the share of fair value 240,000. Goodwill is:","opts":["Nil","60,000","240,000","300,000"],"a":1,"why":"300,000 - 240,000 = 60,000."},
-{"q":"Profit share 30,000 and amortisation of the excess 3,000. The profit or loss effect is:","opts":["30,000","27,000","33,000","60,000"],"a":1,"why":"30,000 - 3,000 = 27,000."},
-{"q":"Unrealised intragroup profit in inventory is eliminated:","opts":["In full","Only by the ownership share","Not eliminated","Only in the year of sale"],"a":0,"why":"Elimination is complete on consolidation."},
-{"q":"The effect of consolidation on turnover ratios is usually:","opts":["Higher","Lower","Unchanged","Zero"],"a":1,"why":"Assets and revenue both grow."}]}}
+{
+ "slug": "cf2-10",
+ "crumb_ar": "المستوى الثاني · تحليل القوائم المالية",
+ "crumb_en": "Level II · Financial statement analysis",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "درجة التأثير",
+   "The degree of influence"
+  ],
+  [
+   "حقوق الملكية",
+   "Equity method"
+  ],
+  [
+   "التوحيد",
+   "Consolidation"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاستثمار في شركة أخرى يُعالج محاسبيًا بحسب درجة التأثير لا بحسب النية وحدها: تأثير ضعيف فيُقاس بالقيمة العادلة، وتأثير جوهري فيُعالج بطريقة حقوق الملكية، وسيطرة فيُوحَّد. والفرق بين الثلاثة ليس شكليًا: يغيّر الأصول والإيراد والنسب كلها."
+    },
+    {
+     "type": "p",
+     "t": "والاختبار المبدئي في الامتحان هو النسبة المئوية: أقل من ٢٠٪ عادةً تأثير ضعيف، ومن ٢٠٪ إلى ٥٠٪ تأثير جوهري، وفوق ٥٠٪ سيطرة. لكن النسبة قرينة لا حكم: قد يوجد تأثير جوهري بأقل من ٢٠٪ بمقعد في المجلس، وقد يغيب مع ٢٥٪ إذا مُنع المستثمر من المشاركة."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الحكم: اقرأ الوقائع لا النسبة. تمثيل في مجلس الإدارة أو مشاركة في القرار أو معاملات جوهرية = تأثير جوهري، ولو كانت النسبة صغيرة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An investment in another company is accounted for by degree of influence, not by intention alone: little influence is measured at fair value, significant influence uses the equity method, and control is consolidated. The difference is not presentational: it changes assets, revenue and every ratio."
+    },
+    {
+     "type": "p",
+     "t": "The first test in the exam is the percentage: below 20% usually little influence, 20% to 50% significant influence, above 50% control. The percentage is evidence, not a verdict: significant influence can exist below 20% through a board seat, and can be absent at 25% where the investor is barred from participating."
+    },
+    {
+     "type": "note",
+     "t": "The rule: read the facts, not the percentage. Board representation, participation in decisions or material transactions mean significant influence even at a small holding."
+    }
+   ]
+  },
+  {
+   "h_ar": "الطرق الثلاث وأثرها",
+   "h_en": "The three methods and their effects",
+   "ar": [
+    {
+     "type": "table",
+     "title": "مقارنة",
+     "head": [
+      "الطريقة",
+      "في الميزانية",
+      "في قائمة الدخل",
+      "التوزيعات"
+     ],
+     "rows": [
+      [
+       "القيمة العادلة",
+       "بالقيمة العادلة",
+       "تغير القيمة (أو الدخل الشامل)",
+       "إيراد"
+      ],
+      [
+       "حقوق الملكية",
+       "بالتكلفة معدلة بالحصة من الربح والخسارة",
+       "الحصة من ربح الشركة الزميلة بندًا واحدًا",
+       "تخفض القيمة الدفترية لا الإيراد"
+      ],
+      [
+       "التوحيد",
+       "١٠٠٪ من أصول والتزامات التابعة",
+       "١٠٠٪ من الإيراد والمصروفات مع إلغاء البيني",
+       "تُلغى داخليًا"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "في طريقة حقوق الملكية يُعترف بالحصة من ربح الزميلة في سطر واحد، ويُستهلك الفرق بين التكلفة والحصة من القيمة العادلة للأصول القابلة للاستهلاك (زيادة الإهلاك)، ولا تُستهلك الشهرة بل تبقى داخل القيمة الدفترية وتُختبر بالاضمحلال. والتوزيعات ليست إيرادًا لأنها استرداد جزء من الاستثمار."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Comparison",
+     "head": [
+      "Method",
+      "Balance sheet",
+      "Profit or loss",
+      "Dividends"
+     ],
+     "rows": [
+      [
+       "Fair value",
+       "At fair value",
+       "The change in value (or in OCI)",
+       "Income"
+      ],
+      [
+       "Equity method",
+       "Cost adjusted for the share of profit or loss",
+       "The share of the associate's profit as one line",
+       "Reduce the carrying amount, not income"
+      ],
+      [
+       "Consolidation",
+       "100% of the subsidiary's assets and liabilities",
+       "100% of revenue and expenses with intragroup eliminations",
+       "Eliminated internally"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Under the equity method the share of the associate's profit is one line, the excess of cost over the share of fair value of depreciable assets is amortised as extra depreciation, and goodwill is not amortised but stays inside the carrying amount and is tested for impairment. Dividends are not income, since they recover part of the investment."
+    }
+   ]
+  },
+  {
+   "h_ar": "التوحيد وحقوق الأقلية",
+   "h_en": "Consolidation and non-controlling interest",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في التوحيد تُجمع بنود التابعة بالكامل (١٠٠٪) ولو كانت الملكية ٨٠٪، ويظهر الجزء العائد للغير في حقوق الملكية باسم حقوق الأقلية. والسبب المنطقي: السيطرة تعني التحكم في الأصول كلها، فتُعرض كلها، وحق الأقلية يبيّن من يملك جزءًا من صافي الأصول."
+    },
+    {
+     "type": "calc",
+     "title": "قواعد التوحيد",
+     "lines": [
+      [
+       "إلغاء الاستثمار في التابعة مقابل حقوق ملكيتها",
+       "elimination"
+      ],
+      [
+       "إلغاء المعاملات والأرصدة البينية بالكامل",
+       "intragroup"
+      ],
+      [
+       "أرباح بينية في المخزون تُلغى بحسب ملكية البائع",
+       "unrealised profit"
+      ],
+      [
+       "حقوق الأقلية = نسبة الغير × صافي أصول التابعة المعدلة",
+       "NCI"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الأثر على النسب: التوحيد يرفع الأصول والإيراد معًا، فتنخفض نسب الدوران وترتفع الرفع عادةً، بينما طريقة حقوق الملكية تُبقي الأصول أصغر والإيراد أصغر. المقارنة بين شركتين بطريقتين مختلفتين بلا تعديل مقارنة مضللة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Consolidation adds the subsidiary's items in full, 100%, even at 80% ownership, and the other owners' part appears in equity as non-controlling interest. The logic: control means command over all the assets, so all are shown, while the minority interest shows who owns part of net assets."
+    },
+    {
+     "type": "calc",
+     "title": "Consolidation rules",
+     "lines": [
+      [
+       "Eliminate the investment against the subsidiary's equity",
+       "elimination"
+      ],
+      [
+       "Eliminate intragroup balances and transactions in full",
+       "intragroup"
+      ],
+      [
+       "Eliminate unrealised profit in inventory by the seller's ownership share",
+       "unrealised profit"
+      ],
+      [
+       "Non-controlling interest = the other owners' share of adjusted net assets",
+       "NCI"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The effect on ratios: consolidation raises assets and revenue together, so turnover ratios usually fall and leverage rises, while the equity method keeps both smaller. Comparing two companies on different methods without adjustment misleads."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "اشترت المنشأة ٣٠٪ من شركة زميلة بـ٣٠٠٬٠٠٠، وحصتها من القيمة العادلة لصافي الأصول ٢٤٠٬٠٠٠ (أي أن ٦٠٬٠٠٠ شهرة). وفي السنة حققت الزميلة ربحًا ١٠٠٬٠٠٠ ووزعت ٤٠٬٠٠٠، والفرق القابل للاستهلاك في الأصول ١٠٠٬٠٠٠ على ١٠ سنوات."
+    },
+    {
+     "type": "calc",
+     "title": "طريقة حقوق الملكية",
+     "lines": [
+      [
+       "التكلفة",
+       "٣٠٠٬٠٠٠"
+      ],
+      [
+       "+ الحصة من الربح = ١٠٠٬٠٠٠ × ٣٠٪",
+       "٣٠٬٠٠٠"
+      ],
+      [
+       "− الحصة من التوزيعات = ٤٠٬٠٠٠ × ٣٠٪",
+       "(١٢٬٠٠٠)"
+      ],
+      [
+       "− استهلاك الفرق = (١٠٠٬٠٠٠ ÷ ١٠) × ٣٠٪",
+       "(٣٬٠٠٠)"
+      ],
+      [
+       "القيمة الدفترية نهاية السنة",
+       "٣١٥٬٠٠٠"
+      ],
+      [
+       "صافي الأثر في قائمة الدخل = ٣٠٬٠٠٠ − ٣٬٠٠٠",
+       "٢٧٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القيد: من ح/ استثمار في زميلة ٢٧٬٠٠٠ إلى ح/ إيراد من زميلة ٢٧٬٠٠٠، وعند التوزيع من ح/ نقدية ١٢٬٠٠٠ إلى ح/ استثمار في زميلة ١٢٬٠٠٠. والشهرة ٦٠٬٠٠٠ باقية داخل القيمة الدفترية ولا تُستهلك."
+    },
+    {
+     "type": "calc",
+     "title": "لو كانت الطريقة بالقيمة العادلة",
+     "lines": [
+      [
+       "توزيعات ١٢٬٠٠٠",
+       "إيراد كامل"
+      ],
+      [
+       "لا اعتراف بحصة الربح",
+       "لا يظهر في قائمة الدخل"
+      ],
+      [
+       "لا استهلاك للفرق",
+       "لا أثر"
+      ],
+      [
+       "الأصل",
+       "بالقيمة العادلة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "لاحظ أن التوزيعات في طريقة حقوق الملكية ليست إيرادًا: هي استرداد جزء من رأس المال المستثمر. ومن هنا يأتي أكثر خطأ في هذا البند."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The entity buys 30% of an associate for 300,000, and its share of the fair value of net assets is 240,000, so goodwill is 60,000. During the year the associate earns 100,000 and pays dividends of 40,000, and the depreciable fair value excess is 100,000 over ten years."
+    },
+    {
+     "type": "calc",
+     "title": "The equity method",
+     "lines": [
+      [
+       "Cost",
+       "300,000"
+      ],
+      [
+       "Add the share of profit, 100,000 x 30%",
+       "30,000"
+      ],
+      [
+       "Less the share of dividends, 40,000 x 30%",
+       "(12,000)"
+      ],
+      [
+       "Less amortisation of the excess, (100,000 / 10) x 30%",
+       "(3,000)"
+      ],
+      [
+       "Carrying amount at year end",
+       "315,000"
+      ],
+      [
+       "Net effect in profit or loss, 30,000 - 3,000",
+       "27,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Entry: debit investment in associate 27,000, credit income from associate 27,000; on the dividend, debit cash 12,000, credit the investment 12,000. The 60,000 goodwill stays inside the carrying amount and is not amortised."
+    },
+    {
+     "type": "calc",
+     "title": "Under the fair value method",
+     "lines": [
+      [
+       "Dividends of 12,000",
+       "full income"
+      ],
+      [
+       "No recognition of the profit share",
+       "absent from profit or loss"
+      ],
+      [
+       "No amortisation of the excess",
+       "no effect"
+      ],
+      [
+       "The asset",
+       "at fair value"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Note that under the equity method the dividend is not income: it recovers part of the invested capital. That is the most common error in this item."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "التصنيف بدرجة التأثير لا بالنسبة وحدها.",
+      "أقل من ٢٠٪ قيمة عادلة، ٢٠–٥٠٪ حقوق ملكية، فوق ٥٠٪ توحيد.",
+      "حقوق الملكية: حصة من الربح، وتوزيعات تخفض القيمة الدفترية.",
+      "الشهرة لا تُستهلك في طريقة حقوق الملكية، وتُختبر بالاضمحلال.",
+      "الفرق في القيمة العادلة للأصول القابلة للاستهلاك يُستهلك.",
+      "التوحيد يجمع ١٠٠٪ ولو كانت الملكية ٨٠٪، والأقلية في حقوق الملكية.",
+      "الأرباح البينية تُلغى بالكامل.",
+      "الطريقة تغيّر النسب، فالمقارنة بلا تعديل مضللة."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "البند",
+      "الرقم"
+     ],
+     "rows": [
+      [
+       "التكلفة",
+       "٣٠٠٬٠٠٠"
+      ],
+      [
+       "الشهرة",
+       "٦٠٬٠٠٠"
+      ],
+      [
+       "الحصة من الربح",
+       "٣٠٬٠٠٠"
+      ],
+      [
+       "التوزيعات المخفضة",
+       "١٢٬٠٠٠"
+      ],
+      [
+       "استهلاك الفرق",
+       "٣٬٠٠٠"
+      ],
+      [
+       "القيمة الدفترية نهاية السنة",
+       "٣١٥٬٠٠٠"
+      ],
+      [
+       "صافي أثر قائمة الدخل",
+       "٢٧٬٠٠٠"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Classification follows the degree of influence, not the percentage alone.",
+      "Below 20% fair value, 20% to 50% equity method, above 50% consolidation.",
+      "Equity method: share of profit, with dividends reducing the carrying amount.",
+      "Goodwill is not amortised under the equity method and is tested for impairment.",
+      "The fair value excess on depreciable assets is amortised.",
+      "Consolidation adds 100% even at 80% ownership, with the minority in equity.",
+      "Unrealised intragroup profit is eliminated in full.",
+      "The method changes the ratios, so comparison without adjustment misleads."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Item",
+      "Figure"
+     ],
+     "rows": [
+      [
+       "Cost",
+       "300,000"
+      ],
+      [
+       "Goodwill",
+       "60,000"
+      ],
+      [
+       "Share of profit",
+       "30,000"
+      ],
+      [
+       "Dividends deducted",
+       "12,000"
+      ],
+      [
+       "Amortisation of the excess",
+       "3,000"
+      ],
+      [
+       "Carrying amount at year end",
+       "315,000"
+      ],
+      [
+       "Net effect in profit or loss",
+       "27,000"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد التوحيد",
+     "lines": [
+      [
+       "إلغاء الاستثمار في التابعة مقابل حقوق ملكيتها",
+       "elimination"
+      ],
+      [
+       "إلغاء المعاملات والأرصدة البينية بالكامل",
+       "intragroup"
+      ],
+      [
+       "أرباح بينية في المخزون تُلغى بحسب ملكية البائع",
+       "unrealised profit"
+      ],
+      [
+       "حقوق الأقلية = نسبة الغير × صافي أصول التابعة المعدلة",
+       "NCI"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "طريقة حقوق الملكية",
+     "lines": [
+      [
+       "التكلفة",
+       "٣٠٠٬٠٠٠"
+      ],
+      [
+       "+ الحصة من الربح = ١٠٠٬٠٠٠ × ٣٠٪",
+       "٣٠٬٠٠٠"
+      ],
+      [
+       "− الحصة من التوزيعات = ٤٠٬٠٠٠ × ٣٠٪",
+       "(١٢٬٠٠٠)"
+      ],
+      [
+       "− استهلاك الفرق = (١٠٠٬٠٠٠ ÷ ١٠) × ٣٠٪",
+       "(٣٬٠٠٠)"
+      ],
+      [
+       "القيمة الدفترية نهاية السنة",
+       "٣١٥٬٠٠٠"
+      ],
+      [
+       "صافي الأثر في قائمة الدخل = ٣٠٬٠٠٠ − ٣٬٠٠٠",
+       "٢٧٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "لو كانت الطريقة بالقيمة العادلة",
+     "lines": [
+      [
+       "توزيعات ١٢٬٠٠٠",
+       "إيراد كامل"
+      ],
+      [
+       "لا اعتراف بحصة الربح",
+       "لا يظهر في قائمة الدخل"
+      ],
+      [
+       "لا استهلاك للفرق",
+       "لا أثر"
+      ],
+      [
+       "الأصل",
+       "بالقيمة العادلة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Consolidation rules",
+     "lines": [
+      [
+       "Eliminate the investment against the subsidiary's equity",
+       "elimination"
+      ],
+      [
+       "Eliminate intragroup balances and transactions in full",
+       "intragroup"
+      ],
+      [
+       "Eliminate unrealised profit in inventory by the seller's ownership share",
+       "unrealised profit"
+      ],
+      [
+       "Non-controlling interest = the other owners' share of adjusted net assets",
+       "NCI"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The equity method",
+     "lines": [
+      [
+       "Cost",
+       "300,000"
+      ],
+      [
+       "Add the share of profit, 100,000 x 30%",
+       "30,000"
+      ],
+      [
+       "Less the share of dividends, 40,000 x 30%",
+       "(12,000)"
+      ],
+      [
+       "Less amortisation of the excess, (100,000 / 10) x 30%",
+       "(3,000)"
+      ],
+      [
+       "Carrying amount at year end",
+       "315,000"
+      ],
+      [
+       "Net effect in profit or loss, 30,000 - 3,000",
+       "27,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Under the fair value method",
+     "lines": [
+      [
+       "Dividends of 12,000",
+       "full income"
+      ],
+      [
+       "No recognition of the profit share",
+       "absent from profit or loss"
+      ],
+      [
+       "No amortisation of the excess",
+       "no effect"
+      ],
+      [
+       "The asset",
+       "at fair value"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الاستثمار في شركة أخرى يُعالج محاسبيًا بحسب درجة التأثير لا بحسب النية وحدها: تأثير ضعيف فيُقاس بالقيمة العادلة، وتأثير جوهري…",
+      "الطرق الثلاث وأثرها: في طريقة حقوق الملكية يُعترف بالحصة من ربح الزميلة في سطر واحد، ويُستهلك الفرق بين التكلفة والحصة من القيمة…",
+      "التوحيد وحقوق الأقلية: في التوحيد تُجمع بنود التابعة بالكامل (١٠٠٪) ولو كانت الملكية ٨٠٪، ويظهر الجزء العائد للغير في حقوق الملكية…",
+      "قاعدة الحكم: اقرأ الوقائع لا النسبة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: An investment in another company is accounted for by degree of influence, not by intention alone: little influence is measured at…",
+      "The three methods and their effects: Under the equity method the share of the associate's profit is one line, the excess of cost over the share of…",
+      "Consolidation and non-controlling interest: Consolidation adds the subsidiary's items in full, 100%, even at 80% ownership, and the other owners' part…",
+      "The rule: read the facts, not the percentage.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الاستثمارات بين الشركات",
+  "sub": "المستوى الثاني · تحليل القوائم المالية — تصنيف الاستثمار بحسب درجة التأثير، وطريقة حقوق الملكية والتوحيد وحقوق الأقلية، وأثر كل طريقة على القوائم والنسب.",
+  "tree": [
+   {
+    "t": "التصنيف",
+    "kids": [
+     "أقل من ٢٠٪",
+     "٢٠–٥٠٪",
+     "فوق ٥٠٪",
+     "الوقائع قبل النسبة"
+    ]
+   },
+   {
+    "t": "الطرق",
+    "kids": [
+     "القيمة العادلة",
+     "حقوق الملكية",
+     "التوحيد",
+     "حقوق الأقلية"
+    ]
+   },
+   {
+    "t": "التفاصيل",
+    "kids": [
+     "الشهرة",
+     "استهلاك الفرق",
+     "الأرباح البينية",
+     "أثر النسب"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "ملكية ٣٠٪ مع مقعد في المجلس تُعالج بـ:",
+    "opts": [
+     "القيمة العادلة",
+     "طريقة حقوق الملكية",
+     "التوحيد",
+     "التكلفة"
+    ],
+    "a": 1,
+    "why": "تأثير جوهري."
+   },
+   {
+    "q": "في طريقة حقوق الملكية التوزيعات:",
+    "opts": [
+     "إيراد",
+     "تخفض القيمة الدفترية للاستثمار",
+     "تزيد الاستثمار",
+     "لا تُسجل"
+    ],
+    "a": 1,
+    "why": "استرداد جزء من الاستثمار."
+   },
+   {
+    "q": "الشهرة في طريقة حقوق الملكية:",
+    "opts": [
+     "تُستهلك سنويًا",
+     "تبقى داخل القيمة الدفترية وتُختبر بالاضمحلال",
+     "تُشطب فورًا",
+     "تُعرض أصلًا منفصلًا"
+    ],
+    "a": 1,
+    "why": "لا تُستهلك ولا تُفصل."
+   },
+   {
+    "q": "التوحيد يجمع أصول التابعة:",
+    "opts": [
+     "بنسبة الملكية",
+     "١٠٠٪ مع حقوق أقلية",
+     "صفرًا",
+     "٥٠٪ دائمًا"
+    ],
+    "a": 1,
+    "why": "السيطرة تعني السيطرة على كل الأصول."
+   },
+   {
+    "q": "تكلفة ٣٠٠٬٠٠٠ وحصة القيمة العادلة ٢٤٠٬٠٠٠. الشهرة:",
+    "opts": [
+     "صفر",
+     "٦٠٬٠٠٠",
+     "٢٤٠٬٠٠٠",
+     "٣٠٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "٣٠٠٬٠٠٠ − ٢٤٠٬٠٠٠ = ٦٠٬٠٠٠."
+   },
+   {
+    "q": "حصة الربح ٣٠٬٠٠٠ واستهلاك الفرق ٣٬٠٠٠. أثر قائمة الدخل:",
+    "opts": [
+     "٣٠٬٠٠٠",
+     "٢٧٬٠٠٠",
+     "٣٣٬٠٠٠",
+     "٦٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "٣٠٬٠٠٠ − ٣٬٠٠٠ = ٢٧٬٠٠٠."
+   },
+   {
+    "q": "الأرباح البينية في المخزون تُلغى:",
+    "opts": [
+     "بالكامل",
+     "بنسبة الملكية فقط",
+     "لا تُلغى",
+     "في سنة البيع فقط"
+    ],
+    "a": 0,
+    "why": "الإلغاء كامل في التوحيد."
+   },
+   {
+    "q": "أثر التوحيد على نسب الدوران عادةً:",
+    "opts": [
+     "ترتفع",
+     "تنخفض",
+     "لا تتغير",
+     "تصبح صفرًا"
+    ],
+    "a": 1,
+    "why": "الأصول والإيراد يكبران معًا."
+   }
+  ]
+ },
+ "en": {
+  "title": "Intercorporate investments",
+  "sub": "Level II · Financial statement analysis — classifying an investment by degree of influence, the equity method and consolidation with non-controlling interest, and the effect of each method on statements and ratios.",
+  "tree": [
+   {
+    "t": "Classification",
+    "kids": [
+     "Below 20%",
+     "20% to 50%",
+     "Above 50%",
+     "Facts before percentages"
+    ]
+   },
+   {
+    "t": "Methods",
+    "kids": [
+     "Fair value",
+     "Equity method",
+     "Consolidation",
+     "Non-controlling interest"
+    ]
+   },
+   {
+    "t": "Details",
+    "kids": [
+     "Goodwill",
+     "Amortising the excess",
+     "Intragroup profit",
+     "Ratio effects"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A 30% holding with a board seat is accounted for using:",
+    "opts": [
+     "Fair value",
+     "The equity method",
+     "Consolidation",
+     "Cost"
+    ],
+    "a": 1,
+    "why": "Significant influence."
+   },
+   {
+    "q": "Under the equity method, dividends are:",
+    "opts": [
+     "Income",
+     "A reduction of the investment's carrying amount",
+     "An increase in the investment",
+     "Not recorded"
+    ],
+    "a": 1,
+    "why": "They recover part of the investment."
+   },
+   {
+    "q": "Goodwill under the equity method is:",
+    "opts": [
+     "Amortised annually",
+     "Kept inside the carrying amount and tested for impairment",
+     "Written off at once",
+     "Shown as a separate asset"
+    ],
+    "a": 1,
+    "why": "It is neither amortised nor separated."
+   },
+   {
+    "q": "Consolidation adds the subsidiary's assets:",
+    "opts": [
+     "In proportion to ownership",
+     "100%, with non-controlling interest",
+     "Not at all",
+     "Always 50%"
+    ],
+    "a": 1,
+    "why": "Control means command over all assets."
+   },
+   {
+    "q": "Cost 300,000 and the share of fair value 240,000. Goodwill is:",
+    "opts": [
+     "Nil",
+     "60,000",
+     "240,000",
+     "300,000"
+    ],
+    "a": 1,
+    "why": "300,000 - 240,000 = 60,000."
+   },
+   {
+    "q": "Profit share 30,000 and amortisation of the excess 3,000. The profit or loss effect is:",
+    "opts": [
+     "30,000",
+     "27,000",
+     "33,000",
+     "60,000"
+    ],
+    "a": 1,
+    "why": "30,000 - 3,000 = 27,000."
+   },
+   {
+    "q": "Unrealised intragroup profit in inventory is eliminated:",
+    "opts": [
+     "In full",
+     "Only by the ownership share",
+     "Not eliminated",
+     "Only in the year of sale"
+    ],
+    "a": 0,
+    "why": "Elimination is complete on consolidation."
+   },
+   {
+    "q": "The effect of consolidation on turnover ratios is usually:",
+    "opts": [
+     "Higher",
+     "Lower",
+     "Unchanged",
+     "Zero"
+    ],
+    "a": 1,
+    "why": "Assets and revenue both grow."
+   }
+  ]
+ }
+}

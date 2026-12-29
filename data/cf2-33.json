@@ -740,6 +740,218 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "تفكيك العائد",
+     "lines": [
+      [
+       "العائد الكلي = عائد السعر الفوري + عائد التدوير + عائد الضمان",
+       "—"
+      ],
+      [
+       "عائد السعر الفوري = (السعر الفوري نهاية الفترة − البداية) ÷ البداية",
+       "—"
+      ],
+      [
+       "عائد التدوير = (سعر العقد القريب − سعر العقد البعيد) ÷ سعر العقد البعيد",
+       "—"
+      ],
+      [
+       "عائد الضمان = عائد السندات القصيرة على الهامش",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "حالة الباكورديشن",
+     "lines": [
+      [
+       "عائد السعر الفوري = (١٠٥ − ١٠٠) ÷ ١٠٠",
+       "+٥٫٠٠٪"
+      ],
+      [
+       "عائد التدوير = (١٠٠ − ٩٦) ÷ ٩٦",
+       "+٤٫١٧٪"
+      ],
+      [
+       "عائد الضمان",
+       "+٢٫٠٠٪"
+      ],
+      [
+       "العائد الكلي",
+       "+١١٫١٧٪"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "حالة الكونتانجو",
+     "lines": [
+      [
+       "عائد السعر الفوري",
+       "+٥٫٠٠٪"
+      ],
+      [
+       "عائد التدوير = (١٠٠ − ١٠٤) ÷ ١٠٤",
+       "−٣٫٨٥٪"
+      ],
+      [
+       "عائد الضمان",
+       "+٢٫٠٠٪"
+      ],
+      [
+       "العائد الكلي",
+       "+٣٫١٥٪"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أثر المنحنى وحده",
+     "lines": [
+      [
+       "فرق العائد بين الحالتين = ١١٫١٧ − ٣٫١٥",
+       "٨٫٠٢ نقطة مئوية"
+      ],
+      [
+       "منه من التدوير = ٤٫١٧ + ٣٫٨٥",
+       "٨٫٠٢"
+      ],
+      [
+       "السعر الفوري والضمان لم يتغيرا",
+       "الفرق كله من بنية المنحنى"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Decomposing the return",
+     "lines": [
+      [
+       "Total return = spot return + roll return + collateral return",
+       "-"
+      ],
+      [
+       "Spot return = (the spot at the end - the spot at the start) / the start",
+       "-"
+      ],
+      [
+       "Roll return = (the near contract - the far contract) / the far contract",
+       "-"
+      ],
+      [
+       "Collateral return = the return on short-term bonds posted as margin",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The backwardation case",
+     "lines": [
+      [
+       "Spot return = (105 - 100) / 100",
+       "+5.00%"
+      ],
+      [
+       "Roll return = (100 - 96) / 96",
+       "+4.17%"
+      ],
+      [
+       "Collateral return",
+       "+2.00%"
+      ],
+      [
+       "Total return",
+       "+11.17%"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The contango case",
+     "lines": [
+      [
+       "Spot return",
+       "+5.00%"
+      ],
+      [
+       "Roll return = (100 - 104) / 104",
+       "-3.85%"
+      ],
+      [
+       "Collateral return",
+       "+2.00%"
+      ],
+      [
+       "Total return",
+       "+3.15%"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The curve's own effect",
+     "lines": [
+      [
+       "The gap between the two cases, 11.17 - 3.15",
+       "8.02 percentage points"
+      ],
+      [
+       "Of which the roll, 4.17 + 3.85",
+       "8.02"
+      ],
+      [
+       "The spot and the collateral did not change",
+       "the whole gap is the curve"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: السلعة ليست ورقة مالية: لا تدفع توزيعات ولا كوبونات، وتكلفتها في التخزين والنقل، وسعرها يتبع العرض والطلب الفيزيائي أكثر من أرباح…",
+      "المنحنى والعائد الكلي: وعائد التدوير هو ما يجعل صندوق السلع يخالف السعر الفوري: في سوق الكونتانجو يخسر الصندوق عند كل تدوير ولو…",
+      "المشاركون والنظريات: والنظريات ليست بدائل متنافية بل تفسيرات متوازية لحالات مختلفة: في سوق المخزون مرتفع يسود الكونتانجو وتفسره…",
+      "المقايضات والمؤشرات: مقايضة السلع تمنح التعرض دون التعامل بالعقود: طرف يدفع عائدًا كليًا على السلعة (سعر + تدوير) ويستلم معدلًا…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A commodity is not a security: it pays no dividend or coupon, it costs money to store and move, and its price follows physical…",
+      "The curve and total return: The roll return is what makes a commodity fund diverge from the spot price: in contango the fund loses on…",
+      "Participants and theories: The theories are not exclusive alternatives but parallel explanations of different states: a market with…",
+      "Swaps and indexes: A commodity swap grants exposure without trading contracts: one side pays the commodity's total return, price…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

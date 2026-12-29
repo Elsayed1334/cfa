@@ -320,6 +320,67 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "بدون IPS مكتوبة يصبح القرار مزاجيًا، ويصعب تقييم الأداء لأنه بلا معيار.",
+      "القدرة على تحمل المخاطرة والرغبة فيها قد تختلفان: تُؤخذ الأقل عند التعارض ويُشرح الفرق للمستثمر.",
+      "صندوق التقاعد يواجه فجوة بين الأصول والالتزامات: تُقاس بالمدة لا بالعائد وحده.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Without an IPS, decisions drift and performance has no benchmark.",
+      "When ability and willingness differ, use the lower and explain it.",
+      "Pension funds measure funding gaps with duration.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: إدارة المحفظة تبدأ بالمستثمر لا بالورقة المالية: من هو، وما أهدافه، وما قيوده، وما مخاطرته المقبولة.",
+      "بدون IPS مكتوبة يصبح القرار مزاجيًا، ويصعب تقييم الأداء لأنه بلا معيار.",
+      "القدرة على تحمل المخاطرة والرغبة فيها قد تختلفان: تُؤخذ الأقل عند التعارض ويُشرح الفرق للمستثمر.",
+      "صندوق التقاعد يواجه فجوة بين الأصول والالتزامات: تُقاس بالمدة لا بالعائد وحده.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Portfolio management starts with the investor: objectives, constraints and risk tolerance, captured in an investment policy…",
+      "When ability and willingness differ, use the lower and explain it.",
+      "Pension funds measure funding gaps with duration.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

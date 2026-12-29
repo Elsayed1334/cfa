@@ -1,92 +1,889 @@
-{"slug":"cf2-20","crumb_ar":"المستوى الثاني · تقييم الأسهم","crumb_en":"Level II · Equity valuation",
-"chips":[["الفكرة ببساطة","The idea"],["العملية","The process"],["النماذج","The models"],["الاتساق","Consistency"]],
-"sections":[
-{"h_ar":"الفكرة ببساطة","h_en":"The idea",
-"ar":[{"type":"p","t":"التقييم تقدير لقيمة داخلية تُقارن بسعر السوق، والفرق بينهما هو أساس التوصية. وليس التقييم رقمًا واحدًا بل نطاقًا: النموذج يعطي قيمة مشروطة بافتراضات، والمهارة في اختيار النموذج المناسب واختبار حساسية النتيجة."},
-{"type":"p","t":"والعملية خمس خطوات: فهم النشاط والصناعة، وضع التوقعات المالية، اختيار النموذج وتطبيقه، تحليل الحساسية والسيناريوهات، ثم التوصية مع ذكر ما يبطلها. وتخطي خطوة ينتج رقمًا لا يُعتمد عليه."},
-{"type":"note","t":"قاعدة الحكم: لا تُقارن قيمة من نموذج بسعر السوق بلا معرفة افتراضات النموذج ونطاق حساسيته."}],
-"en":[{"type":"p","t":"Valuation is an estimate of intrinsic value compared with the market price, and the gap between them is the basis of a recommendation. It is not a single number but a range: a model gives a value conditional on assumptions, and the skill lies in choosing the right model and testing the sensitivity of the result."},
-{"type":"p","t":"The process has five steps: understand the activity and the industry, build financial forecasts, select and apply a model, test sensitivity and scenarios, then make a recommendation stating what would invalidate it. Skipping a step yields a number that cannot be relied on."},
-{"type":"note","t":"The rule: never compare a model value with the market price without knowing the model's assumptions and the range of its sensitivity."}]},
-{"h_ar":"المفاهيم والنماذج","h_en":"The concepts and the models",
-"ar":[{"type":"table","title":"مفاهيم القيمة","head":["المفهوم","المعنى"],"rows":[
-["القيمة الجوهرية","قيمة تُقدَّر من خصائص الاستثمار نفسه"],
-["القيمة السوقية","السعر الذي يُتداول به السهم"],
-["القيمة العادلة","قيمة متفق عليها في معاملة بين طرفين راغبين"],
-["القيمة الاستثمارية","قيمة لمستثمر بعينه بحسب متطلباته وضريبته"],
-["قيمة التصفية","ما يتبقى لو بيعت الأصول وسُددت الالتزامات"]]},
-{"type":"table","title":"النماذج","head":["النموذج","الأساس","متى يُستخدم"],"rows":[
-["خصم التوزيعات (DDM)","التوزيعات المتوقعة","شركة توزع بانتظام"],
-["التدفق الحر لحقوق الملكية (FCFE)","النقد المتاح للمساهمين","توزيعات غير منتظمة مع تدفق واضح"],
-["التدفق الحر للشركة (FCFF)","النقد قبل خدمة الدين","رفع متغير أو مقارنة شركات بهياكل مختلفة"],
-["المضاعفات","سعر نسبة إلى ربح أو قيمة دفترية أو مبيعات","مقارنة سريعة مع أقران"],
-["قيمة الأصول (NAV)","قيمة الأصول مطروحًا منها الالتزامات","عقارات وشركات استثمار"],
-["الخيارات الحقيقية","قيمة المرونة","مشروعات بها خيار تأجيل أو توسع"]]}],
-"en":[{"type":"table","title":"Concepts of value","head":["Concept","Meaning"],"rows":[
-["Intrinsic value","A value estimated from the investment's own characteristics"],
-["Market value","The price at which the share trades"],
-["Fair value","An agreed value in a transaction between willing parties"],
-["Investment value","A value to one investor given their requirements and tax"],
-["Liquidation value","What remains if assets are sold and liabilities settled"]]},
-{"type":"table","title":"The models","head":["Model","The basis","When it is used"],"rows":[
-["Dividend discount (DDM)","Expected dividends","A company paying regularly"],
-["Free cash flow to equity (FCFE)","Cash available to shareholders","Irregular dividends with a clear flow"],
-["Free cash flow to the firm (FCFF)","Cash before debt service","Variable leverage or comparing different structures"],
-["Multiples","Price relative to earnings, book or sales","A quick comparison with peers"],
-["Asset value (NAV)","Asset value less liabilities","Property and investment companies"],
-["Real options","The value of flexibility","Projects with an option to delay or expand"]]}]},
-{"h_ar":"الاتساق بين التدفق والخصم","h_en":"Matching the flow with the discount rate",
-"ar":[{"type":"calc","title":"القاعدة","lines":[["FCFF يُخصم بـWACC ثم تُطرح قيمة الدين للوصول إلى حقوق الملكية","FCFF"],["FCFE يُخصم بـتكلفة حقوق الملكية مباشرة","FCFE"],["DDM يُخصم بـتكلفة حقوق الملكية","DDM"],["القيمة للسهم = قيمة حقوق الملكية ÷ عدد الأسهم","per share"]]},
-{"type":"p","t":"أكثر خطأ يفسد التقييم هو عدم الاتساق: خصم FCFF بتكلفة حقوق الملكية، أو خصم FCFE بـWACC. الأول يبالغ في القيمة، والثاني يخفضها. والقاعدة بسيطة: التدفق قبل خدمة الدين يُخصم بمعدل يشمل الدين، والتدفق بعد خدمة الدين يُخصم بتكلفة حقوق الملكية."}],
-"en":[{"type":"calc","title":"The rule","lines":[["FCFF is discounted at WACC, then debt value is deducted to reach equity","FCFF"],["FCFE is discounted at the cost of equity directly","FCFE"],["DDM is discounted at the cost of equity","DDM"],["Value per share = equity value / shares","per share"]]},
-{"type":"p","t":"The error that most often ruins a valuation is inconsistency: discounting FCFF at the cost of equity, or FCFE at WACC. The first overstates value and the second understates it. The rule is simple: a flow before debt service is discounted at a rate that includes debt, and a flow after debt service at the cost of equity."}]},
-{"h_ar":"مثال رقمي كامل","h_en":"A full worked example",
-"ar":[{"type":"p","t":"FCFF الحالي ١٠٠، ومعدل النمو الثابت ٣٪، وWACC ١٠٪، وقيمة الدين ٤٠٠، وعدد الأسهم ٥٠."},
-{"type":"calc","title":"من FCFF إلى قيمة السهم","lines":[["FCFF للسنة القادمة = ١٠٠ × ١٫٠٣","١٠٣"],["قيمة الشركة = ١٠٣ ÷ (٠٫١٠ − ٠٫٠٣)","١٬٤٧١٫٤"],["قيمة حقوق الملكية = ١٬٤٧١٫٤ − ٤٠٠","١٬٠٧١٫٤"],["القيمة للسهم = ١٬٠٧١٫٤ ÷ ٥٠","٢١٫٤٣"]]},
-{"type":"calc","title":"لو استُخدم FCFE بطريقة خاطئة","lines":[["FCFE = FCFF − الفائدة بعد الضريبة + صافي الاقتراض","يُحدد أولًا"],["خصم FCFF بتكلفة حقوق الملكية ١٢٪","قيمة أعلى بشكل مضلل"],["السبب","معدل لا يعكس مخاطر رأس المال كله"]]},
-{"type":"note","t":"القراءة: القيمة ٢١٫٤٣ للسهم مشروطة بثلاثة افتراضات: النمو ٣٪، وWACC ١٠٪، والدين ٤٠٠. ولو ارتفع WACC إلى ١١٪ لكانت القيمة ١٬٢٨٧٫٥ للشركة و٨٨٧٫٥ للحقوق أي ١٧٫٧٥ للسهم — وهذا هو معنى الحساسية."}],
-"en":[{"type":"p","t":"Current FCFF of 100, constant growth of 3%, a WACC of 10%, debt of 400 and 50 shares."},
-{"type":"calc","title":"From FCFF to value per share","lines":[["Next year's FCFF = 100 x 1.03","103"],["Firm value = 103 / (0.10 - 0.03)","1,471.4"],["Equity value = 1,471.4 - 400","1,071.4"],["Value per share = 1,071.4 / 50","21.43"]]},
-{"type":"calc","title":"If FCFF were discounted at the cost of equity","lines":[["FCFE = FCFF - after-tax interest + net borrowing","determined first"],["Discounting FCFF at 12%","a misleadingly higher value"],["The reason","the rate does not reflect the risk of all capital"]]},
-{"type":"note","t":"The reading: the 21.43 per share is conditional on three assumptions: 3% growth, a 10% WACC and debt of 400. At an 11% WACC the firm value would be 1,287.5 and equity 887.5, or 17.75 per share, which is what sensitivity means."}]},
-{"h_ar":"نقاط للحفظ","h_en":"Memory points",
-"ar":[{"type":"ul","items":["التقييم نطاق لا رقم واحد.","القيمة الجوهرية تُقارن بالسعر لإصدار توصية.","FCFF يُخصم بـWACC ثم يُطرح الدين؛ FCFE بـتكلفة حقوق الملكية.","عدم الاتساق بين التدفق والمعدل يفسد النتيجة.","DDM يحتاج توزيعات منتظمة.","المضاعفات للمقارنة السريعة لا للتقييم الدقيق.","NAV للعقارات وشركات الاستثمار.","الخيارات الحقيقية لقيمة المرونة.","كل تقييم يُذكر معه ما يبطله."]},
-{"type":"table","title":"أرقام المثال","head":["البند","القيمة"],"rows":[
-["FCFF للسنة القادمة","١٠٣"],
-["قيمة الشركة عند ١٠٪","١٬٤٧١٫٤"],
-["قيمة حقوق الملكية","١٬٠٧١٫٤"],
-["القيمة للسهم","٢١٫٤٣"],
-["القيمة للسهم عند WACC ١١٪","١٧٫٧٥"]]}],
-"en":[{"type":"ul","items":["Valuation is a range, not a single number.","Intrinsic value is compared with the price to form a recommendation.","FCFF is discounted at WACC then debt is deducted; FCFE at the cost of equity.","Inconsistency between flow and rate ruins the result.","DDM needs regular dividends.","Multiples serve quick comparison, not precise valuation.","NAV suits property and investment companies.","Real options capture the value of flexibility.","Every valuation states what would invalidate it."]},
-{"type":"table","title":"The example figures","head":["Item","Value"],"rows":[
-["Next year's FCFF","103"],
-["Firm value at 10%","1,471.4"],
-["Equity value","1,071.4"],
-["Value per share","21.43"],
-["Value per share at an 11% WACC","17.75"]]}]}],
-"ar":{"title":"تقييم الأسهم: التطبيقات والعمليات","sub":"المستوى الثاني · تقييم الأسهم — مفاهيم القيمة، وخطوات عملية التقييم، والنماذج ومتى يُستخدم كل منها، واتساق التدفق مع معدل الخصم.",
-"tree":[{"t":"المفاهيم","kids":["جوهرية","سوقية","عادلة","استثمارية","تصفية"]},
-{"t":"العملية","kids":["فهم النشاط","التوقعات","النموذج","الحساسية","التوصية"]},
-{"t":"النماذج","kids":["DDM","FCFE","FCFF","المضاعفات","NAV","الخيارات"]}],
-"mcq":[
-{"q":"القيمة الجوهرية تُقدَّر من:","opts":["سعر السوق","خصائص الاستثمار نفسه","متوسط تداول","توصية المحلل"],"a":1,"why":"تقدير داخلي مستقل عن السعر."},
-{"q":"FCFF يُخصم بـ:","opts":["تكلفة حقوق الملكية","WACC","المعدل الخالي من المخاطر","تكلفة الدين"],"a":1,"why":"التدفق قبل خدمة الدين."},
-{"q":"FCFE يُخصم بـ:","opts":["WACC","تكلفة حقوق الملكية","المعدل الخالي من المخاطر","تكلفة الدين"],"a":1,"why":"التدفق بعد خدمة الدين."},
-{"q":"FCFF ١٠٠ ونمو ٣٪ وWACC ١٠٪. قيمة الشركة:","opts":["١٬٠٠٠","١٬٤٧١٫٤","١٬٤٢٨٫٦","١٬٠٣٠"],"a":1,"why":"١٠٣ ÷ ٠٫٠٧ = ١٬٤٧١٫٤."},
-{"q":"بعد طرح دين ٤٠٠ على ٥٠ سهمًا:","opts":["٢١٫٤٣","٢٩٫٤٣","٨٫٠٠","١٤٫٧١"],"a":0,"why":"(١٬٤٧١٫٤ − ٤٠٠) ÷ ٥٠."},
-{"q":"خصم FCFF بتكلفة حقوق الملكية يؤدي إلى:","opts":["قيمة أقل","قيمة أعلى مضللة","لا فرق","قيمة سالبة"],"a":1,"why":"معدل أعلى من اللازم يُستخدم على تدفق أكبر."},
-{"q":"DDM مناسب عندما:","opts":["لا توزيعات","توزيعات منتظمة","رفع متغير","أصول عقارية"],"a":1,"why":"يعتمد على التوزيعات."},
-{"q":"التقييم الجيد يُذكر معه:","opts":["رقم واحد فقط","نطاق وما يبطله","سعر السوق فقط","مضاعف واحد"],"a":1,"why":"النطاق والحساسية."}]},
-"en":{"title":"Equity valuation: applications and processes","sub":"Level II · Equity valuation — concepts of value, the steps of the valuation process, the models and when each applies, and matching the cash flow with the discount rate.",
-"tree":[{"t":"Concepts","kids":["Intrinsic","Market","Fair","Investment","Liquidation"]},
-{"t":"Process","kids":["Understand the activity","Forecasts","The model","Sensitivity","Recommendation"]},
-{"t":"Models","kids":["DDM","FCFE","FCFF","Multiples","NAV","Options"]}],
-"mcq":[
-{"q":"Intrinsic value is estimated from:","opts":["The market price","The investment's own characteristics","The average trade","An analyst's rating"],"a":1,"why":"An internal estimate independent of price."},
-{"q":"FCFF is discounted at:","opts":["The cost of equity","WACC","The risk-free rate","The cost of debt"],"a":1,"why":"The flow is before debt service."},
-{"q":"FCFE is discounted at:","opts":["WACC","The cost of equity","The risk-free rate","The cost of debt"],"a":1,"why":"The flow is after debt service."},
-{"q":"FCFF 100, growth 3% and WACC 10%. Firm value is:","opts":["1,000","1,471.4","1,428.6","1,030"],"a":1,"why":"103 / 0.07 = 1,471.4."},
-{"q":"After deducting debt of 400 across 50 shares:","opts":["21.43","29.43","8.00","14.71"],"a":0,"why":"(1,471.4 - 400) / 50."},
-{"q":"Discounting FCFF at the cost of equity gives:","opts":["A lower value","A misleadingly higher value","No difference","A negative value"],"a":1,"why":"Too high a rate on a larger flow."},
-{"q":"DDM fits when:","opts":["No dividends","Dividends are regular","Leverage is variable","Assets are property"],"a":1,"why":"It rests on dividends."},
-{"q":"A sound valuation states:","opts":["One number only","A range and what would invalidate it","The market price only","One multiple"],"a":1,"why":"Range and sensitivity."}]}}
+{
+ "slug": "cf2-20",
+ "crumb_ar": "المستوى الثاني · تقييم الأسهم",
+ "crumb_en": "Level II · Equity valuation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "العملية",
+   "The process"
+  ],
+  [
+   "النماذج",
+   "The models"
+  ],
+  [
+   "الاتساق",
+   "Consistency"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقييم تقدير لقيمة داخلية تُقارن بسعر السوق، والفرق بينهما هو أساس التوصية. وليس التقييم رقمًا واحدًا بل نطاقًا: النموذج يعطي قيمة مشروطة بافتراضات، والمهارة في اختيار النموذج المناسب واختبار حساسية النتيجة."
+    },
+    {
+     "type": "p",
+     "t": "والعملية خمس خطوات: فهم النشاط والصناعة، وضع التوقعات المالية، اختيار النموذج وتطبيقه، تحليل الحساسية والسيناريوهات، ثم التوصية مع ذكر ما يبطلها. وتخطي خطوة ينتج رقمًا لا يُعتمد عليه."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الحكم: لا تُقارن قيمة من نموذج بسعر السوق بلا معرفة افتراضات النموذج ونطاق حساسيته."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Valuation is an estimate of intrinsic value compared with the market price, and the gap between them is the basis of a recommendation. It is not a single number but a range: a model gives a value conditional on assumptions, and the skill lies in choosing the right model and testing the sensitivity of the result."
+    },
+    {
+     "type": "p",
+     "t": "The process has five steps: understand the activity and the industry, build financial forecasts, select and apply a model, test sensitivity and scenarios, then make a recommendation stating what would invalidate it. Skipping a step yields a number that cannot be relied on."
+    },
+    {
+     "type": "note",
+     "t": "The rule: never compare a model value with the market price without knowing the model's assumptions and the range of its sensitivity."
+    }
+   ]
+  },
+  {
+   "h_ar": "المفاهيم والنماذج",
+   "h_en": "The concepts and the models",
+   "ar": [
+    {
+     "type": "table",
+     "title": "مفاهيم القيمة",
+     "head": [
+      "المفهوم",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "القيمة الجوهرية",
+       "قيمة تُقدَّر من خصائص الاستثمار نفسه"
+      ],
+      [
+       "القيمة السوقية",
+       "السعر الذي يُتداول به السهم"
+      ],
+      [
+       "القيمة العادلة",
+       "قيمة متفق عليها في معاملة بين طرفين راغبين"
+      ],
+      [
+       "القيمة الاستثمارية",
+       "قيمة لمستثمر بعينه بحسب متطلباته وضريبته"
+      ],
+      [
+       "قيمة التصفية",
+       "ما يتبقى لو بيعت الأصول وسُددت الالتزامات"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "النماذج",
+     "head": [
+      "النموذج",
+      "الأساس",
+      "متى يُستخدم"
+     ],
+     "rows": [
+      [
+       "خصم التوزيعات (DDM)",
+       "التوزيعات المتوقعة",
+       "شركة توزع بانتظام"
+      ],
+      [
+       "التدفق الحر لحقوق الملكية (FCFE)",
+       "النقد المتاح للمساهمين",
+       "توزيعات غير منتظمة مع تدفق واضح"
+      ],
+      [
+       "التدفق الحر للشركة (FCFF)",
+       "النقد قبل خدمة الدين",
+       "رفع متغير أو مقارنة شركات بهياكل مختلفة"
+      ],
+      [
+       "المضاعفات",
+       "سعر نسبة إلى ربح أو قيمة دفترية أو مبيعات",
+       "مقارنة سريعة مع أقران"
+      ],
+      [
+       "قيمة الأصول (NAV)",
+       "قيمة الأصول مطروحًا منها الالتزامات",
+       "عقارات وشركات استثمار"
+      ],
+      [
+       "الخيارات الحقيقية",
+       "قيمة المرونة",
+       "مشروعات بها خيار تأجيل أو توسع"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Concepts of value",
+     "head": [
+      "Concept",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Intrinsic value",
+       "A value estimated from the investment's own characteristics"
+      ],
+      [
+       "Market value",
+       "The price at which the share trades"
+      ],
+      [
+       "Fair value",
+       "An agreed value in a transaction between willing parties"
+      ],
+      [
+       "Investment value",
+       "A value to one investor given their requirements and tax"
+      ],
+      [
+       "Liquidation value",
+       "What remains if assets are sold and liabilities settled"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The models",
+     "head": [
+      "Model",
+      "The basis",
+      "When it is used"
+     ],
+     "rows": [
+      [
+       "Dividend discount (DDM)",
+       "Expected dividends",
+       "A company paying regularly"
+      ],
+      [
+       "Free cash flow to equity (FCFE)",
+       "Cash available to shareholders",
+       "Irregular dividends with a clear flow"
+      ],
+      [
+       "Free cash flow to the firm (FCFF)",
+       "Cash before debt service",
+       "Variable leverage or comparing different structures"
+      ],
+      [
+       "Multiples",
+       "Price relative to earnings, book or sales",
+       "A quick comparison with peers"
+      ],
+      [
+       "Asset value (NAV)",
+       "Asset value less liabilities",
+       "Property and investment companies"
+      ],
+      [
+       "Real options",
+       "The value of flexibility",
+       "Projects with an option to delay or expand"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "الاتساق بين التدفق والخصم",
+   "h_en": "Matching the flow with the discount rate",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "القاعدة",
+     "lines": [
+      [
+       "FCFF يُخصم بـWACC ثم تُطرح قيمة الدين للوصول إلى حقوق الملكية",
+       "FCFF"
+      ],
+      [
+       "FCFE يُخصم بـتكلفة حقوق الملكية مباشرة",
+       "FCFE"
+      ],
+      [
+       "DDM يُخصم بـتكلفة حقوق الملكية",
+       "DDM"
+      ],
+      [
+       "القيمة للسهم = قيمة حقوق الملكية ÷ عدد الأسهم",
+       "per share"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "أكثر خطأ يفسد التقييم هو عدم الاتساق: خصم FCFF بتكلفة حقوق الملكية، أو خصم FCFE بـWACC. الأول يبالغ في القيمة، والثاني يخفضها. والقاعدة بسيطة: التدفق قبل خدمة الدين يُخصم بمعدل يشمل الدين، والتدفق بعد خدمة الدين يُخصم بتكلفة حقوق الملكية."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The rule",
+     "lines": [
+      [
+       "FCFF is discounted at WACC, then debt value is deducted to reach equity",
+       "FCFF"
+      ],
+      [
+       "FCFE is discounted at the cost of equity directly",
+       "FCFE"
+      ],
+      [
+       "DDM is discounted at the cost of equity",
+       "DDM"
+      ],
+      [
+       "Value per share = equity value / shares",
+       "per share"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The error that most often ruins a valuation is inconsistency: discounting FCFF at the cost of equity, or FCFE at WACC. The first overstates value and the second understates it. The rule is simple: a flow before debt service is discounted at a rate that includes debt, and a flow after debt service at the cost of equity."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "FCFF الحالي ١٠٠، ومعدل النمو الثابت ٣٪، وWACC ١٠٪، وقيمة الدين ٤٠٠، وعدد الأسهم ٥٠."
+    },
+    {
+     "type": "calc",
+     "title": "من FCFF إلى قيمة السهم",
+     "lines": [
+      [
+       "FCFF للسنة القادمة = ١٠٠ × ١٫٠٣",
+       "١٠٣"
+      ],
+      [
+       "قيمة الشركة = ١٠٣ ÷ (٠٫١٠ − ٠٫٠٣)",
+       "١٬٤٧١٫٤"
+      ],
+      [
+       "قيمة حقوق الملكية = ١٬٤٧١٫٤ − ٤٠٠",
+       "١٬٠٧١٫٤"
+      ],
+      [
+       "القيمة للسهم = ١٬٠٧١٫٤ ÷ ٥٠",
+       "٢١٫٤٣"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "لو استُخدم FCFE بطريقة خاطئة",
+     "lines": [
+      [
+       "FCFE = FCFF − الفائدة بعد الضريبة + صافي الاقتراض",
+       "يُحدد أولًا"
+      ],
+      [
+       "خصم FCFF بتكلفة حقوق الملكية ١٢٪",
+       "قيمة أعلى بشكل مضلل"
+      ],
+      [
+       "السبب",
+       "معدل لا يعكس مخاطر رأس المال كله"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: القيمة ٢١٫٤٣ للسهم مشروطة بثلاثة افتراضات: النمو ٣٪، وWACC ١٠٪، والدين ٤٠٠. ولو ارتفع WACC إلى ١١٪ لكانت القيمة ١٬٢٨٧٫٥ للشركة و٨٨٧٫٥ للحقوق أي ١٧٫٧٥ للسهم — وهذا هو معنى الحساسية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Current FCFF of 100, constant growth of 3%, a WACC of 10%, debt of 400 and 50 shares."
+    },
+    {
+     "type": "calc",
+     "title": "From FCFF to value per share",
+     "lines": [
+      [
+       "Next year's FCFF = 100 x 1.03",
+       "103"
+      ],
+      [
+       "Firm value = 103 / (0.10 - 0.03)",
+       "1,471.4"
+      ],
+      [
+       "Equity value = 1,471.4 - 400",
+       "1,071.4"
+      ],
+      [
+       "Value per share = 1,071.4 / 50",
+       "21.43"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "If FCFF were discounted at the cost of equity",
+     "lines": [
+      [
+       "FCFE = FCFF - after-tax interest + net borrowing",
+       "determined first"
+      ],
+      [
+       "Discounting FCFF at 12%",
+       "a misleadingly higher value"
+      ],
+      [
+       "The reason",
+       "the rate does not reflect the risk of all capital"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: the 21.43 per share is conditional on three assumptions: 3% growth, a 10% WACC and debt of 400. At an 11% WACC the firm value would be 1,287.5 and equity 887.5, or 17.75 per share, which is what sensitivity means."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "التقييم نطاق لا رقم واحد.",
+      "القيمة الجوهرية تُقارن بالسعر لإصدار توصية.",
+      "FCFF يُخصم بـWACC ثم يُطرح الدين؛ FCFE بـتكلفة حقوق الملكية.",
+      "عدم الاتساق بين التدفق والمعدل يفسد النتيجة.",
+      "DDM يحتاج توزيعات منتظمة.",
+      "المضاعفات للمقارنة السريعة لا للتقييم الدقيق.",
+      "NAV للعقارات وشركات الاستثمار.",
+      "الخيارات الحقيقية لقيمة المرونة.",
+      "كل تقييم يُذكر معه ما يبطله."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "البند",
+      "القيمة"
+     ],
+     "rows": [
+      [
+       "FCFF للسنة القادمة",
+       "١٠٣"
+      ],
+      [
+       "قيمة الشركة عند ١٠٪",
+       "١٬٤٧١٫٤"
+      ],
+      [
+       "قيمة حقوق الملكية",
+       "١٬٠٧١٫٤"
+      ],
+      [
+       "القيمة للسهم",
+       "٢١٫٤٣"
+      ],
+      [
+       "القيمة للسهم عند WACC ١١٪",
+       "١٧٫٧٥"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Valuation is a range, not a single number.",
+      "Intrinsic value is compared with the price to form a recommendation.",
+      "FCFF is discounted at WACC then debt is deducted; FCFE at the cost of equity.",
+      "Inconsistency between flow and rate ruins the result.",
+      "DDM needs regular dividends.",
+      "Multiples serve quick comparison, not precise valuation.",
+      "NAV suits property and investment companies.",
+      "Real options capture the value of flexibility.",
+      "Every valuation states what would invalidate it."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Item",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Next year's FCFF",
+       "103"
+      ],
+      [
+       "Firm value at 10%",
+       "1,471.4"
+      ],
+      [
+       "Equity value",
+       "1,071.4"
+      ],
+      [
+       "Value per share",
+       "21.43"
+      ],
+      [
+       "Value per share at an 11% WACC",
+       "17.75"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "القاعدة",
+     "lines": [
+      [
+       "FCFF يُخصم بـWACC ثم تُطرح قيمة الدين للوصول إلى حقوق الملكية",
+       "FCFF"
+      ],
+      [
+       "FCFE يُخصم بـتكلفة حقوق الملكية مباشرة",
+       "FCFE"
+      ],
+      [
+       "DDM يُخصم بـتكلفة حقوق الملكية",
+       "DDM"
+      ],
+      [
+       "القيمة للسهم = قيمة حقوق الملكية ÷ عدد الأسهم",
+       "per share"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "من FCFF إلى قيمة السهم",
+     "lines": [
+      [
+       "FCFF للسنة القادمة = ١٠٠ × ١٫٠٣",
+       "١٠٣"
+      ],
+      [
+       "قيمة الشركة = ١٠٣ ÷ (٠٫١٠ − ٠٫٠٣)",
+       "١٬٤٧١٫٤"
+      ],
+      [
+       "قيمة حقوق الملكية = ١٬٤٧١٫٤ − ٤٠٠",
+       "١٬٠٧١٫٤"
+      ],
+      [
+       "القيمة للسهم = ١٬٠٧١٫٤ ÷ ٥٠",
+       "٢١٫٤٣"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "لو استُخدم FCFE بطريقة خاطئة",
+     "lines": [
+      [
+       "FCFE = FCFF − الفائدة بعد الضريبة + صافي الاقتراض",
+       "يُحدد أولًا"
+      ],
+      [
+       "خصم FCFF بتكلفة حقوق الملكية ١٢٪",
+       "قيمة أعلى بشكل مضلل"
+      ],
+      [
+       "السبب",
+       "معدل لا يعكس مخاطر رأس المال كله"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The rule",
+     "lines": [
+      [
+       "FCFF is discounted at WACC, then debt value is deducted to reach equity",
+       "FCFF"
+      ],
+      [
+       "FCFE is discounted at the cost of equity directly",
+       "FCFE"
+      ],
+      [
+       "DDM is discounted at the cost of equity",
+       "DDM"
+      ],
+      [
+       "Value per share = equity value / shares",
+       "per share"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "From FCFF to value per share",
+     "lines": [
+      [
+       "Next year's FCFF = 100 x 1.03",
+       "103"
+      ],
+      [
+       "Firm value = 103 / (0.10 - 0.03)",
+       "1,471.4"
+      ],
+      [
+       "Equity value = 1,471.4 - 400",
+       "1,071.4"
+      ],
+      [
+       "Value per share = 1,071.4 / 50",
+       "21.43"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "If FCFF were discounted at the cost of equity",
+     "lines": [
+      [
+       "FCFE = FCFF - after-tax interest + net borrowing",
+       "determined first"
+      ],
+      [
+       "Discounting FCFF at 12%",
+       "a misleadingly higher value"
+      ],
+      [
+       "The reason",
+       "the rate does not reflect the risk of all capital"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: التقييم تقدير لقيمة داخلية تُقارن بسعر السوق، والفرق بينهما هو أساس التوصية.",
+      "الاتساق بين التدفق والخصم: أكثر خطأ يفسد التقييم هو عدم الاتساق: خصم FCFF بتكلفة حقوق الملكية، أو خصم FCFE بـWACC.",
+      "قاعدة الحكم: لا تُقارن قيمة من نموذج بسعر السوق بلا معرفة افتراضات النموذج ونطاق حساسيته.",
+      "القراءة: القيمة ٢١٫٤٣ للسهم مشروطة بثلاثة افتراضات: النمو ٣٪، وWACC ١٠٪، والدين ٤٠٠.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Valuation is an estimate of intrinsic value compared with the market price, and the gap between them is the basis of a…",
+      "Matching the flow with the discount rate: The error that most often ruins a valuation is inconsistency: discounting FCFF at the cost of equity, or FCFE…",
+      "The rule: never compare a model value with the market price without knowing the model's assumptions and the range of…",
+      "The reading: the 21.43 per share is conditional on three assumptions: 3% growth, a 10% WACC and debt of 400.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تقييم الأسهم: التطبيقات والعمليات",
+  "sub": "المستوى الثاني · تقييم الأسهم — مفاهيم القيمة، وخطوات عملية التقييم، والنماذج ومتى يُستخدم كل منها، واتساق التدفق مع معدل الخصم.",
+  "tree": [
+   {
+    "t": "المفاهيم",
+    "kids": [
+     "جوهرية",
+     "سوقية",
+     "عادلة",
+     "استثمارية",
+     "تصفية"
+    ]
+   },
+   {
+    "t": "العملية",
+    "kids": [
+     "فهم النشاط",
+     "التوقعات",
+     "النموذج",
+     "الحساسية",
+     "التوصية"
+    ]
+   },
+   {
+    "t": "النماذج",
+    "kids": [
+     "DDM",
+     "FCFE",
+     "FCFF",
+     "المضاعفات",
+     "NAV",
+     "الخيارات"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "القيمة الجوهرية تُقدَّر من:",
+    "opts": [
+     "سعر السوق",
+     "خصائص الاستثمار نفسه",
+     "متوسط تداول",
+     "توصية المحلل"
+    ],
+    "a": 1,
+    "why": "تقدير داخلي مستقل عن السعر."
+   },
+   {
+    "q": "FCFF يُخصم بـ:",
+    "opts": [
+     "تكلفة حقوق الملكية",
+     "WACC",
+     "المعدل الخالي من المخاطر",
+     "تكلفة الدين"
+    ],
+    "a": 1,
+    "why": "التدفق قبل خدمة الدين."
+   },
+   {
+    "q": "FCFE يُخصم بـ:",
+    "opts": [
+     "WACC",
+     "تكلفة حقوق الملكية",
+     "المعدل الخالي من المخاطر",
+     "تكلفة الدين"
+    ],
+    "a": 1,
+    "why": "التدفق بعد خدمة الدين."
+   },
+   {
+    "q": "FCFF ١٠٠ ونمو ٣٪ وWACC ١٠٪. قيمة الشركة:",
+    "opts": [
+     "١٬٠٠٠",
+     "١٬٤٧١٫٤",
+     "١٬٤٢٨٫٦",
+     "١٬٠٣٠"
+    ],
+    "a": 1,
+    "why": "١٠٣ ÷ ٠٫٠٧ = ١٬٤٧١٫٤."
+   },
+   {
+    "q": "بعد طرح دين ٤٠٠ على ٥٠ سهمًا:",
+    "opts": [
+     "٢١٫٤٣",
+     "٢٩٫٤٣",
+     "٨٫٠٠",
+     "١٤٫٧١"
+    ],
+    "a": 0,
+    "why": "(١٬٤٧١٫٤ − ٤٠٠) ÷ ٥٠."
+   },
+   {
+    "q": "خصم FCFF بتكلفة حقوق الملكية يؤدي إلى:",
+    "opts": [
+     "قيمة أقل",
+     "قيمة أعلى مضللة",
+     "لا فرق",
+     "قيمة سالبة"
+    ],
+    "a": 1,
+    "why": "معدل أعلى من اللازم يُستخدم على تدفق أكبر."
+   },
+   {
+    "q": "DDM مناسب عندما:",
+    "opts": [
+     "لا توزيعات",
+     "توزيعات منتظمة",
+     "رفع متغير",
+     "أصول عقارية"
+    ],
+    "a": 1,
+    "why": "يعتمد على التوزيعات."
+   },
+   {
+    "q": "التقييم الجيد يُذكر معه:",
+    "opts": [
+     "رقم واحد فقط",
+     "نطاق وما يبطله",
+     "سعر السوق فقط",
+     "مضاعف واحد"
+    ],
+    "a": 1,
+    "why": "النطاق والحساسية."
+   }
+  ]
+ },
+ "en": {
+  "title": "Equity valuation: applications and processes",
+  "sub": "Level II · Equity valuation — concepts of value, the steps of the valuation process, the models and when each applies, and matching the cash flow with the discount rate.",
+  "tree": [
+   {
+    "t": "Concepts",
+    "kids": [
+     "Intrinsic",
+     "Market",
+     "Fair",
+     "Investment",
+     "Liquidation"
+    ]
+   },
+   {
+    "t": "Process",
+    "kids": [
+     "Understand the activity",
+     "Forecasts",
+     "The model",
+     "Sensitivity",
+     "Recommendation"
+    ]
+   },
+   {
+    "t": "Models",
+    "kids": [
+     "DDM",
+     "FCFE",
+     "FCFF",
+     "Multiples",
+     "NAV",
+     "Options"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Intrinsic value is estimated from:",
+    "opts": [
+     "The market price",
+     "The investment's own characteristics",
+     "The average trade",
+     "An analyst's rating"
+    ],
+    "a": 1,
+    "why": "An internal estimate independent of price."
+   },
+   {
+    "q": "FCFF is discounted at:",
+    "opts": [
+     "The cost of equity",
+     "WACC",
+     "The risk-free rate",
+     "The cost of debt"
+    ],
+    "a": 1,
+    "why": "The flow is before debt service."
+   },
+   {
+    "q": "FCFE is discounted at:",
+    "opts": [
+     "WACC",
+     "The cost of equity",
+     "The risk-free rate",
+     "The cost of debt"
+    ],
+    "a": 1,
+    "why": "The flow is after debt service."
+   },
+   {
+    "q": "FCFF 100, growth 3% and WACC 10%. Firm value is:",
+    "opts": [
+     "1,000",
+     "1,471.4",
+     "1,428.6",
+     "1,030"
+    ],
+    "a": 1,
+    "why": "103 / 0.07 = 1,471.4."
+   },
+   {
+    "q": "After deducting debt of 400 across 50 shares:",
+    "opts": [
+     "21.43",
+     "29.43",
+     "8.00",
+     "14.71"
+    ],
+    "a": 0,
+    "why": "(1,471.4 - 400) / 50."
+   },
+   {
+    "q": "Discounting FCFF at the cost of equity gives:",
+    "opts": [
+     "A lower value",
+     "A misleadingly higher value",
+     "No difference",
+     "A negative value"
+    ],
+    "a": 1,
+    "why": "Too high a rate on a larger flow."
+   },
+   {
+    "q": "DDM fits when:",
+    "opts": [
+     "No dividends",
+     "Dividends are regular",
+     "Leverage is variable",
+     "Assets are property"
+    ],
+    "a": 1,
+    "why": "It rests on dividends."
+   },
+   {
+    "q": "A sound valuation states:",
+    "opts": [
+     "One number only",
+     "A range and what would invalidate it",
+     "The market price only",
+     "One multiple"
+    ],
+    "a": 1,
+    "why": "Range and sensitivity."
+   }
+  ]
+ }
+}

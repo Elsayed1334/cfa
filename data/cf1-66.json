@@ -226,6 +226,32 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: عائد المحفظة هو المتوسط المرجح لعوائد أصولها.",
+      "الحدود الكفؤة: الحدود الكفؤة هي مجموعة المحافظ التي تعطي أعلى عائد لكل مستوى مخاطرة.",
+      "التنويع يخفض المخاطرة غير المنتظمة، ولا يلغي المخاطرة السوقية.",
+      "المحفظة الكفؤة لا تُحدَّد بالعائد وحده ولا بالمخاطرة وحدها، بل بالعلاقة بينهما.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Portfolio return is the weighted average of asset returns; portfolio risk is not, because correlation reduces it.",
+      "Efficient frontier: The efficient frontier holds portfolios with the highest return for each risk level; adding a risk-free asset…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

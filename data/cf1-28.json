@@ -326,6 +326,178 @@
    ]
   },
   {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "ثلاثة أجزاء للبيانات",
+     "lines": [
+      [
+       "تدريب: يُقدَّر عليه النموذج",
+       "٦٠–٧٠٪"
+      ],
+      [
+       "تحقق: يُختار به النموذج ويُضبط",
+       "١٥–٢٠٪"
+      ],
+      [
+       "اختبار: يُقاس عليه الأداء النهائي مرة واحدة",
+       "١٥–٢٠٪"
+      ],
+      [
+       "الأداء خارج العينة هو الرقم الوحيد الذي يُنشر",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "ما يجب أن يُحفظ",
+     "lines": [
+      [
+       "مقطعية، زمنية، لوحية، غير منظمة",
+       "أنواع البيانات"
+      ],
+      [
+       "بقاء الناجين، النظر إلى المستقبل، التعبئة الرجعية، النقص",
+       "أخطاء البيانات"
+      ],
+      [
+       "خاضع للإشراف: تصنيف وانحدار",
+       "تعلم آلي"
+      ],
+      [
+       "غير خاضع: تجميع وتقليل أبعاد",
+       "تعلم آلي"
+      ],
+      [
+       "تدريب، تحقق، اختبار",
+       "تقسيم البيانات"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "افحص البيانات قبل النموذج",
+       "قاعدة"
+      ],
+      [
+       "تاريخ توفر المعلومة لا تاريخ نشرها",
+       "قاعدة"
+      ],
+      [
+       "لا تحذف الشاذة قبل رسمها",
+       "قاعدة"
+      ],
+      [
+       "الأداء خارج العينة هو الحكم",
+       "قاعدة"
+      ],
+      [
+       "فارق كبير بين التدريب والاختبار = توفيق زائد",
+       "قاعدة"
+      ],
+      [
+       "بساطة النموذج ميزة لا عيب",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Three parts of the data",
+     "lines": [
+      [
+       "Training: the model is estimated on it",
+       "60-70%"
+      ],
+      [
+       "Validation: used to choose and tune the model",
+       "15-20%"
+      ],
+      [
+       "Test: measures final performance once",
+       "15-20%"
+      ],
+      [
+       "Out-of-sample performance is the only number to publish",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "What must be known",
+     "lines": [
+      [
+       "Cross-sectional, time series, panel, unstructured",
+       "Data types"
+      ],
+      [
+       "Survivorship, look-ahead, backfill, missing data",
+       "Data errors"
+      ],
+      [
+       "Supervised: classification and regression",
+       "Machine learning"
+      ],
+      [
+       "Unsupervised: clustering and dimension reduction",
+       "Machine learning"
+      ],
+      [
+       "Training, validation, test",
+       "Data split"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Examine the data before the model",
+       "Rule"
+      ],
+      [
+       "Date information by availability, not publication",
+       "Rule"
+      ],
+      [
+       "Never delete an outlier before plotting it",
+       "Rule"
+      ],
+      [
+       "Out-of-sample performance is the verdict",
+       "Rule"
+      ],
+      [
+       "A wide training-to-test gap means overfitting",
+       "Rule"
+      ],
+      [
+       "Simplicity is a feature, not a flaw",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
    "h_ar": "ملخص وقواعد",
    "h_en": "Summary and rules",
    "ar": [

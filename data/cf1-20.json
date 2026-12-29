@@ -356,6 +356,67 @@
      "t": "The most common error is the generally right but case-wrong answer."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "ثلاثة أسئلة تكفي: من المتأثر، وما المعلومة، وهل أُفصح عنها.",
+      "اختر الأدق: «إفصاح» ليس صحيحًا دائمًا إذا كان المطلوب «رفض».",
+      "هذا الجدول يختصر نصف وقت الحل في أسئلة الأخلاقيات.",
+      "أكثر خطأ: اختيار الإجابة الصحيحة عمومًا والخاطئة في هذه الحالة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Who is affected, what is the information, was it disclosed.",
+      "Choose the most precise answer.",
+      "This table halves solving time.",
+      "The most common error is the generally right but case-wrong answer."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: هذا الموضوع ليس معيارًا جديدًا، بل تدريب على التطبيق: تُعرض حالة، فتُحدد المعيار المنطبق، ثم الجزء، ثم القرار الصحيح.",
+      "حالات على المعايير: لاحظ أن الحالة الواحدة قد تلمس أكثر من معيار؛ والمطلوب في الاختيار من متعدد هو الأدق لا الأشمل.",
+      "أكثر خطأ: اختيار الإجابة الصحيحة عمومًا والخاطئة في هذه الحالة.",
+      "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: This is application practice rather than a new standard: read a case, name the standard and part, then choose the right action.",
+      "The most common error is the generally right but case-wrong answer.",
+      "These are the chapter's rules as stated in its body, gathered in one place for a quick review.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -498,6 +498,94 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "منهج التحليل في أربع خطوات",
+     "lines": [
+      [
+       "١. حدد الوقائع المادية فقط",
+       "ما فعله الشخص ومتى"
+      ],
+      [
+       "٢. حدد المعيار والفرع",
+       "المهنية؟ العميل؟ التضارب؟"
+      ],
+      [
+       "٣. طبّق: هل يوجد إفصاح؟ موافقة؟ إضرار؟",
+       "—"
+      ],
+      [
+       "٤. اقترح الإجراء الوقائي",
+       "سياسة أو فصل أو توثيق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "A four-step method",
+     "lines": [
+      [
+       "1. Identify the material facts only",
+       "who did what, and when"
+      ],
+      [
+       "2. Identify the standard and subsection",
+       "professionalism? the client? a conflict?"
+      ],
+      [
+       "3. Apply it: is there disclosure, consent, or harm?",
+       "-"
+      ],
+      [
+       "4. Recommend a preventive step",
+       "a policy, a separation or documentation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: هذه القراءة لا تضيف معيارًا جديدًا بل تطلب تطبيق المعايير السبعة على مواقف مركّبة، وتقييم سياسات وإجراءات جهة عمل.",
+      "تقييم السياسات: والسياسة الجيدة لا تُقاس بطولها بل بقابليتها للتنفيذ: من المسؤول، وما الإجراء عند المخالفة، وكيف يُوثَّق…",
+      "قاعدة: في الأسئلة المركّبة، ابدأ من الوقائع لا من الشعور.",
+      "لاحظ النمط في الحالات الأربع: الوقائع واحدة من نوعها، والحكم يتبع المعيار مباشرة، والوقاية إجرائية.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: This reading adds no new standard but asks for the seven to be applied to composite situations and for a firm's policies and…",
+      "Evaluating policies: A good policy is measured not by its length but by whether it can be executed: who is responsible, what…",
+      "The rule: in composite questions start from the facts, not from a feeling.",
+      "Note the pattern in all four: the facts are of one kind, the finding follows the standard directly, and prevention is…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

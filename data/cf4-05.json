@@ -480,6 +480,214 @@
      "t": "Remember that each line answers a different question: gross margin about pricing, EBITDA about operations, EBIT about assets, net income about the shareholder. Mixing them misreads performance."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "بناء القائمة",
+     "lines": [
+      [
+       "الإيراد",
+       "١٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "التكلفة المباشرة",
+       "(٦٬٠٠٠٬٠٠٠)"
+      ],
+      [
+       "الهامش الإجمالي",
+       "٤٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "المصروف التشغيلي",
+       "(٢٬٢٠٠٬٠٠٠)"
+      ],
+      [
+       "EBITDA",
+       "١٬٨٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "إلى صافي الدخل",
+     "lines": [
+      [
+       "الإهلاك",
+       "(٥٠٠٬٠٠٠)"
+      ],
+      [
+       "EBIT",
+       "١٬٣٠٠٬٠٠٠"
+      ],
+      [
+       "الفوائد",
+       "(٣٠٠٬٠٠٠)"
+      ],
+      [
+       "الربح قبل الضريبة",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الضريبة ٢٢٫٥٪",
+       "(٢٢٥٬٠٠٠)"
+      ],
+      [
+       "صافي الدخل",
+       "٧٧٥٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "بالنسبة إلى الإيراد",
+     "lines": [
+      [
+       "الهامش الإجمالي = ٤٬٠٠٠ ÷ ١٠٬٠٠٠",
+       "٤٠٪"
+      ],
+      [
+       "هامش EBITDA = ١٬٨٠٠ ÷ ١٠٬٠٠٠",
+       "١٨٪"
+      ],
+      [
+       "هامش EBIT",
+       "١٣٪"
+      ],
+      [
+       "هامش صافي الدخل = ٧٧٥ ÷ ١٠٬٠٠٠",
+       "٧٫٧٥٪"
+      ],
+      [
+       "القراءة",
+       "كل ١٠٠ إيراد تتحول إلى ٧٫٧٥ ربحًا"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Building the statement",
+     "lines": [
+      [
+       "Revenue",
+       "10,000,000"
+      ],
+      [
+       "Direct cost",
+       "(6,000,000)"
+      ],
+      [
+       "Gross margin",
+       "4,000,000"
+      ],
+      [
+       "Operating expense",
+       "(2,200,000)"
+      ],
+      [
+       "EBITDA",
+       "1,800,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "To net income",
+     "lines": [
+      [
+       "Depreciation",
+       "(500,000)"
+      ],
+      [
+       "EBIT",
+       "1,300,000"
+      ],
+      [
+       "Interest",
+       "(300,000)"
+      ],
+      [
+       "Profit before tax",
+       "1,000,000"
+      ],
+      [
+       "Tax at 22.5%",
+       "(225,000)"
+      ],
+      [
+       "Net income",
+       "775,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "As a share of revenue",
+     "lines": [
+      [
+       "Gross margin = 4,000 / 10,000",
+       "40%"
+      ],
+      [
+       "EBITDA margin = 1,800 / 10,000",
+       "18%"
+      ],
+      [
+       "EBIT margin",
+       "13%"
+      ],
+      [
+       "Net margin = 775 / 10,000",
+       "7.75%"
+      ],
+      [
+       "The reading",
+       "Every 100 of revenue becomes 7.75 of profit"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: قائمة الدخل تحكي كيف تحول الإيراد إلى ربح: تُطرح التكلفة المباشرة، ثم المصروف التشغيلي، ثم الإهلاك والفوائد والضريبة.",
+      "القواعد: كل رقم في القائمة يجب أن يكون مشتقًا من محرك: كمية × سعر، أو نسبة من الإيراد، أو رصيد × معدل.",
+      "أخطاء شائعة: واحفظ أن كل سطر يجيب عن سؤال مختلف: الهامش الإجمالي عن التسعير، وEBITDA عن التشغيل، وEBIT عن الأصول، وصافي…",
+      "قاعدة: EBITDA ليس نقدًا.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The income statement tells how revenue became profit: direct cost is deducted, then operating expense, then depreciation,…",
+      "The rules: Every figure in the statement must be derived from a driver: quantity x price, a percentage of revenue, or a…",
+      "Common mistakes: Remember that each line answers a different question: gross margin about pricing, EBITDA about operations,…",
+      "The rule: EBITDA is not cash.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -396,6 +396,154 @@
      "t": "Remember that the debt schedule is where model errors surface most: it links the income statement, the balance sheet and the cash flows. An error there appears in three statements."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "جدول الدين",
+     "lines": [
+      [
+       "الافتتاحي",
+       "٣٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "+ سحب",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "− سداد",
+       "(٤٠٠٬٠٠٠)"
+      ],
+      [
+       "الختامي",
+       "٣٬١٠٠٬٠٠٠"
+      ],
+      [
+       "المتوسط = (٣٬٠٠٠ + ٣٬١٠٠) ÷ ٢",
+       "٣٬٠٥٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الفائدة وأثرها",
+     "lines": [
+      [
+       "الفائدة = ٣٬٠٥٠٬٠٠٠ × ٨٪",
+       "٢٤٤٬٠٠٠"
+      ],
+      [
+       "لو حُسبت على الافتتاحي ٣٬٠٠٠٬٠٠٠ × ٨٪",
+       "٢٤٠٬٠٠٠"
+      ],
+      [
+       "الفرق",
+       "٤٬٠٠٠"
+      ],
+      [
+       "أثره على صافي الدخل بعد الضريبة ٢٢٫٥٪",
+       "٣٬١٠٠ أقل"
+      ],
+      [
+       "الحكم",
+       "فرق صغير هنا لكنه يتسع مع الدين"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The debt schedule",
+     "lines": [
+      [
+       "Opening",
+       "3,000,000"
+      ],
+      [
+       "+ Drawdown",
+       "500,000"
+      ],
+      [
+       "- Repayment",
+       "(400,000)"
+      ],
+      [
+       "Closing",
+       "3,100,000"
+      ],
+      [
+       "Average = (3,000 + 3,100) / 2",
+       "3,050,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Interest and its effect",
+     "lines": [
+      [
+       "Interest = 3,050,000 x 8%",
+       "244,000"
+      ],
+      [
+       "On the opening balance, 3,000,000 x 8%",
+       "240,000"
+      ],
+      [
+       "The difference",
+       "4,000"
+      ],
+      [
+       "Effect on net income at 22.5% tax",
+       "3,100 lower"
+      ],
+      [
+       "The judgement",
+       "Small here, but it widens with debt"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الدين في النموذج جدول لا رقم: رصيد افتتاحي، سحب، سداد، فائدة، رصيد ختامي.",
+      "القواعد: الفائدة على المتوسط أدق: (الافتتاحي + الختامي) ÷ ٢ × السعر.",
+      "أخطاء شائعة: واحفظ أن جدول الدين هو أكثر موضع تظهر فيه أخطاء النموذج: لأنه يربط قائمة الدخل بالميزانية بالتدفقات.",
+      "قاعدة: كل سداد لا يظهر أثره في الفائدة يخالف نفسه.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Debt in a model is a schedule rather than a figure: opening balance, drawdown, repayment, interest, closing balance.",
+      "The rules: Interest on the average is more accurate: (opening + closing) / 2 x rate.",
+      "Common mistakes: Remember that the debt schedule is where model errors surface most: it links the income statement, the…",
+      "The rule: every repayment whose effect is missing from interest contradicts itself.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

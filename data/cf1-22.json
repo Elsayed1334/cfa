@@ -490,6 +490,230 @@
    ]
   },
   {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الفرق على سهم واحد",
+     "lines": [
+      [
+       "سعر البداية ٥٠، النهاية ٥٤، توزيع ١٫٥",
+       "بيانات"
+      ],
+      [
+       "مؤشر السعر = (٥٤ ÷ ٥٠) − ١ = ٨٪",
+       "سعري"
+      ],
+      [
+       "مؤشر العائد الكلي = (٥٤ + ١٫٥) ÷ ٥٠ − ١ = ١١٪",
+       "كلي"
+      ],
+      [
+       "الفرق ٣ نقاط = عائد التوزيع",
+       "تفسير"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: مؤشر بثلاث أوراق",
+     "lines": [
+      [
+       "أ: ٢٠ × ١٠٠ سهم = ٢٠٠٠ | ب: ٤٠ × ٥٠ = ٢٠٠٠ | ج: ١٠ × ٤٠٠ = ٤٠٠٠",
+       "قيم"
+      ],
+      [
+       "الإجمالي ٨٠٠٠، الأوزان ٢٥٪ و٢٥٪ و٥٠٪",
+       "أوزان"
+      ],
+      [
+       "عوائد الأوراق ١٠٪ و١٠٪ و−٥٪",
+       "عوائد"
+      ],
+      [
+       "عائد المؤشر = (٠٫٢٥ × ١٠) + (٠٫٢٥ × ١٠) + (٠٫٥ × −٥) = ٢٫٥٪",
+       "نتيجة"
+      ],
+      [
+       "وبالترجيح المتساوي = (١٠ + ١٠ − ٥) ÷ ٣ = ٥٪",
+       "مقارنة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "تجزئة سهم داخل مؤشر سعري",
+     "lines": [
+      [
+       "قبل: ٤٠ + ٦٠ + ١٠٠ = ٢٠٠، المقسوم ٣، المؤشر ٦٦٫٦٧",
+       "قبل"
+      ],
+      [
+       "تجزئة السهم الأخير ٢ مقابل ١: سعره يصبح ٥٠",
+       "حدث"
+      ],
+      [
+       "المجموع الجديد ٤٠ + ٦٠ + ٥٠ = ١٥٠",
+       "بعد"
+      ],
+      [
+       "المقسوم الجديد = ١٥٠ ÷ ٦٦٫٦٧ = ٢٫٢٥",
+       "تعديل"
+      ],
+      [
+       "المؤشر يبقى ٦٦٫٦٧ لأن التجزئة لا تضيف قيمة",
+       "نتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "مؤشر سعري = مجموع الأسعار ÷ المقسوم",
+       "سعري"
+      ],
+      [
+       "مؤشر عائد كلي = (السعر + التوزيع) ÷ سعر البداية",
+       "كلي"
+      ],
+      [
+       "عائد مؤشر مرجح = Σ (الوزن × عائد الورقة)",
+       "مرجح"
+      ],
+      [
+       "الوزن بالقيمة السوقية = قيمة الورقة ÷ إجمالي القيم",
+       "وزن"
+      ],
+      [
+       "المقسوم الجديد = المجموع بعد الحدث ÷ مستوى المؤشر قبله",
+       "تعديل"
+      ],
+      [
+       "عائد متساوٍ = متوسط عوائد الأوراق",
+       "متساوٍ"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The difference on one share",
+     "lines": [
+      [
+       "Start price 50, end price 54, distribution 1.5",
+       "Data"
+      ],
+      [
+       "Price index = (54 / 50) - 1 = 8%",
+       "Price"
+      ],
+      [
+       "Total return index = (54 + 1.5) / 50 - 1 = 11%",
+       "Total"
+      ],
+      [
+       "The three-point gap is the distribution return",
+       "Reading"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a three-stock index",
+     "lines": [
+      [
+       "A: 20 x 100 shares = 2,000 | B: 40 x 50 = 2,000 | C: 10 x 400 = 4,000",
+       "Values"
+      ],
+      [
+       "Total 8,000, so the weights are 25%, 25% and 50%",
+       "Weights"
+      ],
+      [
+       "The returns are 10%, 10% and -5%",
+       "Returns"
+      ],
+      [
+       "Index return = (0.25 x 10) + (0.25 x 10) + (0.5 x -5) = 2.5%",
+       "Result"
+      ],
+      [
+       "Equal weighted it would be (10 + 10 - 5) / 3 = 5%",
+       "Comparison"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "A split inside a price index",
+     "lines": [
+      [
+       "Before: 40 + 60 + 100 = 200, divisor 3, index 66.67",
+       "Before"
+      ],
+      [
+       "The last share splits two for one and trades at 50",
+       "Event"
+      ],
+      [
+       "The new sum is 40 + 60 + 50 = 150",
+       "After"
+      ],
+      [
+       "New divisor = 150 / 66.67 = 2.25",
+       "Adjustment"
+      ],
+      [
+       "The index stays at 66.67 because a split adds no value",
+       "Result"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Price index = sum of prices / divisor",
+       "Price"
+      ],
+      [
+       "Total return index = (price + distribution) / starting price",
+       "Total"
+      ],
+      [
+       "Weighted index return = sum of (weight x security return)",
+       "Weighted"
+      ],
+      [
+       "Market-cap weight = security value / total value",
+       "Weight"
+      ],
+      [
+       "New divisor = post-event sum / index level before it",
+       "Adjustment"
+      ],
+      [
+       "Equal-weighted return = average of the security returns",
+       "Equal"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
    "h_ar": "ملخص وقواعد",
    "h_en": "Summary and rules",
    "ar": [

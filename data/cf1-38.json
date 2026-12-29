@@ -426,6 +426,70 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "أفقي = زمن، رأسي = حجم نسبي، نسب = علاقة، قطاع = مرجع.",
+      "نمو الإيراد لا يعني تحسن الهيكل: الرأسي هو الذي يكشف ذلك.",
+      "نسبة واحدة لا تُفسر: اربط مجموعتين على الأقل.",
+      "مقارنة شركة بمتوسط قطاع مختلف الهيكل خطأ شائع في الاختبار.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Time, size, relation, benchmark.",
+      "Revenue growth does not mean a better structure.",
+      "Link at least two groups.",
+      "Comparing across different sector structures is a classic error.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: أساليب التحليل أدوات: تحليل أفقي (اتجاه زمني)، ورأسي (نسبة كل بند إلى أساس)، ونسب (علاقات)، ومقارنة بالقطاع.",
+      "التحليل الأفقي والرأسي: الأفقي يقارن البند عبر السنوات ويحسب نسبة التغير.",
+      "النسب ومجموعاتها: المجموعات: النشاط (دوران)، والسيولة، والمديونية، والربحية، والسوقية.",
+      "المقارنة بالقطاع والحدود: المقارنة بالقطاع تحتاج تشابه النشاط والسياسات والحجم.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Techniques are tools: horizontal (trend), vertical (common size), ratio and sector comparison, each needing a sound base.",
+      "Horizontal and vertical analysis: Horizontal analysis compares an item across years; vertical analysis expresses each item as a share of…",
+      "Ratios and their groups: Groups: activity, liquidity, leverage, profitability and market ratios, read together.",
+      "Sector comparison and limits: Sector comparison needs similar activity, policies and size; limits include standards, historical cost,…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -388,6 +388,154 @@
      "t": "Remember the equation: revenue variance = volume effect + price effect, and cost variance = volume effect + spending effect. The split is what turns a number into a decision."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "تفكيك الانحراف",
+     "lines": [
+      [
+       "الميزانية = ١٠٬٠٠٠ × ١٠٠",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الفعلي = ١١٬٠٠٠ × ٩٨",
+       "١٬٠٧٨٬٠٠٠"
+      ],
+      [
+       "انحراف الحجم = (١١٬٠٠٠ − ١٠٬٠٠٠) × ١٠٠",
+       "+١٠٠٬٠٠٠"
+      ],
+      [
+       "انحراف السعر = (٩٨ − ١٠٠) × ١١٬٠٠٠",
+       "(٢٢٬٠٠٠)"
+      ],
+      [
+       "الإجمالي",
+       "+٧٨٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "انحراف التكلفة",
+     "lines": [
+      [
+       "الميزانية المرنة = ١١٬٠٠٠ × ٦٠",
+       "٦٦٠٬٠٠٠"
+      ],
+      [
+       "الفعلي = ١١٬٠٠٠ × ٦٢",
+       "٦٨٢٬٠٠٠"
+      ],
+      [
+       "انحراف الإنفاق",
+       "(٢٢٬٠٠٠)"
+      ],
+      [
+       "صافي أثر الإيراد والتكلفة",
+       "+٧٨٬٠٠٠ − ٢٢٬٠٠٠ = ٥٦٬٠٠٠"
+      ],
+      [
+       "القراءة",
+       "الحجم غطى ضعف السعر والتكلفة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Decomposing the variance",
+     "lines": [
+      [
+       "Budget = 10,000 x 100",
+       "1,000,000"
+      ],
+      [
+       "Actual = 11,000 x 98",
+       "1,078,000"
+      ],
+      [
+       "Volume variance = (11,000 - 10,000) x 100",
+       "+100,000"
+      ],
+      [
+       "Price variance = (98 - 100) x 11,000",
+       "(22,000)"
+      ],
+      [
+       "The total",
+       "+78,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The cost variance",
+     "lines": [
+      [
+       "Flexible budget = 11,000 x 60",
+       "660,000"
+      ],
+      [
+       "Actual = 11,000 x 62",
+       "682,000"
+      ],
+      [
+       "The spending variance",
+       "(22,000)"
+      ],
+      [
+       "Net effect of revenue and cost",
+       "+78,000 - 22,000 = 56,000"
+      ],
+      [
+       "The reading",
+       "Volume covered twice the price and cost gaps"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الانحراف يُقاس بمقارنة الفعلي بالميزانية المرنة لا بالثابتة.",
+      "القواعد: التوقعات المستمرة (rolling forecast) تُحدَّث كل ربع أو كل شهر لتبقى ١٢ شهرًا إلى الأمام.",
+      "أخطاء شائعة: واحفظ المعادلة: انحراف الإيراد = أثر الحجم + أثر السعر، وانحراف التكلفة = أثر الحجم + أثر الإنفاق.",
+      "قاعدة: لا تُقارن تكلفة فعلية بتكلفة مخططة لحجم مختلف.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A variance is measured against the flexible budget rather than the static one.",
+      "The rules: A rolling forecast is updated each quarter or month to stay twelve months ahead.",
+      "Common mistakes: Remember the equation: revenue variance = volume effect + price effect, and cost variance = volume effect +…",
+      "The rule: never compare an actual cost with a planned cost for a different volume.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

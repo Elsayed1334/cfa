@@ -404,6 +404,154 @@
      "t": "Learn the sequence: identify the conflict, disclose it, obtain consent where required, and document. Disclosure starts the process rather than ending it."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "التوزيع العادل",
+     "lines": [
+      [
+       "إجمالي الكمية",
+       "٣٬٠٠٠٬٠٠٠ سهم"
+      ],
+      [
+       "الأسعار المنفذة",
+       "١٠٫٠٠ و١٠٫٢٠ و١٠٫٤٠"
+      ],
+      [
+       "المتوسط المرجح",
+       "١٠٫٢٠"
+      ],
+      [
+       "التوزيع",
+       "كل عميل بمتوسط السعر لا بسعر الدفعة التي نالها"
+      ],
+      [
+       "السبب",
+       "السعر ليس اختيارًا للمدير"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "حجم الظلم المحتمل",
+     "lines": [
+      [
+       "فرق السعر بين الدفعتين",
+       "٠٫٤٠"
+      ],
+      [
+       "الكمية",
+       "١٬٠٠٠٬٠٠٠ سهم"
+      ],
+      [
+       "أثر التخصيص",
+       "٤٠٠٬٠٠٠"
+      ],
+      [
+       "الحكم",
+       "تخصيص غير عادل بلا معيار معلن"
+      ],
+      [
+       "الإجراء",
+       "سياسة توزيع بمتوسط السعر وتوثيق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Fair allocation",
+     "lines": [
+      [
+       "Total quantity",
+       "3,000,000 shares"
+      ],
+      [
+       "Execution prices",
+       "10.00, 10.20 and 10.40"
+      ],
+      [
+       "Weighted average",
+       "10.20"
+      ],
+      [
+       "The allocation",
+       "Each client at the average, not at the tranche they happened to receive"
+      ],
+      [
+       "The reason",
+       "The price is not the manager's to choose"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The size of the potential harm",
+     "lines": [
+      [
+       "Price difference between tranches",
+       "0.40"
+      ],
+      [
+       "Quantity",
+       "1,000,000 shares"
+      ],
+      [
+       "Effect of the allocation",
+       "400,000"
+      ],
+      [
+       "Judgement",
+       "An unfair allocation with no disclosed criterion"
+      ],
+      [
+       "The remedy",
+       "An average price allocation policy, documented"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: مدير المحفظة يتعامل بمال غيره، فمسؤوليته المهنية أوسع من مهارة الحساب: ولاء لمن ينتفع بالمال، وعناية بمستوى أمين، وإفصاح يمنع أي…",
+      "الالتزامات: في إدارة المحافظ تظهر الالتزامات في مواضع محددة، وأشهرها تخصيص الصفقات وتوزيعها، والتعامل العادل بين العملاء،…",
+      "أخطاء شائعة: واحفظ التسلسل: عرّف التعارض، أبلغ، احصل على موافقة حيث تلزم، ووثّق.",
+      "قاعدة: لا يوجد «تعارض صغير».",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A portfolio manager handles other people's money, so the professional duty is wider than computational skill: loyalty to the…",
+      "The duties: In portfolio management the duties appear in specific places, most notably the allocation of trades, fair…",
+      "Common mistakes: Learn the sequence: identify the conflict, disclose it, obtain consent where required, and document.",
+      "The rule: there is no \"small conflict\".",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

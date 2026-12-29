@@ -1,186 +1,1041 @@
 {
-  "slug": "cf1-10",
-  "crumb_ar": "المستوى الأول · أدوات الاستثمار",
-  "crumb_en": "Level I · Investment tools",
-  "chips": [["الفكرة ببساطة", "The idea"], ["خصائص السند", "Bond features"], ["التسعير والعائد", "Pricing and yield"], ["المخاطر", "Risks"], ["حالة عملية", "Practice case"], ["نقاط للحفظ وأخطاء", "Memory and mistakes"], ["أسئلة", "Questions"], ["ملخص", "Summary"]],
-  "sections": [
-    {
-      "h_ar": "الفكرة ببساطة",
-      "h_en": "The idea",
-      "ar": [
-        {"type": "p", "t": "السند قرض قابل للتداول: يُقرض المستثمر مبلغًا، ويستلم فائدة دورية واستردادًا في تاريخ محدد. ولأنه قابل للتداول، فإن سعره يتحرك عكس حركة العائد المطلوب، وهذه العلاقة العكسية هي أساس كل تحليل في الدخل الثابت."},
-        {"type": "p", "t": "السند ليس خاليًا من المخاطر لأنه يحمل اسم «دخل ثابت»؛ بل يحمل مخاطر سعر ومخاطر إعادة استثمار ومخاطر ائتمان ومخاطر سيولة. والاسم يعني ثبات التدفقات التعاقدية، لا ثبات القيمة السوقية."},
-        {"type": "ul", "items": ["السعر هو القيمة الحالية للتدفقات التعاقدية بسعر خصم يعكس العائد المطلوب.", "عندما يرتفع العائد المطلوب ينخفض السعر، والعكس، والعلاقة محدبة لا خطية.", "المدة تقيس حساسية السعر لتغير العائد، وهي أداة إدارة المخاطر لا رقم للزينة."]}
-      ],
-      "en": [
-        {"type": "p", "t": "A bond is a tradable loan: the investor lends an amount and receives periodic interest plus repayment on a set date. Because it trades, its price moves inversely to the required yield, and that inverse relation is the foundation of fixed income analysis."},
-        {"type": "p", "t": "A bond is not risk-free because it is called fixed income. It carries price risk, reinvestment risk, credit risk and liquidity risk. The name refers to fixed contractual cash flows, not to a fixed market value."},
-        {"type": "ul", "items": ["Price is the present value of the contractual flows at a discount rate reflecting the required yield.", "When the required yield rises the price falls, and the relation is convex rather than linear.", "Duration measures price sensitivity to a yield change, and it is a risk management tool rather than decoration."]}
-      ]
-    },
-    {
-      "h_ar": "خصائص السند",
-      "h_en": "Bond features",
-      "ar": [
-        {"type": "h", "t": "١) العناصر الأساسية"},
-        {"type": "ul", "items": ["القيمة الاسمية: المبلغ الذي يُسترد عند الاستحقاق ويُحسب عليه الكوبون.", "معدل الكوبون: الفائدة السنوية كنسبة من القيمة الاسمية، وقد تكون ثابتة أو متغيرة.", "تاريخ الاستحقاق: تاريخ سداد القيمة الاسمية، ويحدد أفق الاستثمار.", "الضمانات والترتيب: سند مضمون بأصول أو غير مضمون، وأولوية المطالبة عند التعثر."]},
-        {"type": "h", "t": "٢) أنواع شائعة"},
-        {"type": "ul", "items": ["سند بفائدة ثابتة: كوبون لا يتغير، وسعره هو الذي يتحرك.", "سند بفائدة متغيرة: الكوبون يُعاد تسعيره دوريًا بمرجع سعري، فتنخفض حساسية سعره للعائد.", "سند بدون كوبون: يُباع بخصم ويُسترد بالاسمية، وكل عائده من فرق السعر.", "سند قابل للاستدعاء: للمُصدر حق الاسترداد مبكرًا، وهو في صالحه عند انخفاض الفائدة.", "سند قابل للتحويل: يُحوَّل إلى أسهم، ويجمع خصائص الدين والملكية."]},
-        {"type": "h", "t": "٣) الترتيب والضمانات"},
-        {"type": "p", "t": "السند المضمون برهن أصول يأتي قبل السند غير المضمون عند التعثر، ولهذا يطلب عائدًا أقل. والسند الممتاز (subordinated) يأتي بعد الديون الأخرى ويطلب عائدًا أعلى مقابل هذا الترتيب."},
-        {"type": "h", "t": "٤) سوق السندات"},
-        {"type": "p", "t": "معظم التداول يتم خارج البورصة بين صناع سوق، ولذلك تكون السيولة أقل وضوحًا من سوق الأسهم. الفارق بين سعر الشراء والبيع يعكس تكلفة السيولة، ويضيق في الإصدارات الكبيرة النشطة."}
-      ],
-      "en": [
-        {"type": "h", "t": "1) Core elements"},
-        {"type": "ul", "items": ["Par value: the amount repaid at maturity and the base for the coupon.", "Coupon rate: annual interest as a percentage of par, fixed or floating.", "Maturity date: when par is repaid, which sets the investment horizon.", "Security and ranking: secured against assets or unsecured, and the priority of the claim on default."]},
-        {"type": "h", "t": "2) Common types"},
-        {"type": "ul", "items": ["Fixed-rate bond: the coupon does not change, so the price is what moves.", "Floating-rate bond: the coupon resets periodically off a reference rate, so price sensitivity to yield falls.", "Zero-coupon bond: sold at a discount and redeemed at par, with all return from the price difference.", "Callable bond: the issuer may redeem early, which favours the issuer when rates fall.", "Convertible bond: convertible into shares, combining debt and equity features."]},
-        {"type": "h", "t": "3) Ranking and security"},
-        {"type": "p", "t": "A bond secured by a charge over assets ranks ahead of an unsecured bond on default, which is why it demands a lower yield. A subordinated bond ranks behind other debt and demands a higher yield for that position."},
-        {"type": "h", "t": "4) The bond market"},
-        {"type": "p", "t": "Most trading happens over the counter between dealers, so liquidity is less visible than in the equity market. The bid-ask spread reflects the cost of liquidity and narrows in large, actively traded issues."}
-      ]
-    },
-    {
-      "h_ar": "التسعير والعائد",
-      "h_en": "Pricing and yield",
-      "ar": [
-        {"type": "h", "t": "١) معادلة السعر"},
-        {"type": "p", "t": "السعر = مجموع القيم الحالية للكوبونات + القيمة الحالية للاسمية، مخصومة بعائد السوق المطلوب لنفس المخاطر والأجل. وليس الكوبون هو العائد: الكوبون ثابت تعاقديًا، والعائد يتغير مع السوق."},
-        {"type": "h", "t": "٢) العلاقة بين السعر والعائد"},
-        {"type": "ul", "items": ["إذا كان العائد المطلوب أعلى من الكوبون، فالسعر أقل من الاسمية (خصم).", "إذا تساوى العائد مع الكوبون، فالسعر يساوي الاسمية.", "إذا كان العائد أقل من الكوبون، فالسعر أعلى من الاسمية (علاوة).", "العلاقة محدبة: الزيادة في السعر عند انخفاض العائد أكبر من الانخفاض عند ارتفاعه بالمقدار نفسه."]},
-        {"type": "h", "t": "٣) عائد الاستحقاق"},
-        {"type": "p", "t": "عائد الاستحقاق هو معدل الخصم الذي يجعل القيمة الحالية للتدفقات مساوية للسعر الحالي. يفترض إعادة استثمار كل الكوبونات بنفس المعدل حتى الاستحقاق، ولهذا فهو وعد مشروط لا نتيجة مضمونة."},
-        {"type": "h", "t": "٤) المدة والتحدب"},
-        {"type": "p", "t": "مدة ماكولي هي المتوسط المرجح لأزمنة التدفقات، والمعدلة = مدة ماكولي ÷ (١ + العائد ÷ عدد الدفعات). وتُستخدم المعدلة لتقدير التغير في السعر لتغير صغير في العائد، والتحدب يصحح التقدير عند التغيرات الأكبر."},
-        {"type": "note", "t": "قاعدة سريعة: السند ذو الكوبون الأعلى والأجل الأقصر يكون أقل حساسية لتغير العائد. والمدة تنخفض مع الكوبون الأعلى وتزيد مع الأجل الأطول."}
-      ],
-      "en": [
-        {"type": "h", "t": "1) The pricing formula"},
-        {"type": "p", "t": "Price is the present value of the coupons plus the present value of par, discounted at the market yield required for the same risk and maturity. The coupon is not the yield: the coupon is contractual and fixed, while the yield moves with the market."},
-        {"type": "h", "t": "2) Price and yield"},
-        {"type": "ul", "items": ["If the required yield exceeds the coupon, the price is below par (a discount).", "If the yield equals the coupon, the price equals par.", "If the yield is below the coupon, the price is above par (a premium).", "The relation is convex: the price gain when yield falls exceeds the loss when it rises by the same amount."]},
-        {"type": "h", "t": "3) Yield to maturity"},
-        {"type": "p", "t": "Yield to maturity is the discount rate that makes the present value of the flows equal the current price. It assumes every coupon is reinvested at that same rate until maturity, which makes it a conditional promise rather than a guaranteed outcome."},
-        {"type": "h", "t": "4) Duration and convexity"},
-        {"type": "p", "t": "Macaulay duration is the weighted average time of the flows, and modified duration is Macaulay duration divided by (1 + yield / payments per year). Modified duration estimates the price change for a small yield change, and convexity corrects the estimate for larger ones."},
-        {"type": "note", "t": "A quick rule: a higher coupon and a shorter maturity mean lower sensitivity to yield. Duration falls as the coupon rises and rises as maturity lengthens."}
-      ]
-    },
-    {
-      "h_ar": "المخاطر",
-      "h_en": "Risks",
-      "ar": [
-        {"type": "h", "t": "١) مخاطر السعر"},
-        {"type": "p", "t": "ترتفع عندما ترتفع الفائدة السوقية، وتزداد مع طول الأجل وانخفاض الكوبون. من يبيع قبل الاستحقاق يتحملها فعليًا، ومن يحتفظ حتى الاستحقاق لا يتحملها نقديًا لكنه يتحمل تكلفة فرصة بديلة."},
-        {"type": "h", "t": "٢) مخاطر إعادة الاستثمار"},
-        {"type": "p", "t": "الكوبونات المستلمة تُستثمر بأسعار مستقبلية غير معروفة. عندما تنخفض الفائدة تنخفض معها إعادة الاستثمار، وهذه المخاطر تتحرك عكس مخاطر السعر، ولذلك تُستخدم التحصين (immunisation) لموازنة الأثرين."},
-        {"type": "h", "t": "٣) مخاطر الائتمان"},
-        {"type": "ul", "items": ["خطر التعثر: عدم القدرة على سداد الكوبون أو الاسمية.", "خطر الهبوط الائتماني: تخفيض التصنيف يرفع العائد المطلوب فينخفض السعر.", "خطر الانتشار: اتساع فارق العائد فوق السند المرجعي يخفض السعر حتى دون تعثر.", "خطر الاسترداد: استدعاء السند عند انخفاض الفائدة يجبر المستثمر على إعادة الاستثمار بعائد أقل."]},
-        {"type": "h", "t": "٤) مخاطر السيولة والتضخم والعملة"},
-        {"type": "p", "t": "سند غير نشط قد لا يُبيع بسعره العادل عند الحاجة، والتضخم يقلل القيمة الحقيقية للتدفقات الثابتة، وسند بعملة أجنبية يحمل مخاطر سعر صرف إضافية. كل هذه مخاطر حقيقية تظهر في العائد المطلوب قبل أن تظهر في السعر."},
-        {"type": "note", "t": "قاعدة المقارنة: سندان بنفس الأجل ونفس التصنيف ليسا متساويين إن اختلفت سيولتهما أو قابلية استدعائهما. العائد الأعلى دائمًا مقابل مخاطرة إضافية، والسؤال هو أي مخاطرة."}
-      ],
-      "en": [
-        {"type": "h", "t": "1) Price risk"},
-        {"type": "p", "t": "It rises when market rates rise and increases with longer maturity and lower coupon. An investor who sells before maturity bears it directly, while one who holds to maturity avoids the cash effect but bears the cost of a missed alternative."},
-        {"type": "h", "t": "2) Reinvestment risk"},
-        {"type": "p", "t": "Coupons received are reinvested at unknown future rates. When rates fall, reinvestment income falls with them, so this risk moves opposite to price risk, which is why immunisation is used to balance the two effects."},
-        {"type": "h", "t": "3) Credit risk"},
-        {"type": "ul", "items": ["Default risk: inability to pay the coupon or par.", "Downgrade risk: a rating cut raises the required yield and lowers the price.", "Spread risk: a widening spread over the benchmark lowers the price even without default.", "Call risk: early redemption when rates fall forces reinvestment at a lower yield."]},
-        {"type": "h", "t": "4) Liquidity, inflation and currency risk"},
-        {"type": "p", "t": "An inactive bond may not sell at fair value when needed, inflation erodes the real value of fixed flows, and a foreign-currency bond carries added exchange rate risk. These are real risks that appear in the required yield before they appear in the price."},
-        {"type": "note", "t": "The comparison rule: two bonds with the same maturity and rating are not equivalent if their liquidity or callability differ. A higher yield always compensates an added risk, and the question is which risk."}
-      ]
-    },
-    {
-      "h_ar": "حالة عملية",
-      "h_en": "Practice case",
-      "ar": [
-        {"type": "p", "t": "سند اسمي ١٬٠٠٠، كوبون ٨٪ سنوي، استحقاق ثلاث سنوات، والعائد المطلوب في السوق ١٠٪."},
-        {"type": "ul", "items": ["السعر = ٨٠÷١٫١ + ٨٠÷١٫٢١ + ١٬٠٨٠÷١٫٣٣١ = ٧٢٫٧٣ + ٦٦٫١٢ + ٨١١٫٤٢ = ٩٥٠٫٢٦.", "السعر أقل من الاسمية لأن العائد ١٠٪ أعلى من الكوبون ٨٪، وهذا خصم وليس خطأً.", "لو كان العائد المطلوب ٦٪: ٧٥٫٤٧ + ٧١٫٢٠ + ٩٠٦٫٧٩ = ١٬٠٥٣٫٤٦، أي علاوة لأن العائد أقل من الكوبون.", "لو تساوى العائد مع الكوبون ٨٪ لكان السعر ١٬٠٠٠ بالضبط."]},
-        {"type": "p", "t": "المدة: أوزان القيمة الحالية ٠٫٠٧٦٥ و٠٫٠٦٩٦ و٠٫٨٥٣٩، ومدة ماكولي = (٠٫٠٧٦٥×١) + (٠٫٠٦٩٦×٢) + (٠٫٨٥٣٩×٣) = ٢٫٧٨ سنة. والمعدلة = ٢٫٧٨ ÷ ١٫١ = ٢٫٥٢."},
-        {"type": "ul", "items": ["ارتفاع العائد ١٪ (من ١٠٪ إلى ١١٪) يخفض السعر بنحو ٢٫٥٢٪، أي ما يقارب ٢٣٫٩ من السعر ٩٥٠٫٢٦.", "التقدير بالمدة خطي، والتحدب يجعل الانخفاض الفعلي أقل قليلًا من التقدير عند ارتفاع العائد.", "السند بدون كوبون لنفس الأجل تكون مدته مساوية لأجله، أي أعلى حساسية من سند الكوبون."]},
-        {"type": "note", "t": "لاحظ أن أعلى وزن للقيمة الحالية كان في التدفق الأخير (٨٥٫٤٪)، ولهذا اقتربت المدة من الأجل. أي سند طويل الأجل بكوبون منخفض يكون معظم قيمته في التدفق الأخير، فتكون حساسيته للسعر هي الأعلى."}
-      ],
-      "en": [
-        {"type": "p", "t": "A bond with par 1,000, an 8% annual coupon, three years to maturity, and a market yield of 10%."},
-        {"type": "ul", "items": ["Price = 80/1.1 + 80/1.21 + 1,080/1.331 = 72.73 + 66.12 + 811.42 = 950.26.", "The price is below par because the 10% yield exceeds the 8% coupon, which is a discount rather than an error.", "At a 6% yield: 75.47 + 71.20 + 906.79 = 1,053.46, a premium because the yield is below the coupon.", "At an 8% yield the price would be exactly 1,000."]},
-        {"type": "p", "t": "Duration: present value weights are 0.0765, 0.0696 and 0.8539, so Macaulay duration = (0.0765 x 1) + (0.0696 x 2) + (0.8539 x 3) = 2.78 years, and modified duration = 2.78 / 1.1 = 2.52."},
-        {"type": "ul", "items": ["A 1% rise in yield (from 10% to 11%) lowers the price by about 2.52%, roughly 23.9 on a price of 950.26.", "Duration gives a linear estimate, and convexity makes the actual fall slightly smaller than estimated when yield rises.", "A zero-coupon bond of the same maturity has duration equal to its maturity, so it is more sensitive than a coupon bond."]},
-        {"type": "note", "t": "Notice that the largest present value weight sat in the final flow (85.4%), which is why duration came close to maturity. A long bond with a low coupon holds most of its value in the final flow and is therefore the most price sensitive."}
-      ]
-    },
-    {
-      "h_ar": "نقاط للحفظ وأخطاء شائعة",
-      "h_en": "Memory and mistakes",
-      "ar": [
-        {"type": "ul", "items": ["اعتبار الكوبون هو العائد: الكوبون تعاقدي والعائد سوقي.", "الاعتقاد أن السعر يساوي الاسمية دائمًا، أو أن السند لا يخسر قيمته.", "خلط مخاطر السعر بمخاطر إعادة الاستثمار، وهما تتحركان في اتجاهين متعاكسين.", "نسيان أن عائد الاستحقاق يفترض إعادة استثمار الكوبونات بنفس المعدل.", "استخدام المدة المعدلة لتغير كبير في العائد دون تصحيح بالتحدب.", "اعتبار العائد الأعلى ميزة دائمة دون سؤال: مقابل أي مخاطرة؟", "إغفال أثر قابلية الاستدعاء على العائد المطلوب."]},
-        {"type": "note", "t": "ثلاث كلمات تحل معظم أسئلة الدخل الثابت: التدفق، الخصم، الترتيب. التدفق يحدد المبلغ، والخصم يحول إلى قيمة حالية، والترتيب يحدد العائد المطلوب."}
-      ],
-      "en": [
-        {"type": "ul", "items": ["Treating the coupon as the yield: the coupon is contractual and the yield is market driven.", "Assuming the price always equals par, or that a bond cannot lose value.", "Confusing price risk with reinvestment risk, which move in opposite directions.", "Forgetting that yield to maturity assumes coupons are reinvested at the same rate.", "Using modified duration for a large yield change without a convexity correction.", "Treating a higher yield as a permanent advantage without asking which risk it pays for.", "Ignoring the effect of callability on the required yield."]},
-        {"type": "note", "t": "Three words solve most fixed income questions: flow, discount, ranking. The flow fixes the amount, the discount converts to present value, and the ranking fixes the required yield."}
-      ]
-    },
-    {
-      "h_ar": "ملخص",
-      "h_en": "Summary",
-      "ar": [
-        {"type": "ul", "items": ["السند قرض قابل للتداول، وسعره القيمة الحالية لتدفقاته.", "العائد أعلى من الكوبون يعني خصمًا، وأقل منه يعني علاوة.", "المدة تقيس الحساسية، والمعدلة تُستخدم لتغير صغير، والتحدب يصحح للكبير.", "المخاطر متعددة: سعر، إعادة استثمار، ائتمان، سيولة، تضخم، عملة.", "عائد الاستحقاق مشروط بإعادة استثمار الكوبونات بنفس المعدل.", "المحتوى هنا من تأليفنا ومبني على المهارات التي يغطيها المنهج، وليس منقولًا من مواد محمية الحقوق."]}
-      ],
-      "en": [
-        {"type": "ul", "items": ["A bond is a tradable loan, and its price is the present value of its flows.", "A yield above the coupon means a discount, and below it means a premium.", "Duration measures sensitivity, modified duration serves small changes, and convexity corrects larger ones.", "Risks are multiple: price, reinvestment, credit, liquidity, inflation and currency.", "Yield to maturity is conditional on coupons being reinvested at the same rate.", "This content is our own, built on the skills the curriculum covers, and is not reproduced from copyrighted materials."]}
-      ]
-    }
+ "slug": "cf1-10",
+ "crumb_ar": "المستوى الأول · أدوات الاستثمار",
+ "crumb_en": "Level I · Investment tools",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
   ],
-  "ar": {
-    "title": "الدخل الثابت: خصائص وتسعير",
-    "sub": "من خصائص السند وأنواعه إلى تسعيره بالعائد المطلوب، ومدة الحساسية، ومخاطره المتعددة.",
-    "tree": [
-      {"t": "الخصائص", "kids": [{"t": "اسمية", "kids": ["استرداد", "أساس الكوبون"]}, {"t": "كوبون", "kids": ["ثابت", "متغير", "صفر"]}, {"t": "استحقاق", "kids": ["أفق", "حساسية"]}, {"t": "ترتيب", "kids": ["مضمون", "ممتاز"]}]},
-      {"t": "التسعير", "kids": [{"t": "قيمة حالية", "kids": ["كوبونات", "اسمية"]}, {"t": "عائد", "kids": ["خصم", "علاوة", "تعادل"]}, {"t": "YTM", "kids": ["افتراض إعادة استثمار"]}]},
-      {"t": "الحساسية", "kids": [{"t": "ماكولي", "kids": ["متوسط زمني"]}, {"t": "معدلة", "kids": ["تغير صغير"]}, {"t": "تحدب", "kids": ["تغير كبير"]}]},
-      {"t": "المخاطر", "kids": [{"t": "سعر", "kids": ["أجل", "كوبون"]}, {"t": "إعادة استثمار", "kids": ["اتجاه معاكس"]}, {"t": "ائتمان", "kids": ["تعثر", "هبوط تصنيف", "انتشار"]}, {"t": "أخرى", "kids": ["سيولة", "تضخم", "عملة", "استدعاء"]}]}
-    ],
-    "mcq": [
-      {"q": "سند اسمي ١٬٠٠٠ وكوبون ٨٪ واستحقاق ٣ سنوات وعائد مطلوب ١٠٪. السعر:", "opts": ["١٬٠٠٠", "٩٥٠٫٢٦", "١٬٠٥٣٫٤٦", "٨٨٠"], "a": 1, "why": "٧٢٫٧٣ + ٦٦٫١٢ + ٨١١٫٤٢ = ٩٥٠٫٢٦، والسعر أقل من الاسمية لأن العائد أعلى من الكوبون."},
-      {"q": "نفس السند بعائد مطلوب ٦٪. السعر:", "opts": ["٩٥٠٫٢٦", "١٬٠٠٠", "١٬٠٥٣٫٤٦", "١٬١٠٠"], "a": 2, "why": "٧٥٫٤٧ + ٧١٫٢٠ + ٩٠٦٫٧٩ = ١٬٠٥٣٫٤٦، وهي علاوة لأن العائد أقل من الكوبون."},
-      {"q": "متى يساوي سعر السند قيمته الاسمية؟", "opts": ["عندما يكون الكوبون صفرًا", "عندما يتساوى العائد المطلوب مع الكوبون", "عندما يرتفع العائد", "دائمًا عند الاستحقاق فقط"], "a": 1, "why": "تساوي العائد مع الكوبون يجعل القيمة الحالية مساوية للاسمية، وهذا هو التعادل."},
-      {"q": "مدة ماكولي ٢٫٧٨ سنة والعائد ١٠٪. المدة المعدلة:", "opts": ["٢٫٧٨", "٢٫٥٢", "٣٫٠٦", "١٫٨"], "a": 1, "why": "٢٫٧٨ ÷ ١٫١ = ٢٫٥٢، وتُستخدم لتقدير تغير السعر لتغير صغير في العائد."},
-      {"q": "المدة المعدلة ٢٫٥٢ وارتفاع العائد ١٪. التغير المتوقع في السعر:", "opts": ["+٢٫٥٢٪", "−٢٫٥٢٪", "−١٪", "لا تغير"], "a": 1, "why": "العلاقة عكسية: ارتفاع العائد ١٪ يخفض السعر بنحو ٢٫٥٢٪، وهو تقدير خطي يحتاج تصحيحًا بالتحدب للتغيرات الكبيرة."},
-      {"q": "المخاطر التي تتحرك عكس مخاطر السعر هي:", "opts": ["مخاطر الائتمان", "مخاطر إعادة الاستثمار", "مخاطر التضخم", "مخاطر السيولة"], "a": 1, "why": "عند انخفاض الفائدة يرتفع سعر السند وتنخفض إعادة استثمار كوبوناته، ولهذا يُستخدم التحصين لموازنة الأثرين."},
-      {"q": "سند بدون كوبون لنفس أجل سند بكوبون. حساسيته للعائد:", "opts": ["أقل", "مساوية", "أعلى", "لا حساسية"], "a": 2, "why": "مدته تساوي أجله، وكل قيمته في تدفق أخير واحد، فيكون أكثر حساسية من سند الكوبون."},
-      {"q": "عائد الاستحقاق يفترض:", "opts": ["بيع السند قبل الاستحقاق", "إعادة استثمار الكوبونات بنفس المعدل", "ثبات التصنيف الائتماني", "عدم وجود تضخم"], "a": 1, "why": "الافتراض جزء من تعريف العائد، ولهذا فهو نتيجة مشروطة لا مضمونة."},
-      {"q": "ارتفاع العائد المطلوب بسبب اتساع الفارق فوق السند المرجعي يسمى:", "opts": ["خطر التعثر", "خطر الانتشار", "خطر الاسترداد", "خطر السيولة"], "a": 1, "why": "اتساع الانتشار يخفض السعر حتى دون تعثر، وهو مخاطرة ائتمانية سوقية مستقلة عن التعثر الفعلي."},
-      {"q": "سند قابل للاستدعاء يقارن بسند غير قابل للاستدعاء بنفس الأجل والتصنيف. عائده المطلوب:", "opts": ["أقل", "أعلى", "مساوٍ", "صفر"], "a": 1, "why": "حق الاستدعاء في صالح المُصدر، فيطلب المستثمر عائدًا أعلى مقابل هذه المخاطرة."},
-      {"q": "السند المضمون برهن أصول يقارن بغير المضمون. عائده المطلوب:", "opts": ["أقل", "أعلى", "مساوٍ", "غير محدد"], "a": 0, "why": "الضمان يخفض المخاطرة، فينخفض العائد المطلوب مقابل الترتيب الأفضل عند التعثر."},
-      {"q": "العلاقة بين سعر السند والعائد المطلوب:", "opts": ["طردية خطية", "عكسية ومحدبة", "عكسية وخطية تمامًا", "لا علاقة"], "a": 1, "why": "العلاقة عكسية، والتحدب يعني أن كسب السعر عند انخفاض العائد أكبر من خسارته عند ارتفاعه بالمقدار نفسه."}
-    ]
+  [
+   "خصائص السند",
+   "Bond features"
+  ],
+  [
+   "التسعير والعائد",
+   "Pricing and yield"
+  ],
+  [
+   "المخاطر",
+   "Risks"
+  ],
+  [
+   "حالة عملية",
+   "Practice case"
+  ],
+  [
+   "نقاط للحفظ وأخطاء",
+   "Memory and mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السند قرض قابل للتداول: يُقرض المستثمر مبلغًا، ويستلم فائدة دورية واستردادًا في تاريخ محدد. ولأنه قابل للتداول، فإن سعره يتحرك عكس حركة العائد المطلوب، وهذه العلاقة العكسية هي أساس كل تحليل في الدخل الثابت."
+    },
+    {
+     "type": "p",
+     "t": "السند ليس خاليًا من المخاطر لأنه يحمل اسم «دخل ثابت»؛ بل يحمل مخاطر سعر ومخاطر إعادة استثمار ومخاطر ائتمان ومخاطر سيولة. والاسم يعني ثبات التدفقات التعاقدية، لا ثبات القيمة السوقية."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "السعر هو القيمة الحالية للتدفقات التعاقدية بسعر خصم يعكس العائد المطلوب.",
+      "عندما يرتفع العائد المطلوب ينخفض السعر، والعكس، والعلاقة محدبة لا خطية.",
+      "المدة تقيس حساسية السعر لتغير العائد، وهي أداة إدارة المخاطر لا رقم للزينة."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A bond is a tradable loan: the investor lends an amount and receives periodic interest plus repayment on a set date. Because it trades, its price moves inversely to the required yield, and that inverse relation is the foundation of fixed income analysis."
+    },
+    {
+     "type": "p",
+     "t": "A bond is not risk-free because it is called fixed income. It carries price risk, reinvestment risk, credit risk and liquidity risk. The name refers to fixed contractual cash flows, not to a fixed market value."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Price is the present value of the contractual flows at a discount rate reflecting the required yield.",
+      "When the required yield rises the price falls, and the relation is convex rather than linear.",
+      "Duration measures price sensitivity to a yield change, and it is a risk management tool rather than decoration."
+     ]
+    }
+   ]
   },
-  "en": {
-    "title": "Fixed income: features and pricing",
-    "sub": "From bond features and types to pricing at the required yield, duration as sensitivity, and the range of risks.",
-    "tree": [
-      {"t": "Features", "kids": [{"t": "Par", "kids": ["Redemption", "Coupon base"]}, {"t": "Coupon", "kids": ["Fixed", "Floating", "Zero"]}, {"t": "Maturity", "kids": ["Horizon", "Sensitivity"]}, {"t": "Ranking", "kids": ["Secured", "Subordinated"]}]},
-      {"t": "Pricing", "kids": [{"t": "Present value", "kids": ["Coupons", "Par"]}, {"t": "Yield", "kids": ["Discount", "Premium", "Par"]}, {"t": "YTM", "kids": ["Reinvestment assumption"]}]},
-      {"t": "Sensitivity", "kids": [{"t": "Macaulay", "kids": ["Average time"]}, {"t": "Modified", "kids": ["Small change"]}, {"t": "Convexity", "kids": ["Large change"]}]},
-      {"t": "Risks", "kids": [{"t": "Price", "kids": ["Maturity", "Coupon"]}, {"t": "Reinvestment", "kids": ["Opposite direction"]}, {"t": "Credit", "kids": ["Default", "Downgrade", "Spread"]}, {"t": "Other", "kids": ["Liquidity", "Inflation", "Currency", "Call"]}]}
-    ],
-    "mcq": [
-      {"q": "Par 1,000, an 8% coupon, three years to maturity and a 10% required yield. The price is:", "opts": ["1,000", "950.26", "1,053.46", "880"], "a": 1, "why": "72.73 + 66.12 + 811.42 = 950.26, below par because the yield exceeds the coupon."},
-      {"q": "The same bond at a 6% required yield prices at:", "opts": ["950.26", "1,000", "1,053.46", "1,100"], "a": 2, "why": "75.47 + 71.20 + 906.79 = 1,053.46, a premium because the yield is below the coupon."},
-      {"q": "When does a bond price equal par?", "opts": ["When the coupon is zero", "When the required yield equals the coupon", "When the yield rises", "Only at maturity"], "a": 1, "why": "A yield equal to the coupon makes the present value equal par, which is the par relationship."},
-      {"q": "Macaulay duration 2.78 years and a 10% yield. Modified duration is:", "opts": ["2.78", "2.52", "3.06", "1.8"], "a": 1, "why": "2.78 / 1.1 = 2.52, used to estimate the price change for a small yield change."},
-      {"q": "Modified duration 2.52 and a 1% rise in yield. The expected price change is:", "opts": ["+2.52%", "-2.52%", "-1%", "No change"], "a": 1, "why": "The relation is inverse: a 1% yield rise lowers the price by about 2.52%, a linear estimate needing convexity correction for larger moves."},
-      {"q": "The risk that moves opposite to price risk is:", "opts": ["Credit risk", "Reinvestment risk", "Inflation risk", "Liquidity risk"], "a": 1, "why": "Falling rates raise the price and lower the return on reinvested coupons, which is why immunisation balances the two."},
-      {"q": "A zero-coupon bond of the same maturity as a coupon bond is:", "opts": ["Less sensitive", "Equally sensitive", "More sensitive", "Insensitive"], "a": 2, "why": "Its duration equals its maturity and all its value sits in one final flow, so it is more price sensitive."},
-      {"q": "Yield to maturity assumes:", "opts": ["Selling before maturity", "Reinvesting coupons at the same rate", "A constant rating", "No inflation"], "a": 1, "why": "The assumption is part of the definition, which makes the yield a conditional rather than a guaranteed outcome."},
-      {"q": "A yield rise caused by a widening spread over the benchmark is:", "opts": ["Default risk", "Spread risk", "Call risk", "Liquidity risk"], "a": 1, "why": "A widening spread lowers the price even without default, an independent market credit risk."},
-      {"q": "A callable bond compared with a non-callable bond of the same maturity and rating has a required yield that is:", "opts": ["Lower", "Higher", "Equal", "Zero"], "a": 1, "why": "The call right favours the issuer, so investors demand a higher yield for that risk."},
-      {"q": "A bond secured by assets compared with an unsecured bond has a required yield that is:", "opts": ["Lower", "Higher", "Equal", "Indeterminate"], "a": 0, "why": "Security lowers risk, so the required yield falls in return for the better ranking on default."},
-      {"q": "The relation between bond price and required yield is:", "opts": ["Direct and linear", "Inverse and convex", "Inverse and strictly linear", "No relation"], "a": 1, "why": "The relation is inverse, and convexity means the gain when yield falls exceeds the loss when it rises by the same amount."}
-    ]
+  {
+   "h_ar": "خصائص السند",
+   "h_en": "Bond features",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) العناصر الأساسية"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "القيمة الاسمية: المبلغ الذي يُسترد عند الاستحقاق ويُحسب عليه الكوبون.",
+      "معدل الكوبون: الفائدة السنوية كنسبة من القيمة الاسمية، وقد تكون ثابتة أو متغيرة.",
+      "تاريخ الاستحقاق: تاريخ سداد القيمة الاسمية، ويحدد أفق الاستثمار.",
+      "الضمانات والترتيب: سند مضمون بأصول أو غير مضمون، وأولوية المطالبة عند التعثر."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "٢) أنواع شائعة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "سند بفائدة ثابتة: كوبون لا يتغير، وسعره هو الذي يتحرك.",
+      "سند بفائدة متغيرة: الكوبون يُعاد تسعيره دوريًا بمرجع سعري، فتنخفض حساسية سعره للعائد.",
+      "سند بدون كوبون: يُباع بخصم ويُسترد بالاسمية، وكل عائده من فرق السعر.",
+      "سند قابل للاستدعاء: للمُصدر حق الاسترداد مبكرًا، وهو في صالحه عند انخفاض الفائدة.",
+      "سند قابل للتحويل: يُحوَّل إلى أسهم، ويجمع خصائص الدين والملكية."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "٣) الترتيب والضمانات"
+    },
+    {
+     "type": "p",
+     "t": "السند المضمون برهن أصول يأتي قبل السند غير المضمون عند التعثر، ولهذا يطلب عائدًا أقل. والسند الممتاز (subordinated) يأتي بعد الديون الأخرى ويطلب عائدًا أعلى مقابل هذا الترتيب."
+    },
+    {
+     "type": "h",
+     "t": "٤) سوق السندات"
+    },
+    {
+     "type": "p",
+     "t": "معظم التداول يتم خارج البورصة بين صناع سوق، ولذلك تكون السيولة أقل وضوحًا من سوق الأسهم. الفارق بين سعر الشراء والبيع يعكس تكلفة السيولة، ويضيق في الإصدارات الكبيرة النشطة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Core elements"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Par value: the amount repaid at maturity and the base for the coupon.",
+      "Coupon rate: annual interest as a percentage of par, fixed or floating.",
+      "Maturity date: when par is repaid, which sets the investment horizon.",
+      "Security and ranking: secured against assets or unsecured, and the priority of the claim on default."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "2) Common types"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Fixed-rate bond: the coupon does not change, so the price is what moves.",
+      "Floating-rate bond: the coupon resets periodically off a reference rate, so price sensitivity to yield falls.",
+      "Zero-coupon bond: sold at a discount and redeemed at par, with all return from the price difference.",
+      "Callable bond: the issuer may redeem early, which favours the issuer when rates fall.",
+      "Convertible bond: convertible into shares, combining debt and equity features."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "3) Ranking and security"
+    },
+    {
+     "type": "p",
+     "t": "A bond secured by a charge over assets ranks ahead of an unsecured bond on default, which is why it demands a lower yield. A subordinated bond ranks behind other debt and demands a higher yield for that position."
+    },
+    {
+     "type": "h",
+     "t": "4) The bond market"
+    },
+    {
+     "type": "p",
+     "t": "Most trading happens over the counter between dealers, so liquidity is less visible than in the equity market. The bid-ask spread reflects the cost of liquidity and narrows in large, actively traded issues."
+    }
+   ]
+  },
+  {
+   "h_ar": "التسعير والعائد",
+   "h_en": "Pricing and yield",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) معادلة السعر"
+    },
+    {
+     "type": "p",
+     "t": "السعر = مجموع القيم الحالية للكوبونات + القيمة الحالية للاسمية، مخصومة بعائد السوق المطلوب لنفس المخاطر والأجل. وليس الكوبون هو العائد: الكوبون ثابت تعاقديًا، والعائد يتغير مع السوق."
+    },
+    {
+     "type": "h",
+     "t": "٢) العلاقة بين السعر والعائد"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "إذا كان العائد المطلوب أعلى من الكوبون، فالسعر أقل من الاسمية (خصم).",
+      "إذا تساوى العائد مع الكوبون، فالسعر يساوي الاسمية.",
+      "إذا كان العائد أقل من الكوبون، فالسعر أعلى من الاسمية (علاوة).",
+      "العلاقة محدبة: الزيادة في السعر عند انخفاض العائد أكبر من الانخفاض عند ارتفاعه بالمقدار نفسه."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "٣) عائد الاستحقاق"
+    },
+    {
+     "type": "p",
+     "t": "عائد الاستحقاق هو معدل الخصم الذي يجعل القيمة الحالية للتدفقات مساوية للسعر الحالي. يفترض إعادة استثمار كل الكوبونات بنفس المعدل حتى الاستحقاق، ولهذا فهو وعد مشروط لا نتيجة مضمونة."
+    },
+    {
+     "type": "h",
+     "t": "٤) المدة والتحدب"
+    },
+    {
+     "type": "p",
+     "t": "مدة ماكولي هي المتوسط المرجح لأزمنة التدفقات، والمعدلة = مدة ماكولي ÷ (١ + العائد ÷ عدد الدفعات). وتُستخدم المعدلة لتقدير التغير في السعر لتغير صغير في العائد، والتحدب يصحح التقدير عند التغيرات الأكبر."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة سريعة: السند ذو الكوبون الأعلى والأجل الأقصر يكون أقل حساسية لتغير العائد. والمدة تنخفض مع الكوبون الأعلى وتزيد مع الأجل الأطول."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) The pricing formula"
+    },
+    {
+     "type": "p",
+     "t": "Price is the present value of the coupons plus the present value of par, discounted at the market yield required for the same risk and maturity. The coupon is not the yield: the coupon is contractual and fixed, while the yield moves with the market."
+    },
+    {
+     "type": "h",
+     "t": "2) Price and yield"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "If the required yield exceeds the coupon, the price is below par (a discount).",
+      "If the yield equals the coupon, the price equals par.",
+      "If the yield is below the coupon, the price is above par (a premium).",
+      "The relation is convex: the price gain when yield falls exceeds the loss when it rises by the same amount."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "3) Yield to maturity"
+    },
+    {
+     "type": "p",
+     "t": "Yield to maturity is the discount rate that makes the present value of the flows equal the current price. It assumes every coupon is reinvested at that same rate until maturity, which makes it a conditional promise rather than a guaranteed outcome."
+    },
+    {
+     "type": "h",
+     "t": "4) Duration and convexity"
+    },
+    {
+     "type": "p",
+     "t": "Macaulay duration is the weighted average time of the flows, and modified duration is Macaulay duration divided by (1 + yield / payments per year). Modified duration estimates the price change for a small yield change, and convexity corrects the estimate for larger ones."
+    },
+    {
+     "type": "note",
+     "t": "A quick rule: a higher coupon and a shorter maturity mean lower sensitivity to yield. Duration falls as the coupon rises and rises as maturity lengthens."
+    }
+   ]
+  },
+  {
+   "h_ar": "المخاطر",
+   "h_en": "Risks",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) مخاطر السعر"
+    },
+    {
+     "type": "p",
+     "t": "ترتفع عندما ترتفع الفائدة السوقية، وتزداد مع طول الأجل وانخفاض الكوبون. من يبيع قبل الاستحقاق يتحملها فعليًا، ومن يحتفظ حتى الاستحقاق لا يتحملها نقديًا لكنه يتحمل تكلفة فرصة بديلة."
+    },
+    {
+     "type": "h",
+     "t": "٢) مخاطر إعادة الاستثمار"
+    },
+    {
+     "type": "p",
+     "t": "الكوبونات المستلمة تُستثمر بأسعار مستقبلية غير معروفة. عندما تنخفض الفائدة تنخفض معها إعادة الاستثمار، وهذه المخاطر تتحرك عكس مخاطر السعر، ولذلك تُستخدم التحصين (immunisation) لموازنة الأثرين."
+    },
+    {
+     "type": "h",
+     "t": "٣) مخاطر الائتمان"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "خطر التعثر: عدم القدرة على سداد الكوبون أو الاسمية.",
+      "خطر الهبوط الائتماني: تخفيض التصنيف يرفع العائد المطلوب فينخفض السعر.",
+      "خطر الانتشار: اتساع فارق العائد فوق السند المرجعي يخفض السعر حتى دون تعثر.",
+      "خطر الاسترداد: استدعاء السند عند انخفاض الفائدة يجبر المستثمر على إعادة الاستثمار بعائد أقل."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "٤) مخاطر السيولة والتضخم والعملة"
+    },
+    {
+     "type": "p",
+     "t": "سند غير نشط قد لا يُبيع بسعره العادل عند الحاجة، والتضخم يقلل القيمة الحقيقية للتدفقات الثابتة، وسند بعملة أجنبية يحمل مخاطر سعر صرف إضافية. كل هذه مخاطر حقيقية تظهر في العائد المطلوب قبل أن تظهر في السعر."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة المقارنة: سندان بنفس الأجل ونفس التصنيف ليسا متساويين إن اختلفت سيولتهما أو قابلية استدعائهما. العائد الأعلى دائمًا مقابل مخاطرة إضافية، والسؤال هو أي مخاطرة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Price risk"
+    },
+    {
+     "type": "p",
+     "t": "It rises when market rates rise and increases with longer maturity and lower coupon. An investor who sells before maturity bears it directly, while one who holds to maturity avoids the cash effect but bears the cost of a missed alternative."
+    },
+    {
+     "type": "h",
+     "t": "2) Reinvestment risk"
+    },
+    {
+     "type": "p",
+     "t": "Coupons received are reinvested at unknown future rates. When rates fall, reinvestment income falls with them, so this risk moves opposite to price risk, which is why immunisation is used to balance the two effects."
+    },
+    {
+     "type": "h",
+     "t": "3) Credit risk"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Default risk: inability to pay the coupon or par.",
+      "Downgrade risk: a rating cut raises the required yield and lowers the price.",
+      "Spread risk: a widening spread over the benchmark lowers the price even without default.",
+      "Call risk: early redemption when rates fall forces reinvestment at a lower yield."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "4) Liquidity, inflation and currency risk"
+    },
+    {
+     "type": "p",
+     "t": "An inactive bond may not sell at fair value when needed, inflation erodes the real value of fixed flows, and a foreign-currency bond carries added exchange rate risk. These are real risks that appear in the required yield before they appear in the price."
+    },
+    {
+     "type": "note",
+     "t": "The comparison rule: two bonds with the same maturity and rating are not equivalent if their liquidity or callability differ. A higher yield always compensates an added risk, and the question is which risk."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية",
+   "h_en": "Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "سند اسمي ١٬٠٠٠، كوبون ٨٪ سنوي، استحقاق ثلاث سنوات، والعائد المطلوب في السوق ١٠٪."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "السعر = ٨٠÷١٫١ + ٨٠÷١٫٢١ + ١٬٠٨٠÷١٫٣٣١ = ٧٢٫٧٣ + ٦٦٫١٢ + ٨١١٫٤٢ = ٩٥٠٫٢٦.",
+      "السعر أقل من الاسمية لأن العائد ١٠٪ أعلى من الكوبون ٨٪، وهذا خصم وليس خطأً.",
+      "لو كان العائد المطلوب ٦٪: ٧٥٫٤٧ + ٧١٫٢٠ + ٩٠٦٫٧٩ = ١٬٠٥٣٫٤٦، أي علاوة لأن العائد أقل من الكوبون.",
+      "لو تساوى العائد مع الكوبون ٨٪ لكان السعر ١٬٠٠٠ بالضبط."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "المدة: أوزان القيمة الحالية ٠٫٠٧٦٥ و٠٫٠٦٩٦ و٠٫٨٥٣٩، ومدة ماكولي = (٠٫٠٧٦٥×١) + (٠٫٠٦٩٦×٢) + (٠٫٨٥٣٩×٣) = ٢٫٧٨ سنة. والمعدلة = ٢٫٧٨ ÷ ١٫١ = ٢٫٥٢."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "ارتفاع العائد ١٪ (من ١٠٪ إلى ١١٪) يخفض السعر بنحو ٢٫٥٢٪، أي ما يقارب ٢٣٫٩ من السعر ٩٥٠٫٢٦.",
+      "التقدير بالمدة خطي، والتحدب يجعل الانخفاض الفعلي أقل قليلًا من التقدير عند ارتفاع العائد.",
+      "السند بدون كوبون لنفس الأجل تكون مدته مساوية لأجله، أي أعلى حساسية من سند الكوبون."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "لاحظ أن أعلى وزن للقيمة الحالية كان في التدفق الأخير (٨٥٫٤٪)، ولهذا اقتربت المدة من الأجل. أي سند طويل الأجل بكوبون منخفض يكون معظم قيمته في التدفق الأخير، فتكون حساسيته للسعر هي الأعلى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A bond with par 1,000, an 8% annual coupon, three years to maturity, and a market yield of 10%."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Price = 80/1.1 + 80/1.21 + 1,080/1.331 = 72.73 + 66.12 + 811.42 = 950.26.",
+      "The price is below par because the 10% yield exceeds the 8% coupon, which is a discount rather than an error.",
+      "At a 6% yield: 75.47 + 71.20 + 906.79 = 1,053.46, a premium because the yield is below the coupon.",
+      "At an 8% yield the price would be exactly 1,000."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Duration: present value weights are 0.0765, 0.0696 and 0.8539, so Macaulay duration = (0.0765 x 1) + (0.0696 x 2) + (0.8539 x 3) = 2.78 years, and modified duration = 2.78 / 1.1 = 2.52."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A 1% rise in yield (from 10% to 11%) lowers the price by about 2.52%, roughly 23.9 on a price of 950.26.",
+      "Duration gives a linear estimate, and convexity makes the actual fall slightly smaller than estimated when yield rises.",
+      "A zero-coupon bond of the same maturity has duration equal to its maturity, so it is more sensitive than a coupon bond."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Notice that the largest present value weight sat in the final flow (85.4%), which is why duration came close to maturity. A long bond with a low coupon holds most of its value in the final flow and is therefore the most price sensitive."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory and mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "اعتبار الكوبون هو العائد: الكوبون تعاقدي والعائد سوقي.",
+      "الاعتقاد أن السعر يساوي الاسمية دائمًا، أو أن السند لا يخسر قيمته.",
+      "خلط مخاطر السعر بمخاطر إعادة الاستثمار، وهما تتحركان في اتجاهين متعاكسين.",
+      "نسيان أن عائد الاستحقاق يفترض إعادة استثمار الكوبونات بنفس المعدل.",
+      "استخدام المدة المعدلة لتغير كبير في العائد دون تصحيح بالتحدب.",
+      "اعتبار العائد الأعلى ميزة دائمة دون سؤال: مقابل أي مخاطرة؟",
+      "إغفال أثر قابلية الاستدعاء على العائد المطلوب."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات تحل معظم أسئلة الدخل الثابت: التدفق، الخصم، الترتيب. التدفق يحدد المبلغ، والخصم يحول إلى قيمة حالية، والترتيب يحدد العائد المطلوب."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Treating the coupon as the yield: the coupon is contractual and the yield is market driven.",
+      "Assuming the price always equals par, or that a bond cannot lose value.",
+      "Confusing price risk with reinvestment risk, which move in opposite directions.",
+      "Forgetting that yield to maturity assumes coupons are reinvested at the same rate.",
+      "Using modified duration for a large yield change without a convexity correction.",
+      "Treating a higher yield as a permanent advantage without asking which risk it pays for.",
+      "Ignoring the effect of callability on the required yield."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three words solve most fixed income questions: flow, discount, ranking. The flow fixes the amount, the discount converts to present value, and the ranking fixes the required yield."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة سريعة: السند ذو الكوبون الأعلى والأجل الأقصر يكون أقل حساسية لتغير العائد. والمدة تنخفض مع الكوبون الأعلى وتزيد مع الأجل الأطول.",
+      "قاعدة المقارنة: سندان بنفس الأجل ونفس التصنيف ليسا متساويين إن اختلفت سيولتهما أو قابلية استدعائهما. العائد الأعلى دائمًا مقابل مخاطرة إضافية، والسؤال هو أي مخاطرة.",
+      "لاحظ أن أعلى وزن للقيمة الحالية كان في التدفق الأخير (٨٥٫٤٪)، ولهذا اقتربت المدة من الأجل. أي سند طويل الأجل بكوبون منخفض يكون معظم قيمته في التدفق الأخير، فتكون حساسيته للسعر هي الأعلى.",
+      "ثلاث كلمات تحل معظم أسئلة الدخل الثابت: التدفق، الخصم، الترتيب. التدفق يحدد المبلغ، والخصم يحول إلى قيمة حالية، والترتيب يحدد العائد المطلوب."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "A quick rule: a higher coupon and a shorter maturity mean lower sensitivity to yield. Duration falls as the coupon rises and rises as maturity lengthens.",
+      "The comparison rule: two bonds with the same maturity and rating are not equivalent if their liquidity or callability differ. A higher yield always compensates an added risk, and the question is which risk.",
+      "Notice that the largest present value weight sat in the final flow (85.4%), which is why duration came close to maturity. A long bond with a low coupon holds most of its value in the final flow and is therefore the most price sensitive.",
+      "Three words solve most fixed income questions: flow, discount, ranking. The flow fixes the amount, the discount converts to present value, and the ranking fixes the required yield."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "السند قرض قابل للتداول، وسعره القيمة الحالية لتدفقاته.",
+      "العائد أعلى من الكوبون يعني خصمًا، وأقل منه يعني علاوة.",
+      "المدة تقيس الحساسية، والمعدلة تُستخدم لتغير صغير، والتحدب يصحح للكبير.",
+      "المخاطر متعددة: سعر، إعادة استثمار، ائتمان، سيولة، تضخم، عملة.",
+      "عائد الاستحقاق مشروط بإعادة استثمار الكوبونات بنفس المعدل.",
+      "المحتوى هنا من تأليفنا ومبني على المهارات التي يغطيها المنهج، وليس منقولًا من مواد محمية الحقوق."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "A bond is a tradable loan, and its price is the present value of its flows.",
+      "A yield above the coupon means a discount, and below it means a premium.",
+      "Duration measures sensitivity, modified duration serves small changes, and convexity corrects larger ones.",
+      "Risks are multiple: price, reinvestment, credit, liquidity, inflation and currency.",
+      "Yield to maturity is conditional on coupons being reinvested at the same rate.",
+      "This content is our own, built on the skills the curriculum covers, and is not reproduced from copyrighted materials."
+     ]
+    }
+   ]
   }
+ ],
+ "ar": {
+  "title": "الدخل الثابت: خصائص وتسعير",
+  "sub": "من خصائص السند وأنواعه إلى تسعيره بالعائد المطلوب، ومدة الحساسية، ومخاطره المتعددة.",
+  "tree": [
+   {
+    "t": "الخصائص",
+    "kids": [
+     {
+      "t": "اسمية",
+      "kids": [
+       "استرداد",
+       "أساس الكوبون"
+      ]
+     },
+     {
+      "t": "كوبون",
+      "kids": [
+       "ثابت",
+       "متغير",
+       "صفر"
+      ]
+     },
+     {
+      "t": "استحقاق",
+      "kids": [
+       "أفق",
+       "حساسية"
+      ]
+     },
+     {
+      "t": "ترتيب",
+      "kids": [
+       "مضمون",
+       "ممتاز"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "التسعير",
+    "kids": [
+     {
+      "t": "قيمة حالية",
+      "kids": [
+       "كوبونات",
+       "اسمية"
+      ]
+     },
+     {
+      "t": "عائد",
+      "kids": [
+       "خصم",
+       "علاوة",
+       "تعادل"
+      ]
+     },
+     {
+      "t": "YTM",
+      "kids": [
+       "افتراض إعادة استثمار"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "الحساسية",
+    "kids": [
+     {
+      "t": "ماكولي",
+      "kids": [
+       "متوسط زمني"
+      ]
+     },
+     {
+      "t": "معدلة",
+      "kids": [
+       "تغير صغير"
+      ]
+     },
+     {
+      "t": "تحدب",
+      "kids": [
+       "تغير كبير"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "المخاطر",
+    "kids": [
+     {
+      "t": "سعر",
+      "kids": [
+       "أجل",
+       "كوبون"
+      ]
+     },
+     {
+      "t": "إعادة استثمار",
+      "kids": [
+       "اتجاه معاكس"
+      ]
+     },
+     {
+      "t": "ائتمان",
+      "kids": [
+       "تعثر",
+       "هبوط تصنيف",
+       "انتشار"
+      ]
+     },
+     {
+      "t": "أخرى",
+      "kids": [
+       "سيولة",
+       "تضخم",
+       "عملة",
+       "استدعاء"
+      ]
+     }
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "سند اسمي ١٬٠٠٠ وكوبون ٨٪ واستحقاق ٣ سنوات وعائد مطلوب ١٠٪. السعر:",
+    "opts": [
+     "١٬٠٠٠",
+     "٩٥٠٫٢٦",
+     "١٬٠٥٣٫٤٦",
+     "٨٨٠"
+    ],
+    "a": 1,
+    "why": "٧٢٫٧٣ + ٦٦٫١٢ + ٨١١٫٤٢ = ٩٥٠٫٢٦، والسعر أقل من الاسمية لأن العائد أعلى من الكوبون."
+   },
+   {
+    "q": "نفس السند بعائد مطلوب ٦٪. السعر:",
+    "opts": [
+     "٩٥٠٫٢٦",
+     "١٬٠٠٠",
+     "١٬٠٥٣٫٤٦",
+     "١٬١٠٠"
+    ],
+    "a": 2,
+    "why": "٧٥٫٤٧ + ٧١٫٢٠ + ٩٠٦٫٧٩ = ١٬٠٥٣٫٤٦، وهي علاوة لأن العائد أقل من الكوبون."
+   },
+   {
+    "q": "متى يساوي سعر السند قيمته الاسمية؟",
+    "opts": [
+     "عندما يكون الكوبون صفرًا",
+     "عندما يتساوى العائد المطلوب مع الكوبون",
+     "عندما يرتفع العائد",
+     "دائمًا عند الاستحقاق فقط"
+    ],
+    "a": 1,
+    "why": "تساوي العائد مع الكوبون يجعل القيمة الحالية مساوية للاسمية، وهذا هو التعادل."
+   },
+   {
+    "q": "مدة ماكولي ٢٫٧٨ سنة والعائد ١٠٪. المدة المعدلة:",
+    "opts": [
+     "٢٫٧٨",
+     "٢٫٥٢",
+     "٣٫٠٦",
+     "١٫٨"
+    ],
+    "a": 1,
+    "why": "٢٫٧٨ ÷ ١٫١ = ٢٫٥٢، وتُستخدم لتقدير تغير السعر لتغير صغير في العائد."
+   },
+   {
+    "q": "المدة المعدلة ٢٫٥٢ وارتفاع العائد ١٪. التغير المتوقع في السعر:",
+    "opts": [
+     "+٢٫٥٢٪",
+     "−٢٫٥٢٪",
+     "−١٪",
+     "لا تغير"
+    ],
+    "a": 1,
+    "why": "العلاقة عكسية: ارتفاع العائد ١٪ يخفض السعر بنحو ٢٫٥٢٪، وهو تقدير خطي يحتاج تصحيحًا بالتحدب للتغيرات الكبيرة."
+   },
+   {
+    "q": "المخاطر التي تتحرك عكس مخاطر السعر هي:",
+    "opts": [
+     "مخاطر الائتمان",
+     "مخاطر إعادة الاستثمار",
+     "مخاطر التضخم",
+     "مخاطر السيولة"
+    ],
+    "a": 1,
+    "why": "عند انخفاض الفائدة يرتفع سعر السند وتنخفض إعادة استثمار كوبوناته، ولهذا يُستخدم التحصين لموازنة الأثرين."
+   },
+   {
+    "q": "سند بدون كوبون لنفس أجل سند بكوبون. حساسيته للعائد:",
+    "opts": [
+     "أقل",
+     "مساوية",
+     "أعلى",
+     "لا حساسية"
+    ],
+    "a": 2,
+    "why": "مدته تساوي أجله، وكل قيمته في تدفق أخير واحد، فيكون أكثر حساسية من سند الكوبون."
+   },
+   {
+    "q": "عائد الاستحقاق يفترض:",
+    "opts": [
+     "بيع السند قبل الاستحقاق",
+     "إعادة استثمار الكوبونات بنفس المعدل",
+     "ثبات التصنيف الائتماني",
+     "عدم وجود تضخم"
+    ],
+    "a": 1,
+    "why": "الافتراض جزء من تعريف العائد، ولهذا فهو نتيجة مشروطة لا مضمونة."
+   },
+   {
+    "q": "ارتفاع العائد المطلوب بسبب اتساع الفارق فوق السند المرجعي يسمى:",
+    "opts": [
+     "خطر التعثر",
+     "خطر الانتشار",
+     "خطر الاسترداد",
+     "خطر السيولة"
+    ],
+    "a": 1,
+    "why": "اتساع الانتشار يخفض السعر حتى دون تعثر، وهو مخاطرة ائتمانية سوقية مستقلة عن التعثر الفعلي."
+   },
+   {
+    "q": "سند قابل للاستدعاء يقارن بسند غير قابل للاستدعاء بنفس الأجل والتصنيف. عائده المطلوب:",
+    "opts": [
+     "أقل",
+     "أعلى",
+     "مساوٍ",
+     "صفر"
+    ],
+    "a": 1,
+    "why": "حق الاستدعاء في صالح المُصدر، فيطلب المستثمر عائدًا أعلى مقابل هذه المخاطرة."
+   },
+   {
+    "q": "السند المضمون برهن أصول يقارن بغير المضمون. عائده المطلوب:",
+    "opts": [
+     "أقل",
+     "أعلى",
+     "مساوٍ",
+     "غير محدد"
+    ],
+    "a": 0,
+    "why": "الضمان يخفض المخاطرة، فينخفض العائد المطلوب مقابل الترتيب الأفضل عند التعثر."
+   },
+   {
+    "q": "العلاقة بين سعر السند والعائد المطلوب:",
+    "opts": [
+     "طردية خطية",
+     "عكسية ومحدبة",
+     "عكسية وخطية تمامًا",
+     "لا علاقة"
+    ],
+    "a": 1,
+    "why": "العلاقة عكسية، والتحدب يعني أن كسب السعر عند انخفاض العائد أكبر من خسارته عند ارتفاعه بالمقدار نفسه."
+   }
+  ]
+ },
+ "en": {
+  "title": "Fixed income: features and pricing",
+  "sub": "From bond features and types to pricing at the required yield, duration as sensitivity, and the range of risks.",
+  "tree": [
+   {
+    "t": "Features",
+    "kids": [
+     {
+      "t": "Par",
+      "kids": [
+       "Redemption",
+       "Coupon base"
+      ]
+     },
+     {
+      "t": "Coupon",
+      "kids": [
+       "Fixed",
+       "Floating",
+       "Zero"
+      ]
+     },
+     {
+      "t": "Maturity",
+      "kids": [
+       "Horizon",
+       "Sensitivity"
+      ]
+     },
+     {
+      "t": "Ranking",
+      "kids": [
+       "Secured",
+       "Subordinated"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Pricing",
+    "kids": [
+     {
+      "t": "Present value",
+      "kids": [
+       "Coupons",
+       "Par"
+      ]
+     },
+     {
+      "t": "Yield",
+      "kids": [
+       "Discount",
+       "Premium",
+       "Par"
+      ]
+     },
+     {
+      "t": "YTM",
+      "kids": [
+       "Reinvestment assumption"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Sensitivity",
+    "kids": [
+     {
+      "t": "Macaulay",
+      "kids": [
+       "Average time"
+      ]
+     },
+     {
+      "t": "Modified",
+      "kids": [
+       "Small change"
+      ]
+     },
+     {
+      "t": "Convexity",
+      "kids": [
+       "Large change"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Risks",
+    "kids": [
+     {
+      "t": "Price",
+      "kids": [
+       "Maturity",
+       "Coupon"
+      ]
+     },
+     {
+      "t": "Reinvestment",
+      "kids": [
+       "Opposite direction"
+      ]
+     },
+     {
+      "t": "Credit",
+      "kids": [
+       "Default",
+       "Downgrade",
+       "Spread"
+      ]
+     },
+     {
+      "t": "Other",
+      "kids": [
+       "Liquidity",
+       "Inflation",
+       "Currency",
+       "Call"
+      ]
+     }
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Par 1,000, an 8% coupon, three years to maturity and a 10% required yield. The price is:",
+    "opts": [
+     "1,000",
+     "950.26",
+     "1,053.46",
+     "880"
+    ],
+    "a": 1,
+    "why": "72.73 + 66.12 + 811.42 = 950.26, below par because the yield exceeds the coupon."
+   },
+   {
+    "q": "The same bond at a 6% required yield prices at:",
+    "opts": [
+     "950.26",
+     "1,000",
+     "1,053.46",
+     "1,100"
+    ],
+    "a": 2,
+    "why": "75.47 + 71.20 + 906.79 = 1,053.46, a premium because the yield is below the coupon."
+   },
+   {
+    "q": "When does a bond price equal par?",
+    "opts": [
+     "When the coupon is zero",
+     "When the required yield equals the coupon",
+     "When the yield rises",
+     "Only at maturity"
+    ],
+    "a": 1,
+    "why": "A yield equal to the coupon makes the present value equal par, which is the par relationship."
+   },
+   {
+    "q": "Macaulay duration 2.78 years and a 10% yield. Modified duration is:",
+    "opts": [
+     "2.78",
+     "2.52",
+     "3.06",
+     "1.8"
+    ],
+    "a": 1,
+    "why": "2.78 / 1.1 = 2.52, used to estimate the price change for a small yield change."
+   },
+   {
+    "q": "Modified duration 2.52 and a 1% rise in yield. The expected price change is:",
+    "opts": [
+     "+2.52%",
+     "-2.52%",
+     "-1%",
+     "No change"
+    ],
+    "a": 1,
+    "why": "The relation is inverse: a 1% yield rise lowers the price by about 2.52%, a linear estimate needing convexity correction for larger moves."
+   },
+   {
+    "q": "The risk that moves opposite to price risk is:",
+    "opts": [
+     "Credit risk",
+     "Reinvestment risk",
+     "Inflation risk",
+     "Liquidity risk"
+    ],
+    "a": 1,
+    "why": "Falling rates raise the price and lower the return on reinvested coupons, which is why immunisation balances the two."
+   },
+   {
+    "q": "A zero-coupon bond of the same maturity as a coupon bond is:",
+    "opts": [
+     "Less sensitive",
+     "Equally sensitive",
+     "More sensitive",
+     "Insensitive"
+    ],
+    "a": 2,
+    "why": "Its duration equals its maturity and all its value sits in one final flow, so it is more price sensitive."
+   },
+   {
+    "q": "Yield to maturity assumes:",
+    "opts": [
+     "Selling before maturity",
+     "Reinvesting coupons at the same rate",
+     "A constant rating",
+     "No inflation"
+    ],
+    "a": 1,
+    "why": "The assumption is part of the definition, which makes the yield a conditional rather than a guaranteed outcome."
+   },
+   {
+    "q": "A yield rise caused by a widening spread over the benchmark is:",
+    "opts": [
+     "Default risk",
+     "Spread risk",
+     "Call risk",
+     "Liquidity risk"
+    ],
+    "a": 1,
+    "why": "A widening spread lowers the price even without default, an independent market credit risk."
+   },
+   {
+    "q": "A callable bond compared with a non-callable bond of the same maturity and rating has a required yield that is:",
+    "opts": [
+     "Lower",
+     "Higher",
+     "Equal",
+     "Zero"
+    ],
+    "a": 1,
+    "why": "The call right favours the issuer, so investors demand a higher yield for that risk."
+   },
+   {
+    "q": "A bond secured by assets compared with an unsecured bond has a required yield that is:",
+    "opts": [
+     "Lower",
+     "Higher",
+     "Equal",
+     "Indeterminate"
+    ],
+    "a": 0,
+    "why": "Security lowers risk, so the required yield falls in return for the better ranking on default."
+   },
+   {
+    "q": "The relation between bond price and required yield is:",
+    "opts": [
+     "Direct and linear",
+     "Inverse and convex",
+     "Inverse and strictly linear",
+     "No relation"
+    ],
+    "a": 1,
+    "why": "The relation is inverse, and convexity means the gain when yield falls exceeds the loss when it rises by the same amount."
+   }
+  ]
+ }
 }

@@ -1,82 +1,875 @@
-{"slug":"cf2-16","crumb_ar":"المستوى الثاني · جهات الإصدار","crumb_en":"Level II · Corporate issuers",
-"chips":[["الفكرة ببساطة","The idea"],["نظريات التوزيع","Dividend theories"],["إعادة الشراء","Buybacks"],["أثر EPS","The EPS effect"]],
-"sections":[
-{"h_ar":"الفكرة ببساطة","h_en":"The idea",
-"ar":[{"type":"p","t":"سياسة التوزيع قرار تمويلي: النقد الذي يخرج للمساهمين لا يُستثمر في الشركة. والسؤال ليس «هل التوزيع جيد؟» بل «هل هذه أفضل استخدام للنقد؟» فإن لم توجد فرص استثمار بعائد يفوق تكلفة رأس المال، فإعادة النقد للمساهمين أفضل من إبقائه."},
-{"type":"p","t":"وثلاث طرق لإعادة النقد: توزيع نقدي، وإعادة شراء أسهم، وسداد دين. ولكل أثر مختلف على عدد الأسهم ونصيب السهم والإشارة التي يبعثها للسوق. والأسهم المجانية (المنحة) ليست توزيعًا نقديًا بل إعادة تصنيف داخل حقوق الملكية."},
-{"type":"note","t":"قاعدة الحكم: لا يُحكم على سياسة التوزيع بمبلغها بل باستدامتها وبمصدر النقد الذي تدفع منه."}],
-"en":[{"type":"p","t":"Dividend policy is a financing decision: cash paid to shareholders is not invested in the company. The question is not whether paying is good but whether this is the best use of cash. Where no investment earns above the cost of capital, returning cash beats retaining it."},
-{"type":"p","t":"There are three ways to return cash: a cash dividend, a share repurchase, and repaying debt. Each has a different effect on the share count, on earnings per share, and on the signal sent to the market. A bonus issue is not a cash distribution at all but a reclassification within equity."},
-{"type":"note","t":"The rule: dividend policy is judged by its sustainability and the source of the cash paying it, not by its size."}]},
-{"h_ar":"نظريات سياسة التوزيع","h_en":"Dividend theories",
-"ar":[{"type":"table","title":"النظريات","head":["النظرية","الفكرة","النتيجة"],"rows":[
-["عدم الأهمية (ميلر ومودلياني)","في سوق كامل بلا ضرائب ولا تكاليف، التوزيع لا يغيّر قيمة الشركة","القيمة من الاستثمار لا من التوزيع"],
-["تفضيل النقد الحالي","المستثمر يفضّل نقدًا اليوم على وعد بالغد","التوزيع يرفع القيمة"],
-["تفضيل ضريبي","إذا كانت توزيعات الأرباح الرأسمالية أخف ضريبة، فإعادة الشراء أفضل","إعادة الشراء ترفع القيمة بعد الضريبة"],
-["الإشارة","زيادة التوزيع إشارة ثقة في الأرباح المستقبلية","معلومة للسوق"],
-["وكالة","التوزيع يقلل النقد المتاح للإدارة فيقلل الإسراف","يخفض تكلفة الوكالة"]]},
-{"type":"p","t":"في الواقع تُقرأ السياسة مع الاستدامة: نسبة توزيع أعلى من التدفق الحر إشارة إنذار، وتوزيع ممول بالاقتراض لا يستمر. والشركة التي تقطع توزيعًا معتادًا تعطي إشارة سلبية أقوى من إشارة الزيادة."}],
-"en":[{"type":"table","title":"The theories","head":["Theory","The idea","The result"],"rows":[
-["Irrelevance (Miller and Modigliani)","In a perfect market with no taxes or costs, the payout does not change value","Value comes from investment, not payout"],
-["Bird in hand","The investor prefers cash today to a promise of tomorrow","Payout raises value"],
-["Tax preference","Where capital gains are taxed more lightly, buybacks are better","Buybacks raise after-tax value"],
-["Signalling","A higher payout signals confidence in future earnings","Information for the market"],
-["Agency","Payout cuts the cash available to management and curbs waste","Lowers agency cost"]]},
-{"type":"p","t":"In practice policy is read with sustainability: a payout ratio above free cash flow is a warning, and a dividend funded by borrowing does not last. A company cutting a customary dividend sends a stronger negative signal than an increase sends a positive one."}]},
-{"h_ar":"إعادة الشراء وأثرها على نصيب السهم","h_en":"Buybacks and the effect on earnings per share",
-"ar":[{"type":"calc","title":"المعادلات","lines":[["نصيب السهم بعد الشراء = صافي الربح ÷ (الأسهم القائمة − الأسهم المشتراة)","EPS after"],["نسبة التوزيع = التوزيعات ÷ صافي الربح","payout ratio"],["عائد التوزيع = التوزيع للسهم ÷ سعر السهم","yield"],["القيمة المنقولة للمساهمين = توزيعات + إعادة شراء","total yield"]]},
-{"type":"p","t":"إعادة الشراء ترفع نصيب السهم إذا لم يتراجع الربح بمقدار ما خرج من نقد. فإن كان النقد المستخدم لا يحقق عائدًا، فالزيادة في نصيب السهم قد تكون شكلية: عدد الأسهم قلّ، لكن الأرباح المستقبلية المحتملة قلّت أيضًا. والتحليل السليم يقارن نصيب السهم المعدل بعائد النقد البديل."},
-{"type":"note","t":"في الامتحان: افترض دائمًا أن الشراء بسعر السوق، وأن الربح ثابت ما لم يُذكر خلاف ذلك، واذكر أن الأثر على القيمة يعتمد على عائد النقد المستخدم."}],
-"en":[{"type":"calc","title":"The equations","lines":[["EPS after repurchase = net profit / (shares outstanding - shares bought)","EPS after"],["Payout ratio = dividends / net profit","payout ratio"],["Dividend yield = dividend per share / share price","yield"],["Total yield to shareholders = dividends plus repurchases","total yield"]]},
-{"type":"p","t":"A repurchase raises earnings per share only if profit does not fall by what the cash would have earned. Where the cash used earned nothing, the rise in earnings per share may be cosmetic: fewer shares, but also less future earning capacity. Sound analysis compares the adjusted figure with the return on the cash given up."},
-{"type":"note","t":"In the exam: assume the purchase is at the market price and profit is unchanged unless stated, and note that the value effect depends on the return on the cash used."}]},
-{"h_ar":"مثال رقمي كامل","h_en":"A full worked example",
-"ar":[{"type":"p","t":"صافي الربح ٢٬٠٠٠٬٠٠٠، والأسهم القائمة ١٬٠٠٠٬٠٠٠، وسعر السهم ٢٥، والتوزيع المقترح ١٫٠ للسهم، أو إعادة شراء ٢٠٠٬٠٠٠ سهم."},
-{"type":"calc","title":"المقارنة","lines":[["نصيب السهم الحالي = ٢٬٠٠٠٬٠٠٠ ÷ ١٬٠٠٠٬٠٠٠","٢٫٠"],["التوزيع النقدي = ١٬٠٠٠٬٠٠٠ × ١٫٠","١٬٠٠٠٬٠٠٠"],["عائد التوزيع = ١٫٠ ÷ ٢٥","٤٪"],["إعادة الشراء = ٢٠٠٬٠٠٠ × ٢٥","٥٬٠٠٠٬٠٠٠"],["الأسهم بعد الشراء = ١٬٠٠٠٬٠٠٠ − ٢٠٠٬٠٠٠","٨٠٠٬٠٠٠"],["نصيب السهم بعد الشراء (بربح ثابت) = ٢٬٠٠٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠","٢٫٥"]]},
-{"type":"p","t":"القراءة: إعادة الشراء ترفع نصيب السهم ٢٥٪ بربح ثابت، لكنها تستهلك ٥٬٠٠٠٬٠٠٠ نقدًا. ولو كان هذا النقد يحقق ١٠٪ سنويًا لكان قد أضاف ٥٠٠٬٠٠٠ للربح، فيصبح نصيب السهم بعد الشراء ٢٬٠٠٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠ = ٢٫٥ مقابل ٢٫٥ لو لم يُشترَ شيء (٢٬٥٠٠٬٠٠٠ ÷ ١٬٠٠٠٬٠٠٠) — أي لا فرق. وهذه هي النقطة التي تُسأل عنها."},
-{"type":"calc","title":"لو كان النقد بلا عائد","lines":[["نصيب السهم بعد الشراء","٢٫٥"],["نصيب السهم قبل الشراء","٢٫٠"],["الزيادة","٢٥٪"],["لكن أرباح المستقبل المحتملة انخفضت","مقابل نقدي"]]}],
-"en":[{"type":"p","t":"Net profit 2,000,000, shares outstanding 1,000,000, share price 25, and a proposed dividend of 1.0 per share or a repurchase of 200,000 shares."},
-{"type":"calc","title":"The comparison","lines":[["Current earnings per share = 2,000,000 / 1,000,000","2.0"],["Cash dividend = 1,000,000 x 1.0","1,000,000"],["Dividend yield = 1.0 / 25","4%"],["Repurchase = 200,000 x 25","5,000,000"],["Shares after = 1,000,000 - 200,000","800,000"],["EPS after at constant profit = 2,000,000 / 800,000","2.5"]]},
-{"type":"p","t":"The reading: the repurchase lifts earnings per share 25% at constant profit, but consumes 5,000,000 of cash. Had that cash earned 10% a year it would have added 500,000 to profit, and the post-repurchase figure would be 2,500,000 / 800,000 = 3.125 against 2,500,000 / 1,000,000 = 2.5 without a repurchase, so the gain is real only if the cash earned nothing. That comparison is the exam point."},
-{"type":"calc","title":"If the cash earned nothing","lines":[["EPS after repurchase","2.5"],["EPS before","2.0"],["The rise","25%"],["But future earning capacity is lower","for the cash given up"]]}]},
-{"h_ar":"نقاط للحفظ","h_en":"Memory points",
-"ar":[{"type":"ul","items":["التوزيع قرار تمويلي لا قرار ربحية.","نظرية عدم الأهمية تفترض سوقًا كاملًا بلا ضرائب ولا تكاليف.","إعادة الشراء ترفع نصيب السهم إذا لم يفقد النقد عائدًا.","التوزيع الممول بالاقتراض غير مستدام.","نسبة توزيع أعلى من التدفق الحر إشارة إنذار.","المنحة ليست توزيعًا نقديًا بل إعادة تصنيف.","قطع توزيع معتاد إشارة أقوى من زيارة توزيع.","قارن دائمًا الأثر بعائد النقد البديل."]},
-{"type":"table","title":"أرقام المثال","head":["البند","القيمة"],"rows":[
-["نصيب السهم قبل","٢٫٠"],
-["عائد التوزيع","٤٪"],
-["الأسهم بعد الشراء","٨٠٠٬٠٠٠"],
-["نصيب السهم بعد الشراء","٢٫٥"],
-["النقد المستخدم","٥٬٠٠٠٬٠٠٠"]]}],
-"en":[{"type":"ul","items":["Payout is a financing decision, not a profitability decision.","Irrelevance assumes a perfect market with no taxes or costs.","A repurchase lifts earnings per share only if the cash given up earned nothing.","A dividend funded by borrowing is not sustainable.","A payout ratio above free cash flow is a warning.","A bonus issue is not a cash distribution but a reclassification.","Cutting a customary dividend is a stronger signal than raising one.","Always compare the effect with the return on the alternative use of cash."]},
-{"type":"table","title":"The example figures","head":["Item","Value"],"rows":[
-["EPS before","2.0"],
-["Dividend yield","4%"],
-["Shares after the repurchase","800,000"],
-["EPS after the repurchase","2.5"],
-["Cash used","5,000,000"]]}]}],
-"ar":{"title":"تحليل توزيعات الأرباح وإعادة شراء الأسهم","sub":"المستوى الثاني · جهات الإصدار — نظريات سياسة التوزيع، وإعادة الشراء وأثرها على نصيب السهم، والاستدامة ومصدر النقد.",
-"tree":[{"t":"السياسة","kids":["نقدية","إعادة شراء","منحة","سداد دين"]},
-{"t":"النظريات","kids":["عدم الأهمية","تفضيل النقد","الضريبة","الإشارة","الوكالة"]},
-{"t":"التحليل","kids":["نصيب السهم","نسبة التوزيع","الاستدامة","عائد النقد البديل"]}],
-"mcq":[
-{"q":"سياسة التوزيع قرار:","opts":["ربحية","تمويلي","تشغيلي","محاسبي فقط"],"a":1,"why":"النقد الخارج لا يُستثمر."},
-{"q":"نظرية عدم الأهمية تفترض:","opts":["سوقًا كاملًا بلا ضرائب","وجود ضرائب","تكاليف إفلاس","تفضيل المستثمرين للنقد"],"a":0,"why":"شرط ميلر ومودلياني."},
-{"q":"صافي ربح ٢٬٠٠٠٬٠٠٠ وأسهم ١٬٠٠٠٬٠٠٠. نصيب السهم:","opts":["١","٢","٢٫٥","٤"],"a":1,"why":"٢٬٠٠٠٬٠٠٠ ÷ ١٬٠٠٠٬٠٠٠ = ٢."},
-{"q":"إعادة شراء ٢٠٠٬٠٠٠ سهم من مليون:","opts":["الأسهم ٨٠٠٬٠٠٠","الأسهم ١٬٢٠٠٬٠٠٠","لا تغيير","الأسهم ٩٨٠٬٠٠٠"],"a":0,"why":"١٬٠٠٠٬٠٠٠ − ٢٠٠٬٠٠٠."},
-{"q":"نصيب السهم بعد الشراء بربح ثابت:","opts":["٢٫٠","٢٫٥","١٫٦","٣٫٠"],"a":1,"why":"٢٬٠٠٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠ = ٢٫٥."},
-{"q":"لو كان النقد المستخدم يحقق ١٠٪ لكان الأثر:","opts":["أكبر","أقل أو معدومًا","لا يتغير","سالبًا دائمًا"],"a":1,"why":"الزيادة الشكلية تقل."},
-{"q":"توزيع ممول بالاقتراض:","opts":["مستدام","غير مستدام","يرفع القيمة دائمًا","لا أثر"],"a":1,"why":"يعتمد على دين جديد."},
-{"q":"أسهم المنحة:","opts":["توزيع نقدي","إعادة تصنيف داخل حقوق الملكية","زيادة التزام","تخفيض رأس المال"],"a":1,"why":"لا نقد يخرج."}]},
-"en":{"title":"Analysis of dividends and share repurchases","sub":"Level II · Corporate issuers — dividend policy theories, repurchases and their effect on earnings per share, sustainability and the source of cash.",
-"tree":[{"t":"Policy","kids":["Cash dividend","Repurchase","Bonus issue","Debt repayment"]},
-{"t":"Theories","kids":["Irrelevance","Bird in hand","Tax","Signalling","Agency"]},
-{"t":"Analysis","kids":["Earnings per share","Payout ratio","Sustainability","Return on alternative cash"]}],
-"mcq":[
-{"q":"Dividend policy is a decision about:","opts":["Profitability","Financing","Operations","Accounting only"],"a":1,"why":"Cash paid out is not invested."},
-{"q":"The irrelevance theory assumes:","opts":["A perfect market with no taxes","Taxes exist","Bankruptcy costs","Investors prefer cash"],"a":0,"why":"The Miller and Modigliani condition."},
-{"q":"Net profit 2,000,000 and shares 1,000,000. Earnings per share are:","opts":["1","2","2.5","4"],"a":1,"why":"2,000,000 / 1,000,000 = 2."},
-{"q":"A repurchase of 200,000 out of a million shares leaves:","opts":["800,000 shares","1,200,000 shares","No change","980,000 shares"],"a":0,"why":"1,000,000 - 200,000."},
-{"q":"EPS after the repurchase at constant profit is:","opts":["2.0","2.5","1.6","3.0"],"a":1,"why":"2,000,000 / 800,000 = 2.5."},
-{"q":"Had the cash used earned 10%, the effect would be:","opts":["Larger","Smaller or nil","Unchanged","Always negative"],"a":1,"why":"The cosmetic gain shrinks."},
-{"q":"A dividend funded by borrowing is:","opts":["Sustainable","Not sustainable","Always value adding","No effect"],"a":1,"why":"It depends on new debt."},
-{"q":"A bonus issue is:","opts":["A cash distribution","A reclassification within equity","An increase in liabilities","A capital reduction"],"a":1,"why":"No cash leaves."}]}}
+{
+ "slug": "cf2-16",
+ "crumb_ar": "المستوى الثاني · جهات الإصدار",
+ "crumb_en": "Level II · Corporate issuers",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "نظريات التوزيع",
+   "Dividend theories"
+  ],
+  [
+   "إعادة الشراء",
+   "Buybacks"
+  ],
+  [
+   "أثر EPS",
+   "The EPS effect"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "سياسة التوزيع قرار تمويلي: النقد الذي يخرج للمساهمين لا يُستثمر في الشركة. والسؤال ليس «هل التوزيع جيد؟» بل «هل هذه أفضل استخدام للنقد؟» فإن لم توجد فرص استثمار بعائد يفوق تكلفة رأس المال، فإعادة النقد للمساهمين أفضل من إبقائه."
+    },
+    {
+     "type": "p",
+     "t": "وثلاث طرق لإعادة النقد: توزيع نقدي، وإعادة شراء أسهم، وسداد دين. ولكل أثر مختلف على عدد الأسهم ونصيب السهم والإشارة التي يبعثها للسوق. والأسهم المجانية (المنحة) ليست توزيعًا نقديًا بل إعادة تصنيف داخل حقوق الملكية."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الحكم: لا يُحكم على سياسة التوزيع بمبلغها بل باستدامتها وبمصدر النقد الذي تدفع منه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Dividend policy is a financing decision: cash paid to shareholders is not invested in the company. The question is not whether paying is good but whether this is the best use of cash. Where no investment earns above the cost of capital, returning cash beats retaining it."
+    },
+    {
+     "type": "p",
+     "t": "There are three ways to return cash: a cash dividend, a share repurchase, and repaying debt. Each has a different effect on the share count, on earnings per share, and on the signal sent to the market. A bonus issue is not a cash distribution at all but a reclassification within equity."
+    },
+    {
+     "type": "note",
+     "t": "The rule: dividend policy is judged by its sustainability and the source of the cash paying it, not by its size."
+    }
+   ]
+  },
+  {
+   "h_ar": "نظريات سياسة التوزيع",
+   "h_en": "Dividend theories",
+   "ar": [
+    {
+     "type": "table",
+     "title": "النظريات",
+     "head": [
+      "النظرية",
+      "الفكرة",
+      "النتيجة"
+     ],
+     "rows": [
+      [
+       "عدم الأهمية (ميلر ومودلياني)",
+       "في سوق كامل بلا ضرائب ولا تكاليف، التوزيع لا يغيّر قيمة الشركة",
+       "القيمة من الاستثمار لا من التوزيع"
+      ],
+      [
+       "تفضيل النقد الحالي",
+       "المستثمر يفضّل نقدًا اليوم على وعد بالغد",
+       "التوزيع يرفع القيمة"
+      ],
+      [
+       "تفضيل ضريبي",
+       "إذا كانت توزيعات الأرباح الرأسمالية أخف ضريبة، فإعادة الشراء أفضل",
+       "إعادة الشراء ترفع القيمة بعد الضريبة"
+      ],
+      [
+       "الإشارة",
+       "زيادة التوزيع إشارة ثقة في الأرباح المستقبلية",
+       "معلومة للسوق"
+      ],
+      [
+       "وكالة",
+       "التوزيع يقلل النقد المتاح للإدارة فيقلل الإسراف",
+       "يخفض تكلفة الوكالة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "في الواقع تُقرأ السياسة مع الاستدامة: نسبة توزيع أعلى من التدفق الحر إشارة إنذار، وتوزيع ممول بالاقتراض لا يستمر. والشركة التي تقطع توزيعًا معتادًا تعطي إشارة سلبية أقوى من إشارة الزيادة."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "The theories",
+     "head": [
+      "Theory",
+      "The idea",
+      "The result"
+     ],
+     "rows": [
+      [
+       "Irrelevance (Miller and Modigliani)",
+       "In a perfect market with no taxes or costs, the payout does not change value",
+       "Value comes from investment, not payout"
+      ],
+      [
+       "Bird in hand",
+       "The investor prefers cash today to a promise of tomorrow",
+       "Payout raises value"
+      ],
+      [
+       "Tax preference",
+       "Where capital gains are taxed more lightly, buybacks are better",
+       "Buybacks raise after-tax value"
+      ],
+      [
+       "Signalling",
+       "A higher payout signals confidence in future earnings",
+       "Information for the market"
+      ],
+      [
+       "Agency",
+       "Payout cuts the cash available to management and curbs waste",
+       "Lowers agency cost"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "In practice policy is read with sustainability: a payout ratio above free cash flow is a warning, and a dividend funded by borrowing does not last. A company cutting a customary dividend sends a stronger negative signal than an increase sends a positive one."
+    }
+   ]
+  },
+  {
+   "h_ar": "إعادة الشراء وأثرها على نصيب السهم",
+   "h_en": "Buybacks and the effect on earnings per share",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "نصيب السهم بعد الشراء = صافي الربح ÷ (الأسهم القائمة − الأسهم المشتراة)",
+       "EPS after"
+      ],
+      [
+       "نسبة التوزيع = التوزيعات ÷ صافي الربح",
+       "payout ratio"
+      ],
+      [
+       "عائد التوزيع = التوزيع للسهم ÷ سعر السهم",
+       "yield"
+      ],
+      [
+       "القيمة المنقولة للمساهمين = توزيعات + إعادة شراء",
+       "total yield"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "إعادة الشراء ترفع نصيب السهم إذا لم يتراجع الربح بمقدار ما خرج من نقد. فإن كان النقد المستخدم لا يحقق عائدًا، فالزيادة في نصيب السهم قد تكون شكلية: عدد الأسهم قلّ، لكن الأرباح المستقبلية المحتملة قلّت أيضًا. والتحليل السليم يقارن نصيب السهم المعدل بعائد النقد البديل."
+    },
+    {
+     "type": "note",
+     "t": "في الامتحان: افترض دائمًا أن الشراء بسعر السوق، وأن الربح ثابت ما لم يُذكر خلاف ذلك، واذكر أن الأثر على القيمة يعتمد على عائد النقد المستخدم."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The equations",
+     "lines": [
+      [
+       "EPS after repurchase = net profit / (shares outstanding - shares bought)",
+       "EPS after"
+      ],
+      [
+       "Payout ratio = dividends / net profit",
+       "payout ratio"
+      ],
+      [
+       "Dividend yield = dividend per share / share price",
+       "yield"
+      ],
+      [
+       "Total yield to shareholders = dividends plus repurchases",
+       "total yield"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A repurchase raises earnings per share only if profit does not fall by what the cash would have earned. Where the cash used earned nothing, the rise in earnings per share may be cosmetic: fewer shares, but also less future earning capacity. Sound analysis compares the adjusted figure with the return on the cash given up."
+    },
+    {
+     "type": "note",
+     "t": "In the exam: assume the purchase is at the market price and profit is unchanged unless stated, and note that the value effect depends on the return on the cash used."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "صافي الربح ٢٬٠٠٠٬٠٠٠، والأسهم القائمة ١٬٠٠٠٬٠٠٠، وسعر السهم ٢٥، والتوزيع المقترح ١٫٠ للسهم، أو إعادة شراء ٢٠٠٬٠٠٠ سهم."
+    },
+    {
+     "type": "calc",
+     "title": "المقارنة",
+     "lines": [
+      [
+       "نصيب السهم الحالي = ٢٬٠٠٠٬٠٠٠ ÷ ١٬٠٠٠٬٠٠٠",
+       "٢٫٠"
+      ],
+      [
+       "التوزيع النقدي = ١٬٠٠٠٬٠٠٠ × ١٫٠",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "عائد التوزيع = ١٫٠ ÷ ٢٥",
+       "٤٪"
+      ],
+      [
+       "إعادة الشراء = ٢٠٠٬٠٠٠ × ٢٥",
+       "٥٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الأسهم بعد الشراء = ١٬٠٠٠٬٠٠٠ − ٢٠٠٬٠٠٠",
+       "٨٠٠٬٠٠٠"
+      ],
+      [
+       "نصيب السهم بعد الشراء (بربح ثابت) = ٢٬٠٠٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠",
+       "٢٫٥"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القراءة: إعادة الشراء ترفع نصيب السهم ٢٥٪ بربح ثابت، لكنها تستهلك ٥٬٠٠٠٬٠٠٠ نقدًا. ولو كان هذا النقد يحقق ١٠٪ سنويًا لكان قد أضاف ٥٠٠٬٠٠٠ للربح، فيصبح نصيب السهم بعد الشراء ٢٬٠٠٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠ = ٢٫٥ مقابل ٢٫٥ لو لم يُشترَ شيء (٢٬٥٠٠٬٠٠٠ ÷ ١٬٠٠٠٬٠٠٠) — أي لا فرق. وهذه هي النقطة التي تُسأل عنها."
+    },
+    {
+     "type": "calc",
+     "title": "لو كان النقد بلا عائد",
+     "lines": [
+      [
+       "نصيب السهم بعد الشراء",
+       "٢٫٥"
+      ],
+      [
+       "نصيب السهم قبل الشراء",
+       "٢٫٠"
+      ],
+      [
+       "الزيادة",
+       "٢٥٪"
+      ],
+      [
+       "لكن أرباح المستقبل المحتملة انخفضت",
+       "مقابل نقدي"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Net profit 2,000,000, shares outstanding 1,000,000, share price 25, and a proposed dividend of 1.0 per share or a repurchase of 200,000 shares."
+    },
+    {
+     "type": "calc",
+     "title": "The comparison",
+     "lines": [
+      [
+       "Current earnings per share = 2,000,000 / 1,000,000",
+       "2.0"
+      ],
+      [
+       "Cash dividend = 1,000,000 x 1.0",
+       "1,000,000"
+      ],
+      [
+       "Dividend yield = 1.0 / 25",
+       "4%"
+      ],
+      [
+       "Repurchase = 200,000 x 25",
+       "5,000,000"
+      ],
+      [
+       "Shares after = 1,000,000 - 200,000",
+       "800,000"
+      ],
+      [
+       "EPS after at constant profit = 2,000,000 / 800,000",
+       "2.5"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The reading: the repurchase lifts earnings per share 25% at constant profit, but consumes 5,000,000 of cash. Had that cash earned 10% a year it would have added 500,000 to profit, and the post-repurchase figure would be 2,500,000 / 800,000 = 3.125 against 2,500,000 / 1,000,000 = 2.5 without a repurchase, so the gain is real only if the cash earned nothing. That comparison is the exam point."
+    },
+    {
+     "type": "calc",
+     "title": "If the cash earned nothing",
+     "lines": [
+      [
+       "EPS after repurchase",
+       "2.5"
+      ],
+      [
+       "EPS before",
+       "2.0"
+      ],
+      [
+       "The rise",
+       "25%"
+      ],
+      [
+       "But future earning capacity is lower",
+       "for the cash given up"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "التوزيع قرار تمويلي لا قرار ربحية.",
+      "نظرية عدم الأهمية تفترض سوقًا كاملًا بلا ضرائب ولا تكاليف.",
+      "إعادة الشراء ترفع نصيب السهم إذا لم يفقد النقد عائدًا.",
+      "التوزيع الممول بالاقتراض غير مستدام.",
+      "نسبة توزيع أعلى من التدفق الحر إشارة إنذار.",
+      "المنحة ليست توزيعًا نقديًا بل إعادة تصنيف.",
+      "قطع توزيع معتاد إشارة أقوى من زيارة توزيع.",
+      "قارن دائمًا الأثر بعائد النقد البديل."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "البند",
+      "القيمة"
+     ],
+     "rows": [
+      [
+       "نصيب السهم قبل",
+       "٢٫٠"
+      ],
+      [
+       "عائد التوزيع",
+       "٤٪"
+      ],
+      [
+       "الأسهم بعد الشراء",
+       "٨٠٠٬٠٠٠"
+      ],
+      [
+       "نصيب السهم بعد الشراء",
+       "٢٫٥"
+      ],
+      [
+       "النقد المستخدم",
+       "٥٬٠٠٠٬٠٠٠"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Payout is a financing decision, not a profitability decision.",
+      "Irrelevance assumes a perfect market with no taxes or costs.",
+      "A repurchase lifts earnings per share only if the cash given up earned nothing.",
+      "A dividend funded by borrowing is not sustainable.",
+      "A payout ratio above free cash flow is a warning.",
+      "A bonus issue is not a cash distribution but a reclassification.",
+      "Cutting a customary dividend is a stronger signal than raising one.",
+      "Always compare the effect with the return on the alternative use of cash."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Item",
+      "Value"
+     ],
+     "rows": [
+      [
+       "EPS before",
+       "2.0"
+      ],
+      [
+       "Dividend yield",
+       "4%"
+      ],
+      [
+       "Shares after the repurchase",
+       "800,000"
+      ],
+      [
+       "EPS after the repurchase",
+       "2.5"
+      ],
+      [
+       "Cash used",
+       "5,000,000"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "نصيب السهم بعد الشراء = صافي الربح ÷ (الأسهم القائمة − الأسهم المشتراة)",
+       "EPS after"
+      ],
+      [
+       "نسبة التوزيع = التوزيعات ÷ صافي الربح",
+       "payout ratio"
+      ],
+      [
+       "عائد التوزيع = التوزيع للسهم ÷ سعر السهم",
+       "yield"
+      ],
+      [
+       "القيمة المنقولة للمساهمين = توزيعات + إعادة شراء",
+       "total yield"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "المقارنة",
+     "lines": [
+      [
+       "نصيب السهم الحالي = ٢٬٠٠٠٬٠٠٠ ÷ ١٬٠٠٠٬٠٠٠",
+       "٢٫٠"
+      ],
+      [
+       "التوزيع النقدي = ١٬٠٠٠٬٠٠٠ × ١٫٠",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "عائد التوزيع = ١٫٠ ÷ ٢٥",
+       "٤٪"
+      ],
+      [
+       "إعادة الشراء = ٢٠٠٬٠٠٠ × ٢٥",
+       "٥٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الأسهم بعد الشراء = ١٬٠٠٠٬٠٠٠ − ٢٠٠٬٠٠٠",
+       "٨٠٠٬٠٠٠"
+      ],
+      [
+       "نصيب السهم بعد الشراء (بربح ثابت) = ٢٬٠٠٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠",
+       "٢٫٥"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "لو كان النقد بلا عائد",
+     "lines": [
+      [
+       "نصيب السهم بعد الشراء",
+       "٢٫٥"
+      ],
+      [
+       "نصيب السهم قبل الشراء",
+       "٢٫٠"
+      ],
+      [
+       "الزيادة",
+       "٢٥٪"
+      ],
+      [
+       "لكن أرباح المستقبل المحتملة انخفضت",
+       "مقابل نقدي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The equations",
+     "lines": [
+      [
+       "EPS after repurchase = net profit / (shares outstanding - shares bought)",
+       "EPS after"
+      ],
+      [
+       "Payout ratio = dividends / net profit",
+       "payout ratio"
+      ],
+      [
+       "Dividend yield = dividend per share / share price",
+       "yield"
+      ],
+      [
+       "Total yield to shareholders = dividends plus repurchases",
+       "total yield"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The comparison",
+     "lines": [
+      [
+       "Current earnings per share = 2,000,000 / 1,000,000",
+       "2.0"
+      ],
+      [
+       "Cash dividend = 1,000,000 x 1.0",
+       "1,000,000"
+      ],
+      [
+       "Dividend yield = 1.0 / 25",
+       "4%"
+      ],
+      [
+       "Repurchase = 200,000 x 25",
+       "5,000,000"
+      ],
+      [
+       "Shares after = 1,000,000 - 200,000",
+       "800,000"
+      ],
+      [
+       "EPS after at constant profit = 2,000,000 / 800,000",
+       "2.5"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "If the cash earned nothing",
+     "lines": [
+      [
+       "EPS after repurchase",
+       "2.5"
+      ],
+      [
+       "EPS before",
+       "2.0"
+      ],
+      [
+       "The rise",
+       "25%"
+      ],
+      [
+       "But future earning capacity is lower",
+       "for the cash given up"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: سياسة التوزيع قرار تمويلي: النقد الذي يخرج للمساهمين لا يُستثمر في الشركة.",
+      "نظريات سياسة التوزيع: في الواقع تُقرأ السياسة مع الاستدامة: نسبة توزيع أعلى من التدفق الحر إشارة إنذار، وتوزيع ممول بالاقتراض لا…",
+      "إعادة الشراء وأثرها على نصيب السهم: إعادة الشراء ترفع نصيب السهم إذا لم يتراجع الربح بمقدار ما خرج من نقد.",
+      "قاعدة الحكم: لا يُحكم على سياسة التوزيع بمبلغها بل باستدامتها وبمصدر النقد الذي تدفع منه.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Dividend policy is a financing decision: cash paid to shareholders is not invested in the company.",
+      "Dividend theories: In practice policy is read with sustainability: a payout ratio above free cash flow is a warning, and a…",
+      "Buybacks and the effect on earnings per share: A repurchase raises earnings per share only if profit does not fall by what the cash would have earned.",
+      "The rule: dividend policy is judged by its sustainability and the source of the cash paying it, not by its size.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تحليل توزيعات الأرباح وإعادة شراء الأسهم",
+  "sub": "المستوى الثاني · جهات الإصدار — نظريات سياسة التوزيع، وإعادة الشراء وأثرها على نصيب السهم، والاستدامة ومصدر النقد.",
+  "tree": [
+   {
+    "t": "السياسة",
+    "kids": [
+     "نقدية",
+     "إعادة شراء",
+     "منحة",
+     "سداد دين"
+    ]
+   },
+   {
+    "t": "النظريات",
+    "kids": [
+     "عدم الأهمية",
+     "تفضيل النقد",
+     "الضريبة",
+     "الإشارة",
+     "الوكالة"
+    ]
+   },
+   {
+    "t": "التحليل",
+    "kids": [
+     "نصيب السهم",
+     "نسبة التوزيع",
+     "الاستدامة",
+     "عائد النقد البديل"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "سياسة التوزيع قرار:",
+    "opts": [
+     "ربحية",
+     "تمويلي",
+     "تشغيلي",
+     "محاسبي فقط"
+    ],
+    "a": 1,
+    "why": "النقد الخارج لا يُستثمر."
+   },
+   {
+    "q": "نظرية عدم الأهمية تفترض:",
+    "opts": [
+     "سوقًا كاملًا بلا ضرائب",
+     "وجود ضرائب",
+     "تكاليف إفلاس",
+     "تفضيل المستثمرين للنقد"
+    ],
+    "a": 0,
+    "why": "شرط ميلر ومودلياني."
+   },
+   {
+    "q": "صافي ربح ٢٬٠٠٠٬٠٠٠ وأسهم ١٬٠٠٠٬٠٠٠. نصيب السهم:",
+    "opts": [
+     "١",
+     "٢",
+     "٢٫٥",
+     "٤"
+    ],
+    "a": 1,
+    "why": "٢٬٠٠٠٬٠٠٠ ÷ ١٬٠٠٠٬٠٠٠ = ٢."
+   },
+   {
+    "q": "إعادة شراء ٢٠٠٬٠٠٠ سهم من مليون:",
+    "opts": [
+     "الأسهم ٨٠٠٬٠٠٠",
+     "الأسهم ١٬٢٠٠٬٠٠٠",
+     "لا تغيير",
+     "الأسهم ٩٨٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٬٠٠٠٬٠٠٠ − ٢٠٠٬٠٠٠."
+   },
+   {
+    "q": "نصيب السهم بعد الشراء بربح ثابت:",
+    "opts": [
+     "٢٫٠",
+     "٢٫٥",
+     "١٫٦",
+     "٣٫٠"
+    ],
+    "a": 1,
+    "why": "٢٬٠٠٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠ = ٢٫٥."
+   },
+   {
+    "q": "لو كان النقد المستخدم يحقق ١٠٪ لكان الأثر:",
+    "opts": [
+     "أكبر",
+     "أقل أو معدومًا",
+     "لا يتغير",
+     "سالبًا دائمًا"
+    ],
+    "a": 1,
+    "why": "الزيادة الشكلية تقل."
+   },
+   {
+    "q": "توزيع ممول بالاقتراض:",
+    "opts": [
+     "مستدام",
+     "غير مستدام",
+     "يرفع القيمة دائمًا",
+     "لا أثر"
+    ],
+    "a": 1,
+    "why": "يعتمد على دين جديد."
+   },
+   {
+    "q": "أسهم المنحة:",
+    "opts": [
+     "توزيع نقدي",
+     "إعادة تصنيف داخل حقوق الملكية",
+     "زيادة التزام",
+     "تخفيض رأس المال"
+    ],
+    "a": 1,
+    "why": "لا نقد يخرج."
+   }
+  ]
+ },
+ "en": {
+  "title": "Analysis of dividends and share repurchases",
+  "sub": "Level II · Corporate issuers — dividend policy theories, repurchases and their effect on earnings per share, sustainability and the source of cash.",
+  "tree": [
+   {
+    "t": "Policy",
+    "kids": [
+     "Cash dividend",
+     "Repurchase",
+     "Bonus issue",
+     "Debt repayment"
+    ]
+   },
+   {
+    "t": "Theories",
+    "kids": [
+     "Irrelevance",
+     "Bird in hand",
+     "Tax",
+     "Signalling",
+     "Agency"
+    ]
+   },
+   {
+    "t": "Analysis",
+    "kids": [
+     "Earnings per share",
+     "Payout ratio",
+     "Sustainability",
+     "Return on alternative cash"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Dividend policy is a decision about:",
+    "opts": [
+     "Profitability",
+     "Financing",
+     "Operations",
+     "Accounting only"
+    ],
+    "a": 1,
+    "why": "Cash paid out is not invested."
+   },
+   {
+    "q": "The irrelevance theory assumes:",
+    "opts": [
+     "A perfect market with no taxes",
+     "Taxes exist",
+     "Bankruptcy costs",
+     "Investors prefer cash"
+    ],
+    "a": 0,
+    "why": "The Miller and Modigliani condition."
+   },
+   {
+    "q": "Net profit 2,000,000 and shares 1,000,000. Earnings per share are:",
+    "opts": [
+     "1",
+     "2",
+     "2.5",
+     "4"
+    ],
+    "a": 1,
+    "why": "2,000,000 / 1,000,000 = 2."
+   },
+   {
+    "q": "A repurchase of 200,000 out of a million shares leaves:",
+    "opts": [
+     "800,000 shares",
+     "1,200,000 shares",
+     "No change",
+     "980,000 shares"
+    ],
+    "a": 0,
+    "why": "1,000,000 - 200,000."
+   },
+   {
+    "q": "EPS after the repurchase at constant profit is:",
+    "opts": [
+     "2.0",
+     "2.5",
+     "1.6",
+     "3.0"
+    ],
+    "a": 1,
+    "why": "2,000,000 / 800,000 = 2.5."
+   },
+   {
+    "q": "Had the cash used earned 10%, the effect would be:",
+    "opts": [
+     "Larger",
+     "Smaller or nil",
+     "Unchanged",
+     "Always negative"
+    ],
+    "a": 1,
+    "why": "The cosmetic gain shrinks."
+   },
+   {
+    "q": "A dividend funded by borrowing is:",
+    "opts": [
+     "Sustainable",
+     "Not sustainable",
+     "Always value adding",
+     "No effect"
+    ],
+    "a": 1,
+    "why": "It depends on new debt."
+   },
+   {
+    "q": "A bonus issue is:",
+    "opts": [
+     "A cash distribution",
+     "A reclassification within equity",
+     "An increase in liabilities",
+     "A capital reduction"
+    ],
+    "a": 1,
+    "why": "No cash leaves."
+   }
+  ]
+ }
+}

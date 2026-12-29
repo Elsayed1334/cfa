@@ -396,6 +396,34 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: التقييم بالخصم يعني: قيمة السهم هي القيمة الحالية للتوزيعات أو التدفقات الحرة المتوقعة مخصومة بمعدل يعكس المخاطرة.",
+      "نموذج النمو الثابت: القيمة = التوزيع المتوقع للسنة القادمة ÷ (معدل العائد المطلوب − معدل النمو).",
+      "النمو المستدام والمراحل: النمو المستدام = نسبة الاحتفاظ × العائد على حقوق الملكية.",
+      "القيمة النهائية تمثل غالبية القيمة في النماذج متعددة المراحل: حساسيتها عالية.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Discounted valuation sets value as the present value of expected dividends or free cash flows at a risk-based rate; models differ…",
+      "Constant growth model: Value equals next year dividend divided by (required return minus growth), suitable for mature stable growth…",
+      "Sustainable growth and stages: Sustainable growth equals retention ratio times return on equity; higher growth needs external finance, and…",
+      "Terminal value dominates and is highly sensitive.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

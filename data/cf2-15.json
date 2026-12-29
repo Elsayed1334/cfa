@@ -1,79 +1,815 @@
-{"slug":"cf2-15","crumb_ar":"المستوى الثاني · تحليل القوائم المالية","crumb_en":"Level II · Financial statement analysis",
-"chips":[["الفكرة ببساطة","The idea"],["خطوات التكامل","The steps"],["تعديل الإيجار","Lease adjustment"],["أثر النسب","Ratio effects"]],
-"sections":[
-{"h_ar":"الفكرة ببساطة","h_en":"The idea",
-"ar":[{"type":"p","t":"التكامل هو أن تستخدم كل الأدوات على شركة واحدة حتى تصل إلى قرار: تفهم النشاط، تقرأ السياسات، تعدّل البنود التي تشوه المقارنة، تعيد حساب النسب، تتنبأ، ثم تُقيّم. والخطأ الشائع أن تُحسب النسب بلا تعديل ثم تُبنى عليها توصية."},
-{"type":"p","t":"والتعديلات الأكثر شيوعًا أربعة: الإيجار التشغيلي (رسملته)، والتزامات المعاشات، والتعويض بالأسهم، والبنود غير المتكررة المتكررة. كل واحد منها يغيّر الربح أو الأصول أو الاثنين، ومن ثم يغيّر النسب والتقييم."},
-{"type":"note","t":"قاعدة الترتيب: عدّل أولًا، ثم احسب النسب، ثم قارن. المقارنة على أرقام غير معدلة تفضّل شركة على أخرى بسبب اختلاف شكل التمويل لا بسبب الأداء."}],
-"en":[{"type":"p","t":"Integration means using every tool on one company until a decision emerges: understand the activity, read the policies, adjust the items that distort comparison, recompute the ratios, forecast, then value. The common error is computing ratios with no adjustment and building a recommendation on them."},
-{"type":"p","t":"Four adjustments dominate: operating leases (capitalising them), pension obligations, share-based pay, and recurring non-recurring items. Each changes profit or assets or both, and therefore changes the ratios and the valuation."},
-{"type":"note","t":"The order: adjust first, then compute the ratios, then compare. Comparing unadjusted figures favours one company over another because of financing form rather than performance."}]},
-{"h_ar":"خطوات التكامل","h_en":"The steps",
-"ar":[{"type":"table","title":"من النشاط إلى القرار","head":["الخطوة","ما تفعله","المخرج"],"rows":[
-["١ فهم النشاط","مصادر الإيراد والمخاطر ورأس المال المطلوب","خريطة المخاطر"],
-["٢ قراءة السياسات","الاعتراف والقياس والتقديرات وتغيراتها","قائمة التعديلات"],
-["٣ التعديل","إيجار، معاش، أسهم، بنود متكررة","قوائم معدلة"],
-["٤ النسب","ربحية ورفع وسيولة ودوران على الأرقام المعدلة","مقارنة عادلة"],
-["٥ التنبؤ","افتراضات مبنية على التعديلات","تدفقات متوقعة"],
-["٦ التقييم","خصم التدفقات أو مضاعفات على أساس موحد","قيمة وتوصية"]]},
-{"type":"p","t":"وكل خطوة تعتمد على سابقتها: تعديل خاطئ في الخطوة الثالثة يفسد النسب والتنبؤ والتقييم. ولهذا يُسأل في الامتحان عن أثر التعديل على رقم محدد، لا عن التعديل في ذاته."}],
-"en":[{"type":"table","title":"From activity to decision","head":["Step","What you do","The output"],"rows":[
-["1 Understand the activity","Revenue sources, risks and capital required","A risk map"],
-["2 Read the policies","Recognition, measurement, estimates and their changes","A list of adjustments"],
-["3 Adjust","Leases, pensions, shares, recurring items","Adjusted statements"],
-["4 Ratios","Profitability, leverage, liquidity and turnover on the adjusted figures","A fair comparison"],
-["5 Forecast","Assumptions built on the adjustments","Expected cash flows"],
-["6 Value","Discounted cash flows or multiples on a common basis","A value and a recommendation"]]},
-{"type":"p","t":"Each step rests on the one before: a wrong adjustment in step three ruins the ratios, the forecast and the valuation. The exam therefore asks for the effect of an adjustment on a specific figure, not for the adjustment itself."}]},
-{"h_ar":"تعديل الإيجار: المثال المرجعي","h_en":"The lease adjustment: the reference case",
-"ar":[{"type":"p","t":"شركة تستأجر أصولًا بإيجار تشغيلي سنوي ١٠٠٬٠٠٠ لمدة خمس سنوات، ومعدل الاقتراض ٨٪. الرسملة تعني الاعتراف بأصل والتزام بالقيمة الحالية للإيجارات."},
-{"type":"calc","title":"الرسملة","lines":[["القيمة الحالية لخمس دفعات ١٠٠٬٠٠٠ بمعدل ٨٪","٣٩٩٬٢٧٠ ≈ ٤٠٠٬٠٠٠"],["أصل حق استخدام والتزام","٤٠٠٬٠٠٠ لكل منهما"],["الإهلاك على ٥ سنوات = ٤٠٠٬٠٠٠ ÷ ٥","٨٠٬٠٠٠"],["الفائدة السنة الأولى = ٤٠٠٬٠٠٠ × ٨٪","٣٢٬٠٠٠"],["المصروف الكلي = ٨٠٬٠٠٠ + ٣٢٬٠٠٠","١١٢٬٠٠٠"],["مقابل الإيجار السابق","١٠٠٬٠٠٠"]]},
-{"type":"p","t":"الأثر: الربح ينخفض بـ١٢٬٠٠٠ في السنة الأولى (لأن التحميل أمامي)، وEBITDA يرتفع بـ١٠٠٬٠٠٠ (لأن الإيجار لم يبق مصروف تشغيل)، والأصول والالتزامات تزيد ٤٠٠٬٠٠٠ فيرتفع الرفع. ومن هنا: شركتان بنفس الأداء تبدوان مختلفتين قبل التعديل."},
-{"type":"calc","title":"أثر النسب","lines":[["EBITDA","+١٠٠٬٠٠٠"],["الربح التشغيلي","−١٢٬٠٠٠ صافيًا بعد الإهلاك والفائدة"],["إجمالي الأصول","+٤٠٠٬٠٠٠"],["الدين","+٤٠٠٬٠٠٠"],["الدين ÷ حقوق الملكية","يرتفع"],["ROA","ينخفض"]]}],
-"en":[{"type":"p","t":"A company leases assets under an operating lease of 100,000 a year for five years, with a borrowing rate of 8%. Capitalising means recognising an asset and a liability at the present value of the rentals."},
-{"type":"calc","title":"Capitalisation","lines":[["Present value of five payments of 100,000 at 8%","399,270, about 400,000"],["Right-of-use asset and liability","400,000 each"],["Depreciation over five years = 400,000 / 5","80,000"],["Year one interest = 400,000 x 8%","32,000"],["Total expense = 80,000 + 32,000","112,000"],["Against the previous rent","100,000"]]},
-{"type":"p","t":"The effect: profit falls by 12,000 in year one because the charge is front-loaded, EBITDA rises by 100,000 because rent is no longer an operating expense, and assets and liabilities rise by 400,000, lifting leverage. Two companies with identical performance therefore look different before adjustment."},
-{"type":"calc","title":"Ratio effects","lines":[["EBITDA","+100,000"],["Operating profit","-12,000 net after depreciation and interest"],["Total assets","+400,000"],["Debt","+400,000"],["Debt to equity","rises"],["ROA","falls"]]}]},
-{"h_ar":"نقاط للحفظ","h_en":"Memory points",
-"ar":[{"type":"ul","items":["الترتيب: تعديل ثم نسب ثم مقارنة ثم تقييم.","الإيجار التشغيلي المرسمل يرفع EBITDA ويخفض الربح في السنة الأولى.","الرسملة ترفع الأصول والدين معًا فيرتفع الرفع وينخفض ROA.","التعديل لا يغيّر النقد، بل يعيد تصنيفه وتوقيته.","المعاشات: صافي الالتزام يُقرأ دينًا.","تعويض الأسهم يُضاف إلى EBITDA.","البنود المتكررة تُحوّل إلى تشغيلية.","التقييم على أساس موحد بعد التعديل، لا قبله."]},
-{"type":"table","title":"أرقام المثال","head":["البند","القيمة"],"rows":[
-["القيمة الحالية للإيجارات","٣٩٩٬٢٧٠"],
-["الإهلاك السنوي","٨٠٬٠٠٠"],
-["الفائدة السنة الأولى","٣٢٬٠٠٠"],
-["المصروف الكلي","١١٢٬٠٠٠"],
-["أثر EBITDA","+١٠٠٬٠٠٠"],
-["أثر الأصول والدين","+٤٠٠٬٠٠٠"]]}],
-"en":[{"type":"ul","items":["Order: adjust, then ratios, then comparison, then valuation.","Capitalising an operating lease raises EBITDA and lowers year one profit.","Capitalisation raises assets and debt together, lifting leverage and lowering ROA.","The adjustment does not change cash, only its classification and timing.","Pensions: the net liability is read as debt.","Share-based pay is added back to EBITDA.","Recurring items are treated as operating.","Value on a common basis after adjustment, never before."]},
-{"type":"table","title":"The example figures","head":["Item","Value"],"rows":[
-["Present value of rentals","399,270"],
-["Annual depreciation","80,000"],
-["Year one interest","32,000"],
-["Total expense","112,000"],
-["EBITDA effect","+100,000"],
-["Assets and debt effect","+400,000"]]}]}],
-"ar":{"title":"تكامل تقنيات تحليل القوائم المالية","sub":"المستوى الثاني · تحليل القوائم المالية — مسار التحليل من فهم النشاط إلى التقييم، وأثر تعديلات الإيجار والمعاشات والأسهم والبنود المتكررة على النسب.",
-"tree":[{"t":"المسار","kids":["فهم النشاط","السياسات","التعديل","النسب","التنبؤ","التقييم"]},
-{"t":"التعديلات","kids":["الإيجار","المعاش","الأسهم","البنود المتكررة"]},
-{"t":"الأثر","kids":["EBITDA","الرفع","ROA","المقارنة"]}],
-"mcq":[
-{"q":"الترتيب الصحيح للتحليل المتكامل:","opts":["تقييم ثم تعديل ثم نسب","تعديل ثم نسب ثم مقارنة ثم تقييم","نسب ثم تعديل","مقارنة ثم تعديل"],"a":1,"why":"التعديل يسبق الحساب."},
-{"q":"رسملة إيجار تشغيلي تؤدي إلى:","opts":["رفع EBITDA وخفض الربح في السنة الأولى","خفض EBITDA","عدم تغيير الأصول","خفض الدين"],"a":0,"why":"الإيجار يخرج من التشغيلي والتحميل يصبح أماميًا."},
-{"q":"قيمة حالية ٤٠٠٬٠٠٠ على ٥ سنوات. الإهلاك السنوي:","opts":["١٠٠٬٠٠٠","٨٠٬٠٠٠","٣٢٬٠٠٠","٤٠٠٬٠٠٠"],"a":1,"why":"٤٠٠٬٠٠٠ ÷ ٥ = ٨٠٬٠٠٠."},
-{"q":"فائدة السنة الأولى بمعدل ٨٪ على ٤٠٠٬٠٠٠:","opts":["٨٬٠٠٠","٣٢٬٠٠٠","٤٠٬٠٠٠","٨٠٬٠٠٠"],"a":1,"why":"٤٠٠٬٠٠٠ × ٨٪ = ٣٢٬٠٠٠."},
-{"q":"الرسملة ترفع الأصول والدين معًا فـ:","opts":["ينخفض الرفع","يرتفع الرفع","لا تغيير","ينخفض ROA ويرتفع الرفع"],"a":3,"why":"زيادة الأصول مع زيادة الدين وعبء الإهلاك."},
-{"q":"صافي التزام المعاش في التحليل:","opts":["حقوق ملكية","يُقرأ دينًا","أصل متداول","لا يُقرأ"],"a":1,"why":"التزام طويل الأجل."},
-{"q":"تعويض الأسهم في EBITDA:","opts":["يُخصم","يُضاف مرة أخرى","يُهمل","يُضاعف"],"a":1,"why":"مصروف غير نقدي."},
-{"q":"التقييم يكون:","opts":["قبل التعديل","على أساس موحد بعد التعديل","بلا نسب","بالمضاعفات فقط"],"a":1,"why":"لضمان قابلية المقارنة."}]},
-"en":{"title":"Integration of financial statement analysis techniques","sub":"Level II · Financial statement analysis — the path from understanding the activity to valuation, and the effect of lease, pension, share-based and recurring-item adjustments on the ratios.",
-"tree":[{"t":"The path","kids":["Activity","Policies","Adjustment","Ratios","Forecast","Valuation"]},
-{"t":"Adjustments","kids":["Leases","Pensions","Shares","Recurring items"]},
-{"t":"Effects","kids":["EBITDA","Leverage","ROA","Comparison"]}],
-"mcq":[
-{"q":"The correct order for integrated analysis is:","opts":["Value, then adjust, then ratios","Adjust, then ratios, then compare, then value","Ratios then adjustment","Compare then adjust"],"a":1,"why":"Adjustment precedes computation."},
-{"q":"Capitalising an operating lease leads to:","opts":["Higher EBITDA and lower year one profit","Lower EBITDA","No change in assets","Lower debt"],"a":0,"why":"Rent leaves operating expenses and the charge is front-loaded."},
-{"q":"A present value of 400,000 over five years. Annual depreciation is:","opts":["100,000","80,000","32,000","400,000"],"a":1,"why":"400,000 / 5 = 80,000."},
-{"q":"Year one interest at 8% on 400,000 is:","opts":["8,000","32,000","40,000","80,000"],"a":1,"why":"400,000 x 8% = 32,000."},
-{"q":"Capitalisation raises assets and debt together, so:","opts":["Leverage falls","Leverage rises","No change","ROA falls and leverage rises"],"a":3,"why":"Higher assets with higher debt and a depreciation charge."},
-{"q":"The net pension liability in analysis is:","opts":["Equity","Read as debt","A current asset","Not read"],"a":1,"why":"A long-term obligation."},
-{"q":"Share-based pay in EBITDA is:","opts":["Deducted","Added back","Ignored","Doubled"],"a":1,"why":"A non-cash expense."},
-{"q":"Valuation is performed:","opts":["Before adjustment","On a common basis after adjustment","Without ratios","On multiples only"],"a":1,"why":"To keep comparison valid."}]}}
+{
+ "slug": "cf2-15",
+ "crumb_ar": "المستوى الثاني · تحليل القوائم المالية",
+ "crumb_en": "Level II · Financial statement analysis",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "خطوات التكامل",
+   "The steps"
+  ],
+  [
+   "تعديل الإيجار",
+   "Lease adjustment"
+  ],
+  [
+   "أثر النسب",
+   "Ratio effects"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التكامل هو أن تستخدم كل الأدوات على شركة واحدة حتى تصل إلى قرار: تفهم النشاط، تقرأ السياسات، تعدّل البنود التي تشوه المقارنة، تعيد حساب النسب، تتنبأ، ثم تُقيّم. والخطأ الشائع أن تُحسب النسب بلا تعديل ثم تُبنى عليها توصية."
+    },
+    {
+     "type": "p",
+     "t": "والتعديلات الأكثر شيوعًا أربعة: الإيجار التشغيلي (رسملته)، والتزامات المعاشات، والتعويض بالأسهم، والبنود غير المتكررة المتكررة. كل واحد منها يغيّر الربح أو الأصول أو الاثنين، ومن ثم يغيّر النسب والتقييم."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الترتيب: عدّل أولًا، ثم احسب النسب، ثم قارن. المقارنة على أرقام غير معدلة تفضّل شركة على أخرى بسبب اختلاف شكل التمويل لا بسبب الأداء."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Integration means using every tool on one company until a decision emerges: understand the activity, read the policies, adjust the items that distort comparison, recompute the ratios, forecast, then value. The common error is computing ratios with no adjustment and building a recommendation on them."
+    },
+    {
+     "type": "p",
+     "t": "Four adjustments dominate: operating leases (capitalising them), pension obligations, share-based pay, and recurring non-recurring items. Each changes profit or assets or both, and therefore changes the ratios and the valuation."
+    },
+    {
+     "type": "note",
+     "t": "The order: adjust first, then compute the ratios, then compare. Comparing unadjusted figures favours one company over another because of financing form rather than performance."
+    }
+   ]
+  },
+  {
+   "h_ar": "خطوات التكامل",
+   "h_en": "The steps",
+   "ar": [
+    {
+     "type": "table",
+     "title": "من النشاط إلى القرار",
+     "head": [
+      "الخطوة",
+      "ما تفعله",
+      "المخرج"
+     ],
+     "rows": [
+      [
+       "١ فهم النشاط",
+       "مصادر الإيراد والمخاطر ورأس المال المطلوب",
+       "خريطة المخاطر"
+      ],
+      [
+       "٢ قراءة السياسات",
+       "الاعتراف والقياس والتقديرات وتغيراتها",
+       "قائمة التعديلات"
+      ],
+      [
+       "٣ التعديل",
+       "إيجار، معاش، أسهم، بنود متكررة",
+       "قوائم معدلة"
+      ],
+      [
+       "٤ النسب",
+       "ربحية ورفع وسيولة ودوران على الأرقام المعدلة",
+       "مقارنة عادلة"
+      ],
+      [
+       "٥ التنبؤ",
+       "افتراضات مبنية على التعديلات",
+       "تدفقات متوقعة"
+      ],
+      [
+       "٦ التقييم",
+       "خصم التدفقات أو مضاعفات على أساس موحد",
+       "قيمة وتوصية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وكل خطوة تعتمد على سابقتها: تعديل خاطئ في الخطوة الثالثة يفسد النسب والتنبؤ والتقييم. ولهذا يُسأل في الامتحان عن أثر التعديل على رقم محدد، لا عن التعديل في ذاته."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "From activity to decision",
+     "head": [
+      "Step",
+      "What you do",
+      "The output"
+     ],
+     "rows": [
+      [
+       "1 Understand the activity",
+       "Revenue sources, risks and capital required",
+       "A risk map"
+      ],
+      [
+       "2 Read the policies",
+       "Recognition, measurement, estimates and their changes",
+       "A list of adjustments"
+      ],
+      [
+       "3 Adjust",
+       "Leases, pensions, shares, recurring items",
+       "Adjusted statements"
+      ],
+      [
+       "4 Ratios",
+       "Profitability, leverage, liquidity and turnover on the adjusted figures",
+       "A fair comparison"
+      ],
+      [
+       "5 Forecast",
+       "Assumptions built on the adjustments",
+       "Expected cash flows"
+      ],
+      [
+       "6 Value",
+       "Discounted cash flows or multiples on a common basis",
+       "A value and a recommendation"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Each step rests on the one before: a wrong adjustment in step three ruins the ratios, the forecast and the valuation. The exam therefore asks for the effect of an adjustment on a specific figure, not for the adjustment itself."
+    }
+   ]
+  },
+  {
+   "h_ar": "تعديل الإيجار: المثال المرجعي",
+   "h_en": "The lease adjustment: the reference case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة تستأجر أصولًا بإيجار تشغيلي سنوي ١٠٠٬٠٠٠ لمدة خمس سنوات، ومعدل الاقتراض ٨٪. الرسملة تعني الاعتراف بأصل والتزام بالقيمة الحالية للإيجارات."
+    },
+    {
+     "type": "calc",
+     "title": "الرسملة",
+     "lines": [
+      [
+       "القيمة الحالية لخمس دفعات ١٠٠٬٠٠٠ بمعدل ٨٪",
+       "٣٩٩٬٢٧٠ ≈ ٤٠٠٬٠٠٠"
+      ],
+      [
+       "أصل حق استخدام والتزام",
+       "٤٠٠٬٠٠٠ لكل منهما"
+      ],
+      [
+       "الإهلاك على ٥ سنوات = ٤٠٠٬٠٠٠ ÷ ٥",
+       "٨٠٬٠٠٠"
+      ],
+      [
+       "الفائدة السنة الأولى = ٤٠٠٬٠٠٠ × ٨٪",
+       "٣٢٬٠٠٠"
+      ],
+      [
+       "المصروف الكلي = ٨٠٬٠٠٠ + ٣٢٬٠٠٠",
+       "١١٢٬٠٠٠"
+      ],
+      [
+       "مقابل الإيجار السابق",
+       "١٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الأثر: الربح ينخفض بـ١٢٬٠٠٠ في السنة الأولى (لأن التحميل أمامي)، وEBITDA يرتفع بـ١٠٠٬٠٠٠ (لأن الإيجار لم يبق مصروف تشغيل)، والأصول والالتزامات تزيد ٤٠٠٬٠٠٠ فيرتفع الرفع. ومن هنا: شركتان بنفس الأداء تبدوان مختلفتين قبل التعديل."
+    },
+    {
+     "type": "calc",
+     "title": "أثر النسب",
+     "lines": [
+      [
+       "EBITDA",
+       "+١٠٠٬٠٠٠"
+      ],
+      [
+       "الربح التشغيلي",
+       "−١٢٬٠٠٠ صافيًا بعد الإهلاك والفائدة"
+      ],
+      [
+       "إجمالي الأصول",
+       "+٤٠٠٬٠٠٠"
+      ],
+      [
+       "الدين",
+       "+٤٠٠٬٠٠٠"
+      ],
+      [
+       "الدين ÷ حقوق الملكية",
+       "يرتفع"
+      ],
+      [
+       "ROA",
+       "ينخفض"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company leases assets under an operating lease of 100,000 a year for five years, with a borrowing rate of 8%. Capitalising means recognising an asset and a liability at the present value of the rentals."
+    },
+    {
+     "type": "calc",
+     "title": "Capitalisation",
+     "lines": [
+      [
+       "Present value of five payments of 100,000 at 8%",
+       "399,270, about 400,000"
+      ],
+      [
+       "Right-of-use asset and liability",
+       "400,000 each"
+      ],
+      [
+       "Depreciation over five years = 400,000 / 5",
+       "80,000"
+      ],
+      [
+       "Year one interest = 400,000 x 8%",
+       "32,000"
+      ],
+      [
+       "Total expense = 80,000 + 32,000",
+       "112,000"
+      ],
+      [
+       "Against the previous rent",
+       "100,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The effect: profit falls by 12,000 in year one because the charge is front-loaded, EBITDA rises by 100,000 because rent is no longer an operating expense, and assets and liabilities rise by 400,000, lifting leverage. Two companies with identical performance therefore look different before adjustment."
+    },
+    {
+     "type": "calc",
+     "title": "Ratio effects",
+     "lines": [
+      [
+       "EBITDA",
+       "+100,000"
+      ],
+      [
+       "Operating profit",
+       "-12,000 net after depreciation and interest"
+      ],
+      [
+       "Total assets",
+       "+400,000"
+      ],
+      [
+       "Debt",
+       "+400,000"
+      ],
+      [
+       "Debt to equity",
+       "rises"
+      ],
+      [
+       "ROA",
+       "falls"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الترتيب: تعديل ثم نسب ثم مقارنة ثم تقييم.",
+      "الإيجار التشغيلي المرسمل يرفع EBITDA ويخفض الربح في السنة الأولى.",
+      "الرسملة ترفع الأصول والدين معًا فيرتفع الرفع وينخفض ROA.",
+      "التعديل لا يغيّر النقد، بل يعيد تصنيفه وتوقيته.",
+      "المعاشات: صافي الالتزام يُقرأ دينًا.",
+      "تعويض الأسهم يُضاف إلى EBITDA.",
+      "البنود المتكررة تُحوّل إلى تشغيلية.",
+      "التقييم على أساس موحد بعد التعديل، لا قبله."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "البند",
+      "القيمة"
+     ],
+     "rows": [
+      [
+       "القيمة الحالية للإيجارات",
+       "٣٩٩٬٢٧٠"
+      ],
+      [
+       "الإهلاك السنوي",
+       "٨٠٬٠٠٠"
+      ],
+      [
+       "الفائدة السنة الأولى",
+       "٣٢٬٠٠٠"
+      ],
+      [
+       "المصروف الكلي",
+       "١١٢٬٠٠٠"
+      ],
+      [
+       "أثر EBITDA",
+       "+١٠٠٬٠٠٠"
+      ],
+      [
+       "أثر الأصول والدين",
+       "+٤٠٠٬٠٠٠"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Order: adjust, then ratios, then comparison, then valuation.",
+      "Capitalising an operating lease raises EBITDA and lowers year one profit.",
+      "Capitalisation raises assets and debt together, lifting leverage and lowering ROA.",
+      "The adjustment does not change cash, only its classification and timing.",
+      "Pensions: the net liability is read as debt.",
+      "Share-based pay is added back to EBITDA.",
+      "Recurring items are treated as operating.",
+      "Value on a common basis after adjustment, never before."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Item",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Present value of rentals",
+       "399,270"
+      ],
+      [
+       "Annual depreciation",
+       "80,000"
+      ],
+      [
+       "Year one interest",
+       "32,000"
+      ],
+      [
+       "Total expense",
+       "112,000"
+      ],
+      [
+       "EBITDA effect",
+       "+100,000"
+      ],
+      [
+       "Assets and debt effect",
+       "+400,000"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الرسملة",
+     "lines": [
+      [
+       "القيمة الحالية لخمس دفعات ١٠٠٬٠٠٠ بمعدل ٨٪",
+       "٣٩٩٬٢٧٠ ≈ ٤٠٠٬٠٠٠"
+      ],
+      [
+       "أصل حق استخدام والتزام",
+       "٤٠٠٬٠٠٠ لكل منهما"
+      ],
+      [
+       "الإهلاك على ٥ سنوات = ٤٠٠٬٠٠٠ ÷ ٥",
+       "٨٠٬٠٠٠"
+      ],
+      [
+       "الفائدة السنة الأولى = ٤٠٠٬٠٠٠ × ٨٪",
+       "٣٢٬٠٠٠"
+      ],
+      [
+       "المصروف الكلي = ٨٠٬٠٠٠ + ٣٢٬٠٠٠",
+       "١١٢٬٠٠٠"
+      ],
+      [
+       "مقابل الإيجار السابق",
+       "١٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أثر النسب",
+     "lines": [
+      [
+       "EBITDA",
+       "+١٠٠٬٠٠٠"
+      ],
+      [
+       "الربح التشغيلي",
+       "−١٢٬٠٠٠ صافيًا بعد الإهلاك والفائدة"
+      ],
+      [
+       "إجمالي الأصول",
+       "+٤٠٠٬٠٠٠"
+      ],
+      [
+       "الدين",
+       "+٤٠٠٬٠٠٠"
+      ],
+      [
+       "الدين ÷ حقوق الملكية",
+       "يرتفع"
+      ],
+      [
+       "ROA",
+       "ينخفض"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Capitalisation",
+     "lines": [
+      [
+       "Present value of five payments of 100,000 at 8%",
+       "399,270, about 400,000"
+      ],
+      [
+       "Right-of-use asset and liability",
+       "400,000 each"
+      ],
+      [
+       "Depreciation over five years = 400,000 / 5",
+       "80,000"
+      ],
+      [
+       "Year one interest = 400,000 x 8%",
+       "32,000"
+      ],
+      [
+       "Total expense = 80,000 + 32,000",
+       "112,000"
+      ],
+      [
+       "Against the previous rent",
+       "100,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Ratio effects",
+     "lines": [
+      [
+       "EBITDA",
+       "+100,000"
+      ],
+      [
+       "Operating profit",
+       "-12,000 net after depreciation and interest"
+      ],
+      [
+       "Total assets",
+       "+400,000"
+      ],
+      [
+       "Debt",
+       "+400,000"
+      ],
+      [
+       "Debt to equity",
+       "rises"
+      ],
+      [
+       "ROA",
+       "falls"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: التكامل هو أن تستخدم كل الأدوات على شركة واحدة حتى تصل إلى قرار: تفهم النشاط، تقرأ السياسات، تعدّل البنود التي تشوه المقارنة،…",
+      "خطوات التكامل: وكل خطوة تعتمد على سابقتها: تعديل خاطئ في الخطوة الثالثة يفسد النسب والتنبؤ والتقييم.",
+      "قاعدة الترتيب: عدّل أولًا، ثم احسب النسب، ثم قارن.",
+      "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Integration means using every tool on one company until a decision emerges: understand the activity, read the policies, adjust…",
+      "The steps: Each step rests on the one before: a wrong adjustment in step three ruins the ratios, the forecast and the…",
+      "The order: adjust first, then compute the ratios, then compare.",
+      "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تكامل تقنيات تحليل القوائم المالية",
+  "sub": "المستوى الثاني · تحليل القوائم المالية — مسار التحليل من فهم النشاط إلى التقييم، وأثر تعديلات الإيجار والمعاشات والأسهم والبنود المتكررة على النسب.",
+  "tree": [
+   {
+    "t": "المسار",
+    "kids": [
+     "فهم النشاط",
+     "السياسات",
+     "التعديل",
+     "النسب",
+     "التنبؤ",
+     "التقييم"
+    ]
+   },
+   {
+    "t": "التعديلات",
+    "kids": [
+     "الإيجار",
+     "المعاش",
+     "الأسهم",
+     "البنود المتكررة"
+    ]
+   },
+   {
+    "t": "الأثر",
+    "kids": [
+     "EBITDA",
+     "الرفع",
+     "ROA",
+     "المقارنة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الترتيب الصحيح للتحليل المتكامل:",
+    "opts": [
+     "تقييم ثم تعديل ثم نسب",
+     "تعديل ثم نسب ثم مقارنة ثم تقييم",
+     "نسب ثم تعديل",
+     "مقارنة ثم تعديل"
+    ],
+    "a": 1,
+    "why": "التعديل يسبق الحساب."
+   },
+   {
+    "q": "رسملة إيجار تشغيلي تؤدي إلى:",
+    "opts": [
+     "رفع EBITDA وخفض الربح في السنة الأولى",
+     "خفض EBITDA",
+     "عدم تغيير الأصول",
+     "خفض الدين"
+    ],
+    "a": 0,
+    "why": "الإيجار يخرج من التشغيلي والتحميل يصبح أماميًا."
+   },
+   {
+    "q": "قيمة حالية ٤٠٠٬٠٠٠ على ٥ سنوات. الإهلاك السنوي:",
+    "opts": [
+     "١٠٠٬٠٠٠",
+     "٨٠٬٠٠٠",
+     "٣٢٬٠٠٠",
+     "٤٠٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "٤٠٠٬٠٠٠ ÷ ٥ = ٨٠٬٠٠٠."
+   },
+   {
+    "q": "فائدة السنة الأولى بمعدل ٨٪ على ٤٠٠٬٠٠٠:",
+    "opts": [
+     "٨٬٠٠٠",
+     "٣٢٬٠٠٠",
+     "٤٠٬٠٠٠",
+     "٨٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "٤٠٠٬٠٠٠ × ٨٪ = ٣٢٬٠٠٠."
+   },
+   {
+    "q": "الرسملة ترفع الأصول والدين معًا فـ:",
+    "opts": [
+     "ينخفض الرفع",
+     "يرتفع الرفع",
+     "لا تغيير",
+     "ينخفض ROA ويرتفع الرفع"
+    ],
+    "a": 3,
+    "why": "زيادة الأصول مع زيادة الدين وعبء الإهلاك."
+   },
+   {
+    "q": "صافي التزام المعاش في التحليل:",
+    "opts": [
+     "حقوق ملكية",
+     "يُقرأ دينًا",
+     "أصل متداول",
+     "لا يُقرأ"
+    ],
+    "a": 1,
+    "why": "التزام طويل الأجل."
+   },
+   {
+    "q": "تعويض الأسهم في EBITDA:",
+    "opts": [
+     "يُخصم",
+     "يُضاف مرة أخرى",
+     "يُهمل",
+     "يُضاعف"
+    ],
+    "a": 1,
+    "why": "مصروف غير نقدي."
+   },
+   {
+    "q": "التقييم يكون:",
+    "opts": [
+     "قبل التعديل",
+     "على أساس موحد بعد التعديل",
+     "بلا نسب",
+     "بالمضاعفات فقط"
+    ],
+    "a": 1,
+    "why": "لضمان قابلية المقارنة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Integration of financial statement analysis techniques",
+  "sub": "Level II · Financial statement analysis — the path from understanding the activity to valuation, and the effect of lease, pension, share-based and recurring-item adjustments on the ratios.",
+  "tree": [
+   {
+    "t": "The path",
+    "kids": [
+     "Activity",
+     "Policies",
+     "Adjustment",
+     "Ratios",
+     "Forecast",
+     "Valuation"
+    ]
+   },
+   {
+    "t": "Adjustments",
+    "kids": [
+     "Leases",
+     "Pensions",
+     "Shares",
+     "Recurring items"
+    ]
+   },
+   {
+    "t": "Effects",
+    "kids": [
+     "EBITDA",
+     "Leverage",
+     "ROA",
+     "Comparison"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The correct order for integrated analysis is:",
+    "opts": [
+     "Value, then adjust, then ratios",
+     "Adjust, then ratios, then compare, then value",
+     "Ratios then adjustment",
+     "Compare then adjust"
+    ],
+    "a": 1,
+    "why": "Adjustment precedes computation."
+   },
+   {
+    "q": "Capitalising an operating lease leads to:",
+    "opts": [
+     "Higher EBITDA and lower year one profit",
+     "Lower EBITDA",
+     "No change in assets",
+     "Lower debt"
+    ],
+    "a": 0,
+    "why": "Rent leaves operating expenses and the charge is front-loaded."
+   },
+   {
+    "q": "A present value of 400,000 over five years. Annual depreciation is:",
+    "opts": [
+     "100,000",
+     "80,000",
+     "32,000",
+     "400,000"
+    ],
+    "a": 1,
+    "why": "400,000 / 5 = 80,000."
+   },
+   {
+    "q": "Year one interest at 8% on 400,000 is:",
+    "opts": [
+     "8,000",
+     "32,000",
+     "40,000",
+     "80,000"
+    ],
+    "a": 1,
+    "why": "400,000 x 8% = 32,000."
+   },
+   {
+    "q": "Capitalisation raises assets and debt together, so:",
+    "opts": [
+     "Leverage falls",
+     "Leverage rises",
+     "No change",
+     "ROA falls and leverage rises"
+    ],
+    "a": 3,
+    "why": "Higher assets with higher debt and a depreciation charge."
+   },
+   {
+    "q": "The net pension liability in analysis is:",
+    "opts": [
+     "Equity",
+     "Read as debt",
+     "A current asset",
+     "Not read"
+    ],
+    "a": 1,
+    "why": "A long-term obligation."
+   },
+   {
+    "q": "Share-based pay in EBITDA is:",
+    "opts": [
+     "Deducted",
+     "Added back",
+     "Ignored",
+     "Doubled"
+    ],
+    "a": 1,
+    "why": "A non-cash expense."
+   },
+   {
+    "q": "Valuation is performed:",
+    "opts": [
+     "Before adjustment",
+     "On a common basis after adjustment",
+     "Without ratios",
+     "On multiples only"
+    ],
+    "a": 1,
+    "why": "To keep comparison valid."
+   }
+  ]
+ }
+}

@@ -276,6 +276,101 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الاستحقاق",
+     "lines": [
+      [
+       "call: الربح = max(0، السعر − التنفيذ) − العلاوة",
+       "مشتري"
+      ],
+      [
+       "put: الربح = max(0، التنفيذ − السعر) − العلاوة",
+       "مشتري"
+      ],
+      [
+       "مثال call: تنفيذ ٥٠، سعر ٦٠، علاوة ٤ ⇒ ٦",
+       "مثال"
+      ],
+      [
+       "مثال put: تنفيذ ٥٠، سعر ٤٠، علاوة ٣ ⇒ ٧",
+       "مثال"
+      ],
+      [
+       "أقصى خسارة للمشتري = العلاوة",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "At expiry",
+     "lines": [
+      [
+       "Call profit = max(0, price - strike) - premium",
+       "Buyer"
+      ],
+      [
+       "Put profit = max(0, strike - price) - premium",
+       "Buyer"
+      ],
+      [
+       "Call example: strike 50, price 60, premium 4 gives 6",
+       "Example"
+      ],
+      [
+       "Put example: strike 50, price 40, premium 3 gives 7",
+       "Example"
+      ],
+      [
+       "Maximum loss for the buyer is the premium",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الخيار حق: خيار الشراء (call) يمنح حامله حق شراء الأصل بسعر التنفيذ، وخيار البيع (put) يمنحه حق البيع.",
+      "حالة الخيار والقيمة: وقيمة الخيار = قيمة جوهرية (الربح لو نُفذ الآن) + قيمة زمنية.",
+      "العلاوة هي سعر المخاطرة: محدودة الخسارة للمشتري، والتزام مفتوح للبائع.",
+      "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A call gives the right to buy at the strike; a put the right to sell.",
+      "Moneyness and value: Option value = intrinsic value + time value, and time value decays toward expiry.",
+      "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

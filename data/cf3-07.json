@@ -404,6 +404,154 @@
      "t": "Remember that an institution's mandate derives from its liability: the duration sets the horizon, the size sets the liquidity, and the nature sets the permitted instruments."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "العائد المطلوب",
+     "lines": [
+      [
+       "الإنفاق",
+       "٤٫٥٪"
+      ],
+      [
+       "التضخم",
+       "٢٫٥٪"
+      ],
+      [
+       "التكاليف",
+       "٠٫٥٪"
+      ],
+      [
+       "العائد المطلوب",
+       "٧٫٥٪"
+      ],
+      [
+       "مبلغ الإنفاق السنوي = ٤٫٥٪ × ٥٠٠٬٠٠٠٬٠٠٠",
+       "٢٢٬٥٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "فجوة التمويل",
+     "lines": [
+      [
+       "الأصول",
+       "٨٠٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الالتزامات",
+       "١٬٠٠٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "العجز",
+       "٢٠٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "نسبة التغطية = ٨٠٠ ÷ ١٠٠٠",
+       "٨٠٪"
+      ],
+      [
+       "القراءة",
+       "كل ١٠٠ من الالتزام يقابلها ٨٠ من الأصول"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The required return",
+     "lines": [
+      [
+       "Spending",
+       "4.5%"
+      ],
+      [
+       "Inflation",
+       "2.5%"
+      ],
+      [
+       "Costs",
+       "0.5%"
+      ],
+      [
+       "Required return",
+       "7.5%"
+      ],
+      [
+       "Annual spending = 4.5% x 500,000,000",
+       "22,500,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The funding gap",
+     "lines": [
+      [
+       "Assets",
+       "800,000,000"
+      ],
+      [
+       "Liabilities",
+       "1,000,000,000"
+      ],
+      [
+       "The deficit",
+       "200,000,000"
+      ],
+      [
+       "Funding ratio = 800 / 1,000",
+       "80%"
+      ],
+      [
+       "The reading",
+       "Every 100 of liability is covered by 80 of assets"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المستثمر المؤسسي ليس شخصًا: هو صندوق معاشات أو جامعة أو شركة تأمين أو بنك.",
+      "الأدوات: العائد المطلوب في الوقف يُبنى من ثلاثة أجزاء: نسبة الإنفاق، والتضخم، والتكاليف.",
+      "أخطاء شائعة: واحفظ أن ملف المؤسسة يُشتق من التزامها: مدة الالتزام تحدد الأفق، وحجمه يحدد السيولة، وطبيعته تحدد الأدوات…",
+      "قاعدة: المؤسسة التي التزاماتها طويلة تستطيع تحمل تقلب أعلى، والمؤسسة التي التزاماتها قصيرة لا تستطيع.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: An institutional investor is not a person: it is a pension fund, a university, an insurer or a bank.",
+      "The tools: The required return of an endowment is built from three parts: the spending rate, inflation and costs.",
+      "Common mistakes: Remember that an institution's mandate derives from its liability: the duration sets the horizon, the size…",
+      "The rule: an institution with long dated liabilities can bear higher volatility, and one with short liabilities cannot.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -746,6 +746,226 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "البناء",
+     "lines": [
+      [
+       "قيمة الأصول الإجمالية = صافي الدخل التشغيلي المتوقع ÷ معدل الرسملة",
+       "—"
+      ],
+      [
+       "+ النقد والأصول الأخرى",
+       "—"
+      ],
+      [
+       "− الدين",
+       "—"
+      ],
+      [
+       "= صافي قيمة الأصول",
+       "NAV"
+      ],
+      [
+       "÷ عدد الأسهم",
+       "NAVPS"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال سريع",
+     "lines": [
+      [
+       "صافي دخل متوقع ١٢ مليونًا ÷ ٦٪",
+       "٢٠٠ مليون قيمة أصول"
+      ],
+      [
+       "+ نقد ٥ ملايين − دين ٨٠ مليونًا",
+       "١٢٥ مليون صافي أصول"
+      ],
+      [
+       "÷ ١٠ ملايين سهم",
+       "١٢٫٥٠ للسهم"
+      ],
+      [
+       "لو كان السعر ١١",
+       "خصم ١٢٪ عن القيمة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "التعريفان",
+     "lines": [
+      [
+       "FFO = صافي الربح + الاستهلاك والإطفاء − أرباح بيع الأصول",
+       "+ البنود غير المتكررة بحسب التعريف"
+      ],
+      [
+       "AFFO = FFO − capex المتكرر − تعديل الإيجار بالقسط الثابت − مصاريف غير نقدية أخرى",
+       "التدفق القابل للتوزيع"
+      ],
+      [
+       "FFO للسهم = FFO ÷ عدد الأسهم",
+       "—"
+      ],
+      [
+       "مضاعف السعر إلى FFO = سعر السهم ÷ FFO للسهم",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "خصم التدفقات بمعدل نمو ثابت",
+     "lines": [
+      [
+       "القيمة للسهم = AFFO للسهم × (١ + g) ÷ (r − g)",
+       "—"
+      ],
+      [
+       "AFFO ٠٫٨٥ وg ٣٪ وr ٨٪",
+       "٠٫٨٥ × ١٫٠٣ ÷ ٠٫٠٥ = ١٧٫٥١"
+      ],
+      [
+       "لو ارتفع r إلى ٩٪",
+       "١٧٫٥١ × ٠٫٠٥ ÷ ٠٫٠٦ = ١٤٫٥٩"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The build",
+     "lines": [
+      [
+       "Gross asset value = forecast cash NOI / the cap rate",
+       "-"
+      ],
+      [
+       "Plus cash and other assets",
+       "-"
+      ],
+      [
+       "Less debt",
+       "-"
+      ],
+      [
+       "Equals net asset value",
+       "NAV"
+      ],
+      [
+       "Divided by shares outstanding",
+       "NAVPS"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "A quick example",
+     "lines": [
+      [
+       "A forecast NOI of 12 million / 6%",
+       "200 million of asset value"
+      ],
+      [
+       "Plus 5 million cash, less 80 million debt",
+       "125 million of net assets"
+      ],
+      [
+       "Divided by 10 million shares",
+       "12.50 per share"
+      ],
+      [
+       "A price of 11",
+       "a 12% discount to value"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The two definitions",
+     "lines": [
+      [
+       "FFO = net income + depreciation and amortisation - gains on asset sales",
+       "plus non-recurring items per the definition"
+      ],
+      [
+       "AFFO = FFO - recurring capex - the straight-line rent adjustment - other non-cash items",
+       "the distributable flow"
+      ],
+      [
+       "FFO per share = FFO / shares",
+       "-"
+      ],
+      [
+       "The price to FFO multiple = the share price / FFO per share",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "A constant-growth flow model",
+     "lines": [
+      [
+       "Value per share = AFFO per share x (1 + g) / (r - g)",
+       "-"
+      ],
+      [
+       "AFFO of 0.85, g of 3% and r of 8%",
+       "0.85 x 1.03 / 0.05 = 17.51"
+      ],
+      [
+       "If r rises to 9%",
+       "17.51 x 0.05 / 0.06 = 14.59"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الاستثمار العقاري عبر أوراق مالية متداولة يعني شراء حصة في محفظة عقارات من خلال سهم يُتداول يوميًا.",
+      "صافي قيمة الأصول: ولهذا تُقيَّم الصناديق العقارية بمقارنة السعر بـNAVPS: سعر أقل من القيمة بخصم يعني فرصة أو قلقًا من الإدارة…",
+      "التدفق التشغيلي: FFO وAFFO: السبب في استخدام FFO أن الاستهلاك المحاسبي للعقار لا يعبّر عن تدهور اقتصادي حقيقي: المبنى غالبًا يحافظ على…",
+      "طرق التقييم: ولا توجد طريقة واحدة صحيحة: NAVPS يجيب عن سؤال قيمة الأصول، والمضاعف يجيب عن سؤال السعر النسبي، وخصم التدفقات…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Investing in real estate through publicly traded securities means buying a share in a property portfolio through a stock that…",
+      "Net asset value: That is why property funds are assessed by comparing price with NAVPS: a price below value means an…",
+      "FFO and AFFO: FFO exists because accounting depreciation of property does not express real economic decay: a building…",
+      "Valuation approaches: No single method is right: NAVPS answers what the assets are worth, a multiple answers how the price…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

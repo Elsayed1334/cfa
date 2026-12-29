@@ -440,6 +440,70 @@
      "t": "These are exam staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "خمسة أجزاء: الولاء، العدالة، الملاءمة، عرض الأداء، السرية.",
+      "الإفصاح المتزامن هو الاختبار العملي للعدالة: هل عرف الجميع في اللحظة نفسها؟",
+      "الاستعداد للمخاطرة ≠ القدرة عليها. هذه أكثر نقطة تُخطئ فيها الإجابات.",
+      "السرية تُرفع بأربعة أبواب: الإذن، القانون، الدفاع، ومنع الجريمة.",
+      "هذه أخطاء تُسأل حرفيًا. راجعها قبل الامتحان."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Five parts, client interest first.",
+      "Simultaneous disclosure is the practical test.",
+      "Willingness to take risk is not capacity to bear it.",
+      "Confidentiality lifts for consent, law, self-defence or preventing a crime.",
+      "These are exam staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المعيار الثالث «الواجبات تجاه العملاء» يحكم العلاقة التي يقوم عليها العمل: من تخدم؟",
+      "الولاء والعناية والعدالة: يجب أن يضع العضو مصلحة العميل أولًا، وأن يتصرف بعناية الشخص الحكيم، وأن يعامل كل العملاء بعدل: الإفصاح عن…",
+      "الملاءمة: التوصية يجب أن تناسب أهداف العميل وقيوده وقدرته على تحمل المخاطر.",
+      "عرض الأداء والسرية: عرض الأداء يجب أن يكون عادلًا ودقيقًا وكاملًا: بلا انتقاء للفترات الرابحة، ومع ذكر الرسوم والمخاطر، ومع توضيح…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Standard III governs the client relationship: loyalty, fair dealing, suitability, performance presentation and confidentiality,…",
+      "Loyalty, prudence, care and fair dealing: Put the client interest first, act with the care of a prudent person, and deal fairly: disclose…",
+      "Suitability: A recommendation must suit the client objectives, constraints and risk capacity, based on documented and…",
+      "Performance presentation and confidentiality: Performance presentation must be fair, accurate and complete, with fees, risk and the distinction between…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

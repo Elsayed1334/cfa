@@ -756,6 +756,94 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قائمة تحقق قبل التوصية",
+     "lines": [
+      [
+       "هل أعرف أهداف العميل وأفقه؟",
+       "إن لا فلا توصية"
+      ],
+      [
+       "هل أعرف قدرته على تحمل الخسارة؟",
+       "—"
+      ],
+      [
+       "هل المنتج مفهوم له؟",
+       "—"
+      ],
+      [
+       "هل يوجد تضارب يجب الإفصاح عنه؟",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "A checklist before recommending",
+     "lines": [
+      [
+       "Do I know the client's objectives and horizon?",
+       "if not, no recommendation"
+      ],
+      [
+       "Do I know the capacity to bear loss?",
+       "-"
+      ],
+      [
+       "Is the product understandable to them?",
+       "-"
+      ],
+      [
+       "Is there a conflict to disclose?",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المعيار الثالث يضع العميل في مركز العلاقة: المحلل والمحفظة يعملان لمصلحة العميل لا لمصلحتهما ولا لمصلحة صاحب العمل عند التعارض.",
+      "الولاء والعناية: والولاء يشمل ما لا يظهر في الفاتورة: ترتيب التنفيذ، وجودة البحث، واختيار الوسيط، والتصويت على قرارات الشركات.",
+      "العدالة والملاءمة: والملاءمة ليست تصنيفًا للمنتج بل مطابقة بين منتج وشخص: نفس المنتج ملائم لعميل وغير ملائم لآخر.",
+      "عرض الأداء والسرية: والسرية لا تنتهي بانتهاء العلاقة: تستمر بعد إغلاق الحساب وبعد ترك الوظيفة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Standard III puts the client at the centre of the relationship: the analyst and the portfolio manager work for the client's…",
+      "Loyalty and care: Loyalty covers what does not appear on an invoice: the order of execution, the quality of research, the…",
+      "Fair dealing and suitability: Suitability is not a product classification but a match between a product and a person: the same product…",
+      "Performance and confidentiality: Confidentiality does not end with the relationship: it continues after an account closes and after leaving a…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

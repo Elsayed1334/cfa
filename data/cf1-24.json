@@ -534,6 +534,230 @@
    ]
   },
   {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الخطأ المعياري",
+     "lines": [
+      [
+       "الخطأ المعياري للمتوسط = الانحراف المعياري للعينة ÷ الجذر التربيعي لحجمها",
+       "المعادلة"
+      ],
+      [
+       "انحراف ١٥٪ وعينة ٢٥ → ١٥ ÷ ٥ = ٣٪",
+       "مثال"
+      ],
+      [
+       "لو صار حجم العينة ١٠٠ → ١٥ ÷ ١٠ = ١٫٥٪",
+       "أثر الحجم"
+      ],
+      [
+       "مضاعفة الدقة تحتاج مضاعفة حجم العينة أربع مرات",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "فترة ثقة ٩٥٪",
+     "lines": [
+      [
+       "متوسط عينة ١٠٪، خطأ معياري ٣٪",
+       "بيانات"
+      ],
+      [
+       "٩٥٪: ١٠ ± (١٫٩٦ × ٣) = ١٠ ± ٥٫٨٨",
+       "حساب"
+      ],
+      [
+       "الفترة من ٤٫١٢٪ إلى ١٥٫٨٨٪",
+       "نتيجة"
+      ],
+      [
+       "٩٩٪: ١٠ ± (٢٫٥٨ × ٣) = ٢٫٢٦٪ إلى ١٧٫٧٤٪",
+       "ثقة أعلى"
+      ],
+      [
+       "كل زيادة في الثقة توسّع الفترة",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "خطوات الاختبار",
+     "lines": [
+      [
+       "١) اكتب الفرضية الصفرية والبديلة",
+       "خطوة"
+      ],
+      [
+       "٢) اختر مستوى المعنوية (٥٪ عادة)",
+       "خطوة"
+      ],
+      [
+       "٣) احسب الإحصاءة = (المتوسط − القيمة المفترضة) ÷ الخطأ المعياري",
+       "خطوة"
+      ],
+      [
+       "٤) قارن بالقيمة الحرجة أو قارن p بالمستوى",
+       "خطوة"
+      ],
+      [
+       "٥) ارفض أو لا ترفض، ثم اكتب القرار بلغة العمل",
+       "خطوة"
+      ],
+      [
+       "مثال: (١٠ − ٨) ÷ ٣ = ٠٫٦٧ مقابل ٢٫٠٦ → لا نرفض",
+       "تطبيق"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الإحصاءات",
+     "lines": [
+      [
+       "متوسط واحد: t = (المتوسط − القيمة المفترضة) ÷ الخطأ المعياري، بدرجات حرية n − 1",
+       "متوسط"
+      ],
+      [
+       "متوسطان مستقلان: t للفرق ÷ خطأ الفرق",
+       "مقارنة"
+      ],
+      [
+       "تباين: كاي تربيع = (n − 1) × تباين العينة ÷ التباين المفترض",
+       "تباين"
+      ],
+      [
+       "ارتباط: t = r × جذر(n − 2) ÷ جذر(١ − r²)",
+       "ارتباط"
+      ],
+      [
+       "مثال: r = ٠٫٥ و n = ٢٧ → t = ٠٫٥ × ٥ ÷ ٠٫٨٦٦ = ٢٫٨٩",
+       "تطبيق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Standard error",
+     "lines": [
+      [
+       "Standard error of the mean = sample standard deviation / square root of the size",
+       "Formula"
+      ],
+      [
+       "A deviation of 15% with a sample of 25 gives 15 / 5 = 3%",
+       "Example"
+      ],
+      [
+       "With a sample of 100 it becomes 15 / 10 = 1.5%",
+       "Effect of size"
+      ],
+      [
+       "Doubling precision needs four times the sample",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "A 95% confidence interval",
+     "lines": [
+      [
+       "Sample mean 10%, standard error 3%",
+       "Data"
+      ],
+      [
+       "95%: 10 +/- (1.96 x 3) = 10 +/- 5.88",
+       "Computation"
+      ],
+      [
+       "The interval runs from 4.12% to 15.88%",
+       "Result"
+      ],
+      [
+       "99%: 10 +/- (2.58 x 3) gives 2.26% to 17.74%",
+       "Higher confidence"
+      ],
+      [
+       "Every rise in confidence widens the interval",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The steps of a test",
+     "lines": [
+      [
+       "1) Write the null and the alternative",
+       "Step"
+      ],
+      [
+       "2) Choose the significance level, usually 5%",
+       "Step"
+      ],
+      [
+       "3) Compute the statistic = (mean - hypothesised value) / standard error",
+       "Step"
+      ],
+      [
+       "4) Compare with the critical value, or p with the level",
+       "Step"
+      ],
+      [
+       "5) Reject or fail to reject, then state the decision in business words",
+       "Step"
+      ],
+      [
+       "Example: (10 - 8) / 3 = 0.67 against 2.06, so we do not reject",
+       "Application"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The statistics",
+     "lines": [
+      [
+       "One mean: t = (mean - hypothesised value) / standard error, with n - 1 degrees of freedom",
+       "Mean"
+      ],
+      [
+       "Two independent means: t on the difference over the standard error of the difference",
+       "Comparison"
+      ],
+      [
+       "Variance: chi-square = (n - 1) x sample variance / hypothesised variance",
+       "Variance"
+      ],
+      [
+       "Correlation: t = r x root(n - 2) / root(1 - r squared)",
+       "Correlation"
+      ],
+      [
+       "Example: r = 0.5 with n = 27 gives t = 0.5 x 5 / 0.866 = 2.89",
+       "Application"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
    "h_ar": "ملخص وقواعد",
    "h_en": "Summary and rules",
    "ar": [

@@ -208,6 +208,92 @@
      "t": "VaR says nothing about the size of losses beyond the threshold."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "مفاهيم",
+     "lines": [
+      [
+       "الشهية = أقصى مخاطرة مقبولة",
+       "تعريف"
+      ],
+      [
+       "قيمة معرضة للخطر (VaR) = أقصى خسارة متوقعة في فترة وثقة",
+       "مقياس"
+      ],
+      [
+       "مثال: VaR ٩٥٪ يومي ٢٪ يعني تجاوز الخسارة في ٥٪ من الأيام",
+       "مثال"
+      ],
+      [
+       "التحوط يخفض المخاطرة مقابل تكلفة",
+       "مقايضة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Concepts",
+     "lines": [
+      [
+       "Appetite is the maximum acceptable risk",
+       "Definition"
+      ],
+      [
+       "VaR is the maximum expected loss over a period at a confidence level",
+       "Measure"
+      ],
+      [
+       "Example: a 95% one-day VaR of 2% is exceeded on 5% of days",
+       "Example"
+      ],
+      [
+       "Hedging lowers risk at a cost",
+       "Trade-off"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: إدارة المخاطر ليست تجنبها: هي تحديدها وقياسها وتحديد ما يُقبل وما يُتحوط منه وما يُنقل.",
+      "المخاطرة التشغيلية لا تُقاس بسعر: تُقاس بالضوابط والفقد المحتمل.",
+      "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Risk management identifies, measures and decides what to accept, hedge or transfer; risk can be a source of return.",
+      "Operational risk is managed with controls, not prices.",
+      "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

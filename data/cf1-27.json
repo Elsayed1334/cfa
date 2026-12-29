@@ -404,6 +404,230 @@
    ]
   },
   {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حساب الميل",
+     "lines": [
+      [
+       "الميل = التباين المشترك(x, y) ÷ تباين(x)",
+       "طريقة أولى"
+      ],
+      [
+       "الميل = الارتباط × (انحراف y ÷ انحراف x)",
+       "طريقة ثانية"
+      ],
+      [
+       "ارتباط ٠٫٦، انحراف السهم ٢٤٪، انحراف السوق ١٦٪",
+       "بيانات"
+      ],
+      [
+       "الميل = ٠٫٦ × (٢٤ ÷ ١٦) = ٠٫٦ × ١٫٥ = ٠٫٩",
+       "نتيجة"
+      ],
+      [
+       "تفسير: السوق يتحرك ١٪ فيتحرك السهم ٠٫٩٪",
+       "قراءة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال",
+     "lines": [
+      [
+       "R² = ٠٫٣٦ يعني أن ٣٦٪ من تقلب السهم يفسره السوق",
+       "تفسير"
+      ],
+      [
+       "والباقي ٦٤٪ خاص بالشركة (الخطأ)",
+       "تكملة"
+      ],
+      [
+       "الارتباط = جذر ٠٫٣٦ = ٠٫٦",
+       "ربط"
+      ],
+      [
+       "R² مرتفع لا يعني سببية",
+       "تحذير"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "اختبار الميل والتوقع",
+     "lines": [
+      [
+       "إحصاءة t للميل = الميل ÷ خطأه المعياري",
+       "اختبار"
+      ],
+      [
+       "في الانحدار البسيط F = t²",
+       "ربط"
+      ],
+      [
+       "توقع: الحد الثابت ٢٪، الميل ٠٫٩، السوق ١٠٪",
+       "بيانات"
+      ],
+      [
+       "التوقع = ٢ + (٠٫٩ × ١٠) = ١١٪",
+       "نتيجة"
+      ],
+      [
+       "الخطأ المعياري للتقدير يقيس تشتت البواقي حول الخط",
+       "دقة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "y = ب٠ + ب١x + الخطأ",
+       "النموذج"
+      ],
+      [
+       "ب١ = التباين المشترك ÷ تباين x = الارتباط × (ع y ÷ ع x)",
+       "الميل"
+      ],
+      [
+       "R² = مربع الارتباط = التباين المفسر ÷ التباين الكلي",
+       "جودة"
+      ],
+      [
+       "t للميل = ب١ ÷ خطأه المعياري، بدرجات حرية n − 2",
+       "اختبار"
+      ],
+      [
+       "F = t² في الانحدار البسيط",
+       "ربط"
+      ],
+      [
+       "التوقع = ب٠ + ب١ × قيمة x",
+       "توقع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Estimating the slope",
+     "lines": [
+      [
+       "Slope = covariance(x, y) / variance(x)",
+       "First route"
+      ],
+      [
+       "Slope = correlation x (deviation of y / deviation of x)",
+       "Second route"
+      ],
+      [
+       "Correlation 0.6, share deviation 24%, market deviation 16%",
+       "Data"
+      ],
+      [
+       "Slope = 0.6 x (24 / 16) = 0.6 x 1.5 = 0.9",
+       "Result"
+      ],
+      [
+       "Reading: the market moves 1% and the share moves 0.9%",
+       "Interpretation"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "An example",
+     "lines": [
+      [
+       "An R-squared of 0.36 means the market explains 36% of the share's movement",
+       "Reading"
+      ],
+      [
+       "The other 64% is company-specific, the error",
+       "The rest"
+      ],
+      [
+       "Correlation = root 0.36 = 0.6",
+       "The link"
+      ],
+      [
+       "A high R-squared does not prove causation",
+       "Caveat"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Testing the slope and predicting",
+     "lines": [
+      [
+       "t for the slope = slope / its standard error",
+       "Test"
+      ],
+      [
+       "In simple regression F = t squared",
+       "Link"
+      ],
+      [
+       "Prediction: intercept 2%, slope 0.9, market 10%",
+       "Data"
+      ],
+      [
+       "Prediction = 2 + (0.9 x 10) = 11%",
+       "Result"
+      ],
+      [
+       "The standard error of the estimate measures the residuals' spread around the line",
+       "Precision"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "y = b0 + b1 x + error",
+       "Model"
+      ],
+      [
+       "b1 = covariance / variance of x = correlation x (sd y / sd x)",
+       "Slope"
+      ],
+      [
+       "R-squared = squared correlation = explained variance / total variance",
+       "Fit"
+      ],
+      [
+       "t for the slope = b1 / its standard error, with n - 2 degrees of freedom",
+       "Test"
+      ],
+      [
+       "F = t squared in simple regression",
+       "Link"
+      ],
+      [
+       "Prediction = b0 + b1 x",
+       "Forecast"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
    "h_ar": "ملخص وقواعد",
    "h_en": "Summary and rules",
    "ar": [

@@ -404,6 +404,154 @@
      "t": "Remember that good construction is measured by three things: are the weights within policy, is the cost measured, and is the resulting risk the risk the client agreed to?"
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "فجوة التنفيذ",
+     "lines": [
+      [
+       "سعر القرار",
+       "٢٠٫٠٠"
+      ],
+      [
+       "المنفذ ٤٠٠٬٠٠٠ × ٢٠٫١٥",
+       "تكلفة ٦٠٬٠٠٠"
+      ],
+      [
+       "غير المنفذ ١٠٠٬٠٠٠ × (٢٠٫٦٠ − ٢٠٫٠٠)",
+       "تكلفة ٦٠٬٠٠٠"
+      ],
+      [
+       "إجمالي التكلفة",
+       "١٢٠٬٠٠٠"
+      ],
+      [
+       "نسبتها إلى قيمة الأمر = ١٢٠ ÷ ١٠٬٠٠٠٬٠٠٠",
+       "١٫٢٪"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "القراءة",
+     "lines": [
+      [
+       "تكلفة التنفيذ الجزئي",
+       "٠٫٦٪"
+      ],
+      [
+       "تكلفة الفرصة الفائتة",
+       "٠٫٦٪"
+      ],
+      [
+       "المجموع",
+       "١٫٢٪"
+      ],
+      [
+       "الأثر على عائد متوقع ٨٪",
+       "ينخفض إلى ٦٫٨٪ في السنة الأولى"
+      ],
+      [
+       "الإجراء",
+       "تقسيم الأمر أو تقليل الحجم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Implementation shortfall",
+     "lines": [
+      [
+       "Decision price",
+       "20.00"
+      ],
+      [
+       "Executed 400,000 x 20.15",
+       "A cost of 60,000"
+      ],
+      [
+       "Unfilled 100,000 x (20.60 - 20.00)",
+       "A cost of 60,000"
+      ],
+      [
+       "Total cost",
+       "120,000"
+      ],
+      [
+       "As a share of order value = 120 / 10,000,000",
+       "1.2%"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Reading it",
+     "lines": [
+      [
+       "Cost of partial execution",
+       "0.6%"
+      ],
+      [
+       "Opportunity cost",
+       "0.6%"
+      ],
+      [
+       "Total",
+       "1.2%"
+      ],
+      [
+       "Effect on an expected 8% return",
+       "Falls to 6.8% in the first year"
+      ],
+      [
+       "The response",
+       "Slice the order or reduce its size"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: بناء المحفظة هو الانتقال من الأوزان المستهدفة إلى مراكز فعلية: أي أوراق، وبأي حجم، وبأي سرعة، وبأي تكلفة.",
+      "الالتزامات: أشهر مقياس لتكلفة التنفيذ هو فجوة التنفيذ: الفرق بين سعر القرار وسعر التنفيذ الفعلي، وتشمل فرق السعر والتأثير…",
+      "أخطاء شائعة: واحفظ أن البناء الجيد يُقاس بثلاثة: هل الأوزان في حدود السياسة؟",
+      "قاعدة: تكلفة التنفيذ عائد سالب مؤكد مقابل عائد متوقع غير مؤكد.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Portfolio construction is the move from target weights to actual positions: which securities, in what size, at what speed and at…",
+      "The constraints: The most common measure of implementation cost is implementation shortfall: the difference between the…",
+      "Common mistakes: Remember that good construction is measured by three things: are the weights within policy, is the cost…",
+      "The rule: implementation cost is a certain negative return against an uncertain expected return.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

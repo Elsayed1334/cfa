@@ -348,6 +348,110 @@
    "en": []
   },
   {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "أثر العملة",
+     "lines": [
+      [
+       "إيراد أجنبي ١٠٠ مليون",
+       "بعملة أجنبية"
+      ],
+      [
+       "سعر الصرف قبل: ٣.٧٥",
+       "الإيراد المحلي ٣٧٥ مليون"
+      ],
+      [
+       "سعر الصرف بعد: ٣.٩٠ (+٤٪)",
+       "الإيراد المحلي ٣٩٠ مليون"
+      ],
+      [
+       "تكلفة مستوردة ٤٠٪ من التكلفة",
+       "ترتفع بنفس النسبة، فيتقلص صافي الأثر"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "القراءة",
+     "lines": [
+      [
+       "السياسة النقدية",
+       "تشديد لمكافحة التضخم"
+      ],
+      [
+       "السياسة المالية",
+       "توسع يدعم النمو"
+      ],
+      [
+       "الاتجاهان متعارضان",
+       "ضغط صاعد على الفائدة وقد ترتفع العملة"
+      ],
+      [
+       "الأثر على المحفظة",
+       "سندات طويلة الأجل أكثر عرضة، وشركات الاستهلاك تتأثر بالضغط المزدوج"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Currency effect",
+     "lines": [
+      [
+       "Foreign revenue 100 million",
+       "in foreign currency"
+      ],
+      [
+       "Rate before: 3.75",
+       "Local revenue 375 million"
+      ],
+      [
+       "Rate after: 3.90 (+4%)",
+       "Local revenue 390 million"
+      ],
+      [
+       "Imported inputs 40% of cost",
+       "Rise by the same percentage, shrinking the net benefit"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Reading",
+     "lines": [
+      [
+       "Monetary policy",
+       "Tightening to fight inflation"
+      ],
+      [
+       "Fiscal policy",
+       "Expansion supporting growth"
+      ],
+      [
+       "The two conflict",
+       "Upward pressure on rates and possibly on the currency"
+      ],
+      [
+       "Portfolio effect",
+       "Long bonds most exposed; consumer firms hit by the double squeeze"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
    "h_ar": "ملخص وقواعد",
    "h_en": "Summary and rules",
    "ar": [

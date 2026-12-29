@@ -388,6 +388,154 @@
      "t": "Remember that the terminal value is not an appendix but the larger part. Whoever types it without a test builds 60% of the valuation on a number they never thought about."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "القيمة النهائية",
+     "lines": [
+      [
+       "تدفق السنة السادسة = ١٬٠٠٠٬٠٠٠ × ١٫٠٢٥",
+       "١٬٠٢٥٬٠٠٠"
+      ],
+      [
+       "المقام = ١١٫٨٧٪ − ٢٫٥٪",
+       "٩٫٣٧٪"
+      ],
+      [
+       "القيمة النهائية = ١٬٠٢٥٬٠٠٠ ÷ ٠٫٠٩٣٧",
+       "١٠٬٩٣٩٬١٦٨"
+      ],
+      [
+       "مضاعف ضمني على تدفق السنة الخامسة",
+       "١٠٫٩ مرة"
+      ],
+      [
+       "الاختبار",
+       "هل المضاعف معقول لقطاع الشركة؟"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الخصم",
+     "lines": [
+      [
+       "معامل ٥ سنوات = ١ ÷ ١٫١١٨٧^٥",
+       "٠٫٥٧٠٧"
+      ],
+      [
+       "القيمة الحالية للقيمة النهائية",
+       "٦٬٢٤٣٬٠٠٠ تقريبًا"
+      ],
+      [
+       "+ التدفقات من سنة ١ إلى ٥ (مفترضة ٤٬٠٠٠٬٠٠٠)",
+       "٤٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "قيمة المنشأة",
+       "١٠٬٢٤٣٬٠٠٠"
+      ],
+      [
+       "− الدين ٣٬٠٠٠٬٠٠٠ + النقد ٦٢٥٬٠٠٠",
+       "قيمة الحقوق ٧٬٨٦٨٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The terminal value",
+     "lines": [
+      [
+       "Year six flow = 1,000,000 x 1.025",
+       "1,025,000"
+      ],
+      [
+       "The denominator = 11.87% - 2.5%",
+       "9.37%"
+      ],
+      [
+       "Terminal value = 1,025,000 / 0.0937",
+       "10,939,168"
+      ],
+      [
+       "The implied multiple on year five flow",
+       "10.9 times"
+      ],
+      [
+       "The test",
+       "Is that multiple reasonable for the sector?"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Discounting",
+     "lines": [
+      [
+       "Five-year factor = 1 / 1.1187^5",
+       "0.5707"
+      ],
+      [
+       "Present value of the terminal value",
+       "about 6,243,000"
+      ],
+      [
+       "+ Flows for years 1 to 5 (assumed 4,000,000)",
+       "4,000,000"
+      ],
+      [
+       "Enterprise value",
+       "10,243,000"
+      ],
+      [
+       "- Debt of 3,000,000 + cash of 625,000",
+       "Equity value 7,868,000"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: القيمة النهائية تمثل معظم قيمة أي شركة في التقييم، لأن التدفقات بعد سنة الخامسة لا تنتهي.",
+      "القواعد: الخصم يعني سحب كل تدفق إلى اليوم بمعامله: ١ ÷ (١ + المعدل)^عدد السنوات.",
+      "أخطاء شائعة: واحفظ أن القيمة النهائية ليست ملحقًا، بل الجزء الأكبر.",
+      "قاعدة: النمو الدائم لا يتجاوز نمو الاقتصاد على المدى الطويل.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The terminal value carries most of any company's value in a valuation, because cash flows after year five do not stop.",
+      "The rules: Discounting means pulling each flow back to today with its factor: 1 / (1 + rate)^n.",
+      "Common mistakes: Remember that the terminal value is not an appendix but the larger part.",
+      "The rule: perpetual growth does not exceed long-run economic growth.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

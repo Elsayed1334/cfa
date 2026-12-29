@@ -360,6 +360,110 @@
      "t": "An integrated case is measured by one thing: can a new reader follow the path from source to number to decision? If yes, the model is complete."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "من FCF إلى سعر السهم",
+     "lines": [
+      [
+       "القيمة الحالية للتدفق (معامل ٣٫٦٩٥٩)",
+       "٤٬٤٣٥٬٠٧٦"
+      ],
+      [
+       "القيمة النهائية = ١٬٢٠٠٬٠٠٠ × ١٫٠٥ ÷ ٠٫٠٦",
+       "٢١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "القيمة الحالية للقيمة النهائية",
+       "١٢٬٤٦٢٬٤٧٨"
+      ],
+      [
+       "قيمة المنشأة",
+       "١٦٬٨٩٧٬٥٥٤"
+      ],
+      [
+       "− الدين + النقد",
+       "١٤٬٥٢٢٬٥٥٤"
+      ],
+      [
+       "للسهم",
+       "١٤٫٥٢"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "From FCF to a share price",
+     "lines": [
+      [
+       "PV of the flow (factor 3.6959)",
+       "4,435,076"
+      ],
+      [
+       "Terminal value = 1,200,000 x 1.05 / 0.06",
+       "21,000,000"
+      ],
+      [
+       "PV of the terminal value",
+       "12,462,478"
+      ],
+      [
+       "Enterprise value",
+       "16,897,554"
+      ],
+      [
+       "- Debt + cash",
+       "14,522,554"
+      ],
+      [
+       "Per share",
+       "14.52"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الحالة المتكاملة هي المسار كله في سلسلة واحدة: بيانات تُنظف، نموذج يبني التدفق، تقييم يعطي قيمة، حساسية تحدد المدى، وتوصية تحدد…",
+      "القواعد: ثبّت الأرقام الأساسية مرة واحدة في صفحة مدخلات، واربط كل شيت بها.",
+      "أخطاء شائعة: والحالة المتكاملة تُقاس بشيء واحد: هل يستطيع قارئ جديد أن يتتبع الطريق من المصدر إلى الرقم إلى القرار؟",
+      "وكل خطوة تحمل خطأها: خطأ في البيانات لا يُصلحه النموذج، وخطأ في الافتراض لا تُصلحه الحساسية، لكن الحساسية تُظهر حجمه.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: An integrated case is the whole path in one chain: data gets cleaned, a model builds the cash flow, a valuation gives a value, a…",
+      "The rules: Fix the key numbers once on an inputs sheet and link every other sheet to it.",
+      "Common mistakes: An integrated case is measured by one thing: can a new reader follow the path from source to number to…",
+      "Each step carries its own error: no model fixes bad data, and no sensitivity fixes a bad assumption, though it does…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

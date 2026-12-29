@@ -208,6 +208,64 @@
      "t": "A rating redistributes risk rather than removing it."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الشريحة الأولى تتحمل أول خسارة مقابل عائد أعلى.",
+      "مخاطرة السداد المبكر في MBS تخص المستثمر: يُعاد استثمار الأصل في سعر أقل.",
+      "التصنيف لا يلغي المخاطرة: يعيد توزيعها بين الشرائح."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The first-loss tranche carries the highest yield.",
+      "Prepayment risk in MBS hits the investor.",
+      "A rating redistributes risk rather than removing it."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: التوريق تجميع أصول مولّدة للتدفق (قروض أو رهون) في محفظة، وإصدار سندات مدعومة بها.",
+      "مخاطرة السداد المبكر في MBS تخص المستثمر: يُعاد استثمار الأصل في سعر أقل.",
+      "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Securitization pools cash-flow assets and issues bonds backed by them; tranching distributes losses by priority.",
+      "Prepayment risk in MBS hits the investor.",
+      "These are the chapter's rules as stated in its body, gathered in one place for a quick review.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

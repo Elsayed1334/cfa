@@ -414,6 +414,154 @@
      "t": "Learn the order: objectives and constraints, then target weights, then permitted deviations, then rebalancing. Skipping a step produces a portfolio that does not resemble the client."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "العائد المتوقع للمحفظة",
+     "lines": [
+      [
+       "الأسهم ٦٠٪ × ٨٪",
+       "٤٫٨٠٪"
+      ],
+      [
+       "السندات ٣٠٪ × ٣٪",
+       "٠٫٩٠٪"
+      ],
+      [
+       "النقد ١٠٪ × ١٪",
+       "٠٫١٠٪"
+      ],
+      [
+       "الإجمالي",
+       "٥٫٨٠٪"
+      ],
+      [
+       "تحقق",
+       "مجموع الأوزان ١٠٠٪"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أثر القرار التكتيكي",
+     "lines": [
+      [
+       "الوزن الجديد للأسهم",
+       "٧٠٪ بدل ٦٠٪"
+      ],
+      [
+       "العائد المتوقع الجديد = ٠٫٧ × ٨ + ٠٫٣ × ٣",
+       "٦٫٥٠٪"
+      ],
+      [
+       "الفرق عن الاستراتيجي",
+       "٠٫٧٠٪ سنويًا"
+      ],
+      [
+       "الخطر الإضافي",
+       "يرتفع بانحراف الأسهم"
+      ],
+      [
+       "الحد المسموح",
+       "١٠ نقاط — القرار داخل الحد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The portfolio's expected return",
+     "lines": [
+      [
+       "Equity 60% x 8%",
+       "4.80%"
+      ],
+      [
+       "Bonds 30% x 3%",
+       "0.90%"
+      ],
+      [
+       "Cash 10% x 1%",
+       "0.10%"
+      ],
+      [
+       "Total",
+       "5.80%"
+      ],
+      [
+       "Check",
+       "The weights sum to 100%"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The effect of the tactical call",
+     "lines": [
+      [
+       "The new equity weight",
+       "70% instead of 60%"
+      ],
+      [
+       "New expected return = 0.7 x 8 + 0.3 x 3",
+       "6.50%"
+      ],
+      [
+       "Difference from strategic",
+       "0.70% a year"
+      ],
+      [
+       "The added risk",
+       "Rises with equity volatility"
+      ],
+      [
+       "The permitted limit",
+       "10 points, so the call is inside it"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: تخصيص الأصول هو القرار الذي يحدد الوزن طويل الأجل لكل فئة، وهو أكبر محدد لخطر المحفظة وعائدها المتوقع.",
+      "الالتزامات: ملف السياسة الاستثمارية يحمل هدف العائد ودرجة تحمل الخطر، مع خمسة قيود تُفحص قبل أي وزن: السيولة، والأفق…",
+      "أخطاء شائعة: واحفظ الترتيب: أهداف وقيود، ثم أوزان مستهدفة، ثم انحرافات مسموحة، ثم إعادة توازن.",
+      "قاعدة: التكتيكي بلا حدود انحراف يتحول إلى مقامرة، والاستراتيجي بلا مراجعة يتحول إلى عادة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Asset allocation is the decision that sets the long-run weight of each asset class, and it is the largest determinant of a…",
+      "The constraints: The investment policy statement carries the return objective and risk tolerance, with five constraints tested…",
+      "Common mistakes: Learn the order: objectives and constraints, then target weights, then permitted deviations, then rebalancing.",
+      "The rule: tactical calls with no deviation limits become speculation, and a strategic mix never reviewed becomes habit.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

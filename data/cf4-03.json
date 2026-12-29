@@ -396,6 +396,154 @@
      "t": "Remember that the timeline answers three questions: when does the item start, when does it end, and how many months fall inside the fiscal year? Answering all three at the top prevents timing errors."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الرصيد الختامي",
+     "lines": [
+      [
+       "الافتتاحي",
+       "٥٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "+ إنفاق رأسمالي",
+       "١٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "− استبعاد",
+       "(٢٠٠٬٠٠٠)"
+      ],
+      [
+       "− إهلاك",
+       "(٨٠٠٬٠٠٠)"
+      ],
+      [
+       "الختامي",
+       "٥٬٢٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "من الشهر إلى السنة",
+     "lines": [
+      [
+       "مبيعات شهرية ثابتة ١٠٠٬٠٠٠",
+       "١٢ شهرًا"
+      ],
+      [
+       "علم الأشهر داخل السنة",
+       "١ في كل شهر"
+      ],
+      [
+       "إجمالي السنة = ١٠٠٬٠٠٠ × ١٢",
+       "١٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "لو أضفت سنة جديدة",
+       "العلم يتحول تلقائيًا"
+      ],
+      [
+       "بلا تعديل صيغة",
+       "النموذج يتمدد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The closing balance",
+     "lines": [
+      [
+       "Opening",
+       "5,000,000"
+      ],
+      [
+       "+ Capital expenditure",
+       "1,200,000"
+      ],
+      [
+       "- Disposal",
+       "(200,000)"
+      ],
+      [
+       "- Depreciation",
+       "(800,000)"
+      ],
+      [
+       "Closing",
+       "5,200,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "From months to years",
+     "lines": [
+      [
+       "Monthly sales of 100,000, constant",
+       "12 months"
+      ],
+      [
+       "The flag for months inside the year",
+       "1 in each month"
+      ],
+      [
+       "Annual total = 100,000 x 12",
+       "1,200,000"
+      ],
+      [
+       "Add a new year",
+       "The flag shifts automatically"
+      ],
+      [
+       "With no formula edited",
+       "The model extends"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الجدول الزمني هو عمود فقري النموذج: تواريخ حقيقية في الأعلى، وسنة كاملة تُبنى منها الأعمدة، وأعلام (flags) تحدد متى يبدأ البند…",
+      "القواعد: أكثر حساب يتكرر في النماذج هو حساب «الدلو»: رصيد افتتاحي، إضافات، استبعادات، ورصيد ختامي.",
+      "أخطاء شائعة: واحفظ أن الجدول الزمني يجيب عن ثلاثة أسئلة: متى يبدأ البند؟",
+      "قاعدة: لا تكتب «٢٠٢٦» كنص في رأس العمود.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The timeline is the backbone of a model: real dates across the top, a full year built from them, and flags that show when an item…",
+      "The rules: The most repeated calculation in models is the roll-forward: opening balance, additions, disposals, closing…",
+      "Common mistakes: Remember that the timeline answers three questions: when does the item start, when does it end, and how many…",
+      "The rule: never type \"2026\" as text in a column header.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

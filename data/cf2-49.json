@@ -592,6 +592,94 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قائمة تحقق قبل التداول الشخصي",
+     "lines": [
+      [
+       "هل يوجد أمر عميل معلّق؟",
+       "إن نعم فلا تداول"
+      ],
+      [
+       "هل أنا في فترة حظر؟",
+       "—"
+      ],
+      [
+       "هل حصلت على موافقة مسبقة؟",
+       "—"
+      ],
+      [
+       "هل التداول مبلغ عنه؟",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "A checklist before personal trading",
+     "lines": [
+      [
+       "Is a client order pending?",
+       "if so, do not trade"
+      ],
+      [
+       "Am I in a blackout?",
+       "-"
+      ],
+      [
+       "Do I have prior clearance?",
+       "-"
+      ],
+      [
+       "Is the trade reported?",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: تضارب المصالح ليس خطأً في نفسه، وإخفاؤه هو الخطأ.",
+      "الإفصاح عن التضارب: والتضارب على مستويين: تضارب شخصي (حساب المحلل، ملكيته، عضوياته) وتضارب مؤسسي (علاقات الشركة بالبنك…",
+      "أولوية المعاملات وأتعاب الإحالة: والاستباق ليس فقط التداول قبل العميل في الورقة نفسها، بل استخدام المعلومة عن أمر كبير قادم للتداول أو لتغيير…",
+      "قاعدة: الإفصاح يجب أن يكون واضحًا وفي وقته ومفهومًا، لا مدفونًا في هامش.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A conflict of interest is not a fault in itself, and concealing it is the fault.",
+      "Disclosure of conflicts: Conflicts exist at two levels: personal, the analyst's account, holdings and directorships, and…",
+      "Priority and referral fees: Front running is not only trading ahead of a client in the same security but using knowledge of a large order…",
+      "The rule: disclosure must be clear, timely and understandable, not buried in a footnote.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

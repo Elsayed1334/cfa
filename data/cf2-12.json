@@ -1,82 +1,777 @@
-{"slug":"cf2-12","crumb_ar":"المستوى الثاني · تحليل القوائم المالية","crumb_en":"Level II · Financial statement analysis",
-"chips":[["الفكرة ببساطة","The idea"],["العملة الوظيفية","Functional currency"],["الطريقتان","The two methods"],["أثر النسب","Ratio effects"]],
-"sections":[
-{"h_ar":"الفكرة ببساطة","h_en":"The idea",
-"ar":[{"type":"p","t":"الكيان الذي يعمل بعملة غير عملة الأم يحتاج ترجمة قوائمه. والسؤال الحاكم: ما العملة الوظيفية؟ إن كانت عملة البيئة التي يعمل فيها الكيان (عملة أجنبية) فتُستخدم طريقة المعدل الحالي ويذهب فرق الترجمة إلى الدخل الشامل. وإن كانت العملة الوظيفية هي عملة الأم (لأن الكيان امتداد لها) فتُستخدم طريقة إعادة القياس ويذهب الفرق إلى قائمة الدخل."},
-{"type":"p","t":"والفرق بين الطريقتين ليس تقنيًا فقط: الأولى تحمي قائمة الدخل من تقلبات الصرف وتضعها في حقوق الملكية، والثانية تُظهر التقلب في الربح. فاختيار العملة الوظيفية يغيّر تقلب الأرباح المعلن."},
-{"type":"note","t":"قاعدة الحكم: العملة التي تحدد أسعار البيع والتكاليف والتمويل هي العملة الوظيفية، لا عملة مكان التسجيل القانوني."}],
-"en":[{"type":"p","t":"An entity operating in a currency other than the parent's needs its statements translated. The governing question is the functional currency: where it is the currency of the environment in which the entity operates, the current rate method applies and the translation difference goes to comprehensive income. Where the functional currency is the parent's, because the entity is an extension of it, remeasurement applies and the difference goes to profit or loss."},
-{"type":"p","t":"The difference is more than technique: the first shields profit or loss from currency swings and parks them in equity, while the second shows the swing in profit. The choice of functional currency therefore changes reported earnings volatility."},
-{"type":"note","t":"The rule: the functional currency is the one that sets selling prices, costs and financing, not the currency of legal registration."}]},
-{"h_ar":"الطريقتان","h_en":"The two methods",
-"ar":[{"type":"table","title":"أي سعر لأي بند","head":["البند","المعدل الحالي (ترجمة)","إعادة القياس"],"rows":[
-["الأصول والالتزامات النقدية","المعدل الحالي في تاريخ القوائم","المعدل الحالي"],
-["الأصول غير النقدية بالتكلفة التاريخية","المعدل التاريخي","المعدل التاريخي"],
-["الأصول غير النقدية بالقيمة العادلة","معدل تاريخ القيمة العادلة","معدل تاريخ القيمة العادلة"],
-["حقوق الملكية (رأس المال)","المعدل التاريخي","المعدل التاريخي"],
-["الإيراد والمصروفات","متوسط الفترة","متوسط الفترة أو معدل تاريخ المعاملة"],
-["فرق الترجمة","الدخل الشامل الآخر","قائمة الدخل"]]},
-{"type":"p","t":"وفرق الترجمة المتراكم في حقوق الملكية يُعاد إلى قائمة الدخل عند بيع الاستثمار الأجنبي (recycling). وفي حالات التضخم المرتفع تصبح عملة الأم هي العملة الوظيفية عادةً، لأن الأسعار المحلية تفقد دلالتها."}],
-"en":[{"type":"table","title":"Which rate for which item","head":["Item","Current rate method","Remeasurement"],"rows":[
-["Monetary assets and liabilities","Current rate at the reporting date","Current rate"],
-["Non-monetary assets at historical cost","Historical rate","Historical rate"],
-["Non-monetary assets at fair value","Rate at the fair value date","Rate at the fair value date"],
-["Equity (capital)","Historical rate","Historical rate"],
-["Revenue and expenses","Average rate for the period","Average or the transaction date rate"],
-["Translation difference","Other comprehensive income","Profit or loss"]]},
-{"type":"p","t":"The cumulative translation difference in equity is recycled to profit or loss when the foreign investment is sold. Under hyperinflation the parent's currency usually becomes the functional currency, because local prices lose their meaning."}]},
-{"h_ar":"أثر النسب والتحليل","h_en":"Ratio and analytical effects",
-"ar":[{"type":"p","t":"عند ارتفاع عملة الكيان الأجنبي تُترجم الأصول والإيراد بمعدلات أعلى، فتزيد الأصول والإيراد معًا، وتتأثر النسب: هامش الربح قد ينخفض إذا ارتفعت التكاليف أسرع من الإيراد بالترجمة، والدين بالعملة الأجنبية يزيد بالقيمة المترجمة فيرفع الرفع."},
-{"type":"p","t":"ويُفصح عن أثر تغير أسعار الصرف، ويُعدَّل عند المقارنة بين شركات تعمل ببيئات مختلفة. ومن الأخطاء الشائعة مقارنة هامش شركة تصدير بهامش شركة محلية بلا تعديل، أو قراءة نمو الإيراد المترجم كنمو حقيقي."}],
-"en":[{"type":"p","t":"When the foreign currency strengthens, assets and revenue translate at higher rates, so both rise, and the ratios move: the profit margin may fall if translated costs rise faster than revenue, and foreign currency debt rises in translated terms, lifting leverage."},
-{"type":"p","t":"The effect of exchange rate changes is disclosed and adjusted for when comparing companies operating in different environments. Common errors are comparing an exporter's margin with a domestic company's without adjustment, or reading translated revenue growth as real growth."}]},
-{"h_ar":"مثال رقمي كامل","h_en":"A full worked example",
-"ar":[{"type":"p","t":"كيان أجنبي: صافي الأصول أول الفترة ٨٠٠٬٠٠٠ عملة أجنبية، والربح ١٠٠٬٠٠٠، والتوزيعات ٤٠٬٠٠٠، وصافي الأصول آخر الفترة ٨٦٠٬٠٠٠. المعدلات: افتتاح ٢٫٠، متوسط ٢٫١، توزيعات ٢٫١٥، ختام ٢٫٢."},
-{"type":"calc","title":"الترجمة بالطريقة الحالية","lines":[["صافي الأصول أول الفترة = ٨٠٠٬٠٠٠ × ٢٫٠","١٬٦٠٠٬٠٠٠"],["الربح = ١٠٠٬٠٠٠ × ٢٫١","٢١٠٬٠٠٠"],["التوزيعات = ٤٠٬٠٠٠ × ٢٫١٥","(٨٦٬٠٠٠)"],["المجموع قبل فرق الترجمة","١٬٧٢٤٬٠٠٠"],["صافي الأصول آخر الفترة = ٨٦٠٬٠٠٠ × ٢٫٢","١٬٨٩٢٬٠٠٠"],["فرق الترجمة في الدخل الشامل","١٦٨٬٠٠٠"]]},
-{"type":"p","t":"الاختبار الحسابي: ١٬٦٠٠٬٠٠٠ + ٢١٠٬٠٠٠ − ٨٦٬٠٠٠ + ١٦٨٬٠٠٠ = ١٬٨٩٢٬٠٠٠، وهو ما يطابق الترجمة بالمعدل الختامي. أي فرق يعني خطأ في اختيار المعدل."},
-{"type":"calc","title":"لو كانت الطريقة إعادة القياس","lines":[["نفس الأرقام مع أصول غير نقدية بالمعدل التاريخي","تغيير القاعدة"],["الفرق الناتج","في قائمة الدخل لا في الدخل الشامل"],["الأثر","تقلب أعلى في الربح المعلن"]]}],
-"en":[{"type":"p","t":"A foreign entity: net assets at the start 800,000 foreign currency, profit 100,000, dividends 40,000, net assets at the end 860,000. Rates: opening 2.0, average 2.1, dividends 2.15, closing 2.2."},
-{"type":"calc","title":"Translation under the current rate method","lines":[["Opening net assets = 800,000 x 2.0","1,600,000"],["Profit = 100,000 x 2.1","210,000"],["Dividends = 40,000 x 2.15","(86,000)"],["Total before the translation difference","1,724,000"],["Closing net assets = 860,000 x 2.2","1,892,000"],["Translation difference in comprehensive income","168,000"]]},
-{"type":"p","t":"The arithmetic check: 1,600,000 + 210,000 - 86,000 + 168,000 = 1,892,000, which matches translation at the closing rate. Any difference means the wrong rate was used."},
-{"type":"calc","title":"Under remeasurement","lines":[["The same figures with non-monetary assets at historical rates","a change of basis"],["The resulting difference","in profit or loss, not comprehensive income"],["The effect","higher reported earnings volatility"]]}]},
-{"h_ar":"نقاط للحفظ","h_en":"Memory points",
-"ar":[{"type":"ul","items":["العملة الوظيفية تحددها بيئة العمل لا مكان التسجيل.","الطريقة الحالية: أصول والتزامات بالمعدل الختامي، إيراد بمتوسط الفترة، فرق في الدخل الشامل.","إعادة القياس: نقدية بالختامي وغير نقدية بالتاريخي، والفرق في قائمة الدخل.","حقوق الملكية تُترجم بالمعدل التاريخي.","فرق الترجمة المتراكم يُعاد للربح عند بيع الاستثمار.","التضخم المرتفع يجعل عملة الأم هي الوظيفية عادةً.","ارتفاع العملة الأجنبية يرفع الأصول والإيراد المترجمين.","لا تُقرأ الزيادة المترجمة نموًا حقيقيًا بلا تعديل."]},
-{"type":"table","title":"أرقام المثال","head":["البند","الرقم"],"rows":[
-["صافي الأصول أول الفترة","١٬٦٠٠٬٠٠٠"],
-["الربح المترجم","٢١٠٬٠٠٠"],
-["التوزيعات المترجمة","٨٦٬٠٠٠"],
-["فرق الترجمة","١٦٨٬٠٠٠"],
-["صافي الأصول آخر الفترة","١٬٨٩٢٬٠٠٠"]]}],
-"en":[{"type":"ul","items":["The functional currency is set by the operating environment, not by place of registration.","Current rate method: assets and liabilities at closing, revenue at the average, difference in comprehensive income.","Remeasurement: monetary at closing, non-monetary at historical, difference in profit or loss.","Equity is translated at historical rates.","The cumulative translation difference is recycled on disposal.","Under hyperinflation the parent's currency is usually functional.","A stronger foreign currency raises translated assets and revenue.","Translated growth is not real growth without adjustment."]},
-{"type":"table","title":"The example figures","head":["Item","Figure"],"rows":[
-["Opening net assets","1,600,000"],
-["Translated profit","210,000"],
-["Translated dividends","86,000"],
-["Translation difference","168,000"],
-["Closing net assets","1,892,000"]]}]}],
-"ar":{"title":"العمليات المتعددة الجنسيات","sub":"المستوى الثاني · تحليل القوائم المالية — تحديد العملة الوظيفية، وطريقة المعدل الحالي وإعادة القياس، وفرق الترجمة، وأثر التقلب على النسب.",
-"tree":[{"t":"العملة الوظيفية","kids":["بيئة العمل","الامتداد للأم","التضخم المرتفع"]},
-{"t":"الطرق","kids":["المعدل الحالي","إعادة القياس","المعدلات","فرق الترجمة"]},
-{"t":"التحليل","kids":["تقلب الأرباح","النسب","التعديل","الإفصاح"]}],
-"mcq":[
-{"q":"العملة الوظيفية تُحدد بـ:","opts":["مكان التسجيل القانوني","العملة التي تحدد الأسعار والتكاليف والتمويل","عملة المساهمين","عملة البورصة"],"a":1,"why":"بيئة العمل هي الحاكمة."},
-{"q":"في طريقة المعدل الحالي يُترجم الإيراد بـ:","opts":["المعدل الختامي","متوسط الفترة","المعدل التاريخي","معدل التوزيعات"],"a":1,"why":"المتوسط يعكس توزيع المعاملات."},
-{"q":"فرق الترجمة في طريقة المعدل الحالي يذهب إلى:","opts":["قائمة الدخل","الدخل الشامل الآخر","حساب رأس المال مباشرة","لا يُسجل"],"a":1,"why":"يفصل عن الربح."},
-{"q":"في إعادة القياس تُترجم الأصول غير النقدية بـ:","opts":["المعدل الختامي","المعدل التاريخي","متوسط الفترة","معدل مركب"],"a":1,"why":"تُحفظ تكلفتها التاريخية."},
-{"q":"صافي أصول افتتاحي ٨٠٠٬٠٠٠ بمعدل ٢٫٠ وختامي ٨٦٠٬٠٠٠ بمعدل ٢٫٢. القيمة الختامية المترجمة:","opts":["١٬٦٠٠٬٠٠٠","١٬٨٩٢٬٠٠٠","١٬٧٢٠٬٠٠٠","٢٬٢٠٠٬٠٠٠"],"a":1,"why":"٨٦٠٬٠٠٠ × ٢٫٢ = ١٬٨٩٢٬٠٠٠."},
-{"q":"فرق الترجمة المتراكم يُعاد إلى قائمة الدخل عند:","opts":["كل سنة","بيع الاستثمار الأجنبي","توزيع الأرباح","تغير المعدل"],"a":1,"why":"إعادة التصنيف عند البيع."},
-{"q":"في التضخم المرتفع تكون العملة الوظيفية عادةً:","opts":["العملة المحلية","عملة الأم","عملة التوزيعات","الدولار دائمًا"],"a":1,"why":"الأسعار المحلية تفقد دلالتها."},
-{"q":"ارتفاع العملة الأجنبية على القوائم المترجمة:","opts":["يخفض الأصول والإيراد","يرفع الأصول والإيراد المترجمين","لا أثر","يخفض الرفع دائمًا"],"a":1,"why":"تُترجم بمعدلات أعلى."}]},
-"en":{"title":"Multinational operations","sub":"Level II · Financial statement analysis — determining the functional currency, the current rate method and remeasurement, the translation difference, and the effect of currency swings on ratios.",
-"tree":[{"t":"Functional currency","kids":["Operating environment","Extension of the parent","Hyperinflation"]},
-{"t":"Methods","kids":["Current rate","Remeasurement","The rates","Translation difference"]},
-{"t":"Analysis","kids":["Earnings volatility","Ratios","Adjustment","Disclosure"]}],
-"mcq":[
-{"q":"The functional currency is determined by:","opts":["Place of legal registration","The currency that sets prices, costs and financing","The shareholders' currency","The listing currency"],"a":1,"why":"The operating environment governs."},
-{"q":"Under the current rate method, revenue is translated at:","opts":["The closing rate","The average rate for the period","The historical rate","The dividend rate"],"a":1,"why":"The average reflects the spread of transactions."},
-{"q":"The translation difference under the current rate method goes to:","opts":["Profit or loss","Other comprehensive income","Capital account directly","It is not recorded"],"a":1,"why":"It is kept apart from profit."},
-{"q":"Under remeasurement, non-monetary assets are translated at:","opts":["The closing rate","The historical rate","The average rate","A composite rate"],"a":1,"why":"Their historical cost is preserved."},
-{"q":"Opening net assets 800,000 at 2.0 and closing 860,000 at 2.2. The translated closing value is:","opts":["1,600,000","1,892,000","1,720,000","2,200,000"],"a":1,"why":"860,000 x 2.2 = 1,892,000."},
-{"q":"The cumulative translation difference is recycled to profit or loss on:","opts":["Every year","Disposal of the foreign investment","Dividend payment","A rate change"],"a":1,"why":"Reclassification on disposal."},
-{"q":"Under hyperinflation the functional currency is usually:","opts":["The local currency","The parent's currency","The dividend currency","Always the dollar"],"a":1,"why":"Local prices lose their meaning."},
-{"q":"A stronger foreign currency on translated statements:","opts":["Lowers assets and revenue","Raises translated assets and revenue","Has no effect","Always lowers leverage"],"a":1,"why":"They translate at higher rates."}]}}
+{
+ "slug": "cf2-12",
+ "crumb_ar": "المستوى الثاني · تحليل القوائم المالية",
+ "crumb_en": "Level II · Financial statement analysis",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "العملة الوظيفية",
+   "Functional currency"
+  ],
+  [
+   "الطريقتان",
+   "The two methods"
+  ],
+  [
+   "أثر النسب",
+   "Ratio effects"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الكيان الذي يعمل بعملة غير عملة الأم يحتاج ترجمة قوائمه. والسؤال الحاكم: ما العملة الوظيفية؟ إن كانت عملة البيئة التي يعمل فيها الكيان (عملة أجنبية) فتُستخدم طريقة المعدل الحالي ويذهب فرق الترجمة إلى الدخل الشامل. وإن كانت العملة الوظيفية هي عملة الأم (لأن الكيان امتداد لها) فتُستخدم طريقة إعادة القياس ويذهب الفرق إلى قائمة الدخل."
+    },
+    {
+     "type": "p",
+     "t": "والفرق بين الطريقتين ليس تقنيًا فقط: الأولى تحمي قائمة الدخل من تقلبات الصرف وتضعها في حقوق الملكية، والثانية تُظهر التقلب في الربح. فاختيار العملة الوظيفية يغيّر تقلب الأرباح المعلن."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الحكم: العملة التي تحدد أسعار البيع والتكاليف والتمويل هي العملة الوظيفية، لا عملة مكان التسجيل القانوني."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An entity operating in a currency other than the parent's needs its statements translated. The governing question is the functional currency: where it is the currency of the environment in which the entity operates, the current rate method applies and the translation difference goes to comprehensive income. Where the functional currency is the parent's, because the entity is an extension of it, remeasurement applies and the difference goes to profit or loss."
+    },
+    {
+     "type": "p",
+     "t": "The difference is more than technique: the first shields profit or loss from currency swings and parks them in equity, while the second shows the swing in profit. The choice of functional currency therefore changes reported earnings volatility."
+    },
+    {
+     "type": "note",
+     "t": "The rule: the functional currency is the one that sets selling prices, costs and financing, not the currency of legal registration."
+    }
+   ]
+  },
+  {
+   "h_ar": "الطريقتان",
+   "h_en": "The two methods",
+   "ar": [
+    {
+     "type": "table",
+     "title": "أي سعر لأي بند",
+     "head": [
+      "البند",
+      "المعدل الحالي (ترجمة)",
+      "إعادة القياس"
+     ],
+     "rows": [
+      [
+       "الأصول والالتزامات النقدية",
+       "المعدل الحالي في تاريخ القوائم",
+       "المعدل الحالي"
+      ],
+      [
+       "الأصول غير النقدية بالتكلفة التاريخية",
+       "المعدل التاريخي",
+       "المعدل التاريخي"
+      ],
+      [
+       "الأصول غير النقدية بالقيمة العادلة",
+       "معدل تاريخ القيمة العادلة",
+       "معدل تاريخ القيمة العادلة"
+      ],
+      [
+       "حقوق الملكية (رأس المال)",
+       "المعدل التاريخي",
+       "المعدل التاريخي"
+      ],
+      [
+       "الإيراد والمصروفات",
+       "متوسط الفترة",
+       "متوسط الفترة أو معدل تاريخ المعاملة"
+      ],
+      [
+       "فرق الترجمة",
+       "الدخل الشامل الآخر",
+       "قائمة الدخل"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفرق الترجمة المتراكم في حقوق الملكية يُعاد إلى قائمة الدخل عند بيع الاستثمار الأجنبي (recycling). وفي حالات التضخم المرتفع تصبح عملة الأم هي العملة الوظيفية عادةً، لأن الأسعار المحلية تفقد دلالتها."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Which rate for which item",
+     "head": [
+      "Item",
+      "Current rate method",
+      "Remeasurement"
+     ],
+     "rows": [
+      [
+       "Monetary assets and liabilities",
+       "Current rate at the reporting date",
+       "Current rate"
+      ],
+      [
+       "Non-monetary assets at historical cost",
+       "Historical rate",
+       "Historical rate"
+      ],
+      [
+       "Non-monetary assets at fair value",
+       "Rate at the fair value date",
+       "Rate at the fair value date"
+      ],
+      [
+       "Equity (capital)",
+       "Historical rate",
+       "Historical rate"
+      ],
+      [
+       "Revenue and expenses",
+       "Average rate for the period",
+       "Average or the transaction date rate"
+      ],
+      [
+       "Translation difference",
+       "Other comprehensive income",
+       "Profit or loss"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The cumulative translation difference in equity is recycled to profit or loss when the foreign investment is sold. Under hyperinflation the parent's currency usually becomes the functional currency, because local prices lose their meaning."
+    }
+   ]
+  },
+  {
+   "h_ar": "أثر النسب والتحليل",
+   "h_en": "Ratio and analytical effects",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عند ارتفاع عملة الكيان الأجنبي تُترجم الأصول والإيراد بمعدلات أعلى، فتزيد الأصول والإيراد معًا، وتتأثر النسب: هامش الربح قد ينخفض إذا ارتفعت التكاليف أسرع من الإيراد بالترجمة، والدين بالعملة الأجنبية يزيد بالقيمة المترجمة فيرفع الرفع."
+    },
+    {
+     "type": "p",
+     "t": "ويُفصح عن أثر تغير أسعار الصرف، ويُعدَّل عند المقارنة بين شركات تعمل ببيئات مختلفة. ومن الأخطاء الشائعة مقارنة هامش شركة تصدير بهامش شركة محلية بلا تعديل، أو قراءة نمو الإيراد المترجم كنمو حقيقي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "When the foreign currency strengthens, assets and revenue translate at higher rates, so both rise, and the ratios move: the profit margin may fall if translated costs rise faster than revenue, and foreign currency debt rises in translated terms, lifting leverage."
+    },
+    {
+     "type": "p",
+     "t": "The effect of exchange rate changes is disclosed and adjusted for when comparing companies operating in different environments. Common errors are comparing an exporter's margin with a domestic company's without adjustment, or reading translated revenue growth as real growth."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "كيان أجنبي: صافي الأصول أول الفترة ٨٠٠٬٠٠٠ عملة أجنبية، والربح ١٠٠٬٠٠٠، والتوزيعات ٤٠٬٠٠٠، وصافي الأصول آخر الفترة ٨٦٠٬٠٠٠. المعدلات: افتتاح ٢٫٠، متوسط ٢٫١، توزيعات ٢٫١٥، ختام ٢٫٢."
+    },
+    {
+     "type": "calc",
+     "title": "الترجمة بالطريقة الحالية",
+     "lines": [
+      [
+       "صافي الأصول أول الفترة = ٨٠٠٬٠٠٠ × ٢٫٠",
+       "١٬٦٠٠٬٠٠٠"
+      ],
+      [
+       "الربح = ١٠٠٬٠٠٠ × ٢٫١",
+       "٢١٠٬٠٠٠"
+      ],
+      [
+       "التوزيعات = ٤٠٬٠٠٠ × ٢٫١٥",
+       "(٨٦٬٠٠٠)"
+      ],
+      [
+       "المجموع قبل فرق الترجمة",
+       "١٬٧٢٤٬٠٠٠"
+      ],
+      [
+       "صافي الأصول آخر الفترة = ٨٦٠٬٠٠٠ × ٢٫٢",
+       "١٬٨٩٢٬٠٠٠"
+      ],
+      [
+       "فرق الترجمة في الدخل الشامل",
+       "١٦٨٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الاختبار الحسابي: ١٬٦٠٠٬٠٠٠ + ٢١٠٬٠٠٠ − ٨٦٬٠٠٠ + ١٦٨٬٠٠٠ = ١٬٨٩٢٬٠٠٠، وهو ما يطابق الترجمة بالمعدل الختامي. أي فرق يعني خطأ في اختيار المعدل."
+    },
+    {
+     "type": "calc",
+     "title": "لو كانت الطريقة إعادة القياس",
+     "lines": [
+      [
+       "نفس الأرقام مع أصول غير نقدية بالمعدل التاريخي",
+       "تغيير القاعدة"
+      ],
+      [
+       "الفرق الناتج",
+       "في قائمة الدخل لا في الدخل الشامل"
+      ],
+      [
+       "الأثر",
+       "تقلب أعلى في الربح المعلن"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A foreign entity: net assets at the start 800,000 foreign currency, profit 100,000, dividends 40,000, net assets at the end 860,000. Rates: opening 2.0, average 2.1, dividends 2.15, closing 2.2."
+    },
+    {
+     "type": "calc",
+     "title": "Translation under the current rate method",
+     "lines": [
+      [
+       "Opening net assets = 800,000 x 2.0",
+       "1,600,000"
+      ],
+      [
+       "Profit = 100,000 x 2.1",
+       "210,000"
+      ],
+      [
+       "Dividends = 40,000 x 2.15",
+       "(86,000)"
+      ],
+      [
+       "Total before the translation difference",
+       "1,724,000"
+      ],
+      [
+       "Closing net assets = 860,000 x 2.2",
+       "1,892,000"
+      ],
+      [
+       "Translation difference in comprehensive income",
+       "168,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The arithmetic check: 1,600,000 + 210,000 - 86,000 + 168,000 = 1,892,000, which matches translation at the closing rate. Any difference means the wrong rate was used."
+    },
+    {
+     "type": "calc",
+     "title": "Under remeasurement",
+     "lines": [
+      [
+       "The same figures with non-monetary assets at historical rates",
+       "a change of basis"
+      ],
+      [
+       "The resulting difference",
+       "in profit or loss, not comprehensive income"
+      ],
+      [
+       "The effect",
+       "higher reported earnings volatility"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "العملة الوظيفية تحددها بيئة العمل لا مكان التسجيل.",
+      "الطريقة الحالية: أصول والتزامات بالمعدل الختامي، إيراد بمتوسط الفترة، فرق في الدخل الشامل.",
+      "إعادة القياس: نقدية بالختامي وغير نقدية بالتاريخي، والفرق في قائمة الدخل.",
+      "حقوق الملكية تُترجم بالمعدل التاريخي.",
+      "فرق الترجمة المتراكم يُعاد للربح عند بيع الاستثمار.",
+      "التضخم المرتفع يجعل عملة الأم هي الوظيفية عادةً.",
+      "ارتفاع العملة الأجنبية يرفع الأصول والإيراد المترجمين.",
+      "لا تُقرأ الزيادة المترجمة نموًا حقيقيًا بلا تعديل."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "البند",
+      "الرقم"
+     ],
+     "rows": [
+      [
+       "صافي الأصول أول الفترة",
+       "١٬٦٠٠٬٠٠٠"
+      ],
+      [
+       "الربح المترجم",
+       "٢١٠٬٠٠٠"
+      ],
+      [
+       "التوزيعات المترجمة",
+       "٨٦٬٠٠٠"
+      ],
+      [
+       "فرق الترجمة",
+       "١٦٨٬٠٠٠"
+      ],
+      [
+       "صافي الأصول آخر الفترة",
+       "١٬٨٩٢٬٠٠٠"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The functional currency is set by the operating environment, not by place of registration.",
+      "Current rate method: assets and liabilities at closing, revenue at the average, difference in comprehensive income.",
+      "Remeasurement: monetary at closing, non-monetary at historical, difference in profit or loss.",
+      "Equity is translated at historical rates.",
+      "The cumulative translation difference is recycled on disposal.",
+      "Under hyperinflation the parent's currency is usually functional.",
+      "A stronger foreign currency raises translated assets and revenue.",
+      "Translated growth is not real growth without adjustment."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Item",
+      "Figure"
+     ],
+     "rows": [
+      [
+       "Opening net assets",
+       "1,600,000"
+      ],
+      [
+       "Translated profit",
+       "210,000"
+      ],
+      [
+       "Translated dividends",
+       "86,000"
+      ],
+      [
+       "Translation difference",
+       "168,000"
+      ],
+      [
+       "Closing net assets",
+       "1,892,000"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الترجمة بالطريقة الحالية",
+     "lines": [
+      [
+       "صافي الأصول أول الفترة = ٨٠٠٬٠٠٠ × ٢٫٠",
+       "١٬٦٠٠٬٠٠٠"
+      ],
+      [
+       "الربح = ١٠٠٬٠٠٠ × ٢٫١",
+       "٢١٠٬٠٠٠"
+      ],
+      [
+       "التوزيعات = ٤٠٬٠٠٠ × ٢٫١٥",
+       "(٨٦٬٠٠٠)"
+      ],
+      [
+       "المجموع قبل فرق الترجمة",
+       "١٬٧٢٤٬٠٠٠"
+      ],
+      [
+       "صافي الأصول آخر الفترة = ٨٦٠٬٠٠٠ × ٢٫٢",
+       "١٬٨٩٢٬٠٠٠"
+      ],
+      [
+       "فرق الترجمة في الدخل الشامل",
+       "١٦٨٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "لو كانت الطريقة إعادة القياس",
+     "lines": [
+      [
+       "نفس الأرقام مع أصول غير نقدية بالمعدل التاريخي",
+       "تغيير القاعدة"
+      ],
+      [
+       "الفرق الناتج",
+       "في قائمة الدخل لا في الدخل الشامل"
+      ],
+      [
+       "الأثر",
+       "تقلب أعلى في الربح المعلن"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Translation under the current rate method",
+     "lines": [
+      [
+       "Opening net assets = 800,000 x 2.0",
+       "1,600,000"
+      ],
+      [
+       "Profit = 100,000 x 2.1",
+       "210,000"
+      ],
+      [
+       "Dividends = 40,000 x 2.15",
+       "(86,000)"
+      ],
+      [
+       "Total before the translation difference",
+       "1,724,000"
+      ],
+      [
+       "Closing net assets = 860,000 x 2.2",
+       "1,892,000"
+      ],
+      [
+       "Translation difference in comprehensive income",
+       "168,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Under remeasurement",
+     "lines": [
+      [
+       "The same figures with non-monetary assets at historical rates",
+       "a change of basis"
+      ],
+      [
+       "The resulting difference",
+       "in profit or loss, not comprehensive income"
+      ],
+      [
+       "The effect",
+       "higher reported earnings volatility"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الكيان الذي يعمل بعملة غير عملة الأم يحتاج ترجمة قوائمه.",
+      "الطريقتان: وفرق الترجمة المتراكم في حقوق الملكية يُعاد إلى قائمة الدخل عند بيع الاستثمار الأجنبي (recycling).",
+      "أثر النسب والتحليل: عند ارتفاع عملة الكيان الأجنبي تُترجم الأصول والإيراد بمعدلات أعلى، فتزيد الأصول والإيراد معًا، وتتأثر النسب:…",
+      "قاعدة الحكم: العملة التي تحدد أسعار البيع والتكاليف والتمويل هي العملة الوظيفية، لا عملة مكان التسجيل القانوني.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: An entity operating in a currency other than the parent's needs its statements translated.",
+      "The two methods: The cumulative translation difference in equity is recycled to profit or loss when the foreign investment is…",
+      "Ratio and analytical effects: When the foreign currency strengthens, assets and revenue translate at higher rates, so both rise, and the…",
+      "The rule: the functional currency is the one that sets selling prices, costs and financing, not the currency of legal…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "العمليات المتعددة الجنسيات",
+  "sub": "المستوى الثاني · تحليل القوائم المالية — تحديد العملة الوظيفية، وطريقة المعدل الحالي وإعادة القياس، وفرق الترجمة، وأثر التقلب على النسب.",
+  "tree": [
+   {
+    "t": "العملة الوظيفية",
+    "kids": [
+     "بيئة العمل",
+     "الامتداد للأم",
+     "التضخم المرتفع"
+    ]
+   },
+   {
+    "t": "الطرق",
+    "kids": [
+     "المعدل الحالي",
+     "إعادة القياس",
+     "المعدلات",
+     "فرق الترجمة"
+    ]
+   },
+   {
+    "t": "التحليل",
+    "kids": [
+     "تقلب الأرباح",
+     "النسب",
+     "التعديل",
+     "الإفصاح"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "العملة الوظيفية تُحدد بـ:",
+    "opts": [
+     "مكان التسجيل القانوني",
+     "العملة التي تحدد الأسعار والتكاليف والتمويل",
+     "عملة المساهمين",
+     "عملة البورصة"
+    ],
+    "a": 1,
+    "why": "بيئة العمل هي الحاكمة."
+   },
+   {
+    "q": "في طريقة المعدل الحالي يُترجم الإيراد بـ:",
+    "opts": [
+     "المعدل الختامي",
+     "متوسط الفترة",
+     "المعدل التاريخي",
+     "معدل التوزيعات"
+    ],
+    "a": 1,
+    "why": "المتوسط يعكس توزيع المعاملات."
+   },
+   {
+    "q": "فرق الترجمة في طريقة المعدل الحالي يذهب إلى:",
+    "opts": [
+     "قائمة الدخل",
+     "الدخل الشامل الآخر",
+     "حساب رأس المال مباشرة",
+     "لا يُسجل"
+    ],
+    "a": 1,
+    "why": "يفصل عن الربح."
+   },
+   {
+    "q": "في إعادة القياس تُترجم الأصول غير النقدية بـ:",
+    "opts": [
+     "المعدل الختامي",
+     "المعدل التاريخي",
+     "متوسط الفترة",
+     "معدل مركب"
+    ],
+    "a": 1,
+    "why": "تُحفظ تكلفتها التاريخية."
+   },
+   {
+    "q": "صافي أصول افتتاحي ٨٠٠٬٠٠٠ بمعدل ٢٫٠ وختامي ٨٦٠٬٠٠٠ بمعدل ٢٫٢. القيمة الختامية المترجمة:",
+    "opts": [
+     "١٬٦٠٠٬٠٠٠",
+     "١٬٨٩٢٬٠٠٠",
+     "١٬٧٢٠٬٠٠٠",
+     "٢٬٢٠٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "٨٦٠٬٠٠٠ × ٢٫٢ = ١٬٨٩٢٬٠٠٠."
+   },
+   {
+    "q": "فرق الترجمة المتراكم يُعاد إلى قائمة الدخل عند:",
+    "opts": [
+     "كل سنة",
+     "بيع الاستثمار الأجنبي",
+     "توزيع الأرباح",
+     "تغير المعدل"
+    ],
+    "a": 1,
+    "why": "إعادة التصنيف عند البيع."
+   },
+   {
+    "q": "في التضخم المرتفع تكون العملة الوظيفية عادةً:",
+    "opts": [
+     "العملة المحلية",
+     "عملة الأم",
+     "عملة التوزيعات",
+     "الدولار دائمًا"
+    ],
+    "a": 1,
+    "why": "الأسعار المحلية تفقد دلالتها."
+   },
+   {
+    "q": "ارتفاع العملة الأجنبية على القوائم المترجمة:",
+    "opts": [
+     "يخفض الأصول والإيراد",
+     "يرفع الأصول والإيراد المترجمين",
+     "لا أثر",
+     "يخفض الرفع دائمًا"
+    ],
+    "a": 1,
+    "why": "تُترجم بمعدلات أعلى."
+   }
+  ]
+ },
+ "en": {
+  "title": "Multinational operations",
+  "sub": "Level II · Financial statement analysis — determining the functional currency, the current rate method and remeasurement, the translation difference, and the effect of currency swings on ratios.",
+  "tree": [
+   {
+    "t": "Functional currency",
+    "kids": [
+     "Operating environment",
+     "Extension of the parent",
+     "Hyperinflation"
+    ]
+   },
+   {
+    "t": "Methods",
+    "kids": [
+     "Current rate",
+     "Remeasurement",
+     "The rates",
+     "Translation difference"
+    ]
+   },
+   {
+    "t": "Analysis",
+    "kids": [
+     "Earnings volatility",
+     "Ratios",
+     "Adjustment",
+     "Disclosure"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The functional currency is determined by:",
+    "opts": [
+     "Place of legal registration",
+     "The currency that sets prices, costs and financing",
+     "The shareholders' currency",
+     "The listing currency"
+    ],
+    "a": 1,
+    "why": "The operating environment governs."
+   },
+   {
+    "q": "Under the current rate method, revenue is translated at:",
+    "opts": [
+     "The closing rate",
+     "The average rate for the period",
+     "The historical rate",
+     "The dividend rate"
+    ],
+    "a": 1,
+    "why": "The average reflects the spread of transactions."
+   },
+   {
+    "q": "The translation difference under the current rate method goes to:",
+    "opts": [
+     "Profit or loss",
+     "Other comprehensive income",
+     "Capital account directly",
+     "It is not recorded"
+    ],
+    "a": 1,
+    "why": "It is kept apart from profit."
+   },
+   {
+    "q": "Under remeasurement, non-monetary assets are translated at:",
+    "opts": [
+     "The closing rate",
+     "The historical rate",
+     "The average rate",
+     "A composite rate"
+    ],
+    "a": 1,
+    "why": "Their historical cost is preserved."
+   },
+   {
+    "q": "Opening net assets 800,000 at 2.0 and closing 860,000 at 2.2. The translated closing value is:",
+    "opts": [
+     "1,600,000",
+     "1,892,000",
+     "1,720,000",
+     "2,200,000"
+    ],
+    "a": 1,
+    "why": "860,000 x 2.2 = 1,892,000."
+   },
+   {
+    "q": "The cumulative translation difference is recycled to profit or loss on:",
+    "opts": [
+     "Every year",
+     "Disposal of the foreign investment",
+     "Dividend payment",
+     "A rate change"
+    ],
+    "a": 1,
+    "why": "Reclassification on disposal."
+   },
+   {
+    "q": "Under hyperinflation the functional currency is usually:",
+    "opts": [
+     "The local currency",
+     "The parent's currency",
+     "The dividend currency",
+     "Always the dollar"
+    ],
+    "a": 1,
+    "why": "Local prices lose their meaning."
+   },
+   {
+    "q": "A stronger foreign currency on translated statements:",
+    "opts": [
+     "Lowers assets and revenue",
+     "Raises translated assets and revenue",
+     "Has no effect",
+     "Always lowers leverage"
+    ],
+    "a": 1,
+    "why": "They translate at higher rates."
+   }
+  ]
+ }
+}

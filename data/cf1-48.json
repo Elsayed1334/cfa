@@ -406,6 +406,34 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: التقييم النسبي يقارن سعر السهم بمقياس (ربح، قيمة دفترية، مبيعات) أو بمضاعف شركات مشابهة.",
+      "المضاعفات الشائعة: P/E للربحية، وP/BV للقيمة الدفترية (مناسب للبنوك)، وP/S للمبيعات (عند غياب الربح)، وEV/EBITDA للمقارنة عبر…",
+      "قيود المقارنة: المقارنة تحتاج تشابه النشاط والحجم والنمو والمخاطرة والسياسات المحاسبية.",
+      "EV يشمل الدين ويستبعد النقد: لهذا يقارن شركات بهياكل تمويل مختلفة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Relative valuation compares price to a metric or to peer multiples; cheap can reflect a real problem.",
+      "Common multiples: P/E for earnings, P/BV for book (banks), P/S for sales (loss makers) and EV/EBITDA across capital structures.",
+      "Comparison limits: Comparison needs similar activity, size, growth, risk and policies; otherwise adjust the multiple or confirm…",
+      "EV includes debt and excludes cash.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

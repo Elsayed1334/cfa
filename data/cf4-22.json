@@ -344,6 +344,102 @@
      "t": "Last: a good presentation makes the decision easier, not you look cleverer. If people leave knowing what to do and when to stop, it worked."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "من التحليل إلى الجملة",
+     "lines": [
+      [
+       "القيمة عند WACC ١١٪",
+       "١٤٫٥٢ للسهم"
+      ],
+      [
+       "القيمة عند WACC ١٠٪",
+       "١٧٫٨٢ للسهم"
+      ],
+      [
+       "سعر الطلب من البائع",
+       "١٦٫٠٠"
+      ],
+      [
+       "الفارق عن التقييم الأساسي",
+       "+١٫٤٨ (١٠٫٢٪)"
+      ],
+      [
+       "الحكم",
+       "داخل المدى، فوق الأساسي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "From the analysis to the sentence",
+     "lines": [
+      [
+       "The value at an 11% WACC",
+       "14.52 a share"
+      ],
+      [
+       "The value at a 10% WACC",
+       "17.82 a share"
+      ],
+      [
+       "The seller's asking price",
+       "16.00"
+      ],
+      [
+       "The gap to the base valuation",
+       "+1.48 (10.2%)"
+      ],
+      [
+       "The judgement",
+       "Inside the range, above the base case"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: العرض ليس سردًا لما فعلته، بل جواب على سؤال القرار: ماذا نفعل؟",
+      "القواعد: لكل جمهور مستوى: مجلس الإدارة يريد القرار والمخاطرة، والمدير المالي يريد الأرقام والافتراضات، والفريق…",
+      "أخطاء شائعة: وأخيرًا: العرض الجيد يجعل القرار أسهل، لا يجعلك تبدو أذكى.",
+      "قاعدة: إن لم تستطع كتابة التوصية في سطر واحد بلا مقدمة، فأنت لم تحسم التحليل بعد.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A presentation is not a story of what you did; it answers the decision question: what do we do, at what price, and what would…",
+      "The rules: Each audience has a level: the board wants the decision and the risk, the CFO wants the numbers and…",
+      "Common mistakes: Last: a good presentation makes the decision easier, not you look cleverer.",
+      "The rule: if you cannot write the recommendation in one line with no preamble, the analysis is not settled yet.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

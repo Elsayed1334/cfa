@@ -582,6 +582,202 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلة",
+     "lines": [
+      [
+       "E(R) = الخالي من المخاطر + مجموع (β × علاوة العامل)",
+       "—"
+      ],
+      [
+       "β = حساسية الأصل للعامل",
+       "—"
+      ],
+      [
+       "علاوة العامل = العائد الزائد الذي يطلبه السوق لهذا التعرض",
+       "—"
+      ],
+      [
+       "المراجحة: تعرضان متساويان وعائدان مختلفان",
+       "تُستغل بمركزين متعاكسين"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "نموذج اقتصادي بسيط",
+     "lines": [
+      [
+       "العائد = الثابت + β(نمو) × مفاجأة النمو + β(تضخم) × مفاجأة التضخم + خطأ",
+       "—"
+      ],
+      [
+       "المفاجأة = الفعلي − المتوقع",
+       "—"
+      ],
+      [
+       "ما هو متوقع لا يحرك السعر",
+       "الأسعار تُسعَّر مسبقًا"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "تفكيك المخاطرة النشطة",
+     "lines": [
+      [
+       "المخاطرة النشطة الكلية = جذر(مخاطرة العوامل² + المخاطرة الخاصة²)",
+       "—"
+      ],
+      [
+       "مثال: عوامل ٤٪ وخطأ خاص ٣٪",
+       "جذر(١٦ + ٩) = ٥٪"
+      ],
+      [
+       "المخاطرة الخاصة قابلة للتنويع داخل المحفظة",
+       "مخاطرة العوامل لا تُنوَّع"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "العائد المتوقع",
+     "lines": [
+      [
+       "السهم = ٣ + (١٫٢ × ٢) + (−٠٫٥ × ١٫٥)",
+       "٤٫٦٥٪"
+      ],
+      [
+       "المحفظة = ٣ + (١٫٠ × ٢) + (٠٫٥ × ١٫٥)",
+       "٥٫٧٥٪"
+      ],
+      [
+       "الفارق بسبب التعرض للتضخم",
+       "١٫١٠ نقطة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The equation",
+     "lines": [
+      [
+       "E(R) = the risk-free rate + the sum of (beta x the factor premium)",
+       "-"
+      ],
+      [
+       "Beta is the asset's sensitivity to the factor",
+       "-"
+      ],
+      [
+       "A factor premium is the excess return the market demands for that exposure",
+       "-"
+      ],
+      [
+       "Arbitrage: equal exposures with different expected returns",
+       "exploited with two offsetting positions"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "A simple macro model",
+     "lines": [
+      [
+       "Return = the intercept + beta(growth) x the growth surprise + beta(inflation) x the inflation surprise + error",
+       "-"
+      ],
+      [
+       "The surprise is the actual minus the expected",
+       "-"
+      ],
+      [
+       "What is expected does not move the price",
+       "prices are set in advance"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Decomposing active risk",
+     "lines": [
+      [
+       "Total active risk = the root of (factor risk squared + specific risk squared)",
+       "-"
+      ],
+      [
+       "Example: 4% from factors and 3% specific",
+       "the root of (16 + 9) = 5%"
+      ],
+      [
+       "Specific risk diversifies within the portfolio",
+       "factor risk does not"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The expected return",
+     "lines": [
+      [
+       "The share, 3 + (1.2 x 2) + (-0.5 x 1.5)",
+       "4.65%"
+      ],
+      [
+       "The portfolio, 3 + (1.0 x 2) + (0.5 x 1.5)",
+       "5.75%"
+      ],
+      [
+       "The gap comes from the inflation exposure",
+       "1.10 points"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: النماذج متعددة العوامل تشرح عائد الأصل بمجموعة صغيرة من المخاطر المشتركة بدل عامل واحد.",
+      "ثلاثة أنواع من النماذج: الفرق العملي بين الأنواع في قابلية التفسير: النموذج الاقتصادي يخبرك ما الذي تحرّك (تضخم أو نمو)، والنموذج…",
+      "الاستخدامات والمخاطرة النشطة: وهذا التفكيك يشرح مصدر نسبة المعلومات: مدير يعتمد على تحيزات عوامل يحصل على مخاطرة نشطة كبيرة بلا مهارة…",
+      "قاعدة: في APT لا يوجد «أصل مرجعي» واحد كما في CAPM.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Multifactor models explain an asset's return through a few shared risks instead of one.",
+      "Three kinds of model: The practical difference is interpretability: a macro model tells you what moved, inflation or growth; a…",
+      "Uses and active risk: This decomposition explains where an information ratio comes from: a manager relying on factor tilts gets…",
+      "The rule: APT has no single reference asset as the CAPM does.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

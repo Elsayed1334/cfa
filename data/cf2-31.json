@@ -714,6 +714,218 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "السهم",
+     "lines": [
+      [
+       "بلا توزيعات: F₀ = S₀ × (١ + r)^T",
+       "—"
+      ],
+      [
+       "بتوزيع مقطوع: F₀ = [S₀ − القيمة الحالية للتوزيع] × (١ + r)^T",
+       "—"
+      ],
+      [
+       "بعائد توزيع مستمر q: F₀ = S₀ × e^((r − q)T)",
+       "—"
+      ],
+      [
+       "قيمة المركز الطويل بعد t: V = [S − القيمة الحالية للدخل] − F₀ ÷ (١ + r)^(T−t)",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "السند",
+     "lines": [
+      [
+       "F₀ = [سعر السند − القيمة الحالية للكوبونات] × (١ + r)^T",
+       "—"
+      ],
+      [
+       "القاعدة نفسها: الكوبون دخل يخفض السعر الآجل",
+       "—"
+      ],
+      [
+       "لو كان الكوبون قريبًا فاثره أكبر",
+       "لأن قيمته الحالية أعلى"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "سعر الفائدة الآجل والمقايضة",
+     "lines": [
+      [
+       "سعر آجل بين أجلين: [(١ + L_طويل)^T ÷ (١ + L_قصير)^t]^(١ ÷ (T−t)) − ١",
+       "—"
+      ],
+      [
+       "معدل مقايضة التعادل = (١ − آخر معامل خصم) ÷ مجموع معاملات الخصم",
+       "—"
+      ],
+      [
+       "قيمة المقايضة للدافع الثابت = قيمة الذراع العائم − قيمة الذراع الثابت",
+       "—"
+      ],
+      [
+       "بعد إعادة التسعير يصبح العائم قيمته الاسمية",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "العملة",
+     "lines": [
+      [
+       "السعر الآجل = السعر الفوري × (١ + فائدة عملة التسعير)^T ÷ (١ + فائدة العملة الأخرى)^T",
+       "—"
+      ],
+      [
+       "القاعدة: العملة ذات الفائدة الأعلى تُسعَّر آجلًا بخصم",
+       "—"
+      ],
+      [
+       "مقايضة العملات: تُقيَّم الذراعان بمنحنيي الفائدة المختلفين",
+       "—"
+      ],
+      [
+       "مقايضة الأسهم: تُقيَّم بالفرق بين ذراع العائد الكلي وذراع المعدل الثابت",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Equity",
+     "lines": [
+      [
+       "Without dividends: F0 = S0 x (1 + r)^T",
+       "-"
+      ],
+      [
+       "With a discrete dividend: F0 = [S0 - the dividend's present value] x (1 + r)^T",
+       "-"
+      ],
+      [
+       "With a continuous yield q: F0 = S0 x e^((r - q)T)",
+       "-"
+      ],
+      [
+       "The long's value after t: V = [S - the present value of income] - F0 / (1 + r)^(T - t)",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Bonds",
+     "lines": [
+      [
+       "F0 = [the bond price - the present value of coupons] x (1 + r)^T",
+       "-"
+      ],
+      [
+       "The same rule: a coupon is income that lowers the forward price",
+       "-"
+      ],
+      [
+       "A near coupon matters more",
+       "its present value is higher"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Forward rates and swaps",
+     "lines": [
+      [
+       "A rate between two tenors: [(1 + L_long)^T / (1 + L_short)^t]^(1 / (T - t)) - 1",
+       "-"
+      ],
+      [
+       "The par swap rate = (1 - the last discount factor) / the sum of discount factors",
+       "-"
+      ],
+      [
+       "A swap's value to the fixed payer = the floating leg - the fixed leg",
+       "-"
+      ],
+      [
+       "After a reset the floating leg is worth its notional",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Currency",
+     "lines": [
+      [
+       "Forward rate = spot x (1 + the pricing currency's rate)^T / (1 + the other currency's rate)^T",
+       "-"
+      ],
+      [
+       "The rule: the higher-yielding currency is priced at a forward discount",
+       "-"
+      ],
+      [
+       "A currency swap values both legs on their own curves",
+       "-"
+      ],
+      [
+       "An equity swap values the total return leg against the fixed leg",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: سعر أي التزام آجل يُبنى على فكرة واحدة: من يشتري الأصل اليوم ويموّله بالاقتراض يجب أن يحصل على النتيجة نفسها التي يحصل عليها من…",
+      "الأسهم والسندات: والمنطق واحد في الحالتين: ما يهم هو التدفق الذي سيحصل عليه حائز الأصل خلال مدة العقد.",
+      "الأسعار والمقايضات والعملة: معدل المقايضة التعادلي هو المعدل الثابت الذي يجعل قيمة المقايضة صفرًا اليوم.",
+      "القاعدة: القيمة الابتدائية للعقد الآجل صفر، لأن السعر الآجل يُختار بحيث لا يدفع أحد للآخر شيئًا اليوم.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The price of any forward commitment is built on one idea: someone who buys the asset today and funds it by borrowing must end up…",
+      "Equity and bonds: The logic is identical in both cases: what matters is the cash flow the asset holder receives during the…",
+      "Rates, swaps and currency: The par swap rate is the fixed rate that makes a swap worth zero today, which is why it comes straight out of…",
+      "The rule: a forward's initial value is zero, because the forward price is chosen so neither side pays the other today.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

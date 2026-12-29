@@ -528,6 +528,34 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: تحليل الائتمان يجيب على سؤال واحد: ما الخسارة المتوقعة، وما مقدار العائد الذي يعوّض عنها؟",
+      "النموذجان: النموذج البنيوي (ميرتون) يعامل حقوق الملكية كخيار شراء على أصول الشركة: المساهمون يأخذون ما يزيد على الدين،…",
+      "القاعدة: السبريد ليس مقياسًا للاحتمال وحده.",
+      "الاختبار العملي: النموذج البنيوي يفسّر، والنموذج المُختزَل يسعّر.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Credit analysis answers one question: what is the expected loss, and how much yield compensates for it? Expected loss =…",
+      "The two model families: The structural (Merton) model treats equity as a call option on the firm's assets: shareholders take what…",
+      "The rule: a spread is not a pure probability.",
+      "A practical test: the structural model explains and the reduced-form model prices.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

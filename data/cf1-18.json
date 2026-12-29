@@ -422,6 +422,70 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "ثلاثة أجزاء: الإفصاح، أولوية المعاملات، أتعاب الإحالة.",
+      "الإفصاح الغامض ليس إفصاحًا: الوضوح شرط.",
+      "الأولوية ليست «بعد التنفيذ فقط»: تشمل عدم الاستفادة من المعلومة قبل الإفصاح.",
+      "أتعاب الإحالة ليست ممنوعة: إخفاؤها هو المخالفة.",
+      "خمس نقاط تُختبر حرفيًا."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Disclosure, priority of transactions, referral fees.",
+      "A vague disclosure is not disclosure.",
+      "Priority covers the information, not only execution.",
+      "Referral fees are not banned; hiding them is.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المعيار السادس يعالج تعارض المصالح: يجب الإفصاح عنه، وإعطاء العميل وصاحب العمل أولوية في المعاملات، والشفافية في أتعاب الإحالة.",
+      "الإفصاح عن التعارض: يجب الإفصاح عن كل ما قد يضعف الموضوعية أو يبدو كذلك: ملكية شخصية في ورقة تُوصى، أو عضوية مجلس إدارة، أو علاقة…",
+      "أولوية المعاملات: مصلحة العميل وصاحب العمل تسبق مصلحة العضو في المعاملات: لا يتداول العضو قبل العملاء على معلومة توصية، ولا…",
+      "أتعاب الإحالة: أي مقابل أو إحالة يجب الإفصاح عنها للعميل وصاحب العمل: من يدفع لمن، وبأي مقدار أو نسبة، وكيف تؤثر على التوصية.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Standard VI addresses conflicts of interest: disclose them, put clients and employers first in transactions, and be transparent…",
+      "Disclosure of conflicts: Disclose anything that may impair objectivity or appear to: personal holdings, board seats, family ties or…",
+      "Priority of transactions: Client and employer interests precede the member own in transactions: no trading ahead of clients on a…",
+      "Referral fees: Any referral compensation must be disclosed to the client and employer: who pays whom, how much, and how it…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

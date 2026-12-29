@@ -418,6 +418,70 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "ثلاثية: مصلحة، مخاطرة، حافز.",
+      "المخاطرة المتبقية للمساهم هي التي تجعله آخر من يُسدَّد وأول من يطالب بالنمو.",
+      "كل تعارض يُعالج بأداة تناسب نوعه: الحوافز للوكالة الإدارية، والتعهدات للدائنين، والحوكمة للأقلية.",
+      "أي مقياس يمكن التلاعب به: التصميم الجيد يجمع مقاييس ويكشف التلاعب.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Interest, risk, incentive.",
+      "Residual risk explains the shareholder position.",
+      "Match the remedy to the conflict.",
+      "Every measure can be gamed; good design combines several.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الشركة شبكة مصالح: مساهمون، ومقرضون، ومديرون، وعاملون، وعملاء، وموردون، ومجتمع وحكومة.",
+      "المجموعات وأصحاب المصلحة: المساهمون يملكون ويحملون مخاطرة متبقية.",
+      "تعارض الوكالة: تعارض الوكالة ينشأ حين يفوض المالك الإدارة، فتختلف المصلحة: نمو حجم مقابل ربحية، أو مكافأة قصيرة الأجل مقابل…",
+      "الحوافز والقياس: الحوافز تصمم على مقياس يصعب التلاعب به: قيمة اقتصادية مضافة، أو عائد على رأس المال المعدل، أو أسهم مقيدة…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The firm is a web of interests: shareholders, lenders, managers, employees, customers, suppliers, society and government.",
+      "Groups and stakeholders: Shareholders hold the residual risk, lenders credit risk, managers executive power, employees skill,…",
+      "Agency conflicts: Agency conflict arises when ownership is separated from management: growth versus profitability, short-term…",
+      "Incentives and measurement: Incentives are designed on measures hard to manipulate: economic value added, adjusted return on capital,…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

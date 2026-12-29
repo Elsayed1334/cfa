@@ -658,6 +658,218 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "العلاقات",
+     "lines": [
+      [
+       "نمو متوقع أعلى ← معدل حقيقي أعلى",
+       "—"
+      ],
+      [
+       "تقلب نمو أعلى ← علاوة أعلى في المعدل الحقيقي",
+       "—"
+      ],
+      [
+       "معدل اسمي ≈ معدل حقيقي + تضخم متوقع + علاوة مخاطرة تضخم",
+       "—"
+      ],
+      [
+       "علاوة مخاطرة الأسهم تعوّض ضعف التحوط الاستهلاكي",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "التضخم المتوقع من الفرق",
+     "lines": [
+      [
+       "سند اسمي ٥ سنوات ٤٫٢٠٪ وسند مرتبط بالتضخم ١٫٦٠٪",
+       "—"
+      ],
+      [
+       "الفرق = ٤٫٢٠ − ١٫٦٠",
+       "٢٫٦٠٪"
+      ],
+      [
+       "الفرق يشمل تضخمًا متوقعًا + علاوة مخاطرة تضخم + فرق سيولة",
+       "—"
+      ],
+      [
+       "التضخم المتوقع الحقيقي أقل من ٢٫٦٠٪ عادةً",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أثر اتساع السبريد",
+     "lines": [
+      [
+       "سبريد يتسع ١٥٠ نقطة أساس",
+       "—"
+      ],
+      [
+       "المدة ٣٫٦",
+       "—"
+      ],
+      [
+       "أثر السعر ≈ −١٫٥٠٪ × ٣٫٦",
+       "−٥٫٤٠٪"
+      ],
+      [
+       "قبل التعويض بعائد الكوبون",
+       "خسارة رأس مال"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "العائد المتوقع للأسهم",
+     "lines": [
+      [
+       "معدل حقيقي ١٫٥ + تضخم ٢٫٥",
+       "٤٫٠٪"
+      ],
+      [
+       "+ علاوة مخاطرة الأسهم ٤٫٥",
+       "٨٫٥٪"
+      ],
+      [
+       "مضاعف ١٥ يعني عائد ربح ٦٫٦٧٪",
+       "والفرق يُفسر بالنمو المتوقع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The relations",
+     "lines": [
+      [
+       "Higher expected growth means a higher real rate",
+       "-"
+      ],
+      [
+       "Higher growth volatility means a premium in the real rate",
+       "-"
+      ],
+      [
+       "Nominal rate is about the real rate + expected inflation + an inflation risk premium",
+       "-"
+      ],
+      [
+       "The equity risk premium pays for poor consumption hedging",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Expected inflation from the gap",
+     "lines": [
+      [
+       "A five-year nominal bond at 4.20% and an inflation-linked bond at 1.60%",
+       "-"
+      ],
+      [
+       "The gap, 4.20 - 1.60",
+       "2.60%"
+      ],
+      [
+       "The gap holds expected inflation + an inflation risk premium + a liquidity difference",
+       "-"
+      ],
+      [
+       "True expected inflation is usually below 2.60%",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The effect of a wider spread",
+     "lines": [
+      [
+       "A spread widening by 150 basis points",
+       "-"
+      ],
+      [
+       "Duration of 3.6",
+       "-"
+      ],
+      [
+       "The price effect, about -1.50% x 3.6",
+       "-5.40%"
+      ],
+      [
+       "Before the coupon income offsets it",
+       "a capital loss"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The equity expected return",
+     "lines": [
+      [
+       "A 1.5% real rate plus 2.5% inflation",
+       "4.0%"
+      ],
+      [
+       "Plus a 4.5% equity risk premium",
+       "8.5%"
+      ],
+      [
+       "A multiple of 15 implies a 6.67% earnings yield",
+       "the gap is explained by expected growth"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: لا يؤثر أي حدث اقتصادي في الأسعار إلا عبر ثلاثة أبواب: أسعار الفائدة الخالية من المخاطر عبر الآجال، أو توقيت ومقدار التدفقات…",
+      "النمو والفائدة الحقيقية: المعدل الحقيقي القصير الأجل يرتبط بالنمو المتوقع وبتقلب ذلك النمو: اقتصاد ينمو بسرعة أكبر يحتاج معدلًا…",
+      "الدورة الاقتصادية: وشكل المنحنى يعكس المرحلة: الانقلاب (معدلات قصيرة أعلى من الطويلة) يظهر عند تشديد قوي وتوقع تباطؤ، وهو مؤشر…",
+      "التضخم والائتمان: ويؤثر التضخم في الأسهم عبر قدرة الشركة على تمرير التكاليف: شركة بعلامة قوية تحافظ على هامشها، وشركة بلا قدرة…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: No economic event moves prices except through three doors: default-free interest rates across maturities, the timing and size of…",
+      "Growth and the real rate: The short-term real rate is tied to expected growth and to the volatility of that growth: an economy growing…",
+      "The business cycle: The curve's shape reflects the phase: an inversion, short rates above long, appears under forceful tightening…",
+      "Inflation and credit: Inflation reaches equities through a company's power to pass on costs: a strong brand holds its margin and a…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

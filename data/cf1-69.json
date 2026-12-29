@@ -232,6 +232,68 @@
      "t": "Four staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "تقرير بلا فرضية صريحة تقرير بلا قيمة: الرقم وحده لا يُفحص.",
+      "توصية بلا سعر مستهدف وبلا مخاطر دعوة غير قابلة للفحص.",
+      "أخطر ما في التقرير: قيمة مستهدفة تعتمد على افتراض واحد غير مُعلن.",
+      "أربع نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "A report without an explicit thesis cannot be checked.",
+      "A recommendation without a target and risks cannot be tested.",
+      "The biggest risk is a target resting on one undisclosed assumption.",
+      "Four staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: تقرير المحلل يجمع الفرضية والتوقعات والتقييم والتوصية والمخاطر، والقارئ المحترف يقرأ الفرضية قبل الرقم.",
+      "قراءة نقدية: اختبر قابلية الفرضية للاختبار، واتساق التوقعات مع تاريخ الشركة، وحساسية التقييم لافتراض واحد، وسبب تغيّر…",
+      "أخطر ما في التقرير: قيمة مستهدفة تعتمد على افتراض واحد غير مُعلن.",
+      "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: An analyst report carries a thesis, forecasts, valuation, a recommendation and risks; the thesis comes before the number.",
+      "Reading critically: Test the thesis for falsifiability, the forecasts against history, the valuation sensitivity, and why a…",
+      "The biggest risk is a target resting on one undisclosed assumption.",
+      "These are the chapter's rules as stated in its body, gathered in one place for a quick review.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

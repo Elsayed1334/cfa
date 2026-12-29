@@ -409,6 +409,70 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "اسأل عن الالتزام خارج الميزانية قبل أن تحكم على المديونية.",
+      "من يقارن مديونية شركتين بلا مقارنة سياسة الإيجار يقارن رقمين غير متماثلين.",
+      "السهم الممتاز يُحلل كدين اقتصاديًا إذا كان توزيعه ثابتًا وله أولوية.",
+      "الدين الرخيص قصير الأجل قد يكون أخطر من دين أعلى تكلفة وأطول أجلًا.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Check off-balance-sheet obligations first.",
+      "Compare lease policies before comparing leverage.",
+      "Preferred can be economic debt.",
+      "Cheap short debt can be riskier than dear long debt.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الالتزامات طويلة الأجل وحقوق الملكية هما كيف تُموَّل الأصول.",
+      "السندات والإيجارات: السند يُقاس بالتكلفة المطفأة: القيمة الدفترية تتحرك نحو القيمة الاسمية مع كل فترة.",
+      "حقوق الملكية والمكافآت: حقوق الملكية تشمل رأس المال وعلاوة الإصدار والاحتياطيات والأرباح المحتجزة والأسهم الممتازة.",
+      "التحليل والمقارنة: يُحلل التمويل بـ: تكلفة الدين بعد الضريبة، ومتوسط الأجل، وغطاء الفائدة، وصافي الدين إلى حقوق الملكية.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Long-term liabilities and equity show how assets are financed: cost, terms and off-balance-sheet obligations.",
+      "Bonds and leases: A bond is measured at amortised cost, moving toward face; a lease is recognised as a right of use asset and a…",
+      "Equity and compensation: Equity includes capital, share premium, reserves, retained earnings and preferred shares; employee options…",
+      "Analysis and comparison: Financing is analysed by after-tax cost, maturity, interest cover and net debt to equity, adding…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

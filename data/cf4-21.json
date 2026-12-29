@@ -344,6 +344,110 @@
      "t": "Last: a dashboard is a tool for a conversation, not a billboard. If it changes no decision and raises no question, its detail spends the reader's attention for nothing."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "جسر الأرباح",
+     "lines": [
+      [
+       "EBITDA بداية",
+       "٢٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "أثر السعر +٢٪",
+       "+٤٠٠٬٠٠٠"
+      ],
+      [
+       "أثر الحجم −١٪",
+       "−٢٠٠٬٠٠٠"
+      ],
+      [
+       "أثر التكلفة",
+       "−٥٠٬٠٠٠"
+      ],
+      [
+       "EBITDA نهاية",
+       "٢٬١٥٠٬٠٠٠"
+      ],
+      [
+       "صافي التغير",
+       "+١٥٠٬٠٠٠ (٧٫٥٪)"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The earnings bridge",
+     "lines": [
+      [
+       "Opening EBITDA",
+       "2,000,000"
+      ],
+      [
+       "Price effect +2%",
+       "+400,000"
+      ],
+      [
+       "Volume effect -1%",
+       "-200,000"
+      ],
+      [
+       "Cost effect",
+       "-50,000"
+      ],
+      [
+       "Closing EBITDA",
+       "2,150,000"
+      ],
+      [
+       "The net change",
+       "+150,000 (7.5%)"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المخطط ليس زينة: هو قرار.",
+      "القواعد: اللوحة الجيدة تُقرأ في ثوان: ثلاثة إلى خمسة مؤشرات، كل مؤشر بمقارنة (بالفترة السابقة أو بالميزانية) وباتجاه،…",
+      "أخطاء شائعة: وأخيرًا: اللوحة أداة حوار لا لوحة إعلانات.",
+      "قاعدة: محور الأعمدة يبدأ من الصفر.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A chart is not decoration: it is a decision.",
+      "The rules: A good dashboard reads in seconds: three to five measures, each with a comparison (to the prior period or to…",
+      "Common mistakes: Last: a dashboard is a tool for a conversation, not a billboard.",
+      "The rule: a bar axis starts at zero.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

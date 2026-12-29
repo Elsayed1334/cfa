@@ -440,6 +440,70 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "مالية = إنفاق وضرائب. نقدية = فائدة وعرض نقد. لا تخلط.",
+      "الإنفاق الحكومي عادة أسرع أثرًا من خفض الضرائب، لأن الأخير يعتمد على ميل المستهلك للإنفاق.",
+      "العجز الهيكلي لا يُعالج بالنمو وحده: يحتاج قرارًا ماليًا.",
+      "مصدر تمويل العجز يغيّر أثره: دين محلي مختلف عن دين خارجي بعملة أجنبية.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Spending and taxes versus rates and money.",
+      "Spending usually acts faster than a tax cut.",
+      "A structural deficit is not fixed by growth alone.",
+      "The financing source changes the effect.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: السياسة المالية هي استخدام الإنفاق الحكومي والضرائب للتأثير على النشاط الاقتصادي.",
+      "الأدوات والأنواع: الأدوات: الإنفاق الحكومي، والضرائب، والتحويلات.",
+      "العجز والدين والمثبتات: العجز هو زيادة الإنفاق على الإيراد في سنة، والدين هو التراكم.",
+      "القيود والتنسيق: السياسة المالية مقيدة بحجم الدين وتكلفة خدمته وثقة السوق وقدرة التمويل.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Fiscal policy uses government spending and taxation to affect activity, the demand-side tool, while monetary policy works on…",
+      "Tools and types: Tools are government spending, taxes and transfers; policy is expansionary or contractionary.",
+      "Deficits, debt and stabilizers: A deficit is spending above revenue in a year, debt is the accumulation; cyclical deficits fade with…",
+      "Constraints and coordination: Fiscal policy is constrained by debt size and service cost, market confidence and financing capacity, and…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

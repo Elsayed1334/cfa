@@ -198,6 +198,62 @@
      "t": "Four staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "تغير غير متوازٍ في المنحنى لا تلتقطه المدة وحدها.",
+      "مدة السعر الأساسي تفكك المخاطرة إلى نقاط: ٢ سنة، ٥، ١٠، ٣٠.",
+      "أربع نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Duration alone misses non-parallel shifts.",
+      "Key rate duration splits risk by point on the curve.",
+      "Four staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المدة والتحدب يقيسان تغيرًا متوازيًا في المنحنى.",
+      "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Duration and convexity assume a parallel shift; curve-based measures handle non-parallel moves, and empirical measures estimate…",
+      "These are the chapter's rules as stated in its body, gathered in one place for a quick review.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

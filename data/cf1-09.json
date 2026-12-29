@@ -1,184 +1,997 @@
 {
-  "slug": "cf1-09",
-  "crumb_ar": "المستوى الأول · أدوات الاستثمار",
-  "crumb_en": "Level I · Investment tools",
-  "chips": [["الفكرة ببساطة", "The idea"], ["خصائص الأسهم", "Equity features"], ["الأسواق والأوامر", "Markets and orders"], ["المؤشرات", "Indexes"], ["حالة عملية", "Practice case"], ["نقاط للحفظ وأخطاء", "Memory and mistakes"], ["أسئلة", "Questions"], ["ملخص", "Summary"]],
-  "sections": [
-    {
-      "h_ar": "الفكرة ببساطة",
-      "h_en": "The idea",
-      "ar": [
-        {"type": "p", "t": "السهم حق ملكية متبقٍ في الشركة: يأتي بعد الدائنين وحملة السندات الممتازة، ولا وعد له بعائد. ولهذا يرتفع عائده المتوقع مقابل هذا الترتيب المتأخر، وليس لأنه أكثر ربحية بطبيعته."},
-        {"type": "p", "t": "ولأن السهم يُتداول، فإن سعره يتحدد بالعرض والطلب في سوق له قواعد وأوامر ومؤشرات. والمؤشر ليس رقمًا للزينة: هو طريقة قياس تُحدد من يظهر أداؤه، ومن يقود الحركة، وكيف يُقرأ السوق ككل."},
-        {"type": "ul", "items": ["السهم العادي حق متبقٍ: توزيعات متغيرة وحق تصويت وحق في المتبقي عند التصفية.", "السهم الممتاز يجمع خصائص الدين والملكية، وتُحلل شروطه لا اسمه.", "طريقة ترجيح المؤشر تغيّر نتيجته، ولا يوجد ترجيح محايد."]}
-      ],
-      "en": [
-        {"type": "p", "t": "A share is a residual ownership claim: it ranks behind creditors and preferred holders and carries no promised return. Its expected return is higher for that subordination, not because the business is intrinsically more profitable."},
-        {"type": "p", "t": "Because the share trades, its price is set by supply and demand in a market with rules, order types and indexes. An index is not decoration: it is a measurement method that decides whose performance is visible, what drives the movement, and how the market as a whole is read."},
-        {"type": "ul", "items": ["Common equity is a residual claim: variable dividends, voting rights and a share of what remains on liquidation.", "Preferred equity combines debt and equity features, and its terms rather than its name are what get analysed.", "An index's weighting method changes its result, and no weighting is neutral."]}
-      ]
-    },
-    {
-      "h_ar": "خصائص الأسهم",
-      "h_en": "Equity features",
-      "ar": [
-        {"type": "h", "t": "١) السهم العادي"},
-        {"type": "ul", "items": ["حق في التوزيعات التي يقررها مجلس الإدارة، وليس حقًا في مبلغ ثابت.", "حق تصويت في الجمعية العمومية، وقد يتعدد بحسب فئة السهم.", "حق في المتبقي من الأصول بعد سداد الالتزامات عند التصفية.", "حق الأولوية في الاكتتاب في الأسهم الجديدة لحماية نسب الملكية."]},
-        {"type": "h", "t": "٢) السهم الممتاز"},
-        {"type": "p", "t": "له أولوية في التوزيعات وفي المتبقي، وقد يكون قابلًا للاستدعاء أو للتحويل إلى عادي. ويُحلل كأداة هجينة: إن كان توزيعه إلزاميًا وقابلًا للاستدعاء بسهولة فهو أقرب إلى الدين، وإن كان تقديريًا ودائمًا فهو أقرب إلى الملكية."},
-        {"type": "h", "t": "٣) القيمة الدفترية مقابل السوقية"},
-        {"type": "p", "t": "القيمة الدفترية تُشتق من حقوق الملكية في القوائم، والقيمة السوقية من توقعات المستثمرين. الفرق بينهما ليس خطأً في أي منهما، بل يعكس الأصول غير المعترف بها في الدفاتر مثل العلامة التجارية وقدرة الإدارة."},
-        {"type": "h", "t": "٤) العائد للمساهم"},
-        {"type": "p", "t": "العائد الكلي = (تغير السعر + التوزيعات) ÷ السعر الابتدائي. والاستثمار في الأسهم يعطي عائدًا من مصدرين: نمو القيمة وتوزيعات نقدية، وأي تحليل يتجاهل أحدهما يقيس نصف الصورة."}
-      ],
-      "en": [
-        {"type": "h", "t": "1) Common shares"},
-        {"type": "ul", "items": ["A right to dividends the board declares, not a right to a fixed amount.", "Voting rights at the general assembly, which may differ by share class.", "A claim on what remains of the assets after liabilities are settled on liquidation.", "A pre-emptive right to subscribe for new shares, protecting proportional ownership."]},
-        {"type": "h", "t": "2) Preferred shares"},
-        {"type": "p", "t": "Preferred shares rank ahead for dividends and in the residual, and may be callable or convertible into common. They are analysed as a hybrid: a mandatory, easily callable distribution behaves like debt, while a discretionary perpetual one behaves like equity."},
-        {"type": "h", "t": "3) Book value versus market value"},
-        {"type": "p", "t": "Book value comes from equity in the statements and market value from investor expectations. The gap is not an error in either; it reflects assets the books do not recognise, such as brand and management capability."},
-        {"type": "h", "t": "4) The shareholder's return"},
-        {"type": "p", "t": "Total return = (price change + dividends) / beginning price. Equity investing produces return from two sources, capital growth and cash distributions, and analysis that ignores one measures half the picture."}
-      ]
-    },
-    {
-      "h_ar": "الأسواق والأوامر",
-      "h_en": "Markets and orders",
-      "ar": [
-        {"type": "h", "t": "١) السوق الأولي والثانوي"},
-        {"type": "p", "t": "الطرح الأولي يجمع رأس مال جديد للشركة، والتداول الثانوي ينقل الملكية بين المستثمرين دون أن تدخل الشركة طرفًا. الخلط بينهما يجعل البورصة تبدو مصدر تمويل دائم للشركات، وهي ليست كذلك بعد الطرح."},
-        {"type": "h", "t": "٢) أنواع الأوامر"},
-        {"type": "ul", "items": ["أمر سوقي: يُنفذ بأفضل سعر متاح فورًا، ويحمل خطر السعر.", "أمر محدود: لا يُنفذ إلا بسعر محدد أو أفضل، ويحمل خطر عدم التنفيذ.", "أمر إيقاف: يتحول إلى أمر سوقي عند بلوغ سعر معين، ويُستخدم لتقييد الخسارة.", "أمر إيقاف محدود: يجمع شرط التنشيط مع حد سعري، وقد لا يُنفذ عند فجوة سعرية."]},
-        {"type": "h", "t": "٣) كفاءة السوق"},
-        {"type": "p", "t": "الكفاءة الضعيفة تعني أن الأسعار تعكس بيانات التداول التاريخية، والمتوسطة تعني أنها تعكس كل المعلومات العامة، والقوية تعني أنها تعكس حتى المعلومات الخاصة. أي استراتيجية تُبنى على نوع معين من الكفاءة تفترض وجود تفاوت معلوماتي يمكن استغلاله."},
-        {"type": "h", "t": "٤) هيكل السوق والسيولة"},
-        {"type": "p", "t": "السوق المزاد المركزي يجمع الأوامر في مكان واحد، وسوق صناع السوق يعتمد على التزامات تسعير مستمرة. السيولة تُقاس بفارق العرض والطلب وعمق السوق، وكلما ضاق الفارق واتسع العمق قلّت تكلفة التداول."}
-      ],
-      "en": [
-        {"type": "h", "t": "1) Primary and secondary markets"},
-        {"type": "p", "t": "An initial offering raises new capital for the company, while secondary trading transfers ownership between investors without the company as a party. Confusing the two makes the exchange look like a permanent funding source, which it is not after the offer."},
-        {"type": "h", "t": "2) Order types"},
-        {"type": "ul", "items": ["Market order: executes immediately at the best available price and carries price risk.", "Limit order: executes only at a specified price or better and carries execution risk.", "Stop order: becomes a market order when a trigger price is reached, used to cap a loss.", "Stop-limit order: combines the trigger with a price limit and may not execute across a price gap."]},
-        {"type": "h", "t": "3) Market efficiency"},
-        {"type": "p", "t": "Weak efficiency means prices reflect historical trading data, semi-strong means they reflect all public information, and strong means they reflect private information too. Any strategy resting on one form of efficiency assumes an information advantage that can be exploited."},
-        {"type": "h", "t": "4) Market structure and liquidity"},
-        {"type": "p", "t": "A central auction market gathers orders in one place, while a dealer market relies on continuous quoting obligations. Liquidity is measured by the bid-ask spread and market depth, and a narrower spread with greater depth lowers trading cost."}
-      ]
-    },
-    {
-      "h_ar": "المؤشرات",
-      "h_en": "Indexes",
-      "ar": [
-        {"type": "h", "t": "١) المؤشر السعري المرجح"},
-        {"type": "p", "t": "يجمع أسعار الأسهم ويقسمها على عددها أو على مقسوم يُعدّل عند تجزئة الأسهم وتغيرات الهيكل. يعطي السهم مرتفع السعر وزنًا أكبر لمجرد سعره، وهو أثر لا علاقة له بحجم الشركة."},
-        {"type": "h", "t": "٢) المؤشر القيمي المرجح"},
-        {"type": "p", "t": "يوزن كل سهم بقيمته السوقية، فالسهم الأكبر قيمة يقود المؤشر. هو الأكثر استخدامًا لأنه يعكس ما يستطيع المستثمر تخصيصه فعليًا، لكنه يزيد التركيز في الشركات الكبيرة ويجعل الأثر مرهونًا بحركة قلة منها."},
-        {"type": "h", "t": "٣) المؤشر متساوي الأوزان"},
-        {"type": "p", "t": "يعطي كل سهم الوزن نفسه، فيُعاد التوازن دوريًا ببيع المرتفع وشراء المتراجع. يميل إلى تمثيل الأسهم الصغيرة أكثر، وتكلفة إعادة التوازن تُخصم من العائد الفعلي."},
-        {"type": "h", "t": "٤) العائد وإعادة التوازن"},
-        {"type": "p", "t": "عائد المؤشر يُحسب من تغير قيمته، وقد يشمل التوزيعات (مؤشر عائد كلي) أو يستبعدها (مؤشر سعري). وإعادة التوازن تحدث عند تغير الأسهم المكونة أو أوزانها أو عند تجاوز حدود محددة، وكل إعادة توازن تحمل تكلفة تداول حقيقية."},
-        {"type": "note", "t": "قاعدة الحساب: لا تخلط طريقة الترجيح بالطريقة الحسابية. السعري المرجح يقسم على مقسوم، والقيمي المرجح يُحسب من القيمة السوقية الإجمالية، والمتساوي يعطي كل سهم وزنًا واحدًا بلا نظر إلى سعره أو حجمه."}
-      ],
-      "en": [
-        {"type": "h", "t": "1) Price-weighted index"},
-        {"type": "p", "t": "It sums share prices and divides by the number of shares or by a divisor adjusted for splits and structural changes. A higher-priced share gets more weight simply because of its price, an effect unrelated to company size."},
-        {"type": "h", "t": "2) Value-weighted index"},
-        {"type": "p", "t": "Each share is weighted by market value, so the largest company leads the index. It is the most used because it reflects what an investor can actually allocate, but it concentrates in large companies and makes the result depend on a few of them."},
-        {"type": "h", "t": "3) Equal-weighted index"},
-        {"type": "p", "t": "Every share carries the same weight, so the index is rebalanced by selling winners and buying laggards. It tends to over-represent smaller shares, and the cost of rebalancing is deducted from the realised return."},
-        {"type": "h", "t": "4) Return and rebalancing"},
-        {"type": "p", "t": "Index return comes from the change in its value, and may include dividends (total return) or exclude them (price return). Rebalancing happens when constituents or weights change or when set limits are breached, and every rebalance carries a real trading cost."},
-        {"type": "note", "t": "The computation rule: do not confuse the weighting with the arithmetic. A price-weighted index divides by a divisor, a value-weighted index is built from aggregate market value, and an equal-weighted index gives each share one weight regardless of price or size."}
-      ]
-    },
-    {
-      "h_ar": "حالة عملية",
-      "h_en": "Practice case",
-      "ar": [
-        {"type": "p", "t": "ثلاثة أسهم في مؤشر: A سعره ٤٠ وعدد أسهمه ١٬٠٠٠٬٠٠٠، وB سعره ٢٠ وعدد أسهمه ٥٬٠٠٠٬٠٠٠، وC سعره ١٠٠ وعدد أسهمه ٢٠٠٬٠٠٠."},
-        {"type": "ul", "items": ["القيم السوقية: A = ٤٠٬٠٠٠٬٠٠٠، B = ١٠٠٬٠٠٠٬٠٠٠، C = ٢٠٬٠٠٠٬٠٠٠، والإجمالي ١٦٠٬٠٠٠٬٠٠٠.", "الأوزان: A = ٢٥٪، B = ٦٢٫٥٪، C = ١٢٫٥٪.", "المؤشر السعري البسيط = (٤٠ + ٢٠ + ١٠٠) ÷ ٣ = ٥٣٫٣٣.", "المؤشر المتساوي الأوزان يعطي كل سهم ٣٣٫٣٪ بلا نظر إلى سعره أو قيمته."]},
-        {"type": "p", "t": "خلال الفترة: A ارتفع ١٠٪، وB ارتفع ٥٪، وC انخفض ١٠٪."},
-        {"type": "ul", "items": ["عائد المؤشر متساوي الأوزان = (١٠ + ٥ − ١٠) ÷ ٣ = +١٫٦٧٪.", "عائد المؤشر القيمي المرجح = (٠٫٢٥ × ١٠) + (٠٫٦٢٥ × ٥) + (٠٫١٢٥ × −١٠) = ٢٫٥ + ٣٫١٢٥ − ١٫٢٥ = +٤٫٣٧٥٪.", "الفرق بين ١٫٦٧٪ و٤٫٣٧٥٪ ليس خطأً حسابيًا بل نتيجة طريقة الترجيح: السهم الأكبر قيمة ارتفع، فرفع المؤشر القيمي."]},
-        {"type": "note", "t": "لو أضفنا توزيعات ٢ للسهم A و١ للسهم B، فإن مؤشر العائد الكلي يضيفها إلى العائد، بينما المؤشر السعري يتجاهلها. مقارنة مؤشر سعري بمحفظة تعيد استثمار التوزيعات مقارنة غير عادلة."}
-      ],
-      "en": [
-        {"type": "p", "t": "Three shares in an index: A at 40 with 1,000,000 shares, B at 20 with 5,000,000 shares, and C at 100 with 200,000 shares."},
-        {"type": "ul", "items": ["Market values: A = 40,000,000, B = 100,000,000, C = 20,000,000, totalling 160,000,000.", "Weights: A = 25%, B = 62.5%, C = 12.5%.", "A simple price-weighted index = (40 + 20 + 100) / 3 = 53.33.", "An equal-weighted index gives each share 33.3% regardless of price or value."]},
-        {"type": "p", "t": "During the period A rose 10%, B rose 5% and C fell 10%."},
-        {"type": "ul", "items": ["Equal-weighted return = (10 + 5 - 10) / 3 = +1.67%.", "Value-weighted return = (0.25 x 10) + (0.625 x 5) + (0.125 x -10) = 2.5 + 3.125 - 1.25 = +4.375%.", "The gap between 1.67% and 4.375% is not an arithmetic error but the weighting method at work: the largest share rose, lifting the value-weighted index."]},
-        {"type": "note", "t": "With dividends of 2 on A and 1 on B, a total return index adds them to the return while a price index ignores them. Comparing a price index with a portfolio that reinvests dividends is not a fair comparison."}
-      ]
-    },
-    {
-      "h_ar": "نقاط للحفظ وأخطاء شائعة",
-      "h_en": "Memory and mistakes",
-      "ar": [
-        {"type": "ul", "items": ["الخلط بين السوق الأولي والثانوي، فتظهر البورصة كمصدر تمويل دائم.", "اعتبار السهم الممتاز دينًا لمجرد أن توزيعه ثابت، أو ملكية لمجرد اسمه.", "مقارنة عائد مؤشر سعري بعائد محفظة تشمل التوزيعات.", "حساب المؤشر القيمي بجمع الأسعار بدل استخدام القيم السوقية.", "إغفال تعديل المقسوم عند تجزئة الأسهم في المؤشر السعري.", "افتراض أن أمر الإيقاف يضمن سعر التنفيذ: قد يُنفذ بسعر أسوأ عند الفجوة السعرية.", "تفسير ارتفاع مؤشر قيمي كبير على أنه ارتفاع شامل، بينما قد يكون سهم واحد وراءه."]},
-        {"type": "note", "t": "قبل أي سؤال مؤشرات، اسأل: كيف يُوزن؟ وهل يشمل التوزيعات؟ وهل تغيّرت المكونات؟ الإجابات الثلاث تحدد الحساب الصحيح."}
-      ],
-      "en": [
-        {"type": "ul", "items": ["Confusing the primary and secondary market, which makes the exchange look like a permanent funding source.", "Treating preferred shares as debt merely because the dividend is fixed, or as equity merely because of the name.", "Comparing a price index return with a portfolio return that includes dividends.", "Computing a value-weighted index by summing prices instead of using market values.", "Forgetting the divisor adjustment for share splits in a price-weighted index.", "Assuming a stop order guarantees the trigger price; it may fill worse across a price gap.", "Reading a rise in a concentrated value-weighted index as a broad rise when one share caused it."]},
-        {"type": "note", "t": "Before any index question ask: how is it weighted, does it include dividends, and did the constituents change? Those three answers fix the computation."}
-      ]
-    },
-    {
-      "h_ar": "ملخص",
-      "h_en": "Summary",
-      "ar": [
-        {"type": "ul", "items": ["السهم حق ملكية متبقٍ، وعائده المتوقع يعكس ترتيبه المتأخر في المطالبة.", "السهم الممتاز أداة هجينة تُحلل بشروطها لا باسمها.", "السوق الأولي يجمع رأس مال، والثانوي ينقل الملكية.", "أوامر السوق والمحدود والإيقاف تختلف في توزيع خطر السعر وخطر التنفيذ.", "المؤشر السعري والقيمي والمتساوي يعطي كل منها نتيجة مختلفة لنفس السوق.", "عائد المؤشر قد يكون سعريًا أو كليًا، والمقارنة تحتاج توحيد الأساس.", "المحتوى هنا من تأليفنا ومبني على المهارات التي يغطيها المنهج، وليس منقولًا من مواد محمية الحقوق."]}
-      ],
-      "en": [
-        {"type": "ul", "items": ["A share is a residual claim, and its expected return reflects its subordinated position.", "Preferred equity is a hybrid analysed through its terms rather than its name.", "The primary market raises capital while the secondary market transfers ownership.", "Market, limit and stop orders differ in how they distribute price and execution risk.", "Price-weighted, value-weighted and equal-weighted indexes give different results for the same market.", "Index return may be a price return or a total return, and comparisons need the same basis.", "This content is our own, built on the skills the curriculum covers, and is not reproduced from copyrighted materials."]}
-      ]
-    }
+ "slug": "cf1-09",
+ "crumb_ar": "المستوى الأول · أدوات الاستثمار",
+ "crumb_en": "Level I · Investment tools",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
   ],
-  "ar": {
-    "title": "الأسهم: خصائص وأسواق ومؤشرات",
-    "sub": "حق الملكية المتبقي، وأنواع الأسهم، وأنواع الأوامر، وكيف تختلف نتيجة المؤشر بحسب طريقة الترجيح.",
-    "tree": [
-      {"t": "الخصائص", "kids": [{"t": "عادي", "kids": ["توزيعات تقديرية", "تصويت", "حق متبقٍ"]}, {"t": "ممتاز", "kids": ["أولوية", "استدعاء", "تحويل"]}, {"t": "قيم", "kids": ["دفترية", "سوقية", "عائد كلي"]}]},
-      {"t": "الأسواق", "kids": [{"t": "أولي", "kids": ["طرح", "نشرة"]}, {"t": "ثانوي", "kids": ["تداول", "سيولة"]}, {"t": "أوامر", "kids": ["سوقي", "محدود", "إيقاف"]}]},
-      {"t": "الكفاءة", "kids": [{"t": "ضعيفة", "kids": ["بيانات تداول"]}, {"t": "متوسطة", "kids": ["معلومات عامة"]}, {"t": "قوية", "kids": ["معلومات خاصة"]}]},
-      {"t": "المؤشرات", "kids": [{"t": "سعري", "kids": ["مقسوم", "تجزئة"]}, {"t": "قيمي", "kids": ["قيمة سوقية", "تركيز"]}, {"t": "متساوي", "kids": ["إعادة توازن"]}, {"t": "العائد", "kids": ["سعري", "كلي"]}]}
-    ],
-    "mcq": [
-      {"q": "سهم سعره ٤٠ وعدد أسهمه ١٬٠٠٠٬٠٠٠، وآخر سعره ٢٠ وعدد أسهمه ٥٬٠٠٠٬٠٠٠. أي سهم له وزن أكبر في مؤشر قيمي؟", "opts": ["الأول لأن سعره أعلى", "الثاني لأن قيمته السوقية أكبر", "متساويان", "لا يمكن التحديد"], "a": 1, "why": "قيمة الأول ٤٠ مليونًا وقيمة الثاني ١٠٠ مليون، فالترجيح القيمي يمنح الثاني وزنًا أكبر رغم انخفاض سعره."},
-      {"q": "مؤشر سعري بسيط لأسهم بأسعار ٤٠ و٢٠ و١٠٠:", "opts": ["٤٨", "٥٣٫٣٣", "٨٠", "١٦٠"], "a": 1, "why": "(٤٠ + ٢٠ + ١٠٠) ÷ ٣ = ٥٣٫٣٣، وهو مؤشر سعري يتأثر بسعر السهم لا بحجم الشركة."},
-      {"q": "الأوزان القيمية في الحالة (٤٠م، ١٠٠م، ٢٠م):", "opts": ["٣٣٪ لكل سهم", "٢٥٪ و٦٢٫٥٪ و١٢٫٥٪", "٥٠٪ و٢٥٪ و٢٥٪", "٢٠٪ و٤٠٪ و٤٠٪"], "a": 1, "why": "القيم السوقية ٤٠ و١٠٠ و٢٠ من إجمالي ١٦٠، فالأوزان ٢٥٪ و٦٢٫٥٪ و١٢٫٥٪."},
-      {"q": "عوائد ١٠٪ و٥٪ و−١٠٪. عائد المؤشر متساوي الأوزان:", "opts": ["١٫٦٧٪", "٤٫٣٧٥٪", "٥٪", "−١٪"], "a": 0, "why": "(١٠ + ٥ − ١٠) ÷ ٣ = ١٫٦٧٪، لأن كل سهم له الوزن نفسه."},
-      {"q": "نفس العوائد مع الأوزان القيمية. عائد المؤشر:", "opts": ["١٫٦٧٪", "٢٫٥٪", "٤٫٣٧٥٪", "١٠٪"], "a": 2, "why": "٠٫٢٥×١٠ + ٠٫٦٢٥×٥ + ٠٫١٢٥×(−١٠) = ٤٫٣٧٥٪، لأن السهم الأكبر قيمة ارتفع."},
-      {"q": "أمر لا يُنفذ إلا بسعر محدد أو أفضل يُسمى:", "opts": ["أمر سوقي", "أمر محدود", "أمر إيقاف", "أمر إيقاف محدود"], "a": 1, "why": "الأمر المحدود يحمي السعر ويحمل خطر عدم التنفيذ، بخلاف الأمر السوقي."},
-      {"q": "أمر إيقاف تحوّل إلى أمر سوقي عند سعر التنشيط، والسعر فتح منخفضًا كثيرًا. النتيجة:", "opts": ["تنفيذ بسعر التنشيط دائمًا", "تنفيذ بسعر أسوأ", "إلغاء الأمر تلقائيًا", "تنفيذ بسعر أفضل"], "a": 1, "why": "بعد التنشيط يصبح أمرًا سوقيًا، وقد يُنفذ بسعر أسوأ عند الفجوة السعرية؛ لا ضمان لسعر التنشيط."},
-      {"q": "الطرح الأولي يختلف عن التداول الثانوي في أن الأول:", "opts": ["ينقل الملكية بين المستثمرين", "يجمع رأس مال جديد للشركة", "لا يحتاج نشرة", "يتم في البورصة فقط"], "a": 1, "why": "الطرح يجمع رأس مال جديد للشركة، والتداول الثانوي ينقل ملكية قائمة دون أن تدخل الشركة طرفًا."},
-      {"q": "الكفاءة المتوسطة للسوق تعني أن الأسعار تعكس:", "opts": ["بيانات التداول التاريخية فقط", "كل المعلومات العامة", "المعلومات الخاصة أيضًا", "لا شيء"], "a": 1, "why": "المتوسطة تشمل كل المعلومات العامة، والضعيفة تقتصر على بيانات التداول، والقوية تشمل الخاصة."},
-      {"q": "مؤشر سعري لم يُعدّل المقسوم بعد تجزئة سهم بنسبة ٢ إلى ١. الأثر:", "opts": ["لا أثر", "انخفاض صناعي في قيمة المؤشر لا يعكس أداءً", "ارتفاع صناعي", "إلغاء المؤشر"], "a": 1, "why": "تجزئة السهم تخفض سعره دون تغير في القيمة، وتعديل المقسوم هو ما يمنع الانخفاض الصناعي."},
-      {"q": "السهم الممتاز القابل للاستدعاء بتوزيع إلزامي يُحلل أقرب إلى:", "opts": ["حقوق الملكية", "الدين", "المشتقات", "الأسهم العادية"], "a": 1, "why": "الإلزام في التوزيع وإمكانية الاستدعاء يجعلان جوهره أقرب إلى الدين، ويُحلل بشروطه لا باسمه."},
-      {"q": "العائد الكلي للمساهم يشمل:", "opts": ["تغير السعر فقط", "تغير السعر والتوزيعات", "التوزيعات فقط", "التغير في القيمة الدفترية"], "a": 1, "why": "العائد الكلي = (تغير السعر + التوزيعات) ÷ السعر الابتدائي، وإغفال أحدهما يقيس نصف الصورة."}
-    ]
+  [
+   "خصائص الأسهم",
+   "Equity features"
+  ],
+  [
+   "الأسواق والأوامر",
+   "Markets and orders"
+  ],
+  [
+   "المؤشرات",
+   "Indexes"
+  ],
+  [
+   "حالة عملية",
+   "Practice case"
+  ],
+  [
+   "نقاط للحفظ وأخطاء",
+   "Memory and mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السهم حق ملكية متبقٍ في الشركة: يأتي بعد الدائنين وحملة السندات الممتازة، ولا وعد له بعائد. ولهذا يرتفع عائده المتوقع مقابل هذا الترتيب المتأخر، وليس لأنه أكثر ربحية بطبيعته."
+    },
+    {
+     "type": "p",
+     "t": "ولأن السهم يُتداول، فإن سعره يتحدد بالعرض والطلب في سوق له قواعد وأوامر ومؤشرات. والمؤشر ليس رقمًا للزينة: هو طريقة قياس تُحدد من يظهر أداؤه، ومن يقود الحركة، وكيف يُقرأ السوق ككل."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "السهم العادي حق متبقٍ: توزيعات متغيرة وحق تصويت وحق في المتبقي عند التصفية.",
+      "السهم الممتاز يجمع خصائص الدين والملكية، وتُحلل شروطه لا اسمه.",
+      "طريقة ترجيح المؤشر تغيّر نتيجته، ولا يوجد ترجيح محايد."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A share is a residual ownership claim: it ranks behind creditors and preferred holders and carries no promised return. Its expected return is higher for that subordination, not because the business is intrinsically more profitable."
+    },
+    {
+     "type": "p",
+     "t": "Because the share trades, its price is set by supply and demand in a market with rules, order types and indexes. An index is not decoration: it is a measurement method that decides whose performance is visible, what drives the movement, and how the market as a whole is read."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Common equity is a residual claim: variable dividends, voting rights and a share of what remains on liquidation.",
+      "Preferred equity combines debt and equity features, and its terms rather than its name are what get analysed.",
+      "An index's weighting method changes its result, and no weighting is neutral."
+     ]
+    }
+   ]
   },
-  "en": {
-    "title": "Equity: features, markets and indexes",
-    "sub": "The residual ownership claim, share types, order types, and how an index result changes with its weighting method.",
-    "tree": [
-      {"t": "Features", "kids": [{"t": "Common", "kids": ["Discretionary dividends", "Voting", "Residual claim"]}, {"t": "Preferred", "kids": ["Priority", "Callable", "Convertible"]}, {"t": "Values", "kids": ["Book", "Market", "Total return"]}]},
-      {"t": "Markets", "kids": [{"t": "Primary", "kids": ["Offering", "Prospectus"]}, {"t": "Secondary", "kids": ["Trading", "Liquidity"]}, {"t": "Orders", "kids": ["Market", "Limit", "Stop"]}]},
-      {"t": "Efficiency", "kids": [{"t": "Weak", "kids": ["Trading data"]}, {"t": "Semi-strong", "kids": ["Public information"]}, {"t": "Strong", "kids": ["Private information"]}]},
-      {"t": "Indexes", "kids": [{"t": "Price-weighted", "kids": ["Divisor", "Splits"]}, {"t": "Value-weighted", "kids": ["Market value", "Concentration"]}, {"t": "Equal-weighted", "kids": ["Rebalancing"]}, {"t": "Return", "kids": ["Price", "Total"]}]}
-    ],
-    "mcq": [
-      {"q": "One share is priced at 40 with 1,000,000 shares, another at 20 with 5,000,000. Which has the larger weight in a value-weighted index?", "opts": ["The first because its price is higher", "The second because its market value is larger", "They are equal", "Cannot be determined"], "a": 1, "why": "The first is worth 40 million and the second 100 million, so value weighting gives the second a larger weight despite its lower price."},
-      {"q": "A simple price-weighted index of shares priced 40, 20 and 100 is:", "opts": ["48", "53.33", "80", "160"], "a": 1, "why": "(40 + 20 + 100) / 3 = 53.33, and a price-weighted index is driven by price rather than company size."},
-      {"q": "The value weights in that case (40m, 100m, 20m) are:", "opts": ["33% each", "25%, 62.5% and 12.5%", "50%, 25% and 25%", "20%, 40% and 40%"], "a": 1, "why": "Market values are 40, 100 and 20 out of 160, giving weights of 25%, 62.5% and 12.5%."},
-      {"q": "Returns of 10%, 5% and -10%. The equal-weighted index return is:", "opts": ["1.67%", "4.375%", "5%", "-1%"], "a": 0, "why": "(10 + 5 - 10) / 3 = 1.67%, because each share carries the same weight."},
-      {"q": "The same returns with value weights give an index return of:", "opts": ["1.67%", "2.5%", "4.375%", "10%"], "a": 2, "why": "0.25 x 10 + 0.625 x 5 + 0.125 x (-10) = 4.375%, because the largest share rose."},
-      {"q": "An order that executes only at a specified price or better is:", "opts": ["A market order", "A limit order", "A stop order", "A stop-limit order"], "a": 1, "why": "A limit order protects the price and carries execution risk, unlike a market order."},
-      {"q": "A stop order triggers and the stock opens sharply lower. The result is:", "opts": ["Execution at the trigger price always", "Execution at a worse price", "Automatic cancellation", "Execution at a better price"], "a": 1, "why": "Once triggered it becomes a market order and may fill worse across a price gap; the trigger price is not guaranteed."},
-      {"q": "An initial offering differs from secondary trading in that the former:", "opts": ["Transfers ownership between investors", "Raises new capital for the company", "Needs no prospectus", "Happens only on an exchange"], "a": 1, "why": "The offering raises new capital for the company, while secondary trading transfers existing ownership without the company as a party."},
-      {"q": "Semi-strong market efficiency means prices reflect:", "opts": ["Historical trading data only", "All public information", "Private information as well", "Nothing"], "a": 1, "why": "Semi-strong covers all public information, weak covers trading data, and strong includes private information."},
-      {"q": "A price-weighted index does not adjust the divisor after a 2-for-1 split. The effect is:", "opts": ["None", "An artificial fall in the index unrelated to performance", "An artificial rise", "Cancellation of the index"], "a": 1, "why": "A split lowers the price without changing value, and the divisor adjustment is what prevents an artificial fall."},
-      {"q": "A callable preferred share with a mandatory distribution is analysed closer to:", "opts": ["Equity", "Debt", "A derivative", "Common shares"], "a": 1, "why": "A mandatory distribution and callability make its substance closer to debt, and it is analysed through its terms rather than its name."},
-      {"q": "A shareholder's total return includes:", "opts": ["Price change only", "Price change and dividends", "Dividends only", "The change in book value"], "a": 1, "why": "Total return = (price change + dividends) / beginning price, and ignoring either measures half the picture."}
-    ]
+  {
+   "h_ar": "خصائص الأسهم",
+   "h_en": "Equity features",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) السهم العادي"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "حق في التوزيعات التي يقررها مجلس الإدارة، وليس حقًا في مبلغ ثابت.",
+      "حق تصويت في الجمعية العمومية، وقد يتعدد بحسب فئة السهم.",
+      "حق في المتبقي من الأصول بعد سداد الالتزامات عند التصفية.",
+      "حق الأولوية في الاكتتاب في الأسهم الجديدة لحماية نسب الملكية."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "٢) السهم الممتاز"
+    },
+    {
+     "type": "p",
+     "t": "له أولوية في التوزيعات وفي المتبقي، وقد يكون قابلًا للاستدعاء أو للتحويل إلى عادي. ويُحلل كأداة هجينة: إن كان توزيعه إلزاميًا وقابلًا للاستدعاء بسهولة فهو أقرب إلى الدين، وإن كان تقديريًا ودائمًا فهو أقرب إلى الملكية."
+    },
+    {
+     "type": "h",
+     "t": "٣) القيمة الدفترية مقابل السوقية"
+    },
+    {
+     "type": "p",
+     "t": "القيمة الدفترية تُشتق من حقوق الملكية في القوائم، والقيمة السوقية من توقعات المستثمرين. الفرق بينهما ليس خطأً في أي منهما، بل يعكس الأصول غير المعترف بها في الدفاتر مثل العلامة التجارية وقدرة الإدارة."
+    },
+    {
+     "type": "h",
+     "t": "٤) العائد للمساهم"
+    },
+    {
+     "type": "p",
+     "t": "العائد الكلي = (تغير السعر + التوزيعات) ÷ السعر الابتدائي. والاستثمار في الأسهم يعطي عائدًا من مصدرين: نمو القيمة وتوزيعات نقدية، وأي تحليل يتجاهل أحدهما يقيس نصف الصورة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Common shares"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A right to dividends the board declares, not a right to a fixed amount.",
+      "Voting rights at the general assembly, which may differ by share class.",
+      "A claim on what remains of the assets after liabilities are settled on liquidation.",
+      "A pre-emptive right to subscribe for new shares, protecting proportional ownership."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "2) Preferred shares"
+    },
+    {
+     "type": "p",
+     "t": "Preferred shares rank ahead for dividends and in the residual, and may be callable or convertible into common. They are analysed as a hybrid: a mandatory, easily callable distribution behaves like debt, while a discretionary perpetual one behaves like equity."
+    },
+    {
+     "type": "h",
+     "t": "3) Book value versus market value"
+    },
+    {
+     "type": "p",
+     "t": "Book value comes from equity in the statements and market value from investor expectations. The gap is not an error in either; it reflects assets the books do not recognise, such as brand and management capability."
+    },
+    {
+     "type": "h",
+     "t": "4) The shareholder's return"
+    },
+    {
+     "type": "p",
+     "t": "Total return = (price change + dividends) / beginning price. Equity investing produces return from two sources, capital growth and cash distributions, and analysis that ignores one measures half the picture."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأسواق والأوامر",
+   "h_en": "Markets and orders",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) السوق الأولي والثانوي"
+    },
+    {
+     "type": "p",
+     "t": "الطرح الأولي يجمع رأس مال جديد للشركة، والتداول الثانوي ينقل الملكية بين المستثمرين دون أن تدخل الشركة طرفًا. الخلط بينهما يجعل البورصة تبدو مصدر تمويل دائم للشركات، وهي ليست كذلك بعد الطرح."
+    },
+    {
+     "type": "h",
+     "t": "٢) أنواع الأوامر"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "أمر سوقي: يُنفذ بأفضل سعر متاح فورًا، ويحمل خطر السعر.",
+      "أمر محدود: لا يُنفذ إلا بسعر محدد أو أفضل، ويحمل خطر عدم التنفيذ.",
+      "أمر إيقاف: يتحول إلى أمر سوقي عند بلوغ سعر معين، ويُستخدم لتقييد الخسارة.",
+      "أمر إيقاف محدود: يجمع شرط التنشيط مع حد سعري، وقد لا يُنفذ عند فجوة سعرية."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "٣) كفاءة السوق"
+    },
+    {
+     "type": "p",
+     "t": "الكفاءة الضعيفة تعني أن الأسعار تعكس بيانات التداول التاريخية، والمتوسطة تعني أنها تعكس كل المعلومات العامة، والقوية تعني أنها تعكس حتى المعلومات الخاصة. أي استراتيجية تُبنى على نوع معين من الكفاءة تفترض وجود تفاوت معلوماتي يمكن استغلاله."
+    },
+    {
+     "type": "h",
+     "t": "٤) هيكل السوق والسيولة"
+    },
+    {
+     "type": "p",
+     "t": "السوق المزاد المركزي يجمع الأوامر في مكان واحد، وسوق صناع السوق يعتمد على التزامات تسعير مستمرة. السيولة تُقاس بفارق العرض والطلب وعمق السوق، وكلما ضاق الفارق واتسع العمق قلّت تكلفة التداول."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Primary and secondary markets"
+    },
+    {
+     "type": "p",
+     "t": "An initial offering raises new capital for the company, while secondary trading transfers ownership between investors without the company as a party. Confusing the two makes the exchange look like a permanent funding source, which it is not after the offer."
+    },
+    {
+     "type": "h",
+     "t": "2) Order types"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Market order: executes immediately at the best available price and carries price risk.",
+      "Limit order: executes only at a specified price or better and carries execution risk.",
+      "Stop order: becomes a market order when a trigger price is reached, used to cap a loss.",
+      "Stop-limit order: combines the trigger with a price limit and may not execute across a price gap."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "3) Market efficiency"
+    },
+    {
+     "type": "p",
+     "t": "Weak efficiency means prices reflect historical trading data, semi-strong means they reflect all public information, and strong means they reflect private information too. Any strategy resting on one form of efficiency assumes an information advantage that can be exploited."
+    },
+    {
+     "type": "h",
+     "t": "4) Market structure and liquidity"
+    },
+    {
+     "type": "p",
+     "t": "A central auction market gathers orders in one place, while a dealer market relies on continuous quoting obligations. Liquidity is measured by the bid-ask spread and market depth, and a narrower spread with greater depth lowers trading cost."
+    }
+   ]
+  },
+  {
+   "h_ar": "المؤشرات",
+   "h_en": "Indexes",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) المؤشر السعري المرجح"
+    },
+    {
+     "type": "p",
+     "t": "يجمع أسعار الأسهم ويقسمها على عددها أو على مقسوم يُعدّل عند تجزئة الأسهم وتغيرات الهيكل. يعطي السهم مرتفع السعر وزنًا أكبر لمجرد سعره، وهو أثر لا علاقة له بحجم الشركة."
+    },
+    {
+     "type": "h",
+     "t": "٢) المؤشر القيمي المرجح"
+    },
+    {
+     "type": "p",
+     "t": "يوزن كل سهم بقيمته السوقية، فالسهم الأكبر قيمة يقود المؤشر. هو الأكثر استخدامًا لأنه يعكس ما يستطيع المستثمر تخصيصه فعليًا، لكنه يزيد التركيز في الشركات الكبيرة ويجعل الأثر مرهونًا بحركة قلة منها."
+    },
+    {
+     "type": "h",
+     "t": "٣) المؤشر متساوي الأوزان"
+    },
+    {
+     "type": "p",
+     "t": "يعطي كل سهم الوزن نفسه، فيُعاد التوازن دوريًا ببيع المرتفع وشراء المتراجع. يميل إلى تمثيل الأسهم الصغيرة أكثر، وتكلفة إعادة التوازن تُخصم من العائد الفعلي."
+    },
+    {
+     "type": "h",
+     "t": "٤) العائد وإعادة التوازن"
+    },
+    {
+     "type": "p",
+     "t": "عائد المؤشر يُحسب من تغير قيمته، وقد يشمل التوزيعات (مؤشر عائد كلي) أو يستبعدها (مؤشر سعري). وإعادة التوازن تحدث عند تغير الأسهم المكونة أو أوزانها أو عند تجاوز حدود محددة، وكل إعادة توازن تحمل تكلفة تداول حقيقية."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الحساب: لا تخلط طريقة الترجيح بالطريقة الحسابية. السعري المرجح يقسم على مقسوم، والقيمي المرجح يُحسب من القيمة السوقية الإجمالية، والمتساوي يعطي كل سهم وزنًا واحدًا بلا نظر إلى سعره أو حجمه."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Price-weighted index"
+    },
+    {
+     "type": "p",
+     "t": "It sums share prices and divides by the number of shares or by a divisor adjusted for splits and structural changes. A higher-priced share gets more weight simply because of its price, an effect unrelated to company size."
+    },
+    {
+     "type": "h",
+     "t": "2) Value-weighted index"
+    },
+    {
+     "type": "p",
+     "t": "Each share is weighted by market value, so the largest company leads the index. It is the most used because it reflects what an investor can actually allocate, but it concentrates in large companies and makes the result depend on a few of them."
+    },
+    {
+     "type": "h",
+     "t": "3) Equal-weighted index"
+    },
+    {
+     "type": "p",
+     "t": "Every share carries the same weight, so the index is rebalanced by selling winners and buying laggards. It tends to over-represent smaller shares, and the cost of rebalancing is deducted from the realised return."
+    },
+    {
+     "type": "h",
+     "t": "4) Return and rebalancing"
+    },
+    {
+     "type": "p",
+     "t": "Index return comes from the change in its value, and may include dividends (total return) or exclude them (price return). Rebalancing happens when constituents or weights change or when set limits are breached, and every rebalance carries a real trading cost."
+    },
+    {
+     "type": "note",
+     "t": "The computation rule: do not confuse the weighting with the arithmetic. A price-weighted index divides by a divisor, a value-weighted index is built from aggregate market value, and an equal-weighted index gives each share one weight regardless of price or size."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية",
+   "h_en": "Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ثلاثة أسهم في مؤشر: A سعره ٤٠ وعدد أسهمه ١٬٠٠٠٬٠٠٠، وB سعره ٢٠ وعدد أسهمه ٥٬٠٠٠٬٠٠٠، وC سعره ١٠٠ وعدد أسهمه ٢٠٠٬٠٠٠."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "القيم السوقية: A = ٤٠٬٠٠٠٬٠٠٠، B = ١٠٠٬٠٠٠٬٠٠٠، C = ٢٠٬٠٠٠٬٠٠٠، والإجمالي ١٦٠٬٠٠٠٬٠٠٠.",
+      "الأوزان: A = ٢٥٪، B = ٦٢٫٥٪، C = ١٢٫٥٪.",
+      "المؤشر السعري البسيط = (٤٠ + ٢٠ + ١٠٠) ÷ ٣ = ٥٣٫٣٣.",
+      "المؤشر المتساوي الأوزان يعطي كل سهم ٣٣٫٣٪ بلا نظر إلى سعره أو قيمته."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "خلال الفترة: A ارتفع ١٠٪، وB ارتفع ٥٪، وC انخفض ١٠٪."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "عائد المؤشر متساوي الأوزان = (١٠ + ٥ − ١٠) ÷ ٣ = +١٫٦٧٪.",
+      "عائد المؤشر القيمي المرجح = (٠٫٢٥ × ١٠) + (٠٫٦٢٥ × ٥) + (٠٫١٢٥ × −١٠) = ٢٫٥ + ٣٫١٢٥ − ١٫٢٥ = +٤٫٣٧٥٪.",
+      "الفرق بين ١٫٦٧٪ و٤٫٣٧٥٪ ليس خطأً حسابيًا بل نتيجة طريقة الترجيح: السهم الأكبر قيمة ارتفع، فرفع المؤشر القيمي."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "لو أضفنا توزيعات ٢ للسهم A و١ للسهم B، فإن مؤشر العائد الكلي يضيفها إلى العائد، بينما المؤشر السعري يتجاهلها. مقارنة مؤشر سعري بمحفظة تعيد استثمار التوزيعات مقارنة غير عادلة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Three shares in an index: A at 40 with 1,000,000 shares, B at 20 with 5,000,000 shares, and C at 100 with 200,000 shares."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Market values: A = 40,000,000, B = 100,000,000, C = 20,000,000, totalling 160,000,000.",
+      "Weights: A = 25%, B = 62.5%, C = 12.5%.",
+      "A simple price-weighted index = (40 + 20 + 100) / 3 = 53.33.",
+      "An equal-weighted index gives each share 33.3% regardless of price or value."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "During the period A rose 10%, B rose 5% and C fell 10%."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Equal-weighted return = (10 + 5 - 10) / 3 = +1.67%.",
+      "Value-weighted return = (0.25 x 10) + (0.625 x 5) + (0.125 x -10) = 2.5 + 3.125 - 1.25 = +4.375%.",
+      "The gap between 1.67% and 4.375% is not an arithmetic error but the weighting method at work: the largest share rose, lifting the value-weighted index."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "With dividends of 2 on A and 1 on B, a total return index adds them to the return while a price index ignores them. Comparing a price index with a portfolio that reinvests dividends is not a fair comparison."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory and mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الخلط بين السوق الأولي والثانوي، فتظهر البورصة كمصدر تمويل دائم.",
+      "اعتبار السهم الممتاز دينًا لمجرد أن توزيعه ثابت، أو ملكية لمجرد اسمه.",
+      "مقارنة عائد مؤشر سعري بعائد محفظة تشمل التوزيعات.",
+      "حساب المؤشر القيمي بجمع الأسعار بدل استخدام القيم السوقية.",
+      "إغفال تعديل المقسوم عند تجزئة الأسهم في المؤشر السعري.",
+      "افتراض أن أمر الإيقاف يضمن سعر التنفيذ: قد يُنفذ بسعر أسوأ عند الفجوة السعرية.",
+      "تفسير ارتفاع مؤشر قيمي كبير على أنه ارتفاع شامل، بينما قد يكون سهم واحد وراءه."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قبل أي سؤال مؤشرات، اسأل: كيف يُوزن؟ وهل يشمل التوزيعات؟ وهل تغيّرت المكونات؟ الإجابات الثلاث تحدد الحساب الصحيح."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Confusing the primary and secondary market, which makes the exchange look like a permanent funding source.",
+      "Treating preferred shares as debt merely because the dividend is fixed, or as equity merely because of the name.",
+      "Comparing a price index return with a portfolio return that includes dividends.",
+      "Computing a value-weighted index by summing prices instead of using market values.",
+      "Forgetting the divisor adjustment for share splits in a price-weighted index.",
+      "Assuming a stop order guarantees the trigger price; it may fill worse across a price gap.",
+      "Reading a rise in a concentrated value-weighted index as a broad rise when one share caused it."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Before any index question ask: how is it weighted, does it include dividends, and did the constituents change? Those three answers fix the computation."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة الحساب: لا تخلط طريقة الترجيح بالطريقة الحسابية. السعري المرجح يقسم على مقسوم، والقيمي المرجح يُحسب من القيمة السوقية الإجمالية، والمتساوي يعطي كل سهم وزنًا واحدًا بلا نظر إلى سعره أو حجمه.",
+      "لو أضفنا توزيعات ٢ للسهم A و١ للسهم B، فإن مؤشر العائد الكلي يضيفها إلى العائد، بينما المؤشر السعري يتجاهلها. مقارنة مؤشر سعري بمحفظة تعيد استثمار التوزيعات مقارنة غير عادلة.",
+      "قبل أي سؤال مؤشرات، اسأل: كيف يُوزن؟ وهل يشمل التوزيعات؟ وهل تغيّرت المكونات؟ الإجابات الثلاث تحدد الحساب الصحيح."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The computation rule: do not confuse the weighting with the arithmetic. A price-weighted index divides by a divisor, a value-weighted index is built from aggregate market value, and an equal-weighted index gives each share one weight regardless of price or size.",
+      "With dividends of 2 on A and 1 on B, a total return index adds them to the return while a price index ignores them. Comparing a price index with a portfolio that reinvests dividends is not a fair comparison.",
+      "Before any index question ask: how is it weighted, does it include dividends, and did the constituents change? Those three answers fix the computation."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "السهم حق ملكية متبقٍ، وعائده المتوقع يعكس ترتيبه المتأخر في المطالبة.",
+      "السهم الممتاز أداة هجينة تُحلل بشروطها لا باسمها.",
+      "السوق الأولي يجمع رأس مال، والثانوي ينقل الملكية.",
+      "أوامر السوق والمحدود والإيقاف تختلف في توزيع خطر السعر وخطر التنفيذ.",
+      "المؤشر السعري والقيمي والمتساوي يعطي كل منها نتيجة مختلفة لنفس السوق.",
+      "عائد المؤشر قد يكون سعريًا أو كليًا، والمقارنة تحتاج توحيد الأساس.",
+      "المحتوى هنا من تأليفنا ومبني على المهارات التي يغطيها المنهج، وليس منقولًا من مواد محمية الحقوق."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "A share is a residual claim, and its expected return reflects its subordinated position.",
+      "Preferred equity is a hybrid analysed through its terms rather than its name.",
+      "The primary market raises capital while the secondary market transfers ownership.",
+      "Market, limit and stop orders differ in how they distribute price and execution risk.",
+      "Price-weighted, value-weighted and equal-weighted indexes give different results for the same market.",
+      "Index return may be a price return or a total return, and comparisons need the same basis.",
+      "This content is our own, built on the skills the curriculum covers, and is not reproduced from copyrighted materials."
+     ]
+    }
+   ]
   }
+ ],
+ "ar": {
+  "title": "الأسهم: خصائص وأسواق ومؤشرات",
+  "sub": "حق الملكية المتبقي، وأنواع الأسهم، وأنواع الأوامر، وكيف تختلف نتيجة المؤشر بحسب طريقة الترجيح.",
+  "tree": [
+   {
+    "t": "الخصائص",
+    "kids": [
+     {
+      "t": "عادي",
+      "kids": [
+       "توزيعات تقديرية",
+       "تصويت",
+       "حق متبقٍ"
+      ]
+     },
+     {
+      "t": "ممتاز",
+      "kids": [
+       "أولوية",
+       "استدعاء",
+       "تحويل"
+      ]
+     },
+     {
+      "t": "قيم",
+      "kids": [
+       "دفترية",
+       "سوقية",
+       "عائد كلي"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "الأسواق",
+    "kids": [
+     {
+      "t": "أولي",
+      "kids": [
+       "طرح",
+       "نشرة"
+      ]
+     },
+     {
+      "t": "ثانوي",
+      "kids": [
+       "تداول",
+       "سيولة"
+      ]
+     },
+     {
+      "t": "أوامر",
+      "kids": [
+       "سوقي",
+       "محدود",
+       "إيقاف"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "الكفاءة",
+    "kids": [
+     {
+      "t": "ضعيفة",
+      "kids": [
+       "بيانات تداول"
+      ]
+     },
+     {
+      "t": "متوسطة",
+      "kids": [
+       "معلومات عامة"
+      ]
+     },
+     {
+      "t": "قوية",
+      "kids": [
+       "معلومات خاصة"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "المؤشرات",
+    "kids": [
+     {
+      "t": "سعري",
+      "kids": [
+       "مقسوم",
+       "تجزئة"
+      ]
+     },
+     {
+      "t": "قيمي",
+      "kids": [
+       "قيمة سوقية",
+       "تركيز"
+      ]
+     },
+     {
+      "t": "متساوي",
+      "kids": [
+       "إعادة توازن"
+      ]
+     },
+     {
+      "t": "العائد",
+      "kids": [
+       "سعري",
+       "كلي"
+      ]
+     }
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "سهم سعره ٤٠ وعدد أسهمه ١٬٠٠٠٬٠٠٠، وآخر سعره ٢٠ وعدد أسهمه ٥٬٠٠٠٬٠٠٠. أي سهم له وزن أكبر في مؤشر قيمي؟",
+    "opts": [
+     "الأول لأن سعره أعلى",
+     "الثاني لأن قيمته السوقية أكبر",
+     "متساويان",
+     "لا يمكن التحديد"
+    ],
+    "a": 1,
+    "why": "قيمة الأول ٤٠ مليونًا وقيمة الثاني ١٠٠ مليون، فالترجيح القيمي يمنح الثاني وزنًا أكبر رغم انخفاض سعره."
+   },
+   {
+    "q": "مؤشر سعري بسيط لأسهم بأسعار ٤٠ و٢٠ و١٠٠:",
+    "opts": [
+     "٤٨",
+     "٥٣٫٣٣",
+     "٨٠",
+     "١٦٠"
+    ],
+    "a": 1,
+    "why": "(٤٠ + ٢٠ + ١٠٠) ÷ ٣ = ٥٣٫٣٣، وهو مؤشر سعري يتأثر بسعر السهم لا بحجم الشركة."
+   },
+   {
+    "q": "الأوزان القيمية في الحالة (٤٠م، ١٠٠م، ٢٠م):",
+    "opts": [
+     "٣٣٪ لكل سهم",
+     "٢٥٪ و٦٢٫٥٪ و١٢٫٥٪",
+     "٥٠٪ و٢٥٪ و٢٥٪",
+     "٢٠٪ و٤٠٪ و٤٠٪"
+    ],
+    "a": 1,
+    "why": "القيم السوقية ٤٠ و١٠٠ و٢٠ من إجمالي ١٦٠، فالأوزان ٢٥٪ و٦٢٫٥٪ و١٢٫٥٪."
+   },
+   {
+    "q": "عوائد ١٠٪ و٥٪ و−١٠٪. عائد المؤشر متساوي الأوزان:",
+    "opts": [
+     "١٫٦٧٪",
+     "٤٫٣٧٥٪",
+     "٥٪",
+     "−١٪"
+    ],
+    "a": 0,
+    "why": "(١٠ + ٥ − ١٠) ÷ ٣ = ١٫٦٧٪، لأن كل سهم له الوزن نفسه."
+   },
+   {
+    "q": "نفس العوائد مع الأوزان القيمية. عائد المؤشر:",
+    "opts": [
+     "١٫٦٧٪",
+     "٢٫٥٪",
+     "٤٫٣٧٥٪",
+     "١٠٪"
+    ],
+    "a": 2,
+    "why": "٠٫٢٥×١٠ + ٠٫٦٢٥×٥ + ٠٫١٢٥×(−١٠) = ٤٫٣٧٥٪، لأن السهم الأكبر قيمة ارتفع."
+   },
+   {
+    "q": "أمر لا يُنفذ إلا بسعر محدد أو أفضل يُسمى:",
+    "opts": [
+     "أمر سوقي",
+     "أمر محدود",
+     "أمر إيقاف",
+     "أمر إيقاف محدود"
+    ],
+    "a": 1,
+    "why": "الأمر المحدود يحمي السعر ويحمل خطر عدم التنفيذ، بخلاف الأمر السوقي."
+   },
+   {
+    "q": "أمر إيقاف تحوّل إلى أمر سوقي عند سعر التنشيط، والسعر فتح منخفضًا كثيرًا. النتيجة:",
+    "opts": [
+     "تنفيذ بسعر التنشيط دائمًا",
+     "تنفيذ بسعر أسوأ",
+     "إلغاء الأمر تلقائيًا",
+     "تنفيذ بسعر أفضل"
+    ],
+    "a": 1,
+    "why": "بعد التنشيط يصبح أمرًا سوقيًا، وقد يُنفذ بسعر أسوأ عند الفجوة السعرية؛ لا ضمان لسعر التنشيط."
+   },
+   {
+    "q": "الطرح الأولي يختلف عن التداول الثانوي في أن الأول:",
+    "opts": [
+     "ينقل الملكية بين المستثمرين",
+     "يجمع رأس مال جديد للشركة",
+     "لا يحتاج نشرة",
+     "يتم في البورصة فقط"
+    ],
+    "a": 1,
+    "why": "الطرح يجمع رأس مال جديد للشركة، والتداول الثانوي ينقل ملكية قائمة دون أن تدخل الشركة طرفًا."
+   },
+   {
+    "q": "الكفاءة المتوسطة للسوق تعني أن الأسعار تعكس:",
+    "opts": [
+     "بيانات التداول التاريخية فقط",
+     "كل المعلومات العامة",
+     "المعلومات الخاصة أيضًا",
+     "لا شيء"
+    ],
+    "a": 1,
+    "why": "المتوسطة تشمل كل المعلومات العامة، والضعيفة تقتصر على بيانات التداول، والقوية تشمل الخاصة."
+   },
+   {
+    "q": "مؤشر سعري لم يُعدّل المقسوم بعد تجزئة سهم بنسبة ٢ إلى ١. الأثر:",
+    "opts": [
+     "لا أثر",
+     "انخفاض صناعي في قيمة المؤشر لا يعكس أداءً",
+     "ارتفاع صناعي",
+     "إلغاء المؤشر"
+    ],
+    "a": 1,
+    "why": "تجزئة السهم تخفض سعره دون تغير في القيمة، وتعديل المقسوم هو ما يمنع الانخفاض الصناعي."
+   },
+   {
+    "q": "السهم الممتاز القابل للاستدعاء بتوزيع إلزامي يُحلل أقرب إلى:",
+    "opts": [
+     "حقوق الملكية",
+     "الدين",
+     "المشتقات",
+     "الأسهم العادية"
+    ],
+    "a": 1,
+    "why": "الإلزام في التوزيع وإمكانية الاستدعاء يجعلان جوهره أقرب إلى الدين، ويُحلل بشروطه لا باسمه."
+   },
+   {
+    "q": "العائد الكلي للمساهم يشمل:",
+    "opts": [
+     "تغير السعر فقط",
+     "تغير السعر والتوزيعات",
+     "التوزيعات فقط",
+     "التغير في القيمة الدفترية"
+    ],
+    "a": 1,
+    "why": "العائد الكلي = (تغير السعر + التوزيعات) ÷ السعر الابتدائي، وإغفال أحدهما يقيس نصف الصورة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Equity: features, markets and indexes",
+  "sub": "The residual ownership claim, share types, order types, and how an index result changes with its weighting method.",
+  "tree": [
+   {
+    "t": "Features",
+    "kids": [
+     {
+      "t": "Common",
+      "kids": [
+       "Discretionary dividends",
+       "Voting",
+       "Residual claim"
+      ]
+     },
+     {
+      "t": "Preferred",
+      "kids": [
+       "Priority",
+       "Callable",
+       "Convertible"
+      ]
+     },
+     {
+      "t": "Values",
+      "kids": [
+       "Book",
+       "Market",
+       "Total return"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Markets",
+    "kids": [
+     {
+      "t": "Primary",
+      "kids": [
+       "Offering",
+       "Prospectus"
+      ]
+     },
+     {
+      "t": "Secondary",
+      "kids": [
+       "Trading",
+       "Liquidity"
+      ]
+     },
+     {
+      "t": "Orders",
+      "kids": [
+       "Market",
+       "Limit",
+       "Stop"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Efficiency",
+    "kids": [
+     {
+      "t": "Weak",
+      "kids": [
+       "Trading data"
+      ]
+     },
+     {
+      "t": "Semi-strong",
+      "kids": [
+       "Public information"
+      ]
+     },
+     {
+      "t": "Strong",
+      "kids": [
+       "Private information"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Indexes",
+    "kids": [
+     {
+      "t": "Price-weighted",
+      "kids": [
+       "Divisor",
+       "Splits"
+      ]
+     },
+     {
+      "t": "Value-weighted",
+      "kids": [
+       "Market value",
+       "Concentration"
+      ]
+     },
+     {
+      "t": "Equal-weighted",
+      "kids": [
+       "Rebalancing"
+      ]
+     },
+     {
+      "t": "Return",
+      "kids": [
+       "Price",
+       "Total"
+      ]
+     }
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "One share is priced at 40 with 1,000,000 shares, another at 20 with 5,000,000. Which has the larger weight in a value-weighted index?",
+    "opts": [
+     "The first because its price is higher",
+     "The second because its market value is larger",
+     "They are equal",
+     "Cannot be determined"
+    ],
+    "a": 1,
+    "why": "The first is worth 40 million and the second 100 million, so value weighting gives the second a larger weight despite its lower price."
+   },
+   {
+    "q": "A simple price-weighted index of shares priced 40, 20 and 100 is:",
+    "opts": [
+     "48",
+     "53.33",
+     "80",
+     "160"
+    ],
+    "a": 1,
+    "why": "(40 + 20 + 100) / 3 = 53.33, and a price-weighted index is driven by price rather than company size."
+   },
+   {
+    "q": "The value weights in that case (40m, 100m, 20m) are:",
+    "opts": [
+     "33% each",
+     "25%, 62.5% and 12.5%",
+     "50%, 25% and 25%",
+     "20%, 40% and 40%"
+    ],
+    "a": 1,
+    "why": "Market values are 40, 100 and 20 out of 160, giving weights of 25%, 62.5% and 12.5%."
+   },
+   {
+    "q": "Returns of 10%, 5% and -10%. The equal-weighted index return is:",
+    "opts": [
+     "1.67%",
+     "4.375%",
+     "5%",
+     "-1%"
+    ],
+    "a": 0,
+    "why": "(10 + 5 - 10) / 3 = 1.67%, because each share carries the same weight."
+   },
+   {
+    "q": "The same returns with value weights give an index return of:",
+    "opts": [
+     "1.67%",
+     "2.5%",
+     "4.375%",
+     "10%"
+    ],
+    "a": 2,
+    "why": "0.25 x 10 + 0.625 x 5 + 0.125 x (-10) = 4.375%, because the largest share rose."
+   },
+   {
+    "q": "An order that executes only at a specified price or better is:",
+    "opts": [
+     "A market order",
+     "A limit order",
+     "A stop order",
+     "A stop-limit order"
+    ],
+    "a": 1,
+    "why": "A limit order protects the price and carries execution risk, unlike a market order."
+   },
+   {
+    "q": "A stop order triggers and the stock opens sharply lower. The result is:",
+    "opts": [
+     "Execution at the trigger price always",
+     "Execution at a worse price",
+     "Automatic cancellation",
+     "Execution at a better price"
+    ],
+    "a": 1,
+    "why": "Once triggered it becomes a market order and may fill worse across a price gap; the trigger price is not guaranteed."
+   },
+   {
+    "q": "An initial offering differs from secondary trading in that the former:",
+    "opts": [
+     "Transfers ownership between investors",
+     "Raises new capital for the company",
+     "Needs no prospectus",
+     "Happens only on an exchange"
+    ],
+    "a": 1,
+    "why": "The offering raises new capital for the company, while secondary trading transfers existing ownership without the company as a party."
+   },
+   {
+    "q": "Semi-strong market efficiency means prices reflect:",
+    "opts": [
+     "Historical trading data only",
+     "All public information",
+     "Private information as well",
+     "Nothing"
+    ],
+    "a": 1,
+    "why": "Semi-strong covers all public information, weak covers trading data, and strong includes private information."
+   },
+   {
+    "q": "A price-weighted index does not adjust the divisor after a 2-for-1 split. The effect is:",
+    "opts": [
+     "None",
+     "An artificial fall in the index unrelated to performance",
+     "An artificial rise",
+     "Cancellation of the index"
+    ],
+    "a": 1,
+    "why": "A split lowers the price without changing value, and the divisor adjustment is what prevents an artificial fall."
+   },
+   {
+    "q": "A callable preferred share with a mandatory distribution is analysed closer to:",
+    "opts": [
+     "Equity",
+     "Debt",
+     "A derivative",
+     "Common shares"
+    ],
+    "a": 1,
+    "why": "A mandatory distribution and callability make its substance closer to debt, and it is analysed through its terms rather than its name."
+   },
+   {
+    "q": "A shareholder's total return includes:",
+    "opts": [
+     "Price change only",
+     "Price change and dividends",
+     "Dividends only",
+     "The change in book value"
+    ],
+    "a": 1,
+    "why": "Total return = (price change + dividends) / beginning price, and ignoring either measures half the picture."
+   }
+  ]
+ }
 }

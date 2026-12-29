@@ -1,72 +1,905 @@
-{"slug":"cf2-21","crumb_ar":"المستوى الثاني · تقييم الأسهم","crumb_en":"Level II · Equity valuation",
-"chips":[["الفكرة ببساطة","The idea"],["جوردون","Gordon growth"],["مراحل متعددة","Multi-stage"],["الحساسية","Sensitivity"]],
-"sections":[
-{"h_ar":"الفكرة ببساطة","h_en":"The idea",
-"ar":[{"type":"p","t":"نموذج خصم التوزيعات يقول إن السهم يستحق القيمة الحالية لكل التوزيعات التي سيدفعها. وهو أبسط النماذج وأكثرها اعتمادًا على افتراضين: معدل النمو ومعدل العائد المطلوب. وكل خطأ في أحدهما ينتقل مباشرة إلى القيمة."},
-{"type":"p","t":"والنموذج المناسب يعتمد على مرحلة الشركة: شركة ناضجة توزع بانتظام تُقيَّم بنمو ثابت، وشركة في مرحلة نمو تُقيَّم بمرحلتين أو ثلاث، وشركة لا توزع لا تُقيَّم به أصلًا بل بتدفق حر أو بمضاعفات."},
-{"type":"note","t":"شرط رياضي: معدل النمو يجب أن يقل عن معدل العائد المطلوب، وإلا صار المقام سالبًا أو صفرًا وفقد النموذج معناه."}],
-"en":[{"type":"p","t":"The dividend discount model says a share is worth the present value of every dividend it will pay. It is the simplest model and the most dependent on two assumptions: the growth rate and the required return. An error in either goes straight into the value."},
-{"type":"p","t":"The right model depends on the company's stage: a mature company paying regularly is valued with constant growth, a growing company with two or three stages, and a non-payer is not valued with this model at all but with free cash flow or multiples."},
-{"type":"note","t":"A mathematical condition: growth must be below the required return, otherwise the denominator turns negative or zero and the model loses meaning."}]},
-{"h_ar":"نموذج جوردون والنمو المستدام","h_en":"The Gordon model and sustainable growth",
-"ar":[{"type":"calc","title":"المعادلات","lines":[["V0 = D1 ÷ (r − g)","Gordon"],["D1 = D0 × (١ + g)","next dividend"],["g = نسبة الاحتجاز × العائد على حقوق الملكية","sustainable growth"],["نسبة الاحتجاز = ١ − نسبة التوزيع","retention"],["سهم ممتاز = التوزيع ÷ معدل العائد المطلوب","preferred"]]},
-{"type":"p","t":"النمو في النموذج ليس اختياريًا: هو نتاج قرار الشركة باحتاجاز جزء من الأرباح وإعادة استثماره بمعدل عائد. فإن كانت الشركة تحتفظ بـ٦٠٪ من أرباحها وتحقق ١٥٪ على حقوق الملكية، فنموها المستدام ٩٪. ولو احتجزت أكثر بلا فرص استثمار جيدة، ارتفع النمو المحاسبي لا القيمة."}],
-"en":[{"type":"calc","title":"The equations","lines":[["V0 = D1 / (r - g)","Gordon"],["D1 = D0 x (1 + g)","next dividend"],["g = retention ratio x return on equity","sustainable growth"],["Retention = 1 - payout ratio","retention"],["Preferred share = dividend / required return","preferred"]]},
-{"type":"p","t":"Growth in the model is not a choice: it results from retaining part of earnings and reinvesting at a rate of return. A company retaining 60% of earnings and earning 15% on equity grows sustainably at 9%. Retaining more without good investment opportunities raises accounting growth, not value."}]},
-{"h_ar":"المراحل المتعددة","h_en":"Multi-stage models",
-"ar":[{"type":"p","t":"عندما لا يكون النمو ثابتًا، يُقسَّم الأفق: مرحلة نمو مرتفع تُخصم سنة بسنة، ثم قيمة نهائية عند بداية النمو الثابت تُخصم أيضًا إلى الحاضر. والقيمة النهائية = D(n+1) ÷ (r − g) حيث g معدل النمو المستدام بعد المرحلة الأولى."},
-{"type":"calc","title":"خطوات المرحلتين","lines":[["١ توقع التوزيعات في مرحلة النمو المرتفع","D1 … Dn"],["٢ حساب القيمة النهائية = D(n+1) ÷ (r − g)","terminal"],["٣ خصم كل توزيع وخصم القيمة النهائية","PV"],["٤ الجمع","V0"]]},
-{"type":"note","t":"القيمة النهائية تمثل عادةً أغلب القيمة، فحساسيتها للنمو الثابت عالية. ولهذا يُختبر النمو المستدام مقابل ROE والاحتجاز لا مقابل تاريخ النمو وحده."}],
-"en":[{"type":"p","t":"Where growth is not constant, the horizon is split: a high-growth phase discounted year by year, then a terminal value at the start of constant growth, also discounted to today. The terminal value = D(n+1) / (r - g), with g the sustainable rate after the first phase."},
-{"type":"calc","title":"The two-stage steps","lines":[["1 Forecast dividends in the high-growth phase","D1 to Dn"],["2 Terminal value = D(n+1) / (r - g)","terminal"],["3 Discount each dividend and the terminal value","PV"],["4 Sum them","V0"]]},
-{"type":"note","t":"The terminal value usually carries most of the total, so its sensitivity to the constant growth rate is high. Sustainable growth is therefore tested against ROE and retention, not against history alone."}]},
-{"h_ar":"مثال رقمي كامل","h_en":"A full worked example",
-"ar":[{"type":"p","t":"شركة توزيعاتها الحالية ٢ للسهم، ومعدل العائد المطلوب ١٠٪. حالة أولى: نمو ثابت ٥٪. حالة ثانية: نمو ١٠٪ لثلاث سنوات ثم ٤٪ بعدها."},
-{"type":"calc","title":"النمو الثابت","lines":[["D1 = ٢ × ١٫٠٥","٢٫١"],["V0 = ٢٫١ ÷ (٠٫١٠ − ٠٫٠٥)","٤٢"],["لو ارتفع g إلى ٦٪","٢٫١٢ ÷ ٠٫٠٤ = ٥٣"],["الفرق في القيمة","١١ للسهم من نقطة نمو واحدة"]]},
-{"type":"calc","title":"المرحلتان","lines":[["D1 = ٢ × ١٫١","٢٫٢٠"],["D2 = ٢٫٢ × ١٫١","٢٫٤٢"],["D3 = ٢٫٤٢ × ١٫١","٢٫٦٦٢"],["D4 = ٢٫٦٦٢ × ١٫٠٤","٢٫٧٦٨"],["القيمة النهائية = ٢٫٧٦٨ ÷ (٠٫١٠ − ٠٫٠٤)","٤٦٫١٤"],["القيم الحالية: ٢٫٠٠ + ٢٫٠٠ + ٢٫٠٠ + ٤٦٫١٤ ÷ ١٫٣٣١","٤٠٫٦٧"]]},
-{"type":"note","t":"لاحظ أن القيمة النهائية وحدها تساوي ٣٤٫٦٧ من ٤٠٫٦٧، أي ٨٥٪ من القيمة. وهذا سبب وجوب اختبار افتراض النمو الثابت بدقة."}],
-"en":[{"type":"p","t":"A company paying 2 per share with a required return of 10%. Case one: constant growth of 5%. Case two: 10% growth for three years then 4%."},
-{"type":"calc","title":"Constant growth","lines":[["D1 = 2 x 1.05","2.10"],["V0 = 2.10 / (0.10 - 0.05)","42"],["At a growth of 6%","2.12 / 0.04 = 53"],["The value difference","11 per share for one point of growth"]]},
-{"type":"calc","title":"Two stages","lines":[["D1 = 2 x 1.1","2.20"],["D2 = 2.2 x 1.1","2.42"],["D3 = 2.42 x 1.1","2.662"],["D4 = 2.662 x 1.04","2.768"],["Terminal value = 2.768 / (0.10 - 0.04)","46.14"],["Present values: 2.00 + 2.00 + 2.00 + 46.14 / 1.331","40.67"]]},
-{"type":"note","t":"Note that the terminal value alone is 34.67 of the 40.67, or 85% of the total. That is why the constant growth assumption must be tested carefully."}]},
-{"h_ar":"نقاط للحفظ","h_en":"Memory points",
-"ar":[{"type":"ul","items":["V0 = D1 ÷ (r − g) وليس D0.","الشرط g < r.","g = الاحتجاز × ROE.","زيادة الاحتجاز بلا فرص جيدة لا تخلق قيمة.","السهم الممتاز = التوزيع ÷ العائد المطلوب.","المراحل المتعددة: توزيعات سنة بسنة + قيمة نهائية مخصومة.","القيمة النهائية تمثل أغلب القيمة فحساسيتها عالية.","شركة لا توزع لا تُقيَّم بهذا النموذج."]},
-{"type":"table","title":"أرقام المثال","head":["البند","القيمة"],"rows":[
-["D1 بنمو ٥٪","٢٫١"],
-["القيمة بنمو ثابت ٥٪","٤٢"],
-["القيمة بنمو ٦٪","٥٣"],
-["القيمة النهائية في المرحلتين","٤٦٫١٤"],
-["القيمة الكلية في المرحلتين","٤٠٫٦٧"]]}],
-"en":[{"type":"ul","items":["V0 = D1 / (r - g), not D0.","The condition is g below r.","g = retention x ROE.","Retaining more without good opportunities creates no value.","A preferred share = dividend / required return.","Multi-stage: dividends year by year plus a discounted terminal value.","The terminal value carries most of the total, so its sensitivity is high.","A non-paying company is not valued with this model."]},
-{"type":"table","title":"The example figures","head":["Item","Value"],"rows":[
-["D1 at 5% growth","2.10"],
-["Value at constant 5% growth","42"],
-["Value at 6% growth","53"],
-["Terminal value in the two-stage case","46.14"],
-["Total two-stage value","40.67"]]}]}],
-"ar":{"title":"تقييم الأسهم بخصم التوزيعات","sub":"المستوى الثاني · تقييم الأسهم — نموذج جوردون والنمو المستدام، والمراحل المتعددة والقيمة النهائية، وحساسية القيمة لمعدل النمو.",
-"tree":[{"t":"النموذج","kids":["D1 لا D0","شرط g<r","جوردون","السهم الممتاز"]},
-{"t":"النمو","kids":["الاحتجاز","ROE","النمو المستدام","جودة الفرص"]},
-{"t":"المراحل","kids":["نمو مرتفع","قيمة نهائية","الخصم","الحساسية"]}],
-"mcq":[
-{"q":"في نموذج جوردون يُستخدم:","opts":["D0","D1","D2","متوسط التوزيعات"],"a":1,"why":"التوزيع القادم لا الحالي."},
-{"q":"شرط صحة النموذج:","opts":["g > r","g < r","g = r","g = صفر"],"a":1,"why":"وإلا صار المقام سالبًا."},
-{"q":"احتجاز ٦٠٪ وROE ١٥٪. النمو المستدام:","opts":["٦٪","٩٪","١٥٪","٢٥٪"],"a":1,"why":"٠٫٦ × ١٥٪ = ٩٪."},
-{"q":"D0 = ٢ وg = ٥٪ وr = ١٠٪. القيمة:","opts":["٤٠","٤٢","٤٤","٢٠"],"a":1,"why":"D1 = ٢٫١ ÷ ٠٫٠٥ = ٤٢."},
-{"q":"لو ارتفع g إلى ٦٪ مع نفس D0 وr:","opts":["تنخفض القيمة","ترتفع إلى ٥٣","لا تغيير","تصبح سالبة"],"a":1,"why":"٢٫١٢ ÷ ٠٫٠٤ = ٥٣."},
-{"q":"القيمة النهائية في نموذج المرحلتين تُحسب:","opts":["D(n) ÷ (r−g)","D(n+1) ÷ (r−g)","D1 ÷ r","متوسط التوزيعات"],"a":1,"why":"على التوزيع التالي للنمو الثابت."},
-{"q":"شركة لا توزع أرباحًا:","opts":["تُقيَّم بجوردون","لا تُقيَّم بخصم التوزيعات","تُقيَّم بسهم ممتاز","تُقيَّم بالتصفية"],"a":1,"why":"لا توزيعات تُخصم."},
-{"q":"زيادة الاحتجاز بلا فرص استثمار جيدة:","opts":["ترفع القيمة","لا تخلق قيمة","تخفض المخاطر","ترفع التوزيعات"],"a":1,"why":"النمو المحاسبي لا يعني قيمة."}]},
-"en":{"title":"Discounted dividend valuation","sub":"Level II · Equity valuation — the Gordon model and sustainable growth, multi-stage models and the terminal value, and the sensitivity of value to the growth rate.",
-"tree":[{"t":"The model","kids":["D1 not D0","The g below r condition","Gordon","Preferred shares"]},
-{"t":"Growth","kids":["Retention","ROE","Sustainable growth","Quality of opportunities"]},
-{"t":"Stages","kids":["High growth","Terminal value","Discounting","Sensitivity"]}],
-"mcq":[
-{"q":"The Gordon model uses:","opts":["D0","D1","D2","The average dividend"],"a":1,"why":"The next dividend, not the current one."},
-{"q":"The condition for the model is:","opts":["g above r","g below r","g equal to r","g of zero"],"a":1,"why":"Otherwise the denominator is negative."},
-{"q":"Retention of 60% with an ROE of 15%. Sustainable growth is:","opts":["6%","9%","15%","25%"],"a":1,"why":"0.6 x 15% = 9%."},
-{"q":"D0 of 2, g of 5% and r of 10%. The value is:","opts":["40","42","44","20"],"a":1,"why":"D1 of 2.10 / 0.05 = 42."},
-{"q":"If g rises to 6% with the same D0 and r:","opts":["The value falls","It rises to 53","No change","It turns negative"],"a":1,"why":"2.12 / 0.04 = 53."},
-{"q":"The terminal value in a two-stage model is:","opts":["D(n) / (r - g)","D(n+1) / (r - g)","D1 / r","The average dividend"],"a":1,"why":"On the dividend after the constant growth phase begins."},
-{"q":"A company paying no dividends:","opts":["Is valued with Gordon","Is not valued with a dividend model","Is valued as a preferred share","Is valued at liquidation"],"a":1,"why":"There are no dividends to discount."},
-{"q":"Raising retention without good opportunities:","opts":["Raises value","Creates no value","Lowers risk","Raises dividends"],"a":1,"why":"Accounting growth is not value."}]}}
+{
+ "slug": "cf2-21",
+ "crumb_ar": "المستوى الثاني · تقييم الأسهم",
+ "crumb_en": "Level II · Equity valuation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "جوردون",
+   "Gordon growth"
+  ],
+  [
+   "مراحل متعددة",
+   "Multi-stage"
+  ],
+  [
+   "الحساسية",
+   "Sensitivity"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نموذج خصم التوزيعات يقول إن السهم يستحق القيمة الحالية لكل التوزيعات التي سيدفعها. وهو أبسط النماذج وأكثرها اعتمادًا على افتراضين: معدل النمو ومعدل العائد المطلوب. وكل خطأ في أحدهما ينتقل مباشرة إلى القيمة."
+    },
+    {
+     "type": "p",
+     "t": "والنموذج المناسب يعتمد على مرحلة الشركة: شركة ناضجة توزع بانتظام تُقيَّم بنمو ثابت، وشركة في مرحلة نمو تُقيَّم بمرحلتين أو ثلاث، وشركة لا توزع لا تُقيَّم به أصلًا بل بتدفق حر أو بمضاعفات."
+    },
+    {
+     "type": "note",
+     "t": "شرط رياضي: معدل النمو يجب أن يقل عن معدل العائد المطلوب، وإلا صار المقام سالبًا أو صفرًا وفقد النموذج معناه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The dividend discount model says a share is worth the present value of every dividend it will pay. It is the simplest model and the most dependent on two assumptions: the growth rate and the required return. An error in either goes straight into the value."
+    },
+    {
+     "type": "p",
+     "t": "The right model depends on the company's stage: a mature company paying regularly is valued with constant growth, a growing company with two or three stages, and a non-payer is not valued with this model at all but with free cash flow or multiples."
+    },
+    {
+     "type": "note",
+     "t": "A mathematical condition: growth must be below the required return, otherwise the denominator turns negative or zero and the model loses meaning."
+    }
+   ]
+  },
+  {
+   "h_ar": "نموذج جوردون والنمو المستدام",
+   "h_en": "The Gordon model and sustainable growth",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "V0 = D1 ÷ (r − g)",
+       "Gordon"
+      ],
+      [
+       "D1 = D0 × (١ + g)",
+       "next dividend"
+      ],
+      [
+       "g = نسبة الاحتجاز × العائد على حقوق الملكية",
+       "sustainable growth"
+      ],
+      [
+       "نسبة الاحتجاز = ١ − نسبة التوزيع",
+       "retention"
+      ],
+      [
+       "سهم ممتاز = التوزيع ÷ معدل العائد المطلوب",
+       "preferred"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "النمو في النموذج ليس اختياريًا: هو نتاج قرار الشركة باحتاجاز جزء من الأرباح وإعادة استثماره بمعدل عائد. فإن كانت الشركة تحتفظ بـ٦٠٪ من أرباحها وتحقق ١٥٪ على حقوق الملكية، فنموها المستدام ٩٪. ولو احتجزت أكثر بلا فرص استثمار جيدة، ارتفع النمو المحاسبي لا القيمة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The equations",
+     "lines": [
+      [
+       "V0 = D1 / (r - g)",
+       "Gordon"
+      ],
+      [
+       "D1 = D0 x (1 + g)",
+       "next dividend"
+      ],
+      [
+       "g = retention ratio x return on equity",
+       "sustainable growth"
+      ],
+      [
+       "Retention = 1 - payout ratio",
+       "retention"
+      ],
+      [
+       "Preferred share = dividend / required return",
+       "preferred"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Growth in the model is not a choice: it results from retaining part of earnings and reinvesting at a rate of return. A company retaining 60% of earnings and earning 15% on equity grows sustainably at 9%. Retaining more without good investment opportunities raises accounting growth, not value."
+    }
+   ]
+  },
+  {
+   "h_ar": "المراحل المتعددة",
+   "h_en": "Multi-stage models",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عندما لا يكون النمو ثابتًا، يُقسَّم الأفق: مرحلة نمو مرتفع تُخصم سنة بسنة، ثم قيمة نهائية عند بداية النمو الثابت تُخصم أيضًا إلى الحاضر. والقيمة النهائية = D(n+1) ÷ (r − g) حيث g معدل النمو المستدام بعد المرحلة الأولى."
+    },
+    {
+     "type": "calc",
+     "title": "خطوات المرحلتين",
+     "lines": [
+      [
+       "١ توقع التوزيعات في مرحلة النمو المرتفع",
+       "D1 … Dn"
+      ],
+      [
+       "٢ حساب القيمة النهائية = D(n+1) ÷ (r − g)",
+       "terminal"
+      ],
+      [
+       "٣ خصم كل توزيع وخصم القيمة النهائية",
+       "PV"
+      ],
+      [
+       "٤ الجمع",
+       "V0"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القيمة النهائية تمثل عادةً أغلب القيمة، فحساسيتها للنمو الثابت عالية. ولهذا يُختبر النمو المستدام مقابل ROE والاحتجاز لا مقابل تاريخ النمو وحده."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Where growth is not constant, the horizon is split: a high-growth phase discounted year by year, then a terminal value at the start of constant growth, also discounted to today. The terminal value = D(n+1) / (r - g), with g the sustainable rate after the first phase."
+    },
+    {
+     "type": "calc",
+     "title": "The two-stage steps",
+     "lines": [
+      [
+       "1 Forecast dividends in the high-growth phase",
+       "D1 to Dn"
+      ],
+      [
+       "2 Terminal value = D(n+1) / (r - g)",
+       "terminal"
+      ],
+      [
+       "3 Discount each dividend and the terminal value",
+       "PV"
+      ],
+      [
+       "4 Sum them",
+       "V0"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The terminal value usually carries most of the total, so its sensitivity to the constant growth rate is high. Sustainable growth is therefore tested against ROE and retention, not against history alone."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة توزيعاتها الحالية ٢ للسهم، ومعدل العائد المطلوب ١٠٪. حالة أولى: نمو ثابت ٥٪. حالة ثانية: نمو ١٠٪ لثلاث سنوات ثم ٤٪ بعدها."
+    },
+    {
+     "type": "calc",
+     "title": "النمو الثابت",
+     "lines": [
+      [
+       "D1 = ٢ × ١٫٠٥",
+       "٢٫١"
+      ],
+      [
+       "V0 = ٢٫١ ÷ (٠٫١٠ − ٠٫٠٥)",
+       "٤٢"
+      ],
+      [
+       "لو ارتفع g إلى ٦٪",
+       "٢٫١٢ ÷ ٠٫٠٤ = ٥٣"
+      ],
+      [
+       "الفرق في القيمة",
+       "١١ للسهم من نقطة نمو واحدة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "المرحلتان",
+     "lines": [
+      [
+       "D1 = ٢ × ١٫١",
+       "٢٫٢٠"
+      ],
+      [
+       "D2 = ٢٫٢ × ١٫١",
+       "٢٫٤٢"
+      ],
+      [
+       "D3 = ٢٫٤٢ × ١٫١",
+       "٢٫٦٦٢"
+      ],
+      [
+       "D4 = ٢٫٦٦٢ × ١٫٠٤",
+       "٢٫٧٦٨"
+      ],
+      [
+       "القيمة النهائية = ٢٫٧٦٨ ÷ (٠٫١٠ − ٠٫٠٤)",
+       "٤٦٫١٤"
+      ],
+      [
+       "القيم الحالية: ٢٫٠٠ + ٢٫٠٠ + ٢٫٠٠ + ٤٦٫١٤ ÷ ١٫٣٣١",
+       "٤٠٫٦٧"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "لاحظ أن القيمة النهائية وحدها تساوي ٣٤٫٦٧ من ٤٠٫٦٧، أي ٨٥٪ من القيمة. وهذا سبب وجوب اختبار افتراض النمو الثابت بدقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company paying 2 per share with a required return of 10%. Case one: constant growth of 5%. Case two: 10% growth for three years then 4%."
+    },
+    {
+     "type": "calc",
+     "title": "Constant growth",
+     "lines": [
+      [
+       "D1 = 2 x 1.05",
+       "2.10"
+      ],
+      [
+       "V0 = 2.10 / (0.10 - 0.05)",
+       "42"
+      ],
+      [
+       "At a growth of 6%",
+       "2.12 / 0.04 = 53"
+      ],
+      [
+       "The value difference",
+       "11 per share for one point of growth"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Two stages",
+     "lines": [
+      [
+       "D1 = 2 x 1.1",
+       "2.20"
+      ],
+      [
+       "D2 = 2.2 x 1.1",
+       "2.42"
+      ],
+      [
+       "D3 = 2.42 x 1.1",
+       "2.662"
+      ],
+      [
+       "D4 = 2.662 x 1.04",
+       "2.768"
+      ],
+      [
+       "Terminal value = 2.768 / (0.10 - 0.04)",
+       "46.14"
+      ],
+      [
+       "Present values: 2.00 + 2.00 + 2.00 + 46.14 / 1.331",
+       "40.67"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Note that the terminal value alone is 34.67 of the 40.67, or 85% of the total. That is why the constant growth assumption must be tested carefully."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "V0 = D1 ÷ (r − g) وليس D0.",
+      "الشرط g < r.",
+      "g = الاحتجاز × ROE.",
+      "زيادة الاحتجاز بلا فرص جيدة لا تخلق قيمة.",
+      "السهم الممتاز = التوزيع ÷ العائد المطلوب.",
+      "المراحل المتعددة: توزيعات سنة بسنة + قيمة نهائية مخصومة.",
+      "القيمة النهائية تمثل أغلب القيمة فحساسيتها عالية.",
+      "شركة لا توزع لا تُقيَّم بهذا النموذج."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "البند",
+      "القيمة"
+     ],
+     "rows": [
+      [
+       "D1 بنمو ٥٪",
+       "٢٫١"
+      ],
+      [
+       "القيمة بنمو ثابت ٥٪",
+       "٤٢"
+      ],
+      [
+       "القيمة بنمو ٦٪",
+       "٥٣"
+      ],
+      [
+       "القيمة النهائية في المرحلتين",
+       "٤٦٫١٤"
+      ],
+      [
+       "القيمة الكلية في المرحلتين",
+       "٤٠٫٦٧"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "V0 = D1 / (r - g), not D0.",
+      "The condition is g below r.",
+      "g = retention x ROE.",
+      "Retaining more without good opportunities creates no value.",
+      "A preferred share = dividend / required return.",
+      "Multi-stage: dividends year by year plus a discounted terminal value.",
+      "The terminal value carries most of the total, so its sensitivity is high.",
+      "A non-paying company is not valued with this model."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Item",
+      "Value"
+     ],
+     "rows": [
+      [
+       "D1 at 5% growth",
+       "2.10"
+      ],
+      [
+       "Value at constant 5% growth",
+       "42"
+      ],
+      [
+       "Value at 6% growth",
+       "53"
+      ],
+      [
+       "Terminal value in the two-stage case",
+       "46.14"
+      ],
+      [
+       "Total two-stage value",
+       "40.67"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "V0 = D1 ÷ (r − g)",
+       "Gordon"
+      ],
+      [
+       "D1 = D0 × (١ + g)",
+       "next dividend"
+      ],
+      [
+       "g = نسبة الاحتجاز × العائد على حقوق الملكية",
+       "sustainable growth"
+      ],
+      [
+       "نسبة الاحتجاز = ١ − نسبة التوزيع",
+       "retention"
+      ],
+      [
+       "سهم ممتاز = التوزيع ÷ معدل العائد المطلوب",
+       "preferred"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "خطوات المرحلتين",
+     "lines": [
+      [
+       "١ توقع التوزيعات في مرحلة النمو المرتفع",
+       "D1 … Dn"
+      ],
+      [
+       "٢ حساب القيمة النهائية = D(n+1) ÷ (r − g)",
+       "terminal"
+      ],
+      [
+       "٣ خصم كل توزيع وخصم القيمة النهائية",
+       "PV"
+      ],
+      [
+       "٤ الجمع",
+       "V0"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "النمو الثابت",
+     "lines": [
+      [
+       "D1 = ٢ × ١٫٠٥",
+       "٢٫١"
+      ],
+      [
+       "V0 = ٢٫١ ÷ (٠٫١٠ − ٠٫٠٥)",
+       "٤٢"
+      ],
+      [
+       "لو ارتفع g إلى ٦٪",
+       "٢٫١٢ ÷ ٠٫٠٤ = ٥٣"
+      ],
+      [
+       "الفرق في القيمة",
+       "١١ للسهم من نقطة نمو واحدة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "المرحلتان",
+     "lines": [
+      [
+       "D1 = ٢ × ١٫١",
+       "٢٫٢٠"
+      ],
+      [
+       "D2 = ٢٫٢ × ١٫١",
+       "٢٫٤٢"
+      ],
+      [
+       "D3 = ٢٫٤٢ × ١٫١",
+       "٢٫٦٦٢"
+      ],
+      [
+       "D4 = ٢٫٦٦٢ × ١٫٠٤",
+       "٢٫٧٦٨"
+      ],
+      [
+       "القيمة النهائية = ٢٫٧٦٨ ÷ (٠٫١٠ − ٠٫٠٤)",
+       "٤٦٫١٤"
+      ],
+      [
+       "القيم الحالية: ٢٫٠٠ + ٢٫٠٠ + ٢٫٠٠ + ٤٦٫١٤ ÷ ١٫٣٣١",
+       "٤٠٫٦٧"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The equations",
+     "lines": [
+      [
+       "V0 = D1 / (r - g)",
+       "Gordon"
+      ],
+      [
+       "D1 = D0 x (1 + g)",
+       "next dividend"
+      ],
+      [
+       "g = retention ratio x return on equity",
+       "sustainable growth"
+      ],
+      [
+       "Retention = 1 - payout ratio",
+       "retention"
+      ],
+      [
+       "Preferred share = dividend / required return",
+       "preferred"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The two-stage steps",
+     "lines": [
+      [
+       "1 Forecast dividends in the high-growth phase",
+       "D1 to Dn"
+      ],
+      [
+       "2 Terminal value = D(n+1) / (r - g)",
+       "terminal"
+      ],
+      [
+       "3 Discount each dividend and the terminal value",
+       "PV"
+      ],
+      [
+       "4 Sum them",
+       "V0"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Constant growth",
+     "lines": [
+      [
+       "D1 = 2 x 1.05",
+       "2.10"
+      ],
+      [
+       "V0 = 2.10 / (0.10 - 0.05)",
+       "42"
+      ],
+      [
+       "At a growth of 6%",
+       "2.12 / 0.04 = 53"
+      ],
+      [
+       "The value difference",
+       "11 per share for one point of growth"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Two stages",
+     "lines": [
+      [
+       "D1 = 2 x 1.1",
+       "2.20"
+      ],
+      [
+       "D2 = 2.2 x 1.1",
+       "2.42"
+      ],
+      [
+       "D3 = 2.42 x 1.1",
+       "2.662"
+      ],
+      [
+       "D4 = 2.662 x 1.04",
+       "2.768"
+      ],
+      [
+       "Terminal value = 2.768 / (0.10 - 0.04)",
+       "46.14"
+      ],
+      [
+       "Present values: 2.00 + 2.00 + 2.00 + 46.14 / 1.331",
+       "40.67"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: نموذج خصم التوزيعات يقول إن السهم يستحق القيمة الحالية لكل التوزيعات التي سيدفعها.",
+      "نموذج جوردون والنمو المستدام: النمو في النموذج ليس اختياريًا: هو نتاج قرار الشركة باحتاجاز جزء من الأرباح وإعادة استثماره بمعدل عائد.",
+      "المراحل المتعددة: عندما لا يكون النمو ثابتًا، يُقسَّم الأفق: مرحلة نمو مرتفع تُخصم سنة بسنة، ثم قيمة نهائية عند بداية النمو…",
+      "شرط رياضي: معدل النمو يجب أن يقل عن معدل العائد المطلوب، وإلا صار المقام سالبًا أو صفرًا وفقد النموذج معناه.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The dividend discount model says a share is worth the present value of every dividend it will pay.",
+      "The Gordon model and sustainable growth: Growth in the model is not a choice: it results from retaining part of earnings and reinvesting at a rate of…",
+      "Multi-stage models: Where growth is not constant, the horizon is split: a high-growth phase discounted year by year, then a…",
+      "A mathematical condition: growth must be below the required return, otherwise the denominator turns negative or zero…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تقييم الأسهم بخصم التوزيعات",
+  "sub": "المستوى الثاني · تقييم الأسهم — نموذج جوردون والنمو المستدام، والمراحل المتعددة والقيمة النهائية، وحساسية القيمة لمعدل النمو.",
+  "tree": [
+   {
+    "t": "النموذج",
+    "kids": [
+     "D1 لا D0",
+     "شرط g<r",
+     "جوردون",
+     "السهم الممتاز"
+    ]
+   },
+   {
+    "t": "النمو",
+    "kids": [
+     "الاحتجاز",
+     "ROE",
+     "النمو المستدام",
+     "جودة الفرص"
+    ]
+   },
+   {
+    "t": "المراحل",
+    "kids": [
+     "نمو مرتفع",
+     "قيمة نهائية",
+     "الخصم",
+     "الحساسية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "في نموذج جوردون يُستخدم:",
+    "opts": [
+     "D0",
+     "D1",
+     "D2",
+     "متوسط التوزيعات"
+    ],
+    "a": 1,
+    "why": "التوزيع القادم لا الحالي."
+   },
+   {
+    "q": "شرط صحة النموذج:",
+    "opts": [
+     "g > r",
+     "g < r",
+     "g = r",
+     "g = صفر"
+    ],
+    "a": 1,
+    "why": "وإلا صار المقام سالبًا."
+   },
+   {
+    "q": "احتجاز ٦٠٪ وROE ١٥٪. النمو المستدام:",
+    "opts": [
+     "٦٪",
+     "٩٪",
+     "١٥٪",
+     "٢٥٪"
+    ],
+    "a": 1,
+    "why": "٠٫٦ × ١٥٪ = ٩٪."
+   },
+   {
+    "q": "D0 = ٢ وg = ٥٪ وr = ١٠٪. القيمة:",
+    "opts": [
+     "٤٠",
+     "٤٢",
+     "٤٤",
+     "٢٠"
+    ],
+    "a": 1,
+    "why": "D1 = ٢٫١ ÷ ٠٫٠٥ = ٤٢."
+   },
+   {
+    "q": "لو ارتفع g إلى ٦٪ مع نفس D0 وr:",
+    "opts": [
+     "تنخفض القيمة",
+     "ترتفع إلى ٥٣",
+     "لا تغيير",
+     "تصبح سالبة"
+    ],
+    "a": 1,
+    "why": "٢٫١٢ ÷ ٠٫٠٤ = ٥٣."
+   },
+   {
+    "q": "القيمة النهائية في نموذج المرحلتين تُحسب:",
+    "opts": [
+     "D(n) ÷ (r−g)",
+     "D(n+1) ÷ (r−g)",
+     "D1 ÷ r",
+     "متوسط التوزيعات"
+    ],
+    "a": 1,
+    "why": "على التوزيع التالي للنمو الثابت."
+   },
+   {
+    "q": "شركة لا توزع أرباحًا:",
+    "opts": [
+     "تُقيَّم بجوردون",
+     "لا تُقيَّم بخصم التوزيعات",
+     "تُقيَّم بسهم ممتاز",
+     "تُقيَّم بالتصفية"
+    ],
+    "a": 1,
+    "why": "لا توزيعات تُخصم."
+   },
+   {
+    "q": "زيادة الاحتجاز بلا فرص استثمار جيدة:",
+    "opts": [
+     "ترفع القيمة",
+     "لا تخلق قيمة",
+     "تخفض المخاطر",
+     "ترفع التوزيعات"
+    ],
+    "a": 1,
+    "why": "النمو المحاسبي لا يعني قيمة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Discounted dividend valuation",
+  "sub": "Level II · Equity valuation — the Gordon model and sustainable growth, multi-stage models and the terminal value, and the sensitivity of value to the growth rate.",
+  "tree": [
+   {
+    "t": "The model",
+    "kids": [
+     "D1 not D0",
+     "The g below r condition",
+     "Gordon",
+     "Preferred shares"
+    ]
+   },
+   {
+    "t": "Growth",
+    "kids": [
+     "Retention",
+     "ROE",
+     "Sustainable growth",
+     "Quality of opportunities"
+    ]
+   },
+   {
+    "t": "Stages",
+    "kids": [
+     "High growth",
+     "Terminal value",
+     "Discounting",
+     "Sensitivity"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The Gordon model uses:",
+    "opts": [
+     "D0",
+     "D1",
+     "D2",
+     "The average dividend"
+    ],
+    "a": 1,
+    "why": "The next dividend, not the current one."
+   },
+   {
+    "q": "The condition for the model is:",
+    "opts": [
+     "g above r",
+     "g below r",
+     "g equal to r",
+     "g of zero"
+    ],
+    "a": 1,
+    "why": "Otherwise the denominator is negative."
+   },
+   {
+    "q": "Retention of 60% with an ROE of 15%. Sustainable growth is:",
+    "opts": [
+     "6%",
+     "9%",
+     "15%",
+     "25%"
+    ],
+    "a": 1,
+    "why": "0.6 x 15% = 9%."
+   },
+   {
+    "q": "D0 of 2, g of 5% and r of 10%. The value is:",
+    "opts": [
+     "40",
+     "42",
+     "44",
+     "20"
+    ],
+    "a": 1,
+    "why": "D1 of 2.10 / 0.05 = 42."
+   },
+   {
+    "q": "If g rises to 6% with the same D0 and r:",
+    "opts": [
+     "The value falls",
+     "It rises to 53",
+     "No change",
+     "It turns negative"
+    ],
+    "a": 1,
+    "why": "2.12 / 0.04 = 53."
+   },
+   {
+    "q": "The terminal value in a two-stage model is:",
+    "opts": [
+     "D(n) / (r - g)",
+     "D(n+1) / (r - g)",
+     "D1 / r",
+     "The average dividend"
+    ],
+    "a": 1,
+    "why": "On the dividend after the constant growth phase begins."
+   },
+   {
+    "q": "A company paying no dividends:",
+    "opts": [
+     "Is valued with Gordon",
+     "Is not valued with a dividend model",
+     "Is valued as a preferred share",
+     "Is valued at liquidation"
+    ],
+    "a": 1,
+    "why": "There are no dividends to discount."
+   },
+   {
+    "q": "Raising retention without good opportunities:",
+    "opts": [
+     "Raises value",
+     "Creates no value",
+     "Lowers risk",
+     "Raises dividends"
+    ],
+    "a": 1,
+    "why": "Accounting growth is not value."
+   }
+  ]
+ }
+}

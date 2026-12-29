@@ -396,6 +396,154 @@
      "t": "Remember that data is not trustworthy because it is plentiful: a thousand rows with one mistyped is worse than twenty clean rows, because the error hides in the volume."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "التحقق من الملخص",
+     "lines": [
+      [
+       "إجمالي المصدر",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "ملخص المنطقة أ",
+       "٦٠٠٬٠٠٠"
+      ],
+      [
+       "ملخص المنطقة ب",
+       "٤٠٠٬٠٠٠"
+      ],
+      [
+       "مجموع الملخصين",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "فرق التحقق",
+       "صفر"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أثر خطأ الإدخال",
+     "lines": [
+      [
+       "ملخص المنطقتين",
+       "٩٧٥٬٠٠٠"
+      ],
+      [
+       "المصدر",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الفرق",
+       "٢٥٬٠٠٠"
+      ],
+      [
+       "السبب",
+       "اسم منطقة غير مطابق"
+      ],
+      [
+       "الحل",
+       "قائمة منسدلة تمنع الكتابة الحرة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Checking the summary",
+     "lines": [
+      [
+       "Source total",
+       "1,000,000"
+      ],
+      [
+       "Region A summary",
+       "600,000"
+      ],
+      [
+       "Region B summary",
+       "400,000"
+      ],
+      [
+       "Sum of the two summaries",
+       "1,000,000"
+      ],
+      [
+       "The check difference",
+       "Zero"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The effect of an input error",
+     "lines": [
+      [
+       "The two-region summary",
+       "975,000"
+      ],
+      [
+       "The source",
+       "1,000,000"
+      ],
+      [
+       "The difference",
+       "25,000"
+      ],
+      [
+       "The cause",
+       "A non-matching region name"
+      ],
+      [
+       "The fix",
+       "A drop-down that blocks free typing"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: قبل أي تحليل، تُنظف البيانات: لا صفوف مكررة، ولا مسافات زائدة، ولا تواريخ نصية، ولا خلايا مدمجة.",
+      "القواعد: التحقق من صحة الإدخال هو أرخص وسيلة لمنع الخطأ: قائمة منسدلة للمناطق، وحد أعلى للمبلغ، وتاريخ لا يقبل نصًا.",
+      "أخطاء شائعة: واحفظ أن البيانات لا تُصدق لأنها كثيرة: ألف صف فيه صف مكتوب خطأ أسوأ من عشرين صفًا نظيفًا، لأن الخطأ يختفي في…",
+      "قاعدة: كل جدول بيانات يُحوَّل إلى جدول منظم (Table) قبل التحليل، لأن النطاقات الثابتة تنكسر عند إضافة صف، والجدول…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Before any analysis, clean the data: no duplicate rows, no trailing spaces, no text dates, no merged cells.",
+      "The rules: Data validation is the cheapest way to prevent error: a drop-down for regions, an upper limit for an amount,…",
+      "Common mistakes: Remember that data is not trustworthy because it is plentiful: a thousand rows with one mistyped is worse…",
+      "The rule: convert every data range into a structured Table before analysis, because fixed ranges break when a row is…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

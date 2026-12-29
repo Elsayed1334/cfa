@@ -1,84 +1,949 @@
-{"slug":"cf2-23","crumb_ar":"المستوى الثاني · تقييم الأسهم","crumb_en":"Level II · Equity valuation",
-"chips":[["الفكرة ببساطة","The idea"],["المضاعفات","The multiples"],["EV وEBITDA","EV and EBITDA"],["المبرَّر","Justified multiples"]],
-"sections":[
-{"h_ar":"الفكرة ببساطة","h_en":"The idea",
-"ar":[{"type":"p","t":"المضاعف سعر نسبة إلى مقياس مالي: ربح أو قيمة دفترية أو مبيعات أو تدفق. والتقييم به يعني أن الشركة تساوي مضاعف أقرانها في نفس المقياس. وهو سريع ومقبول في المقارنة، وخطير إذا استُخدم بلا فهم للمقام."},
-{"type":"p","t":"والمشكلة الأساسية في اختيار المقام: أي مقياس يمثل الاقتصاد الحقيقي للشركة؟ الربح يتأثر بالسياسات والبنود غير المتكررة، والقيمة الدفترية لا تعكس الأصول غير الملموسة، والمبيعات لا تعكس الربحية. ولهذا تُطبَّع الأرباح قبل استخدام P/E."},
-{"type":"note","t":"قاعدة: قارن دائمًا مضاعفات شركات متشابهة في النشاط والنمو والمخاطر والهيكل، لا مضاعف السوق كله."}],
-"en":[{"type":"p","t":"A multiple is a price relative to a financial measure: earnings, book value, sales or cash flow. Valuing on it means the company is worth the peer multiple on the same measure. It is fast and acceptable for comparison, and dangerous when used without understanding the denominator."},
-{"type":"p","t":"The core problem is choosing the denominator: which measure represents the company's real economics? Earnings are affected by policies and non-recurring items, book value ignores intangibles, and sales ignore profitability. Earnings are therefore normalised before a P/E is used."},
-{"type":"note","t":"The rule: compare multiples of companies alike in activity, growth, risk and structure, never a single market-wide multiple."}]},
-{"h_ar":"المضاعفات الشائعة","h_en":"The common multiples",
-"ar":[{"type":"table","title":"المضاعف ومتى يُستخدم","head":["المضاعف","المقام","الأنسب لـ"],"rows":[
-["P/E","ربح السهم","شركات ناضجة ومستقرة الربح"],
-["P/B","القيمة الدفترية للسهم","البنوك والمؤسسات المالية"],
-["P/S","المبيعات للسهم","شركات خاسرة أو حديثة"],
-["P/CF","التدفق النقدي","عندما يختلف الربح عن النقد"],
-["EV/EBITDA","الأرباح قبل الفائدة والضريبة والإهلاك","مقارنة شركات بهياكل رأس مال مختلفة"],
-["EV/Sales","المبيعات","شركات بلا ربح تشغيلي"]]},
-{"type":"calc","title":"المعادلات","lines":[["EV = القيمة السوقية + الدين − النقد","enterprise value"],["P/E = سعر السهم ÷ ربح السهم","P/E"],["EV/EBITDA = EV ÷ EBITDA","EV multiple"],["مضاعف P/E المبرَّر = نسبة التوزيع × (١ + g) ÷ (r − g)","justified"],["مضاعف P/B المبرَّر = (ROE − g) ÷ (r − g)","justified P/B"]]},
-{"type":"p","t":"مضاعف EV محايد لهيكل رأس المال لأنه يشمل الدين ويستبعد النقد، ولهذا يُستخدم في المقارنة بين شركات مختلفة الرفع وفي الاستحواذ. أما P/E فيتأثر بالرفع والبنود غير المتكررة."}],
-"en":[{"type":"table","title":"The multiple and when it fits","head":["Multiple","The denominator","Best for"],"rows":[
-["P/E","Earnings per share","Mature companies with stable earnings"],
-["P/B","Book value per share","Banks and financial institutions"],
-["P/S","Sales per share","Loss-making or young companies"],
-["P/CF","Cash flow","Where earnings and cash diverge"],
-["EV/EBITDA","Earnings before interest, tax, depreciation and amortisation","Comparing companies with different structures"],
-["EV/Sales","Sales","Companies with no operating profit"]]},
-{"type":"calc","title":"The equations","lines":[["EV = market value + debt - cash","enterprise value"],["P/E = share price / earnings per share","P/E"],["EV/EBITDA = EV / EBITDA","EV multiple"],["Justified P/E = payout x (1 + g) / (r - g)","justified"],["Justified P/B = (ROE - g) / (r - g)","justified P/B"]]},
-{"type":"p","t":"The EV multiple is neutral to the financing structure because it includes debt and excludes cash, which is why it is used across companies with different leverage and in acquisitions. The P/E is affected by leverage and by non-recurring items."}]},
-{"h_ar":"تطبيع الأرباح","h_en":"Normalising earnings",
-"ar":[{"type":"p","t":"التطبيع يعني إزالة ما ليس مستدامًا من الربح: بنود غير متكررة، وأرباح بيع أصول، وتعديلات محاسبية غير عادية، وأثر دورة اقتصادية قوية. والهدف الوصول إلى ربح يمثل القدرة الاعتيادية للشركة، وإلا قارنت مضاعفًا على ربح مشوه بمضاعف على ربح طبيعي."},
-{"type":"calc","title":"خطوات التطبيع","lines":[["استبعاد البنود غير المتكررة","مصروف أو إيراد لمرة واحدة"],["استبعاد أرباح بيع الأصول","غير تشغيلية"],["تسوية أثر الدورات","متوسط عدة سنوات"],["تسوية السياسات","لمقارنة معيارية"]]}],
-"en":[{"type":"p","t":"Normalising means removing what is not sustainable from earnings: non-recurring items, gains on asset sales, unusual accounting adjustments, and the effect of a strong economic cycle. The aim is earnings representing the company's ordinary capacity, otherwise a multiple on distorted earnings is compared with a multiple on normal earnings."},
-{"type":"calc","title":"The normalising steps","lines":[["Remove non-recurring items","a one-off expense or income"],["Remove gains on asset sales","not operating"],["Smooth the cycle","an average over several years"],["Align the policies","for a comparable basis"]]}]},
-{"h_ar":"مثال رقمي كامل","h_en":"A full worked example",
-"ar":[{"type":"p","t":"سعر السهم ٤٥، وربح السهم ٢، وعدد الأسهم ١٠٠، والدين ٨٠٠، والنقد ٣٠٠، وEBITDA ٥٠٠، ونسبة توزيع ٦٠٪، ونمو ٤٪، ومعدل عائد مطلوب ١٠٪."},
-{"type":"calc","title":"المضاعفات الفعلية","lines":[["P/E = ٤٥ ÷ ٢","٢٢٫٥"],["القيمة السوقية = ٤٥ × ١٠٠","٤٬٥٠٠"],["EV = ٤٬٥٠٠ + ٨٠٠ − ٣٠٠","٥٬٠٠٠"],["EV/EBITDA = ٥٬٠٠٠ ÷ ٥٠٠","١٠"],["P/B لو القيمة الدفترية للسهم ١٥","٣٫٠"]]},
-{"type":"calc","title":"المضاعف المبرَّر","lines":[["P/E المبرَّر = ٠٫٦ × ١٫٠٤ ÷ (٠٫١٠ − ٠٫٠٤)","١٠٫٤"],["المضاعف الفعلي ٢٢٫٥","أعلى من المبرَّر"],["القراءة","السوق يسعّر نموًا أعلى من ٤٪ أو مخاطرة أقل"]]},
-{"type":"note","t":"المضاعف المبرَّر أداة كشف: الفرق بين الفعلي والمبرَّر يعني أن افتراضات السوق تختلف عن افتراضاتك، لا أن السهم خطأ. والتحليل السليم يحدد أي افتراض يفسر الفرق."}],
-"en":[{"type":"p","t":"Share price 45, earnings per share 2, 100 shares, debt 800, cash 300, EBITDA 500, a payout ratio of 60%, growth of 4% and a required return of 10%."},
-{"type":"calc","title":"The actual multiples","lines":[["P/E = 45 / 2","22.5"],["Market value = 45 x 100","4,500"],["EV = 4,500 + 800 - 300","5,000"],["EV/EBITDA = 5,000 / 500","10"],["P/B if book value per share is 15","3.0"]]},
-{"type":"calc","title":"The justified multiple","lines":[["Justified P/E = 0.6 x 1.04 / (0.10 - 0.04)","10.4"],["The actual multiple of 22.5","above the justified figure"],["The reading","the market prices higher growth than 4% or lower risk"]]},
-{"type":"note","t":"The justified multiple is a diagnostic: the gap between actual and justified means the market's assumptions differ from yours, not that the share is wrong. Sound analysis names which assumption explains the gap."}]},
-{"h_ar":"نقاط للحفظ","h_en":"Memory points",
-"ar":[{"type":"ul","items":["المضاعف سعر نسبة إلى مقياس، والمقام هو المهم.","P/B للبنوك، P/S للخاسرة، EV/EBITDA لهياكل مختلفة.","EV = قيمة سوقية + دين − نقد.","EV محايد لهيكل رأس المال.","طبّع الأرباح قبل P/E.","المضاعف المبرَّر = توزيع × (١+g) ÷ (r−g).","الفرق بين الفعلي والمبرَّر يعني اختلاف الافتراضات لا خطأ السهم.","قارن بأقران في النشاط والنمو والمخاطر."]},
-{"type":"table","title":"أرقام المثال","head":["البند","القيمة"],"rows":[
-["P/E الفعلي","٢٢٫٥"],
-["القيمة السوقية","٤٬٥٠٠"],
-["EV","٥٬٠٠٠"],
-["EV/EBITDA","١٠"],
-["P/E المبرَّر","١٠٫٤"]]}],
-"en":[{"type":"ul","items":["A multiple is a price relative to a measure, and the denominator is what matters.","P/B for banks, P/S for loss makers, EV/EBITDA across structures.","EV = market value + debt - cash.","EV is neutral to the financing structure.","Normalise earnings before a P/E.","Justified P/E = payout x (1 + g) / (r - g).","A gap between actual and justified means different assumptions, not a wrong share.","Compare with peers alike in activity, growth and risk."]},
-{"type":"table","title":"The example figures","head":["Item","Value"],"rows":[
-["Actual P/E","22.5"],
-["Market value","4,500"],
-["EV","5,000"],
-["EV/EBITDA","10"],
-["Justified P/E","10.4"]]}]}],
-"ar":{"title":"التقييم بالمضاعفات: الربح وقيمة المنشأة","sub":"المستوى الثاني · تقييم الأسهم — المضاعفات الشائعة واختيار المقام، وقيمة المنشأة مقابل حقوق الملكية، والمضاعف المبرَّر وتطبيع الأرباح.",
-"tree":[{"t":"المضاعفات","kids":["P/E","P/B","P/S","P/CF","EV/EBITDA"]},
-{"t":"المفاهيم","kids":["قيمة المنشأة","حقوق الملكية","المحايدة للهيكل","التطبيع"]},
-{"t":"المبرَّر","kids":["التوزيع","النمو","المعدل المطلوب","الفرق والقراءة"]}],
-"mcq":[
-{"q":"EV =","opts":["القيمة السوقية + الدين − النقد","القيمة السوقية فقط","حقوق الملكية + النقد","الأصول − الخصوم"],"a":0,"why":"يشمل الدين ويستبعد النقد."},
-{"q":"المضاعف الأنسب للبنوك:","opts":["P/E","P/B","P/S","EV/Sales"],"a":1,"why":"القيمة الدفترية أدل على قيمتها."},
-{"q":"سعر ٤٥ وربح سهم ٢. P/E:","opts":["٢٠","٢٢٫٥","٩٠","٤٫٥"],"a":1,"why":"٤٥ ÷ ٢ = ٢٢٫٥."},
-{"q":"قيمة سوقية ٤٬٥٠٠ ودين ٨٠٠ ونقد ٣٠٠. EV:","opts":["٤٬٥٠٠","٥٬٠٠٠","٥٬٦٠٠","٤٬٢٠٠"],"a":1,"why":"٤٬٥٠٠+٨٠٠−٣٠٠ = ٥٬٠٠٠."},
-{"q":"EBITDA ٥٠٠ وEV ٥٬٠٠٠. المضاعف:","opts":["٥","١٠","٢٠","٥٠"],"a":1,"why":"٥٬٠٠٠ ÷ ٥٠٠ = ١٠."},
-{"q":"P/E مبرَّر بتوزيع ٦٠٪ ونمو ٤٪ ومعدل ١٠٪:","opts":["١٠٫٤","٦٫٠","٢٢٫٥","١٥"],"a":0,"why":"٠٫٦×١٫٠٤÷٠٫٠٦ = ١٠٫٤."},
-{"q":"مضاعف فعلي أعلى من المبرَّر يعني:","opts":["السهم خطأ حتمًا","السوق يفترض نموًا أعلى أو مخاطرة أقل","خطأ حسابي","لا معنى"],"a":1,"why":"اختلاف الافتراضات."},
-{"q":"تطبيع الأرباح يشمل:","opts":["إضافة أرباح بيع الأصول","استبعاد البنود غير المتكررة","استخدام سنة واحدة","تجاهل الدورات"],"a":1,"why":"الوصول إلى ربح مستدام."}]},
-"en":{"title":"Market-based valuation: price and enterprise value multiples","sub":"Level II · Equity valuation — the common multiples and choosing the denominator, enterprise value against equity value, and justified multiples with normalised earnings.",
-"tree":[{"t":"Multiples","kids":["P/E","P/B","P/S","P/CF","EV/EBITDA"]},
-{"t":"Concepts","kids":["Enterprise value","Equity value","Structure neutrality","Normalisation"]},
-{"t":"Justified","kids":["Payout","Growth","Required return","The gap and its reading"]}],
-"mcq":[
-{"q":"EV equals:","opts":["Market value + debt - cash","Market value only","Equity + cash","Assets - liabilities"],"a":0,"why":"It includes debt and excludes cash."},
-{"q":"The multiple best suited to banks is:","opts":["P/E","P/B","P/S","EV/Sales"],"a":1,"why":"Book value is the better indicator for them."},
-{"q":"Price 45 and earnings per share 2. P/E is:","opts":["20","22.5","90","4.5"],"a":1,"why":"45 / 2 = 22.5."},
-{"q":"Market value 4,500, debt 800 and cash 300. EV is:","opts":["4,500","5,000","5,600","4,200"],"a":1,"why":"4,500 + 800 - 300 = 5,000."},
-{"q":"EBITDA 500 and EV 5,000. The multiple is:","opts":["5","10","20","50"],"a":1,"why":"5,000 / 500 = 10."},
-{"q":"Justified P/E at a 60% payout, 4% growth and a 10% rate:","opts":["10.4","6.0","22.5","15"],"a":0,"why":"0.6 x 1.04 / 0.06 = 10.4."},
-{"q":"An actual multiple above the justified one means:","opts":["The share is certainly wrong","The market assumes higher growth or lower risk","An arithmetic error","Nothing"],"a":1,"why":"Different assumptions."},
-{"q":"Normalising earnings includes:","opts":["Adding gains on asset sales","Removing non-recurring items","Using one year","Ignoring cycles"],"a":1,"why":"To reach sustainable earnings."}]}}
+{
+ "slug": "cf2-23",
+ "crumb_ar": "المستوى الثاني · تقييم الأسهم",
+ "crumb_en": "Level II · Equity valuation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المضاعفات",
+   "The multiples"
+  ],
+  [
+   "EV وEBITDA",
+   "EV and EBITDA"
+  ],
+  [
+   "المبرَّر",
+   "Justified multiples"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المضاعف سعر نسبة إلى مقياس مالي: ربح أو قيمة دفترية أو مبيعات أو تدفق. والتقييم به يعني أن الشركة تساوي مضاعف أقرانها في نفس المقياس. وهو سريع ومقبول في المقارنة، وخطير إذا استُخدم بلا فهم للمقام."
+    },
+    {
+     "type": "p",
+     "t": "والمشكلة الأساسية في اختيار المقام: أي مقياس يمثل الاقتصاد الحقيقي للشركة؟ الربح يتأثر بالسياسات والبنود غير المتكررة، والقيمة الدفترية لا تعكس الأصول غير الملموسة، والمبيعات لا تعكس الربحية. ولهذا تُطبَّع الأرباح قبل استخدام P/E."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: قارن دائمًا مضاعفات شركات متشابهة في النشاط والنمو والمخاطر والهيكل، لا مضاعف السوق كله."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A multiple is a price relative to a financial measure: earnings, book value, sales or cash flow. Valuing on it means the company is worth the peer multiple on the same measure. It is fast and acceptable for comparison, and dangerous when used without understanding the denominator."
+    },
+    {
+     "type": "p",
+     "t": "The core problem is choosing the denominator: which measure represents the company's real economics? Earnings are affected by policies and non-recurring items, book value ignores intangibles, and sales ignore profitability. Earnings are therefore normalised before a P/E is used."
+    },
+    {
+     "type": "note",
+     "t": "The rule: compare multiples of companies alike in activity, growth, risk and structure, never a single market-wide multiple."
+    }
+   ]
+  },
+  {
+   "h_ar": "المضاعفات الشائعة",
+   "h_en": "The common multiples",
+   "ar": [
+    {
+     "type": "table",
+     "title": "المضاعف ومتى يُستخدم",
+     "head": [
+      "المضاعف",
+      "المقام",
+      "الأنسب لـ"
+     ],
+     "rows": [
+      [
+       "P/E",
+       "ربح السهم",
+       "شركات ناضجة ومستقرة الربح"
+      ],
+      [
+       "P/B",
+       "القيمة الدفترية للسهم",
+       "البنوك والمؤسسات المالية"
+      ],
+      [
+       "P/S",
+       "المبيعات للسهم",
+       "شركات خاسرة أو حديثة"
+      ],
+      [
+       "P/CF",
+       "التدفق النقدي",
+       "عندما يختلف الربح عن النقد"
+      ],
+      [
+       "EV/EBITDA",
+       "الأرباح قبل الفائدة والضريبة والإهلاك",
+       "مقارنة شركات بهياكل رأس مال مختلفة"
+      ],
+      [
+       "EV/Sales",
+       "المبيعات",
+       "شركات بلا ربح تشغيلي"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "EV = القيمة السوقية + الدين − النقد",
+       "enterprise value"
+      ],
+      [
+       "P/E = سعر السهم ÷ ربح السهم",
+       "P/E"
+      ],
+      [
+       "EV/EBITDA = EV ÷ EBITDA",
+       "EV multiple"
+      ],
+      [
+       "مضاعف P/E المبرَّر = نسبة التوزيع × (١ + g) ÷ (r − g)",
+       "justified"
+      ],
+      [
+       "مضاعف P/B المبرَّر = (ROE − g) ÷ (r − g)",
+       "justified P/B"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "مضاعف EV محايد لهيكل رأس المال لأنه يشمل الدين ويستبعد النقد، ولهذا يُستخدم في المقارنة بين شركات مختلفة الرفع وفي الاستحواذ. أما P/E فيتأثر بالرفع والبنود غير المتكررة."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "The multiple and when it fits",
+     "head": [
+      "Multiple",
+      "The denominator",
+      "Best for"
+     ],
+     "rows": [
+      [
+       "P/E",
+       "Earnings per share",
+       "Mature companies with stable earnings"
+      ],
+      [
+       "P/B",
+       "Book value per share",
+       "Banks and financial institutions"
+      ],
+      [
+       "P/S",
+       "Sales per share",
+       "Loss-making or young companies"
+      ],
+      [
+       "P/CF",
+       "Cash flow",
+       "Where earnings and cash diverge"
+      ],
+      [
+       "EV/EBITDA",
+       "Earnings before interest, tax, depreciation and amortisation",
+       "Comparing companies with different structures"
+      ],
+      [
+       "EV/Sales",
+       "Sales",
+       "Companies with no operating profit"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The equations",
+     "lines": [
+      [
+       "EV = market value + debt - cash",
+       "enterprise value"
+      ],
+      [
+       "P/E = share price / earnings per share",
+       "P/E"
+      ],
+      [
+       "EV/EBITDA = EV / EBITDA",
+       "EV multiple"
+      ],
+      [
+       "Justified P/E = payout x (1 + g) / (r - g)",
+       "justified"
+      ],
+      [
+       "Justified P/B = (ROE - g) / (r - g)",
+       "justified P/B"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The EV multiple is neutral to the financing structure because it includes debt and excludes cash, which is why it is used across companies with different leverage and in acquisitions. The P/E is affected by leverage and by non-recurring items."
+    }
+   ]
+  },
+  {
+   "h_ar": "تطبيع الأرباح",
+   "h_en": "Normalising earnings",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التطبيع يعني إزالة ما ليس مستدامًا من الربح: بنود غير متكررة، وأرباح بيع أصول، وتعديلات محاسبية غير عادية، وأثر دورة اقتصادية قوية. والهدف الوصول إلى ربح يمثل القدرة الاعتيادية للشركة، وإلا قارنت مضاعفًا على ربح مشوه بمضاعف على ربح طبيعي."
+    },
+    {
+     "type": "calc",
+     "title": "خطوات التطبيع",
+     "lines": [
+      [
+       "استبعاد البنود غير المتكررة",
+       "مصروف أو إيراد لمرة واحدة"
+      ],
+      [
+       "استبعاد أرباح بيع الأصول",
+       "غير تشغيلية"
+      ],
+      [
+       "تسوية أثر الدورات",
+       "متوسط عدة سنوات"
+      ],
+      [
+       "تسوية السياسات",
+       "لمقارنة معيارية"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Normalising means removing what is not sustainable from earnings: non-recurring items, gains on asset sales, unusual accounting adjustments, and the effect of a strong economic cycle. The aim is earnings representing the company's ordinary capacity, otherwise a multiple on distorted earnings is compared with a multiple on normal earnings."
+    },
+    {
+     "type": "calc",
+     "title": "The normalising steps",
+     "lines": [
+      [
+       "Remove non-recurring items",
+       "a one-off expense or income"
+      ],
+      [
+       "Remove gains on asset sales",
+       "not operating"
+      ],
+      [
+       "Smooth the cycle",
+       "an average over several years"
+      ],
+      [
+       "Align the policies",
+       "for a comparable basis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "سعر السهم ٤٥، وربح السهم ٢، وعدد الأسهم ١٠٠، والدين ٨٠٠، والنقد ٣٠٠، وEBITDA ٥٠٠، ونسبة توزيع ٦٠٪، ونمو ٤٪، ومعدل عائد مطلوب ١٠٪."
+    },
+    {
+     "type": "calc",
+     "title": "المضاعفات الفعلية",
+     "lines": [
+      [
+       "P/E = ٤٥ ÷ ٢",
+       "٢٢٫٥"
+      ],
+      [
+       "القيمة السوقية = ٤٥ × ١٠٠",
+       "٤٬٥٠٠"
+      ],
+      [
+       "EV = ٤٬٥٠٠ + ٨٠٠ − ٣٠٠",
+       "٥٬٠٠٠"
+      ],
+      [
+       "EV/EBITDA = ٥٬٠٠٠ ÷ ٥٠٠",
+       "١٠"
+      ],
+      [
+       "P/B لو القيمة الدفترية للسهم ١٥",
+       "٣٫٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "المضاعف المبرَّر",
+     "lines": [
+      [
+       "P/E المبرَّر = ٠٫٦ × ١٫٠٤ ÷ (٠٫١٠ − ٠٫٠٤)",
+       "١٠٫٤"
+      ],
+      [
+       "المضاعف الفعلي ٢٢٫٥",
+       "أعلى من المبرَّر"
+      ],
+      [
+       "القراءة",
+       "السوق يسعّر نموًا أعلى من ٤٪ أو مخاطرة أقل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المضاعف المبرَّر أداة كشف: الفرق بين الفعلي والمبرَّر يعني أن افتراضات السوق تختلف عن افتراضاتك، لا أن السهم خطأ. والتحليل السليم يحدد أي افتراض يفسر الفرق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Share price 45, earnings per share 2, 100 shares, debt 800, cash 300, EBITDA 500, a payout ratio of 60%, growth of 4% and a required return of 10%."
+    },
+    {
+     "type": "calc",
+     "title": "The actual multiples",
+     "lines": [
+      [
+       "P/E = 45 / 2",
+       "22.5"
+      ],
+      [
+       "Market value = 45 x 100",
+       "4,500"
+      ],
+      [
+       "EV = 4,500 + 800 - 300",
+       "5,000"
+      ],
+      [
+       "EV/EBITDA = 5,000 / 500",
+       "10"
+      ],
+      [
+       "P/B if book value per share is 15",
+       "3.0"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The justified multiple",
+     "lines": [
+      [
+       "Justified P/E = 0.6 x 1.04 / (0.10 - 0.04)",
+       "10.4"
+      ],
+      [
+       "The actual multiple of 22.5",
+       "above the justified figure"
+      ],
+      [
+       "The reading",
+       "the market prices higher growth than 4% or lower risk"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The justified multiple is a diagnostic: the gap between actual and justified means the market's assumptions differ from yours, not that the share is wrong. Sound analysis names which assumption explains the gap."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "المضاعف سعر نسبة إلى مقياس، والمقام هو المهم.",
+      "P/B للبنوك، P/S للخاسرة، EV/EBITDA لهياكل مختلفة.",
+      "EV = قيمة سوقية + دين − نقد.",
+      "EV محايد لهيكل رأس المال.",
+      "طبّع الأرباح قبل P/E.",
+      "المضاعف المبرَّر = توزيع × (١+g) ÷ (r−g).",
+      "الفرق بين الفعلي والمبرَّر يعني اختلاف الافتراضات لا خطأ السهم.",
+      "قارن بأقران في النشاط والنمو والمخاطر."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "البند",
+      "القيمة"
+     ],
+     "rows": [
+      [
+       "P/E الفعلي",
+       "٢٢٫٥"
+      ],
+      [
+       "القيمة السوقية",
+       "٤٬٥٠٠"
+      ],
+      [
+       "EV",
+       "٥٬٠٠٠"
+      ],
+      [
+       "EV/EBITDA",
+       "١٠"
+      ],
+      [
+       "P/E المبرَّر",
+       "١٠٫٤"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "A multiple is a price relative to a measure, and the denominator is what matters.",
+      "P/B for banks, P/S for loss makers, EV/EBITDA across structures.",
+      "EV = market value + debt - cash.",
+      "EV is neutral to the financing structure.",
+      "Normalise earnings before a P/E.",
+      "Justified P/E = payout x (1 + g) / (r - g).",
+      "A gap between actual and justified means different assumptions, not a wrong share.",
+      "Compare with peers alike in activity, growth and risk."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Item",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Actual P/E",
+       "22.5"
+      ],
+      [
+       "Market value",
+       "4,500"
+      ],
+      [
+       "EV",
+       "5,000"
+      ],
+      [
+       "EV/EBITDA",
+       "10"
+      ],
+      [
+       "Justified P/E",
+       "10.4"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "EV = القيمة السوقية + الدين − النقد",
+       "enterprise value"
+      ],
+      [
+       "P/E = سعر السهم ÷ ربح السهم",
+       "P/E"
+      ],
+      [
+       "EV/EBITDA = EV ÷ EBITDA",
+       "EV multiple"
+      ],
+      [
+       "مضاعف P/E المبرَّر = نسبة التوزيع × (١ + g) ÷ (r − g)",
+       "justified"
+      ],
+      [
+       "مضاعف P/B المبرَّر = (ROE − g) ÷ (r − g)",
+       "justified P/B"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "خطوات التطبيع",
+     "lines": [
+      [
+       "استبعاد البنود غير المتكررة",
+       "مصروف أو إيراد لمرة واحدة"
+      ],
+      [
+       "استبعاد أرباح بيع الأصول",
+       "غير تشغيلية"
+      ],
+      [
+       "تسوية أثر الدورات",
+       "متوسط عدة سنوات"
+      ],
+      [
+       "تسوية السياسات",
+       "لمقارنة معيارية"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "المضاعفات الفعلية",
+     "lines": [
+      [
+       "P/E = ٤٥ ÷ ٢",
+       "٢٢٫٥"
+      ],
+      [
+       "القيمة السوقية = ٤٥ × ١٠٠",
+       "٤٬٥٠٠"
+      ],
+      [
+       "EV = ٤٬٥٠٠ + ٨٠٠ − ٣٠٠",
+       "٥٬٠٠٠"
+      ],
+      [
+       "EV/EBITDA = ٥٬٠٠٠ ÷ ٥٠٠",
+       "١٠"
+      ],
+      [
+       "P/B لو القيمة الدفترية للسهم ١٥",
+       "٣٫٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "المضاعف المبرَّر",
+     "lines": [
+      [
+       "P/E المبرَّر = ٠٫٦ × ١٫٠٤ ÷ (٠٫١٠ − ٠٫٠٤)",
+       "١٠٫٤"
+      ],
+      [
+       "المضاعف الفعلي ٢٢٫٥",
+       "أعلى من المبرَّر"
+      ],
+      [
+       "القراءة",
+       "السوق يسعّر نموًا أعلى من ٤٪ أو مخاطرة أقل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The equations",
+     "lines": [
+      [
+       "EV = market value + debt - cash",
+       "enterprise value"
+      ],
+      [
+       "P/E = share price / earnings per share",
+       "P/E"
+      ],
+      [
+       "EV/EBITDA = EV / EBITDA",
+       "EV multiple"
+      ],
+      [
+       "Justified P/E = payout x (1 + g) / (r - g)",
+       "justified"
+      ],
+      [
+       "Justified P/B = (ROE - g) / (r - g)",
+       "justified P/B"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The normalising steps",
+     "lines": [
+      [
+       "Remove non-recurring items",
+       "a one-off expense or income"
+      ],
+      [
+       "Remove gains on asset sales",
+       "not operating"
+      ],
+      [
+       "Smooth the cycle",
+       "an average over several years"
+      ],
+      [
+       "Align the policies",
+       "for a comparable basis"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The actual multiples",
+     "lines": [
+      [
+       "P/E = 45 / 2",
+       "22.5"
+      ],
+      [
+       "Market value = 45 x 100",
+       "4,500"
+      ],
+      [
+       "EV = 4,500 + 800 - 300",
+       "5,000"
+      ],
+      [
+       "EV/EBITDA = 5,000 / 500",
+       "10"
+      ],
+      [
+       "P/B if book value per share is 15",
+       "3.0"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The justified multiple",
+     "lines": [
+      [
+       "Justified P/E = 0.6 x 1.04 / (0.10 - 0.04)",
+       "10.4"
+      ],
+      [
+       "The actual multiple of 22.5",
+       "above the justified figure"
+      ],
+      [
+       "The reading",
+       "the market prices higher growth than 4% or lower risk"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المضاعف سعر نسبة إلى مقياس مالي: ربح أو قيمة دفترية أو مبيعات أو تدفق.",
+      "المضاعفات الشائعة: مضاعف EV محايد لهيكل رأس المال لأنه يشمل الدين ويستبعد النقد، ولهذا يُستخدم في المقارنة بين شركات مختلفة…",
+      "تطبيع الأرباح: التطبيع يعني إزالة ما ليس مستدامًا من الربح: بنود غير متكررة، وأرباح بيع أصول، وتعديلات محاسبية غير عادية،…",
+      "قاعدة: قارن دائمًا مضاعفات شركات متشابهة في النشاط والنمو والمخاطر والهيكل، لا مضاعف السوق كله.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A multiple is a price relative to a financial measure: earnings, book value, sales or cash flow.",
+      "The common multiples: The EV multiple is neutral to the financing structure because it includes debt and excludes cash, which is…",
+      "Normalising earnings: Normalising means removing what is not sustainable from earnings: non-recurring items, gains on asset sales,…",
+      "The rule: compare multiples of companies alike in activity, growth, risk and structure, never a single market-wide…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التقييم بالمضاعفات: الربح وقيمة المنشأة",
+  "sub": "المستوى الثاني · تقييم الأسهم — المضاعفات الشائعة واختيار المقام، وقيمة المنشأة مقابل حقوق الملكية، والمضاعف المبرَّر وتطبيع الأرباح.",
+  "tree": [
+   {
+    "t": "المضاعفات",
+    "kids": [
+     "P/E",
+     "P/B",
+     "P/S",
+     "P/CF",
+     "EV/EBITDA"
+    ]
+   },
+   {
+    "t": "المفاهيم",
+    "kids": [
+     "قيمة المنشأة",
+     "حقوق الملكية",
+     "المحايدة للهيكل",
+     "التطبيع"
+    ]
+   },
+   {
+    "t": "المبرَّر",
+    "kids": [
+     "التوزيع",
+     "النمو",
+     "المعدل المطلوب",
+     "الفرق والقراءة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "EV =",
+    "opts": [
+     "القيمة السوقية + الدين − النقد",
+     "القيمة السوقية فقط",
+     "حقوق الملكية + النقد",
+     "الأصول − الخصوم"
+    ],
+    "a": 0,
+    "why": "يشمل الدين ويستبعد النقد."
+   },
+   {
+    "q": "المضاعف الأنسب للبنوك:",
+    "opts": [
+     "P/E",
+     "P/B",
+     "P/S",
+     "EV/Sales"
+    ],
+    "a": 1,
+    "why": "القيمة الدفترية أدل على قيمتها."
+   },
+   {
+    "q": "سعر ٤٥ وربح سهم ٢. P/E:",
+    "opts": [
+     "٢٠",
+     "٢٢٫٥",
+     "٩٠",
+     "٤٫٥"
+    ],
+    "a": 1,
+    "why": "٤٥ ÷ ٢ = ٢٢٫٥."
+   },
+   {
+    "q": "قيمة سوقية ٤٬٥٠٠ ودين ٨٠٠ ونقد ٣٠٠. EV:",
+    "opts": [
+     "٤٬٥٠٠",
+     "٥٬٠٠٠",
+     "٥٬٦٠٠",
+     "٤٬٢٠٠"
+    ],
+    "a": 1,
+    "why": "٤٬٥٠٠+٨٠٠−٣٠٠ = ٥٬٠٠٠."
+   },
+   {
+    "q": "EBITDA ٥٠٠ وEV ٥٬٠٠٠. المضاعف:",
+    "opts": [
+     "٥",
+     "١٠",
+     "٢٠",
+     "٥٠"
+    ],
+    "a": 1,
+    "why": "٥٬٠٠٠ ÷ ٥٠٠ = ١٠."
+   },
+   {
+    "q": "P/E مبرَّر بتوزيع ٦٠٪ ونمو ٤٪ ومعدل ١٠٪:",
+    "opts": [
+     "١٠٫٤",
+     "٦٫٠",
+     "٢٢٫٥",
+     "١٥"
+    ],
+    "a": 0,
+    "why": "٠٫٦×١٫٠٤÷٠٫٠٦ = ١٠٫٤."
+   },
+   {
+    "q": "مضاعف فعلي أعلى من المبرَّر يعني:",
+    "opts": [
+     "السهم خطأ حتمًا",
+     "السوق يفترض نموًا أعلى أو مخاطرة أقل",
+     "خطأ حسابي",
+     "لا معنى"
+    ],
+    "a": 1,
+    "why": "اختلاف الافتراضات."
+   },
+   {
+    "q": "تطبيع الأرباح يشمل:",
+    "opts": [
+     "إضافة أرباح بيع الأصول",
+     "استبعاد البنود غير المتكررة",
+     "استخدام سنة واحدة",
+     "تجاهل الدورات"
+    ],
+    "a": 1,
+    "why": "الوصول إلى ربح مستدام."
+   }
+  ]
+ },
+ "en": {
+  "title": "Market-based valuation: price and enterprise value multiples",
+  "sub": "Level II · Equity valuation — the common multiples and choosing the denominator, enterprise value against equity value, and justified multiples with normalised earnings.",
+  "tree": [
+   {
+    "t": "Multiples",
+    "kids": [
+     "P/E",
+     "P/B",
+     "P/S",
+     "P/CF",
+     "EV/EBITDA"
+    ]
+   },
+   {
+    "t": "Concepts",
+    "kids": [
+     "Enterprise value",
+     "Equity value",
+     "Structure neutrality",
+     "Normalisation"
+    ]
+   },
+   {
+    "t": "Justified",
+    "kids": [
+     "Payout",
+     "Growth",
+     "Required return",
+     "The gap and its reading"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "EV equals:",
+    "opts": [
+     "Market value + debt - cash",
+     "Market value only",
+     "Equity + cash",
+     "Assets - liabilities"
+    ],
+    "a": 0,
+    "why": "It includes debt and excludes cash."
+   },
+   {
+    "q": "The multiple best suited to banks is:",
+    "opts": [
+     "P/E",
+     "P/B",
+     "P/S",
+     "EV/Sales"
+    ],
+    "a": 1,
+    "why": "Book value is the better indicator for them."
+   },
+   {
+    "q": "Price 45 and earnings per share 2. P/E is:",
+    "opts": [
+     "20",
+     "22.5",
+     "90",
+     "4.5"
+    ],
+    "a": 1,
+    "why": "45 / 2 = 22.5."
+   },
+   {
+    "q": "Market value 4,500, debt 800 and cash 300. EV is:",
+    "opts": [
+     "4,500",
+     "5,000",
+     "5,600",
+     "4,200"
+    ],
+    "a": 1,
+    "why": "4,500 + 800 - 300 = 5,000."
+   },
+   {
+    "q": "EBITDA 500 and EV 5,000. The multiple is:",
+    "opts": [
+     "5",
+     "10",
+     "20",
+     "50"
+    ],
+    "a": 1,
+    "why": "5,000 / 500 = 10."
+   },
+   {
+    "q": "Justified P/E at a 60% payout, 4% growth and a 10% rate:",
+    "opts": [
+     "10.4",
+     "6.0",
+     "22.5",
+     "15"
+    ],
+    "a": 0,
+    "why": "0.6 x 1.04 / 0.06 = 10.4."
+   },
+   {
+    "q": "An actual multiple above the justified one means:",
+    "opts": [
+     "The share is certainly wrong",
+     "The market assumes higher growth or lower risk",
+     "An arithmetic error",
+     "Nothing"
+    ],
+    "a": 1,
+    "why": "Different assumptions."
+   },
+   {
+    "q": "Normalising earnings includes:",
+    "opts": [
+     "Adding gains on asset sales",
+     "Removing non-recurring items",
+     "Using one year",
+     "Ignoring cycles"
+    ],
+    "a": 1,
+    "why": "To reach sustainable earnings."
+   }
+  ]
+ }
+}

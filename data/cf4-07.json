@@ -388,6 +388,146 @@
      "t": "Remember the final test: closing cash in the statement equals cash on the balance sheet. If they differ, the change in working capital or in debt is not linked."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "التشغيل",
+     "lines": [
+      [
+       "صافي الدخل",
+       "٧٧٥٬٠٠٠"
+      ],
+      [
+       "+ إهلاك",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "− زيادة رأس المال العامل",
+       "(١٥٠٬٠٠٠)"
+      ],
+      [
+       "التدفق التشغيلي",
+       "١٬١٢٥٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الاستثمار والتمويل",
+     "lines": [
+      [
+       "إنفاق رأسمالي",
+       "(١٬٢٠٠٬٠٠٠)"
+      ],
+      [
+       "زيادة دين",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "توزيعات",
+       "(٢٠٠٬٠٠٠)"
+      ],
+      [
+       "صافي التغير = ١٬١٢٥ − ١٬٢٠٠ + ٥٠٠ − ٢٠٠",
+       "٢٢٥٬٠٠٠"
+      ],
+      [
+       "النقد الختامي = ٤٠٠ + ٢٢٥",
+       "٦٢٥٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Operating",
+     "lines": [
+      [
+       "Net income",
+       "775,000"
+      ],
+      [
+       "+ Depreciation",
+       "500,000"
+      ],
+      [
+       "- Working capital increase",
+       "(150,000)"
+      ],
+      [
+       "Operating cash flow",
+       "1,125,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Investing and financing",
+     "lines": [
+      [
+       "Capital expenditure",
+       "(1,200,000)"
+      ],
+      [
+       "Debt increase",
+       "500,000"
+      ],
+      [
+       "Dividends",
+       "(200,000)"
+      ],
+      [
+       "Net change = 1,125 - 1,200 + 500 - 200",
+       "225,000"
+      ],
+      [
+       "Closing cash = 400 + 225",
+       "625,000"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: قائمة التدفقات تجيب عن سؤال واحد: هل تحرّك النقد فعلًا؟",
+      "القواعد: الطريقة غير المباشرة تبدأ من صافي الدخل، ثم تعدل بالبنود غير النقدية، ثم بالتغير في رأس المال العامل، ثم…",
+      "أخطاء شائعة: واحفظ الاختبار الأخير: النقد الختامي في القائمة = النقد في الميزانية.",
+      "قاعدة: الإهلاك يُضاف مرة أخرى في التشغيل لأنه لم يخرج نقدًا، والإنفاق الرأسمالي يظهر في الاستثمار لأنه خرج.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The cash flow statement answers one question: did the cash actually move? Profit can be positive while cash is negative, and that…",
+      "The rules: The indirect method starts from net income, adjusts for non-cash items, then for the change in working…",
+      "Common mistakes: Remember the final test: closing cash in the statement equals cash on the balance sheet.",
+      "The rule: depreciation is added back in operating because it never left as cash, and capital expenditure appears in…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -412,6 +412,154 @@
      "t": "Learn the order: goals, then amounts and dates, then a portfolio per goal, then one consistent allocation, then review when life changes rather than when the market does."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المبلغ المطلوب اليوم",
+     "lines": [
+      [
+       "المبلغ المستهدف",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "المدة",
+       "١٠ سنوات"
+      ],
+      [
+       "معامل الخصم عند ٥٪",
+       "٠٫٦١٣٩"
+      ],
+      [
+       "القيمة الحالية = ١٬٠٠٠٬٠٠٠ × ٠٫٦١٣٩",
+       "٦١٣٬٩١٣"
+      ],
+      [
+       "المعنى",
+       "هذا ما يجب تخصيصه اليوم لهذا الهدف"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مجموع الأهداف",
+     "lines": [
+      [
+       "هدف التعليم",
+       "٦١٣٬٩١٣"
+      ],
+      [
+       "هدف آخر بعد ٥ سنوات",
+       "٣٩١٬٧٦٣"
+      ],
+      [
+       "الإجمالي المطلوب اليوم",
+       "١٬٠٠٥٬٦٧٦"
+      ],
+      [
+       "من ثروة ١٬٥٠٠٬٠٠٠",
+       "يبقى ٤٩٤٬٣٢٤ للمرونة"
+      ],
+      [
+       "القرار",
+       "تخصيص الأهداف أولًا ثم بناء الباقي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The amount needed today",
+     "lines": [
+      [
+       "Target amount",
+       "1,000,000"
+      ],
+      [
+       "The period",
+       "10 years"
+      ],
+      [
+       "Discount factor at 5%",
+       "0.6139"
+      ],
+      [
+       "Present value = 1,000,000 x 0.6139",
+       "613,913"
+      ],
+      [
+       "Meaning",
+       "What must be set aside today for this goal"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Total goals",
+     "lines": [
+      [
+       "The education goal",
+       "613,913"
+      ],
+      [
+       "The second goal in 5 years",
+       "391,763"
+      ],
+      [
+       "Total needed today",
+       "1,005,676"
+      ],
+      [
+       "Out of wealth of 1,500,000",
+       "494,324 remains as flexibility"
+      ],
+      [
+       "The decision",
+       "Fund the goals first, then build the rest"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: إدارة ثروة فرد أو أسرة تختلف عن إدارة محفظة مؤسسة في أمر واحد حاسم: العميل إنسان له عمر وأسرة وأهداف غير مالية.",
+      "الأدوات: الإطار العملي هو التخطيط بالأهداف: لكل هدف مبلغ وتاريخ وأولوية، ولكل هدف محفظة فرعية بدرجة خطر تناسب أفقه.",
+      "أخطاء شائعة: واحفظ الترتيب: أهداف ← مبالغ وتواريخ ← محفظة لكل هدف ← تخصيص متسق ← مراجعة عند تغير الحياة لا عند تغير السوق.",
+      "قاعدة: الشاب الذي دخله مستقر يملك رأس مال بشري كبير، فيستطيع تحمل خطر أعلى في محفظته المالية.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Managing the wealth of a person or family differs from managing an institutional portfolio in one decisive way: the client is a…",
+      "The tools: The practical framework is goals-based planning: each goal has an amount, a date and a priority, and each…",
+      "Common mistakes: Learn the order: goals, then amounts and dates, then a portfolio per goal, then one consistent allocation,…",
+      "The rule: a young person with stable income holds large human capital and can bear more risk in the financial portfolio.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

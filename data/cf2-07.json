@@ -398,6 +398,138 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "أثر التنظيف على العينة",
+     "lines": [
+      [
+       "البداية",
+       "١٠٬٠٠٠"
+      ],
+      [
+       "− قيم مفقودة في الحقل الأساسي",
+       "(٨٠٠) → ٩٬٢٠٠"
+      ],
+      [
+       "− صفوف مكررة",
+       "(٣٠٠) → ٨٬٩٠٠"
+      ],
+      [
+       "− قيم شاذة بعد الفحص (مُقيَّدة لا محذوفة)",
+       "١٠٠ مُقيَّدة"
+      ],
+      [
+       "العينة الصالحة",
+       "٨٬٨٠٠ = ٨٨٪ من الأصل"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أثر التحيز",
+     "lines": [
+      [
+       "عينة من متجر واحد في مدينة واحدة",
+       "لا تمثل السوق"
+      ],
+      [
+       "مضاعفة حجم العينة لا تُصلح التحيز",
+       "الحجم لا يعالج التصميم"
+      ],
+      [
+       "العلاج",
+       "عينة ممثلة أو أوزان أو إفصاح عن حدود التعميم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The effect of cleaning on the sample",
+     "lines": [
+      [
+       "Start",
+       "10,000"
+      ],
+      [
+       "Less missing key values",
+       "(800), leaving 9,200"
+      ],
+      [
+       "Less duplicates",
+       "(300), leaving 8,900"
+      ],
+      [
+       "Less extreme values after inspection (capped, not deleted)",
+       "100 capped"
+      ],
+      [
+       "The usable sample",
+       "8,800, or 88% of the original"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The effect of bias",
+     "lines": [
+      [
+       "A sample from one store in one city",
+       "does not represent the market"
+      ],
+      [
+       "Doubling the sample size does not cure the bias",
+       "size does not fix design"
+      ],
+      [
+       "The remedy",
+       "a representative sample, weights, or disclosed limits on generalisation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: مشروع البيانات الكبيرة يبدأ من سؤال قرار لا من ملف بيانات.",
+      "دورة المشروع: وأنواع البيانات في المشاريع المالية: منظمة (معاملات، أسعار، قوائم)، وغير منظمة (نصوص التقارير، أخبار، صور…",
+      "القاعدة: الجودة تغلب الكمية.",
+      "علامة مشروع سليم: كل خطوة تنظيف موثقة، وكل قرار حذف له سبب مكتوب، والنموذج مُختبَر على فترة لم تُستخدم في التقدير.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A big data project starts from a decision question, not from a data file.",
+      "The project workflow: Data types in financial projects: structured (transactions, prices, statements) and unstructured (report…",
+      "The rule: quality beats quantity.",
+      "A sound project shows a record of every cleaning step, a written reason for every deletion, and a model tested on a…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -428,6 +428,70 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "افصل المتكرر عن غير المتكرر قبل أي نسبة.",
+      "الفرق بين الربح الإجمالي والتشغيلي يفصل بين مشكلة تكلفة الإنتاج ومشكلة المصروفات العامة.",
+      "ليس كل بند غير متكرر يُستبعد: تغير التقدير يعكس واقعًا اقتصاديًا قد يتكرر.",
+      "هامش صافي مرتفع مع عائد أصول منخفض يعني أصولًا ثقيلة لا تعمل بكفاءة.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Separate recurring from one-off first.",
+      "Gross versus operating profit separates production from overhead problems.",
+      "Not every non-recurring item is excluded.",
+      "A high net margin with a low asset return means heavy, underused assets.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: قائمة الدخل تحكي كيف تحول الإيراد إلى ربح.",
+      "بنود القائمة وترتيبها: الترتيب: إيراد، تكلفة مبيعات، ربح إجمالي، مصروفات تشغيلية، ربح تشغيلي، فوائد، ربح قبل الضريبة، ضريبة، صافي…",
+      "الاعتراف والإيراد والبنود الخاصة: الإيراد يُعترف عند نقل السيطرة، وقد يكون على مدى فترة أو عند نقطة.",
+      "الربحية والمقارنة: نسب القائمة: هامش إجمالي، وهامش تشغيلي، وهامش صافي، وعائد على الأصول وحقوق الملكية.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The income statement shows how revenue becomes profit; analysis starts from its lines, separating recurring from non-recurring…",
+      "Lines and their order: Order: revenue, cost of sales, gross profit, operating expenses, operating profit, interest, pre-tax profit,…",
+      "Recognition, revenue and special items: Revenue is recognised when control transfers; special items include discontinued operations, litigation,…",
+      "Profitability and comparison: Ratio set: gross, operating and net margins, return on assets and on equity, read against the sector and…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

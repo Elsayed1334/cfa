@@ -336,6 +336,68 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الحوكمة ليست أخلاقًا فقط: هي عامل خصم في التقييم.",
+      "كل آلية تكمل الأخرى: مجلس بلا لجنة مراجعة فعالة رقابته ناقصة.",
+      "الحوكمة الضعيفة تظهر في خصم تقييم أكبر لا في بند مصروف.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Governance is a valuation factor.",
+      "Mechanisms complement each other.",
+      "Weak governance shows up as a valuation discount.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: حوكمة الشركات هي نظام يوزع السلطة والمساءلة بين المجلس والإدارة والمساهمين وأصحاب المصلحة.",
+      "الآليات الداخلية والخارجية: داخلية: مجلس مستقل ولجان (مراجعة، ترشيحات، مكافآت)، ورقابة داخلية، وسياسات تعارض مصالح.",
+      "المخاطر والفوائد: ضعف الحوكمة يخلق مخاطر: هدر قيمة، ومعاملات أطراف ذات علاقة، وتقارير مضللة، ومخالفات.",
+      "كل آلية تكمل الأخرى: مجلس بلا لجنة مراجعة فعالة رقابته ناقصة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Corporate governance distributes power and accountability among board, management, shareholders and stakeholders; for analysts it…",
+      "Internal and external mechanisms: Internal mechanisms: independent board and committees, internal control, conflict policies; external: the…",
+      "Risks and benefits: Weak governance creates value destruction, related party dealings, misleading reporting and compliance risk;…",
+      "Mechanisms complement each other.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

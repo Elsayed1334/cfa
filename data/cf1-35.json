@@ -432,6 +432,70 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قبل النسب: تأكد من تصنيف كل بند (متداول/غير متداول).",
+      "معادلة الميزانية ليست شعارًا: هي اختبار سلامة القوائم.",
+      "أصل ثابت قديم التكلفة يجعل العائد على الأصول مرتفعًا بشكل مضلل.",
+      "سيولة عالية مع دوران مخزون بطيء = سيولة على ورق.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Classification drives liquidity ratios.",
+      "Assets equal liabilities plus equity.",
+      "An old-cost asset overstates return on assets.",
+      "High liquidity with slow inventory is paper liquidity.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الميزانية لقطة للمركز في تاريخ: ما تملكه (أصول)، وما عليك (التزامات)، وما يتبقى للمالكين (حقوق ملكية).",
+      "الأصول والالتزامات وحقوق الملكية: الأصول: نقد، وذمم، ومخزون، وأصول ثابتة، وغير ملموسة.",
+      "قياس البنود وحدودها: القياس يختلف: تكلفة تاريخية للأصول الثابتة، والأقل من التكلفة وصافي القيمة المتحققة للمخزون، والقيمة العادلة…",
+      "السيولة والهيكل: نسب الهيكل: التداول، والسريعة، والنقدية، والمديونية، وغطاء الفائدة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The balance sheet is a snapshot of assets, liabilities and equity; analysis asks whether the structure is sound and the assets…",
+      "Assets, liabilities and equity: Assets include cash, receivables, inventory, fixed and intangible; liabilities short and long; equity is…",
+      "Measurement and limits: Measurement differs by item: historical cost for fixed assets, lower of cost and net realisable value for…",
+      "Liquidity and structure: Structure ratios: current, quick, cash, leverage and interest cover, read together with asset quality.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

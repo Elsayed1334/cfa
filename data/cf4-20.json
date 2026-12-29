@@ -388,6 +388,154 @@
      "t": "Keep the order: a minority value, then a control premium, then a marketability discount, then a comparison with transaction multiples. Skipping a step produces a number you cannot defend."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "التسلسل",
+     "lines": [
+      [
+       "قيمة أقلية = ١٠ × ٢٬٠٠٠٬٠٠٠",
+       "٢٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "+ علاوة سيطرة ٢٥٪ = × ١٫٢٥",
+       "٢٥٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "− خصم انعدام السوق ٢٠٪ = × ٠٫٨٠",
+       "٢٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "النتيجة",
+       "٢٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الملاحظة",
+       "العلاوتان تعادلتا في هذا المثال"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "حساسية الخصم",
+     "lines": [
+      [
+       "خصم ٢٠٪",
+       "٢٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "خصم ٣٠٪",
+       "١٧٬٥٠٠٬٠٠٠"
+      ],
+      [
+       "الفرق",
+       "٢٬٥٠٠٬٠٠٠"
+      ],
+      [
+       "نسبته من القيمة",
+       "١٢٫٥٪"
+      ],
+      [
+       "السبب",
+       "خصم يُطبق على رقم كبير"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The sequence",
+     "lines": [
+      [
+       "Minority value = 10 x 2,000,000",
+       "20,000,000"
+      ],
+      [
+       "+ A 25% control premium = x 1.25",
+       "25,000,000"
+      ],
+      [
+       "- A 20% marketability discount = x 0.80",
+       "20,000,000"
+      ],
+      [
+       "The result",
+       "20,000,000"
+      ],
+      [
+       "The note",
+       "The two adjustments offset in this example"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Discount sensitivity",
+     "lines": [
+      [
+       "A 20% discount",
+       "20,000,000"
+      ],
+      [
+       "A 30% discount",
+       "17,500,000"
+      ],
+      [
+       "The difference",
+       "2,500,000"
+      ],
+      [
+       "As a share of value",
+       "12.5%"
+      ],
+      [
+       "The cause",
+       "A discount applied to a large number"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: تقييم صفقة استحواذ يختلف عن تقييم سهم متداول: الأول يشمل علاوة سيطرة، والثاني تقييم أقلية.",
+      "القواعد: مضاعفات الصفقات تُجمع من معاملات مشابهة في القطاع والحجم والتاريخ، وتُعدل للظروف.",
+      "أخطاء شائعة: واحفظ الترتيب: قيمة أقلية، فعلاوة سيطرة، فخصم سيولة، ثم مقارنة بمضاعفات الصفقات.",
+      "قاعدة: لا تُضاف علاوة السيطرة وتُخصم علاوة الأقلية في نفس الحساب.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Valuing an acquisition differs from valuing a traded share: the first includes a control premium and the second a minority…",
+      "The rules: Transaction multiples are gathered from comparable deals by sector, size and date, and adjusted for…",
+      "Common mistakes: Keep the order: a minority value, then a control premium, then a marketability discount, then a comparison…",
+      "The rule: never add a control premium and deduct a minority discount in the same calculation.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

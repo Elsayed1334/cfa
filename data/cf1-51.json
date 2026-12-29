@@ -420,6 +420,69 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفائدة الثابتة لا تعني سعرًا ثابتًا: سعر السند يتحرك عكس أسعار الفائدة السوقية.",
+      "الترتيب في السداد يحدد العائد: المرؤوس يسبق المساهمين ويتأخر عن الدائنين العاديين.",
+      "كل خاصية تخدم طرفًا تُسعَّر لصالحه: من يملك الخيار يدفع ثمنه في العائد.",
+      "مخاطرة إعادة الاستثمار تظهر عند الاستدعاء أو السداد المبكر، لا عند الاستحقاق.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "A fixed coupon does not mean a fixed price.",
+      "Priority in the waterfall drives yield.",
+      "Whoever holds the option pays for it in yield.",
+      "Reinvestment risk arises on calls and prepayment, not at maturity.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: السند قرض مقسم إلى وحدات: المُصدر يقترض، وحامل السند يُقرض مقابل فائدة دورية (كوبون) واسترداد أصل المبلغ عند الاستحقاق.",
+      "أنواع المُصدرين والضمان: سندات حكومية (مخاطرة سيادية)، وسندات شركات (مخاطرة ائتمانية أعلى)، وسندات بلديات.",
+      "خصائص السند: الاستحقاق، ومعدل الكوبون، والتضمين (provisions): الاستدعاء (call) يخدم المُصدر، والبيع (put) يخدم الحامل،…",
+      "الفائدة الثابتة لا تعني سعرًا ثابتًا: سعر السند يتحرك عكس أسعار الفائدة السوقية.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A bond is a loan divided into units: the issuer borrows, the holder lends for coupons and principal at maturity.",
+      "Issuers and security: Government, corporate and municipal issuers carry different risk; secured bonds rank ahead of unsecured, and…",
+      "Bond features: Maturity, coupon and provisions: a call serves the issuer, a put and conversion serve the holder; each is…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

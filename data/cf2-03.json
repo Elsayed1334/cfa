@@ -1,74 +1,899 @@
-{"slug":"cf2-03","crumb_ar":"المستوى الثاني · الأدوات الكمية","crumb_en":"Level II · Quantitative methods",
-"chips":[["الفكرة ببساطة","The idea"],["التباين غير المتجانس","Heteroskedasticity"],["الارتباط الذاتي","Serial correlation"],["التعدد الخطي","Multicollinearity"]],
-"sections":[
-{"h_ar":"الفكرة ببساطة","h_en":"The idea",
-"ar":[{"type":"p","t":"النموذج يكون «مشوَّه البناء» عندما لا يطابق العلاقة الحقيقية: متغير مهم محذوف، أو متغير لا معنى له مضاف، أو شكل دالي خاطئ (خطي لعلاقة غير خطية)، أو قياس خطأ في المتغيرات. والأثر العام واحد: المعاملات تفقد معناها الاقتصادي حتى لو بدت الأرقام مقبولة."},
-{"type":"p","t":"وهناك ثلاثة أمراض إحصائية تُسأل في الامتحان معًا: التباين غير المتجانس، والارتباط الذاتي للأخطاء، والتعدد الخطي. وكلها لا تُبطل المعاملات بالضرورة، لكنها تُبطل الاستدلال: الأخطاء المعيارية وقيم t وF."},
-{"type":"note","t":"القاعدة الحاكمة: التباين غير المتجانس والارتباط الذاتي يتركان المعاملات دون تحيز ويصيبان الاستدلال؛ أما حذف متغير مهم فيُحدث تحيزًا في المعاملات نفسها — وهذا فرق جوهري في الخطورة."}],
-"en":[{"type":"p","t":"A model is misspecified when it does not match the true relation: an important variable omitted, a meaningless one added, the wrong functional form (a line forced onto a curve), or measurement error in the variables. The general effect is the same: coefficients lose their economic meaning even when the numbers look acceptable."},
-{"type":"p","t":"Three statistical illnesses are examined together: heteroskedasticity, serial correlation of the errors, and multicollinearity. None of them necessarily destroys the coefficients, but all of them damage inference: the standard errors, the t statistics and the F test."},
-{"type":"note","t":"The governing rule: heteroskedasticity and serial correlation leave coefficients unbiased and hit inference, while omitting an important variable biases the coefficients themselves, a materially more serious problem."}]},
-{"h_ar":"التباين غير المتجانس","h_en":"Heteroskedasticity",
-"ar":[{"type":"p","t":"التباين غير المتجانس يعني أن تباين الخطأ يختلف بين المشاهدات. نوعان: غير مشروط (يختلف باختلاف المتغير المستقل نفسه، كأن يزيد تباين الخطأ مع حجم الشركة) ومشروط (يختلف باختلاف قيمة المتغير المستقل، وهو الأخطر في الاستدلال). ويظهر في مخطَّط البواقي كشكل مخروطي."},
-{"type":"calc","title":"الأثر والعلاج","lines":[["المعاملات","غير متحيزة لكن غير كفء"],["الأخطاء المعيارية","متحيزة، فقيم t وF غير موثوقة"],["قيم t","أكبر من الحقيقة عادةً فيبدو المعامل معنويًا وهو ليس كذلك"],["العلاج الأول","أخطاء معيارية متينة (تصحيح وايت)"],["العلاج الثاني","إعادة تقدير بطريقة المربعات الصغرى المعممة"]]},
-{"type":"note","t":"لا يُصلح التباين غير المتجانس بحذف مشاهدات، ولا بتحويل المتغير التابع وحده بلا مبرر نظري."}],
-"en":[{"type":"p","t":"Heteroskedasticity means the error variance differs across observations. Two types: unconditional (variance differs with the scale of the independent variable, as when the error spread grows with firm size) and conditional (variance differs with the value of an independent variable, the more damaging for inference). It shows in a residual plot as a cone shape."},
-{"type":"calc","title":"Effect and remedy","lines":[["Coefficients","unbiased but inefficient"],["Standard errors","biased, so t and F are unreliable"],["t statistics","usually overstated, so a coefficient looks significant when it is not"],["First remedy","robust (White-corrected) standard errors"],["Second remedy","re-estimate by generalised least squares"]]},
-{"type":"note","t":"Heteroskedasticity is not fixed by deleting observations, nor by transforming the dependent variable with no theoretical reason."}]},
-{"h_ar":"الارتباط الذاتي والتعدد الخطي","h_en":"Serial correlation and multicollinearity",
-"ar":[{"type":"p","t":"الارتباط الذاتي يعني أن أخطاء المشاهدات مرتبطة ببعضها، ويظهر أساسًا في السلاسل الزمنية. والأثر كالأثر السابق: معاملات غير متحيزة وأخطاء معيارية متحيزة. ويُكتشف بإحصائية دربن-واتسون، التي تقارب ٢ عند غياب الارتباط، وتقترب من صفر عند الارتباط الموجب ومن ٤ عند السالب."},
-{"type":"calc","title":"دربن-واتسون","lines":[["DW ≈ ٢ × (١ − معامل الارتباط بين الأخطاء)","approximation"],["ارتباط ٠٫٤","DW ≈ ١٫٢"],["ارتباط صفر","DW ≈ ٢"],["ارتباط سالب قوي","DW يقترب من ٤"]]},
-{"type":"p","t":"التعدد الخطي يعني ارتباطًا قويًا بين المتغيرات المستقلة نفسها، فيصعب فصل أثر كل واحد. علاماته: F معنوي بينما قيم t غير معنوية، وأخطاء معيارية كبيرة، ومعاملات تتغير إشارتها عند إضافة متغير. ويُقاس بعامل تضخم التباين VIF = ١ ÷ (١ − R² للمتغير مع بقية المتغيرات)، وتُعد القيمة فوق ١٠ إشارة خطورة."},
-{"type":"calc","title":"VIF","lines":[["R² لمتغير مع بقية المتغيرات = ٠٫٩٠","VIF = ١ ÷ ٠٫١ = ١٠"],["R² = ٠٫٨٠","VIF = ٥"],["R² = ٠٫٥٠","VIF = ٢"],["العلاج","حذف متغير، أو دمج مترابطين، أو زيادة البيانات"]]}],
-"en":[{"type":"p","t":"Serial correlation means the errors of the observations are related, mainly in time series. The effect matches the previous one: unbiased coefficients with biased standard errors. It is detected with the Durbin-Watson statistic, which is close to 2 with no correlation, near 0 with positive correlation, and near 4 with negative correlation."},
-{"type":"calc","title":"Durbin-Watson","lines":[["DW is approximately 2 x (1 - the correlation between errors)","approximation"],["Correlation 0.4","DW about 1.2"],["Correlation zero","DW about 2"],["Strong negative correlation","DW approaches 4"]]},
-{"type":"p","t":"Multicollinearity means strong correlation among the independent variables themselves, making each effect hard to separate. Its signs: a significant F while the t statistics are insignificant, large standard errors, and coefficients that change sign when a variable is added. It is measured by the variance inflation factor, VIF = 1 / (1 - the R² of that variable against the others), with values above 10 taken as serious."},
-{"type":"calc","title":"VIF","lines":[["R² of a variable against the rest = 0.90","VIF = 1 / 0.10 = 10"],["R² = 0.80","VIF = 5"],["R² = 0.50","VIF = 2"],["Remedy","drop a variable, combine correlated ones, or add data"]]}]},
-{"h_ar":"مثال رقمي كامل","h_en":"A full worked example",
-"ar":[{"type":"p","t":"نموذج لتفسير عائد سهم بثلاثة متغيرات: عائد السوق، ونمو الأرباح، ونسبة السعر إلى الربحية. النتائج: F = ١٨٫٤ معنوي، وR² = ٠٫٧٢، لكن قيم t: السوق ٤٫١ (معنوي)، نمو الأرباح ٠٫٩ (غير معنوي)، السعر/الربح ١٫١ (غير معنوي). ومعامل الارتباط بين نمو الأرباح ونسبة السعر/الربح ٠٫٨٥."},
-{"type":"calc","title":"التشخيص","lines":[["F معنوي مع t غير معنوية لاثنين","تعدد خطي"],["ارتباط ٠٫٨٥ بين متغيرين مستقلين","مصدر التعدد"],["R² بينهما ٠٫٧٢ تقريبًا","VIF ≈ ٣٫٦ لكل منهما"],["إضافة ثالث مترابط يرفع VIF أكثر","تضخم الأخطاء المعيارية"]]},
-{"type":"p","t":"العلاج: إسقاط أحد المتغيرين المترابطين (نمو الأرباح أو نسبة السعر/الربح) وإعادة التقدير، أو دمجهما في متغير واحد ذي معنى اقتصادي، أو توسيع العينة. ولا يُحل التعدد بإضافة متغيرات، بل يزداد."},
-{"type":"note","t":"الخلاصة العملية: R² مرتفع وF معنوي لا يكفيان للحكم على النموذج؛ لازم قراءة قيم t وVIF معًا."}],
-"en":[{"type":"p","t":"A model explaining a share's return with three variables: market return, earnings growth and the price to earnings ratio. Results: F = 18.4, significant, R² = 0.72, but the t statistics are: market 4.1 (significant), earnings growth 0.9 (not significant), price to earnings 1.1 (not significant). The correlation between earnings growth and the price to earnings ratio is 0.85."},
-{"type":"calc","title":"Diagnosis","lines":[["Significant F with two insignificant t statistics","multicollinearity"],["A 0.85 correlation between two independent variables","the source"],["An R² of about 0.72 between them","VIF about 3.6 each"],["Adding a third correlated variable","raises VIF further and inflates standard errors"]]},
-{"type":"p","t":"The remedy: drop one of the correlated variables (earnings growth or the price to earnings ratio) and re-estimate, combine them into one economically meaningful variable, or widen the sample. Multicollinearity is not cured by adding variables; it grows."},
-{"type":"note","t":"The practical conclusion: a high R² with a significant F does not settle the model; the t statistics and VIF must be read with them."}]},
-{"h_ar":"أخطاء شائعة ونقاط للحفظ","h_en":"Common mistakes and memory points",
-"ar":[{"type":"ul","items":["التباين غير المتجانس والارتباط الذاتي: معاملات غير متحيزة وأخطاء معيارية متحيزة.","حذف متغير مهم: تحيز في المعاملات نفسها، وهو الأخطر.","مخطَّط البواقي المخروطي إشارة تباين غير متجانس.","DW يقارب ٢ عند غياب الارتباط الذاتي، وصفر عند الموجب.","VIF = ١ ÷ (١ − R²)، وفوق ١٠ خطير.","F معنوي مع t غير معنوية = تعدد خطي.","إضافة متغيرات لا تعالج التعدد الخطي بل تزيده.","العلاج الأول للتباين غير المتجانس هو أخطاء معيارية متينة."]},
-{"type":"table","title":"خلاصة الأمراض الثلاثة","head":["المرض","أثره على المعاملات","أثره على الاستدلال","العلاج"],"rows":[
-["تباين غير متجانس","لا تحيز","أخطاء معيارية متحيزة","أخطاء متينة أو GLS"],
-["ارتباط ذاتي","لا تحيز","أخطاء معيارية متحيزة","تقدير مناسب للسلسلة"],
-["تعدد خطي","غير مستقر","أخطاء معيارية متضخمة","حذف أو دمج أو بيانات أكثر"],
-["حذف متغير مهم","تحيز مباشر","استدلال مضلل","إعادة إدخال المتغير"]]}],
-"en":[{"type":"ul","items":["Heteroskedasticity and serial correlation leave coefficients unbiased and bias the standard errors.","Omitting an important variable biases the coefficients themselves, the more serious case.","A cone-shaped residual plot signals heteroskedasticity.","DW is near 2 with no serial correlation and near 0 with positive correlation.","VIF = 1 / (1 - R²), and above 10 is serious.","A significant F with insignificant t statistics means multicollinearity.","Adding variables does not cure multicollinearity; it worsens it.","The first remedy for heteroskedasticity is robust standard errors."]},
-{"type":"table","title":"The three illnesses","head":["Problem","Effect on coefficients","Effect on inference","Remedy"],"rows":[
-["Heteroskedasticity","No bias","Biased standard errors","Robust errors or GLS"],
-["Serial correlation","No bias","Biased standard errors","An estimator suited to the series"],
-["Multicollinearity","Unstable","Inflated standard errors","Drop, combine, or more data"],
-["Omitted variable","Direct bias","Misleading inference","Reinstate the variable"]]}]}],
-"ar":{"title":"تشوه بناء النموذج: التباين غير المتجانس والارتباط الذاتي والتعدد الخطي","sub":"المستوى الثاني · الأدوات الكمية — أنواع خطأ بناء النموذج، وأثر التباين غير المتجانس والارتباط الذاتي والتعدد الخطي، وكشف كل منها وعلاجه.",
-"tree":[{"t":"خطأ البناء","kids":["حذف متغير مهم","إضافة متغير لا معنى له","شكل دالي خاطئ","خطأ قياس"]},
-{"t":"أمراض الأخطاء","kids":["تباين غير متجانس","ارتباط ذاتي","DW","أخطاء متينة"]},
-{"t":"التعدد الخطي","kids":["العلامات","VIF","العلاج"]}],
-"mcq":[
-{"q":"التباين غير المتجانس يؤثر على:","opts":["المعاملات بالتحيز","الأخطاء المعيارية بالتحيز","قيمة R² فقط","عدد المشاهدات"],"a":1,"why":"المعاملات تبقى غير متحيزة والاستدلال يتأثر."},
-{"q":"حذف متغير مهم من النموذج يؤدي إلى:","opts":["معاملات غير متحيزة","تحيز في المعاملات","زيادة R²","لا أثر"],"a":1,"why":"هذا أخطر من أمراض الأخطاء لأنه يصيب المعامل نفسه."},
-{"q":"إحصائية دربن-واتسون تقارب ٢ عند:","opts":["ارتباط موجب قوي","غياب الارتباط الذاتي","ارتباط سالب قوي","تباين غير متجانس"],"a":1,"why":"٢ تعني لا ارتباط."},
-{"q":"VIF لمتغير R² له مع بقية المتغيرات ٠٫٩٠:","opts":["٩","١٠","١٫١","٥"],"a":1,"why":"١ ÷ (١ − ٠٫٩) = ١٠."},
-{"q":"F معنوي وجميع قيم t غير معنوية يشير إلى:","opts":["تباين غير متجانس","تعدد خطي","ارتباط ذاتي","خطأ في المتغير التابع"],"a":1,"why":"المتغيرات مترابطة فيصعب فصل الأثر."},
-{"q":"مخطَّط بواقٍ يأخذ شكل مخروط يشير إلى:","opts":["تعدد خطي","تباين غير متجانس","ارتباط ذاتي","نموذج سليم"],"a":1,"why":"اتساع التباين مع قيمة المتغير."},
-{"q":"العلاج الأول للتباين غير المتجانس:","opts":["حذف مشاهدات","أخطاء معيارية متينة","إضافة متغيرات","تحويل المتغير التابع دائمًا"],"a":1,"why":"تصحيح وايت أو ما يعادله."},
-{"q":"إضافة متغيرات مترابطة إلى النموذج:","opts":["تعالج التعدد الخطي","تزيد التعدد الخطي","لا تؤثر","تخفض VIF"],"a":1,"why":"تزيد تضخم التباين."}]},
-"en":{"title":"Model misspecification: heteroskedasticity, serial correlation and multicollinearity","sub":"Level II · Quantitative methods — the forms of model misspecification, the effects of heteroskedasticity, serial correlation and multicollinearity, and how each is detected and remedied.",
-"tree":[{"t":"Misspecification","kids":["Omitted variable","Irrelevant variable","Wrong functional form","Measurement error"]},
-{"t":"Error problems","kids":["Heteroskedasticity","Serial correlation","Durbin-Watson","Robust errors"]},
-{"t":"Multicollinearity","kids":["Signs","VIF","Remedy"]}],
-"mcq":[
-{"q":"Heteroskedasticity affects:","opts":["Coefficients by biasing them","Standard errors by biasing them","Only R²","The number of observations"],"a":1,"why":"Coefficients stay unbiased while inference is damaged."},
-{"q":"Omitting an important variable leads to:","opts":["Unbiased coefficients","Biased coefficients","A higher R²","No effect"],"a":1,"why":"It is more serious than the error problems because it hits the coefficient itself."},
-{"q":"The Durbin-Watson statistic is close to 2 when:","opts":["There is strong positive correlation","There is no serial correlation","There is strong negative correlation","There is heteroskedasticity"],"a":1,"why":"A value of 2 means no correlation."},
-{"q":"VIF for a variable whose R² against the rest is 0.90:","opts":["9","10","1.1","5"],"a":1,"why":"1 / (1 - 0.90) = 10."},
-{"q":"A significant F with all t statistics insignificant points to:","opts":["Heteroskedasticity","Multicollinearity","Serial correlation","An error in the dependent variable"],"a":1,"why":"The variables overlap, so individual effects cannot be separated."},
-{"q":"A cone-shaped residual plot signals:","opts":["Multicollinearity","Heteroskedasticity","Serial correlation","A sound model"],"a":1,"why":"The variance widens with the independent variable."},
-{"q":"The first remedy for heteroskedasticity is:","opts":["Deleting observations","Robust standard errors","Adding variables","Always transforming the dependent variable"],"a":1,"why":"The White correction or its equivalent."},
-{"q":"Adding correlated variables to the model:","opts":["Cures multicollinearity","Worsens multicollinearity","Has no effect","Lowers VIF"],"a":1,"why":"It inflates the variance further."}]}}
+{
+ "slug": "cf2-03",
+ "crumb_ar": "المستوى الثاني · الأدوات الكمية",
+ "crumb_en": "Level II · Quantitative methods",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التباين غير المتجانس",
+   "Heteroskedasticity"
+  ],
+  [
+   "الارتباط الذاتي",
+   "Serial correlation"
+  ],
+  [
+   "التعدد الخطي",
+   "Multicollinearity"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "النموذج يكون «مشوَّه البناء» عندما لا يطابق العلاقة الحقيقية: متغير مهم محذوف، أو متغير لا معنى له مضاف، أو شكل دالي خاطئ (خطي لعلاقة غير خطية)، أو قياس خطأ في المتغيرات. والأثر العام واحد: المعاملات تفقد معناها الاقتصادي حتى لو بدت الأرقام مقبولة."
+    },
+    {
+     "type": "p",
+     "t": "وهناك ثلاثة أمراض إحصائية تُسأل في الامتحان معًا: التباين غير المتجانس، والارتباط الذاتي للأخطاء، والتعدد الخطي. وكلها لا تُبطل المعاملات بالضرورة، لكنها تُبطل الاستدلال: الأخطاء المعيارية وقيم t وF."
+    },
+    {
+     "type": "note",
+     "t": "القاعدة الحاكمة: التباين غير المتجانس والارتباط الذاتي يتركان المعاملات دون تحيز ويصيبان الاستدلال؛ أما حذف متغير مهم فيُحدث تحيزًا في المعاملات نفسها — وهذا فرق جوهري في الخطورة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A model is misspecified when it does not match the true relation: an important variable omitted, a meaningless one added, the wrong functional form (a line forced onto a curve), or measurement error in the variables. The general effect is the same: coefficients lose their economic meaning even when the numbers look acceptable."
+    },
+    {
+     "type": "p",
+     "t": "Three statistical illnesses are examined together: heteroskedasticity, serial correlation of the errors, and multicollinearity. None of them necessarily destroys the coefficients, but all of them damage inference: the standard errors, the t statistics and the F test."
+    },
+    {
+     "type": "note",
+     "t": "The governing rule: heteroskedasticity and serial correlation leave coefficients unbiased and hit inference, while omitting an important variable biases the coefficients themselves, a materially more serious problem."
+    }
+   ]
+  },
+  {
+   "h_ar": "التباين غير المتجانس",
+   "h_en": "Heteroskedasticity",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التباين غير المتجانس يعني أن تباين الخطأ يختلف بين المشاهدات. نوعان: غير مشروط (يختلف باختلاف المتغير المستقل نفسه، كأن يزيد تباين الخطأ مع حجم الشركة) ومشروط (يختلف باختلاف قيمة المتغير المستقل، وهو الأخطر في الاستدلال). ويظهر في مخطَّط البواقي كشكل مخروطي."
+    },
+    {
+     "type": "calc",
+     "title": "الأثر والعلاج",
+     "lines": [
+      [
+       "المعاملات",
+       "غير متحيزة لكن غير كفء"
+      ],
+      [
+       "الأخطاء المعيارية",
+       "متحيزة، فقيم t وF غير موثوقة"
+      ],
+      [
+       "قيم t",
+       "أكبر من الحقيقة عادةً فيبدو المعامل معنويًا وهو ليس كذلك"
+      ],
+      [
+       "العلاج الأول",
+       "أخطاء معيارية متينة (تصحيح وايت)"
+      ],
+      [
+       "العلاج الثاني",
+       "إعادة تقدير بطريقة المربعات الصغرى المعممة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "لا يُصلح التباين غير المتجانس بحذف مشاهدات، ولا بتحويل المتغير التابع وحده بلا مبرر نظري."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Heteroskedasticity means the error variance differs across observations. Two types: unconditional (variance differs with the scale of the independent variable, as when the error spread grows with firm size) and conditional (variance differs with the value of an independent variable, the more damaging for inference). It shows in a residual plot as a cone shape."
+    },
+    {
+     "type": "calc",
+     "title": "Effect and remedy",
+     "lines": [
+      [
+       "Coefficients",
+       "unbiased but inefficient"
+      ],
+      [
+       "Standard errors",
+       "biased, so t and F are unreliable"
+      ],
+      [
+       "t statistics",
+       "usually overstated, so a coefficient looks significant when it is not"
+      ],
+      [
+       "First remedy",
+       "robust (White-corrected) standard errors"
+      ],
+      [
+       "Second remedy",
+       "re-estimate by generalised least squares"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Heteroskedasticity is not fixed by deleting observations, nor by transforming the dependent variable with no theoretical reason."
+    }
+   ]
+  },
+  {
+   "h_ar": "الارتباط الذاتي والتعدد الخطي",
+   "h_en": "Serial correlation and multicollinearity",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الارتباط الذاتي يعني أن أخطاء المشاهدات مرتبطة ببعضها، ويظهر أساسًا في السلاسل الزمنية. والأثر كالأثر السابق: معاملات غير متحيزة وأخطاء معيارية متحيزة. ويُكتشف بإحصائية دربن-واتسون، التي تقارب ٢ عند غياب الارتباط، وتقترب من صفر عند الارتباط الموجب ومن ٤ عند السالب."
+    },
+    {
+     "type": "calc",
+     "title": "دربن-واتسون",
+     "lines": [
+      [
+       "DW ≈ ٢ × (١ − معامل الارتباط بين الأخطاء)",
+       "approximation"
+      ],
+      [
+       "ارتباط ٠٫٤",
+       "DW ≈ ١٫٢"
+      ],
+      [
+       "ارتباط صفر",
+       "DW ≈ ٢"
+      ],
+      [
+       "ارتباط سالب قوي",
+       "DW يقترب من ٤"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "التعدد الخطي يعني ارتباطًا قويًا بين المتغيرات المستقلة نفسها، فيصعب فصل أثر كل واحد. علاماته: F معنوي بينما قيم t غير معنوية، وأخطاء معيارية كبيرة، ومعاملات تتغير إشارتها عند إضافة متغير. ويُقاس بعامل تضخم التباين VIF = ١ ÷ (١ − R² للمتغير مع بقية المتغيرات)، وتُعد القيمة فوق ١٠ إشارة خطورة."
+    },
+    {
+     "type": "calc",
+     "title": "VIF",
+     "lines": [
+      [
+       "R² لمتغير مع بقية المتغيرات = ٠٫٩٠",
+       "VIF = ١ ÷ ٠٫١ = ١٠"
+      ],
+      [
+       "R² = ٠٫٨٠",
+       "VIF = ٥"
+      ],
+      [
+       "R² = ٠٫٥٠",
+       "VIF = ٢"
+      ],
+      [
+       "العلاج",
+       "حذف متغير، أو دمج مترابطين، أو زيادة البيانات"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Serial correlation means the errors of the observations are related, mainly in time series. The effect matches the previous one: unbiased coefficients with biased standard errors. It is detected with the Durbin-Watson statistic, which is close to 2 with no correlation, near 0 with positive correlation, and near 4 with negative correlation."
+    },
+    {
+     "type": "calc",
+     "title": "Durbin-Watson",
+     "lines": [
+      [
+       "DW is approximately 2 x (1 - the correlation between errors)",
+       "approximation"
+      ],
+      [
+       "Correlation 0.4",
+       "DW about 1.2"
+      ],
+      [
+       "Correlation zero",
+       "DW about 2"
+      ],
+      [
+       "Strong negative correlation",
+       "DW approaches 4"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Multicollinearity means strong correlation among the independent variables themselves, making each effect hard to separate. Its signs: a significant F while the t statistics are insignificant, large standard errors, and coefficients that change sign when a variable is added. It is measured by the variance inflation factor, VIF = 1 / (1 - the R² of that variable against the others), with values above 10 taken as serious."
+    },
+    {
+     "type": "calc",
+     "title": "VIF",
+     "lines": [
+      [
+       "R² of a variable against the rest = 0.90",
+       "VIF = 1 / 0.10 = 10"
+      ],
+      [
+       "R² = 0.80",
+       "VIF = 5"
+      ],
+      [
+       "R² = 0.50",
+       "VIF = 2"
+      ],
+      [
+       "Remedy",
+       "drop a variable, combine correlated ones, or add data"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نموذج لتفسير عائد سهم بثلاثة متغيرات: عائد السوق، ونمو الأرباح، ونسبة السعر إلى الربحية. النتائج: F = ١٨٫٤ معنوي، وR² = ٠٫٧٢، لكن قيم t: السوق ٤٫١ (معنوي)، نمو الأرباح ٠٫٩ (غير معنوي)، السعر/الربح ١٫١ (غير معنوي). ومعامل الارتباط بين نمو الأرباح ونسبة السعر/الربح ٠٫٨٥."
+    },
+    {
+     "type": "calc",
+     "title": "التشخيص",
+     "lines": [
+      [
+       "F معنوي مع t غير معنوية لاثنين",
+       "تعدد خطي"
+      ],
+      [
+       "ارتباط ٠٫٨٥ بين متغيرين مستقلين",
+       "مصدر التعدد"
+      ],
+      [
+       "R² بينهما ٠٫٧٢ تقريبًا",
+       "VIF ≈ ٣٫٦ لكل منهما"
+      ],
+      [
+       "إضافة ثالث مترابط يرفع VIF أكثر",
+       "تضخم الأخطاء المعيارية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "العلاج: إسقاط أحد المتغيرين المترابطين (نمو الأرباح أو نسبة السعر/الربح) وإعادة التقدير، أو دمجهما في متغير واحد ذي معنى اقتصادي، أو توسيع العينة. ولا يُحل التعدد بإضافة متغيرات، بل يزداد."
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة العملية: R² مرتفع وF معنوي لا يكفيان للحكم على النموذج؛ لازم قراءة قيم t وVIF معًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A model explaining a share's return with three variables: market return, earnings growth and the price to earnings ratio. Results: F = 18.4, significant, R² = 0.72, but the t statistics are: market 4.1 (significant), earnings growth 0.9 (not significant), price to earnings 1.1 (not significant). The correlation between earnings growth and the price to earnings ratio is 0.85."
+    },
+    {
+     "type": "calc",
+     "title": "Diagnosis",
+     "lines": [
+      [
+       "Significant F with two insignificant t statistics",
+       "multicollinearity"
+      ],
+      [
+       "A 0.85 correlation between two independent variables",
+       "the source"
+      ],
+      [
+       "An R² of about 0.72 between them",
+       "VIF about 3.6 each"
+      ],
+      [
+       "Adding a third correlated variable",
+       "raises VIF further and inflates standard errors"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The remedy: drop one of the correlated variables (earnings growth or the price to earnings ratio) and re-estimate, combine them into one economically meaningful variable, or widen the sample. Multicollinearity is not cured by adding variables; it grows."
+    },
+    {
+     "type": "note",
+     "t": "The practical conclusion: a high R² with a significant F does not settle the model; the t statistics and VIF must be read with them."
+    }
+   ]
+  },
+  {
+   "h_ar": "أخطاء شائعة ونقاط للحفظ",
+   "h_en": "Common mistakes and memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "التباين غير المتجانس والارتباط الذاتي: معاملات غير متحيزة وأخطاء معيارية متحيزة.",
+      "حذف متغير مهم: تحيز في المعاملات نفسها، وهو الأخطر.",
+      "مخطَّط البواقي المخروطي إشارة تباين غير متجانس.",
+      "DW يقارب ٢ عند غياب الارتباط الذاتي، وصفر عند الموجب.",
+      "VIF = ١ ÷ (١ − R²)، وفوق ١٠ خطير.",
+      "F معنوي مع t غير معنوية = تعدد خطي.",
+      "إضافة متغيرات لا تعالج التعدد الخطي بل تزيده.",
+      "العلاج الأول للتباين غير المتجانس هو أخطاء معيارية متينة."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "خلاصة الأمراض الثلاثة",
+     "head": [
+      "المرض",
+      "أثره على المعاملات",
+      "أثره على الاستدلال",
+      "العلاج"
+     ],
+     "rows": [
+      [
+       "تباين غير متجانس",
+       "لا تحيز",
+       "أخطاء معيارية متحيزة",
+       "أخطاء متينة أو GLS"
+      ],
+      [
+       "ارتباط ذاتي",
+       "لا تحيز",
+       "أخطاء معيارية متحيزة",
+       "تقدير مناسب للسلسلة"
+      ],
+      [
+       "تعدد خطي",
+       "غير مستقر",
+       "أخطاء معيارية متضخمة",
+       "حذف أو دمج أو بيانات أكثر"
+      ],
+      [
+       "حذف متغير مهم",
+       "تحيز مباشر",
+       "استدلال مضلل",
+       "إعادة إدخال المتغير"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Heteroskedasticity and serial correlation leave coefficients unbiased and bias the standard errors.",
+      "Omitting an important variable biases the coefficients themselves, the more serious case.",
+      "A cone-shaped residual plot signals heteroskedasticity.",
+      "DW is near 2 with no serial correlation and near 0 with positive correlation.",
+      "VIF = 1 / (1 - R²), and above 10 is serious.",
+      "A significant F with insignificant t statistics means multicollinearity.",
+      "Adding variables does not cure multicollinearity; it worsens it.",
+      "The first remedy for heteroskedasticity is robust standard errors."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The three illnesses",
+     "head": [
+      "Problem",
+      "Effect on coefficients",
+      "Effect on inference",
+      "Remedy"
+     ],
+     "rows": [
+      [
+       "Heteroskedasticity",
+       "No bias",
+       "Biased standard errors",
+       "Robust errors or GLS"
+      ],
+      [
+       "Serial correlation",
+       "No bias",
+       "Biased standard errors",
+       "An estimator suited to the series"
+      ],
+      [
+       "Multicollinearity",
+       "Unstable",
+       "Inflated standard errors",
+       "Drop, combine, or more data"
+      ],
+      [
+       "Omitted variable",
+       "Direct bias",
+       "Misleading inference",
+       "Reinstate the variable"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الأثر والعلاج",
+     "lines": [
+      [
+       "المعاملات",
+       "غير متحيزة لكن غير كفء"
+      ],
+      [
+       "الأخطاء المعيارية",
+       "متحيزة، فقيم t وF غير موثوقة"
+      ],
+      [
+       "قيم t",
+       "أكبر من الحقيقة عادةً فيبدو المعامل معنويًا وهو ليس كذلك"
+      ],
+      [
+       "العلاج الأول",
+       "أخطاء معيارية متينة (تصحيح وايت)"
+      ],
+      [
+       "العلاج الثاني",
+       "إعادة تقدير بطريقة المربعات الصغرى المعممة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "دربن-واتسون",
+     "lines": [
+      [
+       "DW ≈ ٢ × (١ − معامل الارتباط بين الأخطاء)",
+       "approximation"
+      ],
+      [
+       "ارتباط ٠٫٤",
+       "DW ≈ ١٫٢"
+      ],
+      [
+       "ارتباط صفر",
+       "DW ≈ ٢"
+      ],
+      [
+       "ارتباط سالب قوي",
+       "DW يقترب من ٤"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "VIF",
+     "lines": [
+      [
+       "R² لمتغير مع بقية المتغيرات = ٠٫٩٠",
+       "VIF = ١ ÷ ٠٫١ = ١٠"
+      ],
+      [
+       "R² = ٠٫٨٠",
+       "VIF = ٥"
+      ],
+      [
+       "R² = ٠٫٥٠",
+       "VIF = ٢"
+      ],
+      [
+       "العلاج",
+       "حذف متغير، أو دمج مترابطين، أو زيادة البيانات"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "التشخيص",
+     "lines": [
+      [
+       "F معنوي مع t غير معنوية لاثنين",
+       "تعدد خطي"
+      ],
+      [
+       "ارتباط ٠٫٨٥ بين متغيرين مستقلين",
+       "مصدر التعدد"
+      ],
+      [
+       "R² بينهما ٠٫٧٢ تقريبًا",
+       "VIF ≈ ٣٫٦ لكل منهما"
+      ],
+      [
+       "إضافة ثالث مترابط يرفع VIF أكثر",
+       "تضخم الأخطاء المعيارية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Effect and remedy",
+     "lines": [
+      [
+       "Coefficients",
+       "unbiased but inefficient"
+      ],
+      [
+       "Standard errors",
+       "biased, so t and F are unreliable"
+      ],
+      [
+       "t statistics",
+       "usually overstated, so a coefficient looks significant when it is not"
+      ],
+      [
+       "First remedy",
+       "robust (White-corrected) standard errors"
+      ],
+      [
+       "Second remedy",
+       "re-estimate by generalised least squares"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Durbin-Watson",
+     "lines": [
+      [
+       "DW is approximately 2 x (1 - the correlation between errors)",
+       "approximation"
+      ],
+      [
+       "Correlation 0.4",
+       "DW about 1.2"
+      ],
+      [
+       "Correlation zero",
+       "DW about 2"
+      ],
+      [
+       "Strong negative correlation",
+       "DW approaches 4"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "VIF",
+     "lines": [
+      [
+       "R² of a variable against the rest = 0.90",
+       "VIF = 1 / 0.10 = 10"
+      ],
+      [
+       "R² = 0.80",
+       "VIF = 5"
+      ],
+      [
+       "R² = 0.50",
+       "VIF = 2"
+      ],
+      [
+       "Remedy",
+       "drop a variable, combine correlated ones, or add data"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Diagnosis",
+     "lines": [
+      [
+       "Significant F with two insignificant t statistics",
+       "multicollinearity"
+      ],
+      [
+       "A 0.85 correlation between two independent variables",
+       "the source"
+      ],
+      [
+       "An R² of about 0.72 between them",
+       "VIF about 3.6 each"
+      ],
+      [
+       "Adding a third correlated variable",
+       "raises VIF further and inflates standard errors"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: النموذج يكون «مشوَّه البناء» عندما لا يطابق العلاقة الحقيقية: متغير مهم محذوف، أو متغير لا معنى له مضاف، أو شكل دالي خاطئ (خطي…",
+      "التباين غير المتجانس: التباين غير المتجانس يعني أن تباين الخطأ يختلف بين المشاهدات.",
+      "الارتباط الذاتي والتعدد الخطي: الارتباط الذاتي يعني أن أخطاء المشاهدات مرتبطة ببعضها، ويظهر أساسًا في السلاسل الزمنية.",
+      "القاعدة الحاكمة: التباين غير المتجانس والارتباط الذاتي يتركان المعاملات دون تحيز ويصيبان الاستدلال؛ أما حذف متغير مهم…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A model is misspecified when it does not match the true relation: an important variable omitted, a meaningless one added, the…",
+      "Heteroskedasticity: Heteroskedasticity means the error variance differs across observations.",
+      "Serial correlation and multicollinearity: Serial correlation means the errors of the observations are related, mainly in time series.",
+      "The governing rule: heteroskedasticity and serial correlation leave coefficients unbiased and hit inference, while…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تشوه بناء النموذج: التباين غير المتجانس والارتباط الذاتي والتعدد الخطي",
+  "sub": "المستوى الثاني · الأدوات الكمية — أنواع خطأ بناء النموذج، وأثر التباين غير المتجانس والارتباط الذاتي والتعدد الخطي، وكشف كل منها وعلاجه.",
+  "tree": [
+   {
+    "t": "خطأ البناء",
+    "kids": [
+     "حذف متغير مهم",
+     "إضافة متغير لا معنى له",
+     "شكل دالي خاطئ",
+     "خطأ قياس"
+    ]
+   },
+   {
+    "t": "أمراض الأخطاء",
+    "kids": [
+     "تباين غير متجانس",
+     "ارتباط ذاتي",
+     "DW",
+     "أخطاء متينة"
+    ]
+   },
+   {
+    "t": "التعدد الخطي",
+    "kids": [
+     "العلامات",
+     "VIF",
+     "العلاج"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "التباين غير المتجانس يؤثر على:",
+    "opts": [
+     "المعاملات بالتحيز",
+     "الأخطاء المعيارية بالتحيز",
+     "قيمة R² فقط",
+     "عدد المشاهدات"
+    ],
+    "a": 1,
+    "why": "المعاملات تبقى غير متحيزة والاستدلال يتأثر."
+   },
+   {
+    "q": "حذف متغير مهم من النموذج يؤدي إلى:",
+    "opts": [
+     "معاملات غير متحيزة",
+     "تحيز في المعاملات",
+     "زيادة R²",
+     "لا أثر"
+    ],
+    "a": 1,
+    "why": "هذا أخطر من أمراض الأخطاء لأنه يصيب المعامل نفسه."
+   },
+   {
+    "q": "إحصائية دربن-واتسون تقارب ٢ عند:",
+    "opts": [
+     "ارتباط موجب قوي",
+     "غياب الارتباط الذاتي",
+     "ارتباط سالب قوي",
+     "تباين غير متجانس"
+    ],
+    "a": 1,
+    "why": "٢ تعني لا ارتباط."
+   },
+   {
+    "q": "VIF لمتغير R² له مع بقية المتغيرات ٠٫٩٠:",
+    "opts": [
+     "٩",
+     "١٠",
+     "١٫١",
+     "٥"
+    ],
+    "a": 1,
+    "why": "١ ÷ (١ − ٠٫٩) = ١٠."
+   },
+   {
+    "q": "F معنوي وجميع قيم t غير معنوية يشير إلى:",
+    "opts": [
+     "تباين غير متجانس",
+     "تعدد خطي",
+     "ارتباط ذاتي",
+     "خطأ في المتغير التابع"
+    ],
+    "a": 1,
+    "why": "المتغيرات مترابطة فيصعب فصل الأثر."
+   },
+   {
+    "q": "مخطَّط بواقٍ يأخذ شكل مخروط يشير إلى:",
+    "opts": [
+     "تعدد خطي",
+     "تباين غير متجانس",
+     "ارتباط ذاتي",
+     "نموذج سليم"
+    ],
+    "a": 1,
+    "why": "اتساع التباين مع قيمة المتغير."
+   },
+   {
+    "q": "العلاج الأول للتباين غير المتجانس:",
+    "opts": [
+     "حذف مشاهدات",
+     "أخطاء معيارية متينة",
+     "إضافة متغيرات",
+     "تحويل المتغير التابع دائمًا"
+    ],
+    "a": 1,
+    "why": "تصحيح وايت أو ما يعادله."
+   },
+   {
+    "q": "إضافة متغيرات مترابطة إلى النموذج:",
+    "opts": [
+     "تعالج التعدد الخطي",
+     "تزيد التعدد الخطي",
+     "لا تؤثر",
+     "تخفض VIF"
+    ],
+    "a": 1,
+    "why": "تزيد تضخم التباين."
+   }
+  ]
+ },
+ "en": {
+  "title": "Model misspecification: heteroskedasticity, serial correlation and multicollinearity",
+  "sub": "Level II · Quantitative methods — the forms of model misspecification, the effects of heteroskedasticity, serial correlation and multicollinearity, and how each is detected and remedied.",
+  "tree": [
+   {
+    "t": "Misspecification",
+    "kids": [
+     "Omitted variable",
+     "Irrelevant variable",
+     "Wrong functional form",
+     "Measurement error"
+    ]
+   },
+   {
+    "t": "Error problems",
+    "kids": [
+     "Heteroskedasticity",
+     "Serial correlation",
+     "Durbin-Watson",
+     "Robust errors"
+    ]
+   },
+   {
+    "t": "Multicollinearity",
+    "kids": [
+     "Signs",
+     "VIF",
+     "Remedy"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Heteroskedasticity affects:",
+    "opts": [
+     "Coefficients by biasing them",
+     "Standard errors by biasing them",
+     "Only R²",
+     "The number of observations"
+    ],
+    "a": 1,
+    "why": "Coefficients stay unbiased while inference is damaged."
+   },
+   {
+    "q": "Omitting an important variable leads to:",
+    "opts": [
+     "Unbiased coefficients",
+     "Biased coefficients",
+     "A higher R²",
+     "No effect"
+    ],
+    "a": 1,
+    "why": "It is more serious than the error problems because it hits the coefficient itself."
+   },
+   {
+    "q": "The Durbin-Watson statistic is close to 2 when:",
+    "opts": [
+     "There is strong positive correlation",
+     "There is no serial correlation",
+     "There is strong negative correlation",
+     "There is heteroskedasticity"
+    ],
+    "a": 1,
+    "why": "A value of 2 means no correlation."
+   },
+   {
+    "q": "VIF for a variable whose R² against the rest is 0.90:",
+    "opts": [
+     "9",
+     "10",
+     "1.1",
+     "5"
+    ],
+    "a": 1,
+    "why": "1 / (1 - 0.90) = 10."
+   },
+   {
+    "q": "A significant F with all t statistics insignificant points to:",
+    "opts": [
+     "Heteroskedasticity",
+     "Multicollinearity",
+     "Serial correlation",
+     "An error in the dependent variable"
+    ],
+    "a": 1,
+    "why": "The variables overlap, so individual effects cannot be separated."
+   },
+   {
+    "q": "A cone-shaped residual plot signals:",
+    "opts": [
+     "Multicollinearity",
+     "Heteroskedasticity",
+     "Serial correlation",
+     "A sound model"
+    ],
+    "a": 1,
+    "why": "The variance widens with the independent variable."
+   },
+   {
+    "q": "The first remedy for heteroskedasticity is:",
+    "opts": [
+     "Deleting observations",
+     "Robust standard errors",
+     "Adding variables",
+     "Always transforming the dependent variable"
+    ],
+    "a": 1,
+    "why": "The White correction or its equivalent."
+   },
+   {
+    "q": "Adding correlated variables to the model:",
+    "opts": [
+     "Cures multicollinearity",
+     "Worsens multicollinearity",
+     "Has no effect",
+     "Lowers VIF"
+    ],
+    "a": 1,
+    "why": "It inflates the variance further."
+   }
+  ]
+ }
+}

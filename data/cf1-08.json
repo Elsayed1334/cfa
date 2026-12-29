@@ -356,6 +356,66 @@
    "en": []
   },
   {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "القراءة",
+     "lines": [
+      [
+       "تركيز الملكية",
+       "٦٠٪ للمؤسس"
+      ],
+      [
+       "استقلال المجلس",
+       "عضوان فقط من خمسة"
+      ],
+      [
+       "المعاملة",
+       "شراء من طرف ذي علاقة بعلاوة"
+      ],
+      [
+       "الاستنتاج",
+       "خطر تحويل قيمة وخطر على الأقلية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Reading",
+     "lines": [
+      [
+       "Ownership concentration",
+       "60% founder"
+      ],
+      [
+       "Board independence",
+       "Only two of five"
+      ],
+      [
+       "The transaction",
+       "A related-party purchase at a premium"
+      ],
+      [
+       "Conclusion",
+       "Value diversion risk and risk to minorities"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
    "h_ar": "ملخص وقواعد",
    "h_en": "Summary and rules",
    "ar": [

@@ -652,6 +652,94 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "اختبار قبل النشر",
+     "lines": [
+      [
+       "هل كل رقم منسوب إلى مصدره؟",
+       "إن لا فالإسناد ناقص"
+      ],
+      [
+       "هل النتائج حقيقية لا محاكاة؟",
+       "إن محاكاة فالإفصاح إلزامي"
+      ],
+      [
+       "هل توجد مصلحة مالية في التوصية؟",
+       "إن نعم فالإفصاح"
+      ],
+      [
+       "هل يستطيع العميل إعادة بناء الحساب؟",
+       "إن لا فالعرض غير كافٍ"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "A test before publishing",
+     "lines": [
+      [
+       "Is every number attributed to its source?",
+       "if not, attribution is incomplete"
+      ],
+      [
+       "Are the results actual rather than simulated?",
+       "if simulated, disclosure is mandatory"
+      ],
+      [
+       "Is there a financial interest in the recommendation?",
+       "if so, disclose"
+      ],
+      [
+       "Could the client rebuild the calculation?",
+       "if not, the presentation is insufficient"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المعيار الأول يضع الأساس: المحلل المهني يعرف القانون ويطيعه، ويحافظ على استقلاله وموضوعيته، ولا يحرّف، ولا يسلك سلوكًا يضر بسمعة…",
+      "معرفة القانون والاستقلال: والاختبار العملي في الاستقلال ليس «هل أثّرت الهدية فيّ؟» بل «هل يبدو أنها أثّرت؟».",
+      "عدم التحريف وسوء السلوك: والانتحال ليس فقط نسخ نص: استخدام نموذج أو جدول أو فكرة تحليلية لشخص آخر بلا إسناد يُعدّ انتحالًا.",
+      "قاعدة: المعيار لا يسأل هل كنت تعلم فقط، بل هل كان ينبغي أن تعلم.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Standard I lays the foundation: a professional knows the law and follows it, keeps independence and objectivity, does not…",
+      "Law and independence: The practical test in independence is not whether the gift influenced you but whether it appears to have.",
+      "Misrepresentation and misconduct: Plagiarism is not only copying text: using another person's model, table or analytical idea without…",
+      "The rule: the standard does not only ask whether you knew but whether you should have known.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

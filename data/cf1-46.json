@@ -326,6 +326,68 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "عائد = توزيع + نمو. قيمة = توقعات مخصومة.",
+      "سهم بنمو عالٍ وعائد توزيع منخفض قد يكون جاذبًا إذا كان النمو يعوّض.",
+      "مضاعف المقارنة يحتاج قطاعًا مشابهًا ونموًا مشابهًا، وإلا صار رقمًا بلا معنى.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Dividend plus growth; expectations discounted.",
+      "High growth can offset a low yield.",
+      "A multiple needs a comparable sector and growth.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: عائد السهم من مصدرين: توزيعات نقدية ونمو في القيمة.",
+      "مصادر العائد والمطلوب: العائد المتوقع = عائد التوزيع + نمو رأس المال.",
+      "طرق التقييم: الخصم: القيمة الحالية للتوزيعات أو التدفقات الحرة.",
+      "سهم بنمو عالٍ وعائد توزيع منخفض قد يكون جاذبًا إذا كان النمو يعوّض.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Equity return comes from dividends and price growth, and value reflects expected dividends discounted at a risk-based rate; three…",
+      "Return sources and required return: Expected return is dividend yield plus capital growth; required return is the risk-free rate plus a premium,…",
+      "Valuation approaches: Discounted flow methods value expected distributions or free cash flow; multiples compare price to a metric;…",
+      "High growth can offset a low yield.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

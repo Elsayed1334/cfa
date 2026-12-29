@@ -758,6 +758,218 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلة البارامترية",
+     "lines": [
+      [
+       "VaR = القيمة × الانحراف × معامل الثقة",
+       "—"
+      ],
+      [
+       "٩٥٪ ← ١٫٦٤٥ و٩٩٪ ← ٢٫٣٢٦",
+       "للتوزيع الطبيعي"
+      ],
+      [
+       "تحويل الأفق: انحراف يومي = سنوي ÷ √٢٥٢",
+       "—"
+      ],
+      [
+       "VaR يومي من سنوي = VaR سنوي ÷ √٢٥٢",
+       "بافتراض الاستقلال"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الخسارة المتوقعة بعد الحد",
+     "lines": [
+      [
+       "الخسارة المتوقعة (ES) = متوسط الخسائر التي تتجاوز VaR",
+       "—"
+      ],
+      [
+       "تُعرف أيضًا بالخسارة المشروطة",
+       "CVaR"
+      ],
+      [
+       "ميزتها: متماسكة ولا تتجاهل ذيل التوزيع",
+       "—"
+      ],
+      [
+       "تُستخدم في التنظيم الرأسمالي الحديث",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الطريقة البارامترية",
+     "lines": [
+      [
+       "VaR سنوي ٩٥٪ = ١٠ ملايين × ١٫٦٤٥ × ٠٫١٥",
+       "٢٬٤٦٧٬٥٠٠"
+      ],
+      [
+       "VaR سنوي ٩٩٪ = ١٠ ملايين × ٢٫٣٢٦ × ٠٫١٥",
+       "٣٬٤٨٩٬٠٠٠"
+      ],
+      [
+       "انحراف يومي = ١٥٪ ÷ √٢٥٢",
+       "٠٫٩٤٥٪"
+      ],
+      [
+       "VaR يومي ٩٥٪ = ١٠ ملايين × ١٫٦٤٥ × ٠٫٠٠٩٤٥",
+       "١٥٥٬٤٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الخسارة المتوقعة بعد الحد",
+     "lines": [
+      [
+       "للتوزيع الطبيعي عند ٩٥٪: ES ≈ ٢٫٠٦ × الانحراف",
+       "—"
+      ],
+      [
+       "ES يومي = ١٠ ملايين × ٢٫٠٦ × ٠٫٠٠٩٤٥",
+       "١٩٤٬٧٠٠"
+      ],
+      [
+       "الفرق عن VaR = ١٩٤٬٧٠٠ − ١٥٥٬٤٠٠",
+       "٣٩٬٣٠٠ في المتوسط بعد تجاوز الحد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The parametric equation",
+     "lines": [
+      [
+       "VaR = value x volatility x the confidence factor",
+       "-"
+      ],
+      [
+       "95% gives 1.645 and 99% gives 2.326",
+       "for a normal distribution"
+      ],
+      [
+       "Horizon scaling: daily volatility = annual / the root of 252",
+       "-"
+      ],
+      [
+       "Daily VaR from annual = annual VaR / the root of 252",
+       "assuming independence"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The expected shortfall",
+     "lines": [
+      [
+       "ES = the average of the losses beyond VaR",
+       "-"
+      ],
+      [
+       "Also called conditional VaR",
+       "CVaR"
+      ],
+      [
+       "Its advantage: coherent, and it does not ignore the tail",
+       "-"
+      ],
+      [
+       "It is used in modern capital regulation",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The parametric method",
+     "lines": [
+      [
+       "Annual 95% VaR, 10 million x 1.645 x 0.15",
+       "2,467,500"
+      ],
+      [
+       "Annual 99% VaR, 10 million x 2.326 x 0.15",
+       "3,489,000"
+      ],
+      [
+       "Daily volatility, 15% / the root of 252",
+       "0.945%"
+      ],
+      [
+       "Daily 95% VaR, 10 million x 1.645 x 0.00945",
+       "155,400"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The expected shortfall",
+     "lines": [
+      [
+       "For a normal distribution at 95%, ES is about 2.06 x volatility",
+       "-"
+      ],
+      [
+       "Daily ES, 10 million x 2.06 x 0.00945",
+       "194,700"
+      ],
+      [
+       "The gap to VaR, 194,700 - 155,400",
+       "39,300 on average beyond the threshold"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: قيمة المعرضة للخطر (VaR) تجيب على سؤال واحد: ما أكبر خسارة يمكن أن تحدث في فترة محددة وبثقة محددة؟",
+      "الطرق الثلاث: والاختيار بين الطرق يعتمد على الأدوات: محفظة أسهم وسندات بسيطة تكفيها البارامترية، ومحفظة خيارات تحتاج محاكاة…",
+      "المقاييس المكمّلة: والفرق بين الحساسية والسيناريو مهم: الحساسية خطية وتصلح للتغيرات الصغيرة، والسيناريو يعطي صورة عن صدمة كبيرة…",
+      "القيود وتوزيع رأس المال: وتوزيع رأس المال يعتمد على المقاييس نفسها: وحدة تُستهلك ميزانيتها من المخاطرة تُخفَّض، ووحدة تعطي عائدًا أعلى…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Value at risk answers one question: what is the largest loss that can occur over a set period at a set confidence? A daily 95%…",
+      "The three methods: Choosing between them depends on the instruments: a simple equity and bond portfolio is served by the…",
+      "Complementary measures: The difference between sensitivity and scenario matters: sensitivity is linear and suits small changes, while…",
+      "Constraints and capital: Capital allocation rests on the same measures: a unit that consumes its risk budget is cut, and one that…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

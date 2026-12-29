@@ -434,6 +434,238 @@
    ]
   },
   {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "مؤشر التركيز",
+     "lines": [
+      [
+       "مؤشر هيرشمان = مجموع مربعات الحصص السوقية (بالنسبة المئوية)",
+       "المعادلة"
+      ],
+      [
+       "حصص ٤٠٪ و٣٠٪ و٢٠٪ و١٠٪",
+       "بيانات"
+      ],
+      [
+       "١٦٠٠ + ٩٠٠ + ٤٠٠ + ١٠٠ = ٣٠٠٠",
+       "حساب"
+      ],
+      [
+       "نسبة الأربع الكبرى = ٤٠ + ٣٠ + ٢٠ + ١٠ = ١٠٠٪",
+       "مقياس ثانٍ"
+      ],
+      [
+       "مؤشر ٣٠٠٠ يشير إلى سوق مركّز",
+       "قراءة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد القرار",
+     "lines": [
+      [
+       "تعظيم الربح: الإيراد الحدي = التكلفة الحدية",
+       "قاعدة عامة"
+      ],
+      [
+       "منافسة كاملة: السعر = الإيراد الحدي = التكلفة الحدية",
+       "تطبيق"
+      ],
+      [
+       "احتكار: الإيراد الحدي أقل من السعر، فالكمية أقل والسعر أعلى",
+       "تطبيق"
+      ],
+      [
+       "اختبار الإيراد الكلي: الطلب مرن إذا خفض السعر رفع الإيراد",
+       "مرونة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "ما يجب أن يُحفظ",
+     "lines": [
+      [
+       "أربعة هياكل: كاملة، احتكارية، قلة، احتكار",
+       "التصنيف"
+      ],
+      [
+       "القوة السعرية تأتي من التميّز وحدود الدخول",
+       "المحدد"
+      ],
+      [
+       "تعظيم الربح: إيراد حدي = تكلفة حدية",
+       "القرار"
+      ],
+      [
+       "مؤشر هيرشمان = مجموع مربعات الحصص",
+       "القياس"
+      ],
+      [
+       "احتكار طبيعي = وفورات حجم حتى حجم السوق",
+       "المفهوم"
+      ],
+      [
+       "الخسارة الصافية = أثر الاحتكار على الرفاهية",
+       "الأثر"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "منتجان متمايزان = هيكل مختلف",
+       "قاعدة"
+      ],
+      [
+       "الاحتكار ينتج أقل ويسعّر أعلى",
+       "قاعدة"
+      ],
+      [
+       "الطلب المرن يجعل خفض السعر يرفع الإيراد",
+       "قاعدة"
+      ],
+      [
+       "الحصة الكبيرة تُعاقب في مؤشر هيرشمان",
+       "قاعدة"
+      ],
+      [
+       "احتكار القلة قرار تفاعلي لا فردي",
+       "قاعدة"
+      ],
+      [
+       "حجم السوق يحدد الهيكل",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The concentration index",
+     "lines": [
+      [
+       "Herfindahl = the sum of the squared market shares, in whole percentages",
+       "Formula"
+      ],
+      [
+       "Shares of 40%, 30%, 20% and 10%",
+       "Data"
+      ],
+      [
+       "1,600 + 900 + 400 + 100 = 3,000",
+       "Computation"
+      ],
+      [
+       "The four-firm ratio is 40 + 30 + 20 + 10 = 100%",
+       "Second measure"
+      ],
+      [
+       "An index of 3,000 signals a concentrated market",
+       "Reading"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Decision rules",
+     "lines": [
+      [
+       "Profit maximisation: marginal revenue = marginal cost",
+       "General rule"
+      ],
+      [
+       "Perfect competition: price = marginal revenue = marginal cost",
+       "Application"
+      ],
+      [
+       "Monopoly: marginal revenue is below price, so output is lower and price higher",
+       "Application"
+      ],
+      [
+       "Total revenue test: demand is elastic when a price cut raises revenue",
+       "Elasticity"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "What must be known",
+     "lines": [
+      [
+       "Four structures: perfect competition, monopolistic, oligopoly, monopoly",
+       "Classification"
+      ],
+      [
+       "Pricing power comes from differentiation and entry barriers",
+       "Determinant"
+      ],
+      [
+       "Profit maximisation: marginal revenue = marginal cost",
+       "Decision"
+      ],
+      [
+       "Herfindahl = the sum of squared shares",
+       "Measurement"
+      ],
+      [
+       "A natural monopoly is scale economies up to market size",
+       "Concept"
+      ],
+      [
+       "Deadweight loss is the welfare cost of monopoly",
+       "Effect"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "A differentiated product means a different structure",
+       "Rule"
+      ],
+      [
+       "A monopoly produces less and prices higher",
+       "Rule"
+      ],
+      [
+       "Elastic demand makes a price cut raise revenue",
+       "Rule"
+      ],
+      [
+       "A large share is penalised in the Herfindahl index",
+       "Rule"
+      ],
+      [
+       "Oligopoly pricing is interactive, not individual",
+       "Rule"
+      ],
+      [
+       "Market size sets the structure",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
    "h_ar": "ملخص وقواعد",
    "h_en": "Summary and rules",
    "ar": [

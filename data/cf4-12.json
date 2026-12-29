@@ -396,6 +396,154 @@
      "t": "Remember that growth has an invoice: capital expenditure and working capital. Whoever does not pay it in the model pays it in reality."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "دورة الأصول",
+     "lines": [
+      [
+       "الافتتاحي",
+       "١٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "+ إنفاق رأسمالي",
+       "١٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "− إهلاك ٥٪ × ١٠٬٠٠٠٬٠٠٠",
+       "(٥٠٠٬٠٠٠)"
+      ],
+      [
+       "الختامي",
+       "١٠٬٧٠٠٬٠٠٠"
+      ],
+      [
+       "إهلاك السنة التالية ٥٪ × ١٠٬٧٠٠٬٠٠٠",
+       "٥٣٥٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أرصدة رأس المال العامل",
+     "lines": [
+      [
+       "المدينون = ٥٤٫٧٥ ÷ ٣٦٥ × ١١٬٢٢٠٬٠٠٠",
+       "١٬٦٨٢٬٩٥٩"
+      ],
+      [
+       "المخزون = ٧٣ ÷ ٣٦٥ × ٦٬٧٣٢٬٠٠٠",
+       "١٬٣٤٦٬٤٠٠"
+      ],
+      [
+       "الدائنون = ٥٤٫٧٥ ÷ ٣٦٥ × ٦٬٧٣٢٬٠٠٠",
+       "١٬٠٠٩٬٨٠٠"
+      ],
+      [
+       "رأس المال العامل الصافي",
+       "١٬٠١٩٬٥٥٩"
+      ],
+      [
+       "التغير عن ٨٥٠٬٠٠٠",
+       "+١٦٩٬٥٥٩ نقدًا محتجزًا"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The asset roll-forward",
+     "lines": [
+      [
+       "Opening",
+       "10,000,000"
+      ],
+      [
+       "+ Capital expenditure",
+       "1,200,000"
+      ],
+      [
+       "- Depreciation at 5% x 10,000,000",
+       "(500,000)"
+      ],
+      [
+       "Closing",
+       "10,700,000"
+      ],
+      [
+       "Next year's depreciation at 5% x 10,700,000",
+       "535,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Working capital balances",
+     "lines": [
+      [
+       "Receivables = 54.75 / 365 x 11,220,000",
+       "1,682,959"
+      ],
+      [
+       "Inventory = 73 / 365 x 6,732,000",
+       "1,346,400"
+      ],
+      [
+       "Payables = 54.75 / 365 x 6,732,000",
+       "1,009,800"
+      ],
+      [
+       "Net working capital",
+       "1,019,559"
+      ],
+      [
+       "The change from 850,000",
+       "+169,559 of cash tied up"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: النمو يحتاج نقدًا: مخزون أكبر، ومدينين أكثر، وأصولًا جديدة.",
+      "القواعد: رأس المال العامل يُبنى بالأيام، والأصول الثابتة بدورة، والإهلاك بنسبة من الرصيد.",
+      "أخطاء شائعة: واحفظ أن النمو له فاتورة: إنفاق رأسمالي ورأس مال عامل.",
+      "قاعدة: النمو بلا إنفاق رأسمالي ولا رأس مال عامل إضافي يفترض أن الشركة تنتج أكثر بنفس الأصول ونفس دورة التحصيل، وهذا…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Growth needs cash: more inventory, more receivables and new assets.",
+      "The rules: Working capital is built in days, fixed assets as a roll-forward, and depreciation as a percentage of the…",
+      "Common mistakes: Remember that growth has an invoice: capital expenditure and working capital.",
+      "The rule: growth with no capital expenditure and no extra working capital assumes the company produces more with the…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

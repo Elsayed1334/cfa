@@ -714,6 +714,226 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "العلاقات",
+     "lines": [
+      [
+       "شدة التعثر = السبريد ÷ (١ − نسبة الاسترداد)",
+       "λ"
+      ],
+      [
+       "احتمال التعثر التراكمي = ١ − e^(−λ t)",
+       "—"
+      ],
+      [
+       "الدفعة المقدمة = القيمة الحالية لذراع الحماية − القيمة الحالية لأقساط الحماية",
+       "upfront"
+      ],
+      [
+       "تغيّر القيمة ≈ تغيّر السبريد × المدة × الاسمي",
+       "mark-to-market"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "من السبريد إلى الاحتمال",
+     "lines": [
+      [
+       "شدة التعثر = ٢٪ ÷ ٠٫٦",
+       "٣٫٣٣٣٪"
+      ],
+      [
+       "احتمال التعثر التراكمي ٥ سنوات = ١ − e^(−٠٫١٦٦٧)",
+       "١٥٫٣٦٪"
+      ],
+      [
+       "الخسارة عند التعثر = ٦٠٪ × ١٠ ملايين",
+       "٦ ملايين"
+      ],
+      [
+       "الخسارة المتوقعة = ١٥٫٣٦٪ × ٦ ملايين",
+       "٩٢١٬٦٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "ذراعا المقايضة",
+     "lines": [
+      [
+       "قسط سنوي = ٢٠٠ نقطة × ١٠ ملايين",
+       "٢٠٠٬٠٠٠"
+      ],
+      [
+       "القيمة الحالية للأقساط (معاملات الخصم ٤٪ لمدة ٥ سنوات)",
+       "٢٠٠٬٠٠٠ × ٤٫٤٥١٨ = ٨٩٠٬٣٦٠"
+      ],
+      [
+       "القيمة الحالية للتعويض المتوقع",
+       "≈ ٩٢١٬٦٠٠ مع تعديل البقاء"
+      ],
+      [
+       "النتيجة: الذراعان متقاربان عند سبريد عادل",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الدفعة المقدمة والقيمة السوقية",
+     "lines": [
+      [
+       "كوبون قياسي ١٠٠ نقطة والسبريد السوقي ٢٠٠",
+       "الفرق ١٠٠ نقطة"
+      ],
+      [
+       "الدفعة المقدمة ≈ ١٪ × ٤٫٤٥ × ١٠ ملايين",
+       "٤٤٥٬٠٠٠ يدفعها مشتري الحماية"
+      ],
+      [
+       "بعد سنة انضغط السبريد إلى ١٥٠ نقطة والمدة المتبقية ٣٫٩",
+       "—"
+      ],
+      [
+       "ربح مشتري الحماية ≈ ٠٫٥٪ × ٣٫٩ × ١٠ ملايين",
+       "١٩٥٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The relations",
+     "lines": [
+      [
+       "Default intensity = spread / (1 - recovery rate)",
+       "lambda"
+      ],
+      [
+       "Cumulative default probability = 1 - e^(-lambda t)",
+       "-"
+      ],
+      [
+       "Upfront = the present value of the protection leg - the present value of the premium leg",
+       "upfront"
+      ],
+      [
+       "Value change is about the spread change x duration x notional",
+       "mark-to-market"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "From spread to probability",
+     "lines": [
+      [
+       "Default intensity = 2% / 0.6",
+       "3.333%"
+      ],
+      [
+       "Five-year cumulative default = 1 - e^(-0.1667)",
+       "15.36%"
+      ],
+      [
+       "Loss given default = 60% x 10 million",
+       "6 million"
+      ],
+      [
+       "Expected loss = 15.36% x 6 million",
+       "921,600"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The two legs",
+     "lines": [
+      [
+       "Annual premium = 200 basis points x 10 million",
+       "200,000"
+      ],
+      [
+       "The present value of the premiums at 4% over five years",
+       "200,000 x 4.4518 = 890,360"
+      ],
+      [
+       "The present value of the expected payout",
+       "about 921,600, survival-adjusted"
+      ],
+      [
+       "The result: the legs are close at a fair spread",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Upfront and mark-to-market",
+     "lines": [
+      [
+       "A 100 basis point standard coupon against a 200 market spread",
+       "a 100 basis point gap"
+      ],
+      [
+       "Upfront, about 1% x 4.45 x 10 million",
+       "445,000 paid by the protection buyer"
+      ],
+      [
+       "A year later the spread tightens to 150 with 3.9 years left",
+       "-"
+      ],
+      [
+       "The buyer's gain, about 0.5% x 3.9 x 10 million",
+       "195,000"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: مقايضة العجز عن السداد عقد تأمين على ائتمان مُصدر مرجعي.",
+      "البنية والحدث الائتماني: العقد يُنظَّم بوثائق معيارية تصدرها رابطة المقايضات والمشتقات الدولية (ISDA)، وهي التي تحدد الأحداث…",
+      "التسعير: السبريد هو ثمن الحماية، ويُقارن بالخسارة المتوقعة: السبريد ≈ احتمال التعثر × الخسارة عند التعثر.",
+      "الاستخدامات: والرهان على شكل المنحنى واضح المعنى: من يتوقع اتساع الفرق بين الأجل القصير والطويل يبيع حماية قصيرة ويشتري…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A credit default swap is insurance on the credit of a reference entity.",
+      "Structure and the credit event: The contract is governed by standard documentation from the International Swaps and Derivatives Association…",
+      "Pricing: The spread is the price of protection, and it is compared with expected loss: spread is about default…",
+      "What it is used for: A curve bet is clear: someone expecting the gap between the short and long tenors to widen sells short…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -290,6 +290,100 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "CAPM",
+     "lines": [
+      [
+       "E(R) = Rf + β × (Rm − Rf)",
+       "نموذج"
+      ],
+      [
+       "β = تغطية السهم ÷ تغطية السوق",
+       "تعريف"
+      ],
+      [
+       "β > ١ ⇒ أكثر تقلبًا من السوق",
+       "تفسير"
+      ],
+      [
+       "مثال: Rf ٤٪، علاوة ٦٪، β ١٫٥ ⇒ ٤ + ٩ = ١٣٪",
+       "مثال"
+      ],
+      [
+       "علاوة المخاطرة = Rm − Rf",
+       "مكوّن"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "CAPM",
+     "lines": [
+      [
+       "E(R) = Rf + beta x (Rm - Rf)",
+       "Model"
+      ],
+      [
+       "Beta = covariance with the market / market variance",
+       "Definition"
+      ],
+      [
+       "Beta above 1 is more volatile than the market",
+       "Interpretation"
+      ],
+      [
+       "Example: Rf 4%, premium 6%, beta 1.5 gives 4 + 9 = 13%",
+       "Example"
+      ],
+      [
+       "Risk premium = Rm - Rf",
+       "Component"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: لتقييم سهم بخصم التدفقات تحتاج معدل خصم يعكس مخاطرته.",
+      "النموذج السوقي والنماذج متعددة العوامل: النموذج السوقي يعبّر عن عائد السهم بدلالة عائد السوق: العائد = ألفا + بيتا × عائد السوق + خطأ.",
+      "ما يُكافأ هو المخاطرة المنتظمة؛ المخاطرة غير المنتظمة تُلغى بالتنويع.",
+      "عوامل الحجم والقيمة والزخم عوامل مخاطرة إضافية في النماذج متعددة العوامل، وليست تشوهات.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Discounting equity cash flows needs a rate reflecting risk.",
+      "Market model and multifactor models: The market model regresses the stock return on the market return; multifactor models add size, value,…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -388,6 +388,154 @@
      "t": "Remember that a budget is a management tool rather than a forecasting tool: its value lies in comparison and accountability, not in the precision of the number."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "التوزيع النصفي",
+     "lines": [
+      [
+       "النصف الأول ٤٠٪",
+       "٤٬٨٠٠٬٠٠٠"
+      ],
+      [
+       "النصف الثاني ٦٠٪",
+       "٧٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "التكلفة المتغيرة ٦٠٪ من الإيراد",
+       "٧٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "التكاليف الثابتة",
+       "٢٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "EBITDA السنوي",
+       "٢٬٦٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أثر التوزيع على الشهور",
+     "lines": [
+      [
+       "النصف الأول: ٤٬٨٠٠٬٠٠٠ − ٢٬٨٨٠٬٠٠٠ − ١٬١٠٠٬٠٠٠",
+       "٨٢٠٬٠٠٠"
+      ],
+      [
+       "النصف الثاني: ٧٬٢٠٠٬٠٠٠ − ٤٬٣٢٠٬٠٠٠ − ١٬١٠٠٬٠٠٠",
+       "١٬٧٨٠٬٠٠٠"
+      ],
+      [
+       "لو قُسم بالتساوي ١٬٠٠٠٬٠٠٠ شهريًا",
+       "انحراف وهمي في كل شهر"
+      ],
+      [
+       "التوزيع الموسمي",
+       "يعكس الواقع"
+      ],
+      [
+       "القاعدة",
+       "الميزانية تتبع النشاط لا التقويم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The half-year split",
+     "lines": [
+      [
+       "First half at 40%",
+       "4,800,000"
+      ],
+      [
+       "Second half at 60%",
+       "7,200,000"
+      ],
+      [
+       "Variable cost at 60% of revenue",
+       "7,200,000"
+      ],
+      [
+       "Fixed costs",
+       "2,200,000"
+      ],
+      [
+       "Annual EBITDA",
+       "2,600,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The effect on the months",
+     "lines": [
+      [
+       "First half: 4,800,000 - 2,880,000 - 1,100,000",
+       "820,000"
+      ],
+      [
+       "Second half: 7,200,000 - 4,320,000 - 1,100,000",
+       "1,780,000"
+      ],
+      [
+       "If split evenly at 1,000,000 a month",
+       "A false variance every month"
+      ],
+      [
+       "Seasonal phasing",
+       "Reflects reality"
+      ],
+      [
+       "The rule",
+       "The budget follows the business, not the calendar"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الميزانية ترجمة الخطة إلى أرقام سنوية موزعة على شهور.",
+      "القواعد: التوزيع الشهري ليس قسمة على ١٢.",
+      "أخطاء شائعة: واحفظ أن الميزانية أداة إدارة لا أداة تنبؤ: قيمتها في المقارنة والمساءلة، لا في دقة الرقم نفسه.",
+      "قاعدة: الميزانية بلا مسؤول بند هي قائمة أمنيات.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A budget is the plan translated into annual figures spread over months.",
+      "The rules: Monthly phasing is not a division by twelve.",
+      "Common mistakes: Remember that a budget is a management tool rather than a forecasting tool: its value lies in comparison and…",
+      "The rule: a budget with no line owner is a wish list.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

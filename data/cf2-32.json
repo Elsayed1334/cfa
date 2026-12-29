@@ -682,6 +682,34 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: لا تُقيَّم الخيارات بتوقع اتجاه السعر، بل بإعادة بناء عائدها بمحفظة من الأصل نفسه والقرض.",
+      "خيار على سعر الفائدة: خيار سعر الفائدة يُقيَّم بالمنطق نفسه، لكن العائد يعتمد على السعر في العقدة لا على سعر أصل.",
+      "التحكيم والتقلب: التحكيم بالخيارات يظهر حين يخرج السعر عن العلاقات الثابتة: تعادل الشراء والبيع، أو حدود القيمة (لا يقل الخيار…",
+      "القاعدة: في عالم محايد للمخاطرة ينمو كل أصل بالمعدل الخالي من المخاطر.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Options are not valued by forecasting the price direction but by replicating their payoff with a portfolio of the underlying and…",
+      "An interest rate option: An interest rate option is valued on the same logic, but its payoff depends on the rate at the node rather…",
+      "Arbitrage and volatility: Option arbitrage appears when a price breaks a fixed relation: put-call parity, the value bounds that an…",
+      "The rule: in a risk-neutral world every asset grows at the risk-free rate.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -1,82 +1,911 @@
-{"slug":"cf2-19","crumb_ar":"المستوى الثاني · جهات الإصدار","crumb_en":"Level II · Corporate issuers",
-"chips":[["الفكرة ببساطة","The idea"],["الأنواع","The forms"],["أثر EPS","EPS effect"],["التحليل","The analysis"]],
-"sections":[
-{"h_ar":"الفكرة ببساطة","h_en":"The idea",
-"ar":[{"type":"p","t":"إعادة الهيكلة تعني تغيير شكل الشركة لا نشاطها بالضرورة: شراء شركة، أو بيع وحدة، أو فصل قسم إلى شركة مستقلة، أو إعادة تمويل بالدين. والسؤال الحاكم: هل يخلق التغيير قيمة أم ينقلها فقط؟ القيمة تُخلق إذا زادت التدفقات أو انخفضت المخاطر أو تحسنت الكفاءة، لا إذا كان الأثر محاسبيًا فقط."},
-{"type":"p","t":"وأنواعها: الاندماج والاستحواذ، وبيع الوحدة (divestiture)، والدوران (spin-off) بفصل أسهم قسم لمساهمي الشركة، والاكتتاب الجزئي (carve-out) بطرح جزء من أسهم وحدة للجمهور مع بقاء السيطرة، والاستحواذ بالرفع (LBO) بتمويل معظمه دين، وإعادة الرسملة."},
-{"type":"note","t":"قاعدة الحكم: فرق السعر المدفوع عن القيمة السوقية (علاوة الاستحواذ) يذهب إلى مساهمي الشركة المستهدفة، ولا يُنشئ قيمة للمشتري إلا بمقدار التآزر الحقيقي."}],
-"en":[{"type":"p","t":"Restructuring changes the shape of the company, not necessarily its activity: buying another, selling a unit, separating a division into a listed company, or refinancing with debt. The governing question is whether the change creates value or only transfers it. Value is created where cash flows rise, risk falls or efficiency improves, not where the effect is merely accounting."},
-{"type":"p","t":"The forms: merger and acquisition, divestiture of a unit, a spin-off separating a division's shares to the parent's shareholders, a carve-out selling part of a unit's shares to the public while keeping control, a leveraged buyout funded mostly by debt, and recapitalisation."},
-{"type":"note","t":"The rule: the premium paid over market value goes to the target's shareholders, and creates nothing for the buyer beyond genuine synergy."}]},
-{"h_ar":"الأنواع وأثرها","h_en":"The forms and their effects",
-"ar":[{"type":"table","title":"الأنواع","head":["النوع","ما يحدث","الأثر على المساهم"],"rows":[
-["اندماج/استحواذ","شراء شركة نقدًا أو بأسهم","علاوة للمستهدف، وتآزر للمشتري إن وُجد"],
-["بيع وحدة","بيع نشاط لمشترٍ","نقد داخل، والنشاط يخرج"],
-["دوران (spin-off)","توزيع أسهم القسم على المساهمين","سهمان بدل سهم، بلا نقد"],
-["اكتتاب جزئي (carve-out)","طرح جزء من أسهم الوحدة","نقد مع بقاء السيطرة"],
-["استحواذ بالرفع (LBO)","تمويل معظمه دين","رفع عالٍ ومخاطرة إفلاس"],
-["إعادة رسملة","استبدال ملكية بدين أو العكس","تغيير هيكل التمويل"]]},
-{"type":"p","t":"والدوافع المشروعة: تكامل أفقي (نفس النشاط)، وتكامل رأسي (سلسلة التوريد)، وتآزر تكلفة أو إيراد، وتحسين إدارة شركة ضعيفة الأداء. والدافع غير المشروع قيمةً: تنويع لا يضيف شيئًا للمساهم لأنه يستطيع التنويع بنفسه، أو نمو بحجم لا يزيد الربحية."}],
-"en":[{"type":"table","title":"The forms","head":["Form","What happens","Effect on the shareholder"],"rows":[
-["Merger or acquisition","Buying a company for cash or shares","A premium to the target, synergy to the buyer if real"],
-["Divestiture","Selling an activity to a buyer","Cash in, the activity out"],
-["Spin-off","Distributing the division's shares to shareholders","Two shares instead of one, no cash"],
-["Carve-out","Listing part of a unit's shares","Cash while keeping control"],
-["Leveraged buyout","Financed mostly by debt","High leverage and bankruptcy risk"],
-["Recapitalisation","Replacing equity with debt or the reverse","A change in the financing structure"]]},
-{"type":"p","t":"Legitimate motives: horizontal integration (same activity), vertical integration (the supply chain), cost or revenue synergy, and improving a poorly run target. Motives that do not create value: diversification the shareholder could do alone, or growth in size that does not raise profitability."}]},
-{"h_ar":"أثر الاستحواذ على نصيب السهم","h_en":"The effect on earnings per share",
-"ar":[{"type":"calc","title":"المعادلات","lines":[["نصيب السهم بعد الاستحواذ = (ربح المشتري + ربح الهدف − تكلفة التمويل بعد الضريبة) ÷ الأسهم بعد الإصدار","EPS after"],["عائد ربح الهدف = ربح الهدف ÷ سعر الشراء","earnings yield"],["مقارنة العائد بتكلفة التمويل بعد الضريبة","accretion test"],["إن كان العائد أعلى","تحسين accretion"],["إن كان أقل","تخفيف dilution"]]},
-{"type":"p","t":"القاعدة: الشراء نقدًا أو بالدين يُحسّن نصيب السهم إذا كان عائد ربح الهدف أعلى من تكلفة التمويل بعد الضريبة. والشراء بالأسهم يُحسّنه إذا كان مكرر ربح المشتري أعلى من مكرر ربح الهدف المدفوع. والتحسين المحاسبي ليس خلق قيمة: قد يرفع نصيب السهم ويخفض العائد على رأس المال."}],
-"en":[{"type":"calc","title":"The equations","lines":[["EPS after = (buyer profit + target profit - after-tax financing cost) / shares after issue","EPS after"],["Target earnings yield = target profit / purchase price","earnings yield"],["Compare that yield with the after-tax financing cost","accretion test"],["Higher yield","accretion"],["Lower yield","dilution"]]},
-{"type":"p","t":"The rule: a cash or debt purchase improves earnings per share where the target's earnings yield exceeds the after-tax financing cost. A share purchase improves it where the buyer's price to earnings ratio exceeds the multiple paid for the target. Accounting accretion is not value creation: it can raise earnings per share while lowering the return on capital."}]},
-{"h_ar":"مثال رقمي كامل","h_en":"A full worked example",
-"ar":[{"type":"p","t":"المشتري: ربح ١٠٠، أسهم ١٠٠، سعر السهم ٢٠، أي مكرر ٢٠ ونصيب سهم ١٫٠. الهدف: ربح ٥٠، وسعر الشراء ١٬٥٠٠. التمويل دين بتكلفة ٦٪ قبل الضريبة و٢٥٪ ضريبة."},
-{"type":"calc","title":"اختبار التحسين","lines":[["عائد ربح الهدف = ٥٠ ÷ ١٬٥٠٠","٣٫٣٣٪"],["تكلفة الدين بعد الضريبة = ٦٪ × ٠٫٧٥","٤٫٥٪"],["العائد أقل من التكلفة","تخفيف"],["تكلفة التمويل = ١٬٥٠٠ × ٤٫٥٪","٦٧٫٥"],["الربح بعد = ١٠٠ + ٥٠ − ٦٧٫٥","٨٢٫٥"],["نصيب السهم = ٨٢٫٥ ÷ ١٠٠","٠٫٨٢٥"]]},
-{"type":"calc","title":"لو مُوّل بإصدار أسهم","lines":[["أسهم جديدة = ١٬٥٠٠ ÷ ٢٠","٧٥ سهمًا"],["الأسهم بعد = ١٧٥","الإجمالي"],["نصيب السهم = ١٥٠ ÷ ١٧٥","٠٫٨٥٧"],["أقل من ١٫٠","تخفيف أيضًا"],["السبب","مكرر مدفوع ٣٠ أعلى من مكرر المشتري ٢٠"]]},
-{"type":"note","t":"الخلاصة: الطريقتان تُخفّضان نصيب السهم، لكن الدين أسوأ لأن تكلفته بعد الضريبة ٤٫٥٪ أعلى من عائد ربح الهدف ٣٫٣٣٪، وإصدار الأسهم يدفع مكررًا ٣٠ مقابل مكرر المشتري ٢٠. والتحسين لا يحدث إلا بتآزر يرفع ربح الهدف أو يخفض السعر المدفوع."}],
-"en":[{"type":"p","t":"The buyer: profit 100, 100 shares, share price 20, so a multiple of 20 and earnings per share of 1.0. The target: profit 50, purchase price 1,500. Financing by debt at 6% pre-tax with a 25% tax rate."},
-{"type":"calc","title":"The accretion test","lines":[["Target earnings yield = 50 / 1,500","3.33%"],["After-tax cost of debt = 6% x 0.75","4.5%"],["The yield is below the cost","dilution"],["Financing cost = 1,500 x 4.5%","67.5"],["Profit after = 100 + 50 - 67.5","82.5"],["EPS = 82.5 / 100","0.825"]]},
-{"type":"calc","title":"If financed by shares","lines":[["New shares = 1,500 / 20","75 shares"],["Shares after = 175","the total"],["EPS = 150 / 175","0.857"],["Below 1.0","dilutive too"],["The reason","a multiple of 30 paid against the buyer's 20"]]},
-{"type":"note","t":"The conclusion: both routes dilute, but debt is worse because its after-tax cost of 4.5% exceeds the target's 3.33% earnings yield, while shares pay a multiple of 30 against the buyer's 20. Accretion appears only with synergy that raises the target's profit or a lower price."}]},
-{"h_ar":"نقاط للحفظ","h_en":"Memory points",
-"ar":[{"type":"ul","items":["القيمة تُخلق بالتدفقات والمخاطر والكفاءة لا بالمحاسبة.","علاوة الاستحواذ تذهب لمساهمي الهدف.","التنويع وحده لا يخلق قيمة للمساهم.","الدوران يوزع أسهمًا بلا نقد؛ الاكتتاب الجزئي يجلب نقدًا مع السيطرة.","LBO يرفع المخاطرة المالية.","الدين يُحسّن نصيب السهم إذا كان عائد ربح الهدف أعلى من تكلفته بعد الضريبة.","الأسهم تُحسّن إذا كان مكرر المشتري أعلى من المكرر المدفوع.","التحسين المحاسبي ليس خلق قيمة."]},
-{"type":"table","title":"أرقام المثال","head":["البند","القيمة"],"rows":[
-["عائد ربح الهدف","٣٫٣٣٪"],
-["تكلفة الدين بعد الضريبة","٤٫٥٪"],
-["نصيب السهم بعد تمويل الدين","٠٫٨٢٥"],
-["نصيب السهم بعد إصدار الأسهم","٠٫٨٥٧"],
-["نصيب السهم قبل","١٫٠"]]}],
-"en":[{"type":"ul","items":["Value comes from cash flows, risk and efficiency, not from accounting.","The acquisition premium goes to the target's shareholders.","Diversification alone creates no value for the shareholder.","A spin-off distributes shares with no cash; a carve-out brings cash while keeping control.","An LBO raises financial risk.","Debt improves earnings per share where the target's earnings yield exceeds its after-tax cost.","Shares improve it where the buyer's multiple exceeds the multiple paid.","Accounting accretion is not value creation."]},
-{"type":"table","title":"The example figures","head":["Item","Value"],"rows":[
-["Target earnings yield","3.33%"],
-["After-tax cost of debt","4.5%"],
-["EPS after debt financing","0.825"],
-["EPS after share issue","0.857"],
-["EPS before","1.0"]]}]}],
-"ar":{"title":"إعادة هيكلة الشركات","sub":"المستوى الثاني · جهات الإصدار — أنواع إعادة الهيكلة ودوافعها، واختبار تحسين أو تخفيف نصيب السهم، والفرق بين خلق القيمة ونقلها.",
-"tree":[{"t":"الأنواع","kids":["اندماج واستحواذ","بيع وحدة","دوران","اكتتاب جزئي","LBO"]},
-{"t":"الدوافع","kids":["تكامل أفقي","تكامل رأسي","تآزر","تحسين الإدارة","تنويع"]},
-{"t":"التحليل","kids":["عائد ربح الهدف","تكلفة التمويل","التحسين والتخفيف","العلاوة"]}],
-"mcq":[
-{"q":"القيمة في إعادة الهيكلة تُخلق بـ:","opts":["الأثر المحاسبي","التدفقات والمخاطر والكفاءة","زيادة الحجم","التنويع"],"a":1,"why":"المحاسبة تنقل ولا تخلق."},
-{"q":"علاوة الاستحواذ تذهب إلى:","opts":["مساهمي المشتري","مساهمي الهدف","الإدارة","الدائنين"],"a":1,"why":"يدفعها المشتري للمستهدف."},
-{"q":"الدوران (spin-off) يتم:","opts":["بنقد للمساهمين","بتوزيع أسهم القسم عليهم","ببيع القسم لطرف ثالث","بإصدار دين"],"a":1,"why":"بلا نقد."},
-{"q":"الاكتتاب الجزئي (carve-out) يعني:","opts":["بيع كل الوحدة","طرح جزء من الأسهم مع بقاء السيطرة","توزيع أسهم","إعادة رسملة"],"a":1,"why":"نقد مع سيطرة."},
-{"q":"عائد ربح الهدف ٣٫٣٣٪ وتكلفة الدين بعد الضريبة ٤٫٥٪. النتيجة:","opts":["تحسين","تخفيف","تعادل","لا أثر"],"a":1,"why":"العائد أقل من التكلفة."},
-{"q":"الشراء بالأسهم يُحسّن نصيب السهم إذا:","opts":["مكرر المشتري أعلى من المكرر المدفوع","مكرر المشتري أقل","تساوى المكرران","كان العائد صفرًا"],"a":0,"why":"قاعدة التحسين بالأسهم."},
-{"q":"LBO يتميز بـ:","opts":["دين قليل","رفع عالٍ ومخاطرة إفلاس","لا تغيير في الهيكل","بيع أصول فقط"],"a":1,"why":"تمويل معظمه دين."},
-{"q":"تحسين نصيب السهم مع انخفاض العائد على رأس المال:","opts":["خلق قيمة","ليس خلق قيمة","دليل تآزر","أمر مستحيل"],"a":1,"why":"الأثر محاسبي."}]},
-"en":{"title":"Corporate restructuring","sub":"Level II · Corporate issuers — the forms and motives of restructuring, the test for accretive or dilutive earnings per share, and the difference between creating and transferring value.",
-"tree":[{"t":"Forms","kids":["Merger and acquisition","Divestiture","Spin-off","Carve-out","LBO"]},
-{"t":"Motives","kids":["Horizontal integration","Vertical integration","Synergy","Better management","Diversification"]},
-{"t":"Analysis","kids":["Target earnings yield","Financing cost","Accretion and dilution","The premium"]}],
-"mcq":[
-{"q":"Value in restructuring is created by:","opts":["The accounting effect","Cash flows, risk and efficiency","Growth in size","Diversification"],"a":1,"why":"Accounting transfers, it does not create."},
-{"q":"The acquisition premium goes to:","opts":["The buyer's shareholders","The target's shareholders","Management","Creditors"],"a":1,"why":"The buyer pays it to the target."},
-{"q":"A spin-off is done:","opts":["With cash to shareholders","By distributing the division's shares to them","By selling the division to a third party","By issuing debt"],"a":1,"why":"With no cash."},
-{"q":"A carve-out means:","opts":["Selling the whole unit","Listing part of the shares while keeping control","Distributing shares","Recapitalisation"],"a":1,"why":"Cash while keeping control."},
-{"q":"A target earnings yield of 3.33% against a 4.5% after-tax cost of debt gives:","opts":["Accretion","Dilution","Break-even","No effect"],"a":1,"why":"The yield is below the cost."},
-{"q":"A share purchase is accretive where:","opts":["The buyer's multiple exceeds the multiple paid","The buyer's multiple is lower","The multiples are equal","The yield is zero"],"a":0,"why":"The share accretion rule."},
-{"q":"An LBO is characterised by:","opts":["Little debt","High leverage and bankruptcy risk","No change in structure","Asset sales only"],"a":1,"why":"Financed mostly by debt."},
-{"q":"Rising earnings per share with a falling return on capital is:","opts":["Value creation","Not value creation","Proof of synergy","Impossible"],"a":1,"why":"The effect is accounting."}]}}
+{
+ "slug": "cf2-19",
+ "crumb_ar": "المستوى الثاني · جهات الإصدار",
+ "crumb_en": "Level II · Corporate issuers",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأنواع",
+   "The forms"
+  ],
+  [
+   "أثر EPS",
+   "EPS effect"
+  ],
+  [
+   "التحليل",
+   "The analysis"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "إعادة الهيكلة تعني تغيير شكل الشركة لا نشاطها بالضرورة: شراء شركة، أو بيع وحدة، أو فصل قسم إلى شركة مستقلة، أو إعادة تمويل بالدين. والسؤال الحاكم: هل يخلق التغيير قيمة أم ينقلها فقط؟ القيمة تُخلق إذا زادت التدفقات أو انخفضت المخاطر أو تحسنت الكفاءة، لا إذا كان الأثر محاسبيًا فقط."
+    },
+    {
+     "type": "p",
+     "t": "وأنواعها: الاندماج والاستحواذ، وبيع الوحدة (divestiture)، والدوران (spin-off) بفصل أسهم قسم لمساهمي الشركة، والاكتتاب الجزئي (carve-out) بطرح جزء من أسهم وحدة للجمهور مع بقاء السيطرة، والاستحواذ بالرفع (LBO) بتمويل معظمه دين، وإعادة الرسملة."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الحكم: فرق السعر المدفوع عن القيمة السوقية (علاوة الاستحواذ) يذهب إلى مساهمي الشركة المستهدفة، ولا يُنشئ قيمة للمشتري إلا بمقدار التآزر الحقيقي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Restructuring changes the shape of the company, not necessarily its activity: buying another, selling a unit, separating a division into a listed company, or refinancing with debt. The governing question is whether the change creates value or only transfers it. Value is created where cash flows rise, risk falls or efficiency improves, not where the effect is merely accounting."
+    },
+    {
+     "type": "p",
+     "t": "The forms: merger and acquisition, divestiture of a unit, a spin-off separating a division's shares to the parent's shareholders, a carve-out selling part of a unit's shares to the public while keeping control, a leveraged buyout funded mostly by debt, and recapitalisation."
+    },
+    {
+     "type": "note",
+     "t": "The rule: the premium paid over market value goes to the target's shareholders, and creates nothing for the buyer beyond genuine synergy."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأنواع وأثرها",
+   "h_en": "The forms and their effects",
+   "ar": [
+    {
+     "type": "table",
+     "title": "الأنواع",
+     "head": [
+      "النوع",
+      "ما يحدث",
+      "الأثر على المساهم"
+     ],
+     "rows": [
+      [
+       "اندماج/استحواذ",
+       "شراء شركة نقدًا أو بأسهم",
+       "علاوة للمستهدف، وتآزر للمشتري إن وُجد"
+      ],
+      [
+       "بيع وحدة",
+       "بيع نشاط لمشترٍ",
+       "نقد داخل، والنشاط يخرج"
+      ],
+      [
+       "دوران (spin-off)",
+       "توزيع أسهم القسم على المساهمين",
+       "سهمان بدل سهم، بلا نقد"
+      ],
+      [
+       "اكتتاب جزئي (carve-out)",
+       "طرح جزء من أسهم الوحدة",
+       "نقد مع بقاء السيطرة"
+      ],
+      [
+       "استحواذ بالرفع (LBO)",
+       "تمويل معظمه دين",
+       "رفع عالٍ ومخاطرة إفلاس"
+      ],
+      [
+       "إعادة رسملة",
+       "استبدال ملكية بدين أو العكس",
+       "تغيير هيكل التمويل"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والدوافع المشروعة: تكامل أفقي (نفس النشاط)، وتكامل رأسي (سلسلة التوريد)، وتآزر تكلفة أو إيراد، وتحسين إدارة شركة ضعيفة الأداء. والدافع غير المشروع قيمةً: تنويع لا يضيف شيئًا للمساهم لأنه يستطيع التنويع بنفسه، أو نمو بحجم لا يزيد الربحية."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "The forms",
+     "head": [
+      "Form",
+      "What happens",
+      "Effect on the shareholder"
+     ],
+     "rows": [
+      [
+       "Merger or acquisition",
+       "Buying a company for cash or shares",
+       "A premium to the target, synergy to the buyer if real"
+      ],
+      [
+       "Divestiture",
+       "Selling an activity to a buyer",
+       "Cash in, the activity out"
+      ],
+      [
+       "Spin-off",
+       "Distributing the division's shares to shareholders",
+       "Two shares instead of one, no cash"
+      ],
+      [
+       "Carve-out",
+       "Listing part of a unit's shares",
+       "Cash while keeping control"
+      ],
+      [
+       "Leveraged buyout",
+       "Financed mostly by debt",
+       "High leverage and bankruptcy risk"
+      ],
+      [
+       "Recapitalisation",
+       "Replacing equity with debt or the reverse",
+       "A change in the financing structure"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Legitimate motives: horizontal integration (same activity), vertical integration (the supply chain), cost or revenue synergy, and improving a poorly run target. Motives that do not create value: diversification the shareholder could do alone, or growth in size that does not raise profitability."
+    }
+   ]
+  },
+  {
+   "h_ar": "أثر الاستحواذ على نصيب السهم",
+   "h_en": "The effect on earnings per share",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "نصيب السهم بعد الاستحواذ = (ربح المشتري + ربح الهدف − تكلفة التمويل بعد الضريبة) ÷ الأسهم بعد الإصدار",
+       "EPS after"
+      ],
+      [
+       "عائد ربح الهدف = ربح الهدف ÷ سعر الشراء",
+       "earnings yield"
+      ],
+      [
+       "مقارنة العائد بتكلفة التمويل بعد الضريبة",
+       "accretion test"
+      ],
+      [
+       "إن كان العائد أعلى",
+       "تحسين accretion"
+      ],
+      [
+       "إن كان أقل",
+       "تخفيف dilution"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القاعدة: الشراء نقدًا أو بالدين يُحسّن نصيب السهم إذا كان عائد ربح الهدف أعلى من تكلفة التمويل بعد الضريبة. والشراء بالأسهم يُحسّنه إذا كان مكرر ربح المشتري أعلى من مكرر ربح الهدف المدفوع. والتحسين المحاسبي ليس خلق قيمة: قد يرفع نصيب السهم ويخفض العائد على رأس المال."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The equations",
+     "lines": [
+      [
+       "EPS after = (buyer profit + target profit - after-tax financing cost) / shares after issue",
+       "EPS after"
+      ],
+      [
+       "Target earnings yield = target profit / purchase price",
+       "earnings yield"
+      ],
+      [
+       "Compare that yield with the after-tax financing cost",
+       "accretion test"
+      ],
+      [
+       "Higher yield",
+       "accretion"
+      ],
+      [
+       "Lower yield",
+       "dilution"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The rule: a cash or debt purchase improves earnings per share where the target's earnings yield exceeds the after-tax financing cost. A share purchase improves it where the buyer's price to earnings ratio exceeds the multiple paid for the target. Accounting accretion is not value creation: it can raise earnings per share while lowering the return on capital."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المشتري: ربح ١٠٠، أسهم ١٠٠، سعر السهم ٢٠، أي مكرر ٢٠ ونصيب سهم ١٫٠. الهدف: ربح ٥٠، وسعر الشراء ١٬٥٠٠. التمويل دين بتكلفة ٦٪ قبل الضريبة و٢٥٪ ضريبة."
+    },
+    {
+     "type": "calc",
+     "title": "اختبار التحسين",
+     "lines": [
+      [
+       "عائد ربح الهدف = ٥٠ ÷ ١٬٥٠٠",
+       "٣٫٣٣٪"
+      ],
+      [
+       "تكلفة الدين بعد الضريبة = ٦٪ × ٠٫٧٥",
+       "٤٫٥٪"
+      ],
+      [
+       "العائد أقل من التكلفة",
+       "تخفيف"
+      ],
+      [
+       "تكلفة التمويل = ١٬٥٠٠ × ٤٫٥٪",
+       "٦٧٫٥"
+      ],
+      [
+       "الربح بعد = ١٠٠ + ٥٠ − ٦٧٫٥",
+       "٨٢٫٥"
+      ],
+      [
+       "نصيب السهم = ٨٢٫٥ ÷ ١٠٠",
+       "٠٫٨٢٥"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "لو مُوّل بإصدار أسهم",
+     "lines": [
+      [
+       "أسهم جديدة = ١٬٥٠٠ ÷ ٢٠",
+       "٧٥ سهمًا"
+      ],
+      [
+       "الأسهم بعد = ١٧٥",
+       "الإجمالي"
+      ],
+      [
+       "نصيب السهم = ١٥٠ ÷ ١٧٥",
+       "٠٫٨٥٧"
+      ],
+      [
+       "أقل من ١٫٠",
+       "تخفيف أيضًا"
+      ],
+      [
+       "السبب",
+       "مكرر مدفوع ٣٠ أعلى من مكرر المشتري ٢٠"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الخلاصة: الطريقتان تُخفّضان نصيب السهم، لكن الدين أسوأ لأن تكلفته بعد الضريبة ٤٫٥٪ أعلى من عائد ربح الهدف ٣٫٣٣٪، وإصدار الأسهم يدفع مكررًا ٣٠ مقابل مكرر المشتري ٢٠. والتحسين لا يحدث إلا بتآزر يرفع ربح الهدف أو يخفض السعر المدفوع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The buyer: profit 100, 100 shares, share price 20, so a multiple of 20 and earnings per share of 1.0. The target: profit 50, purchase price 1,500. Financing by debt at 6% pre-tax with a 25% tax rate."
+    },
+    {
+     "type": "calc",
+     "title": "The accretion test",
+     "lines": [
+      [
+       "Target earnings yield = 50 / 1,500",
+       "3.33%"
+      ],
+      [
+       "After-tax cost of debt = 6% x 0.75",
+       "4.5%"
+      ],
+      [
+       "The yield is below the cost",
+       "dilution"
+      ],
+      [
+       "Financing cost = 1,500 x 4.5%",
+       "67.5"
+      ],
+      [
+       "Profit after = 100 + 50 - 67.5",
+       "82.5"
+      ],
+      [
+       "EPS = 82.5 / 100",
+       "0.825"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "If financed by shares",
+     "lines": [
+      [
+       "New shares = 1,500 / 20",
+       "75 shares"
+      ],
+      [
+       "Shares after = 175",
+       "the total"
+      ],
+      [
+       "EPS = 150 / 175",
+       "0.857"
+      ],
+      [
+       "Below 1.0",
+       "dilutive too"
+      ],
+      [
+       "The reason",
+       "a multiple of 30 paid against the buyer's 20"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The conclusion: both routes dilute, but debt is worse because its after-tax cost of 4.5% exceeds the target's 3.33% earnings yield, while shares pay a multiple of 30 against the buyer's 20. Accretion appears only with synergy that raises the target's profit or a lower price."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "القيمة تُخلق بالتدفقات والمخاطر والكفاءة لا بالمحاسبة.",
+      "علاوة الاستحواذ تذهب لمساهمي الهدف.",
+      "التنويع وحده لا يخلق قيمة للمساهم.",
+      "الدوران يوزع أسهمًا بلا نقد؛ الاكتتاب الجزئي يجلب نقدًا مع السيطرة.",
+      "LBO يرفع المخاطرة المالية.",
+      "الدين يُحسّن نصيب السهم إذا كان عائد ربح الهدف أعلى من تكلفته بعد الضريبة.",
+      "الأسهم تُحسّن إذا كان مكرر المشتري أعلى من المكرر المدفوع.",
+      "التحسين المحاسبي ليس خلق قيمة."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "البند",
+      "القيمة"
+     ],
+     "rows": [
+      [
+       "عائد ربح الهدف",
+       "٣٫٣٣٪"
+      ],
+      [
+       "تكلفة الدين بعد الضريبة",
+       "٤٫٥٪"
+      ],
+      [
+       "نصيب السهم بعد تمويل الدين",
+       "٠٫٨٢٥"
+      ],
+      [
+       "نصيب السهم بعد إصدار الأسهم",
+       "٠٫٨٥٧"
+      ],
+      [
+       "نصيب السهم قبل",
+       "١٫٠"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Value comes from cash flows, risk and efficiency, not from accounting.",
+      "The acquisition premium goes to the target's shareholders.",
+      "Diversification alone creates no value for the shareholder.",
+      "A spin-off distributes shares with no cash; a carve-out brings cash while keeping control.",
+      "An LBO raises financial risk.",
+      "Debt improves earnings per share where the target's earnings yield exceeds its after-tax cost.",
+      "Shares improve it where the buyer's multiple exceeds the multiple paid.",
+      "Accounting accretion is not value creation."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Item",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Target earnings yield",
+       "3.33%"
+      ],
+      [
+       "After-tax cost of debt",
+       "4.5%"
+      ],
+      [
+       "EPS after debt financing",
+       "0.825"
+      ],
+      [
+       "EPS after share issue",
+       "0.857"
+      ],
+      [
+       "EPS before",
+       "1.0"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "نصيب السهم بعد الاستحواذ = (ربح المشتري + ربح الهدف − تكلفة التمويل بعد الضريبة) ÷ الأسهم بعد الإصدار",
+       "EPS after"
+      ],
+      [
+       "عائد ربح الهدف = ربح الهدف ÷ سعر الشراء",
+       "earnings yield"
+      ],
+      [
+       "مقارنة العائد بتكلفة التمويل بعد الضريبة",
+       "accretion test"
+      ],
+      [
+       "إن كان العائد أعلى",
+       "تحسين accretion"
+      ],
+      [
+       "إن كان أقل",
+       "تخفيف dilution"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "اختبار التحسين",
+     "lines": [
+      [
+       "عائد ربح الهدف = ٥٠ ÷ ١٬٥٠٠",
+       "٣٫٣٣٪"
+      ],
+      [
+       "تكلفة الدين بعد الضريبة = ٦٪ × ٠٫٧٥",
+       "٤٫٥٪"
+      ],
+      [
+       "العائد أقل من التكلفة",
+       "تخفيف"
+      ],
+      [
+       "تكلفة التمويل = ١٬٥٠٠ × ٤٫٥٪",
+       "٦٧٫٥"
+      ],
+      [
+       "الربح بعد = ١٠٠ + ٥٠ − ٦٧٫٥",
+       "٨٢٫٥"
+      ],
+      [
+       "نصيب السهم = ٨٢٫٥ ÷ ١٠٠",
+       "٠٫٨٢٥"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "لو مُوّل بإصدار أسهم",
+     "lines": [
+      [
+       "أسهم جديدة = ١٬٥٠٠ ÷ ٢٠",
+       "٧٥ سهمًا"
+      ],
+      [
+       "الأسهم بعد = ١٧٥",
+       "الإجمالي"
+      ],
+      [
+       "نصيب السهم = ١٥٠ ÷ ١٧٥",
+       "٠٫٨٥٧"
+      ],
+      [
+       "أقل من ١٫٠",
+       "تخفيف أيضًا"
+      ],
+      [
+       "السبب",
+       "مكرر مدفوع ٣٠ أعلى من مكرر المشتري ٢٠"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The equations",
+     "lines": [
+      [
+       "EPS after = (buyer profit + target profit - after-tax financing cost) / shares after issue",
+       "EPS after"
+      ],
+      [
+       "Target earnings yield = target profit / purchase price",
+       "earnings yield"
+      ],
+      [
+       "Compare that yield with the after-tax financing cost",
+       "accretion test"
+      ],
+      [
+       "Higher yield",
+       "accretion"
+      ],
+      [
+       "Lower yield",
+       "dilution"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The accretion test",
+     "lines": [
+      [
+       "Target earnings yield = 50 / 1,500",
+       "3.33%"
+      ],
+      [
+       "After-tax cost of debt = 6% x 0.75",
+       "4.5%"
+      ],
+      [
+       "The yield is below the cost",
+       "dilution"
+      ],
+      [
+       "Financing cost = 1,500 x 4.5%",
+       "67.5"
+      ],
+      [
+       "Profit after = 100 + 50 - 67.5",
+       "82.5"
+      ],
+      [
+       "EPS = 82.5 / 100",
+       "0.825"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "If financed by shares",
+     "lines": [
+      [
+       "New shares = 1,500 / 20",
+       "75 shares"
+      ],
+      [
+       "Shares after = 175",
+       "the total"
+      ],
+      [
+       "EPS = 150 / 175",
+       "0.857"
+      ],
+      [
+       "Below 1.0",
+       "dilutive too"
+      ],
+      [
+       "The reason",
+       "a multiple of 30 paid against the buyer's 20"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: إعادة الهيكلة تعني تغيير شكل الشركة لا نشاطها بالضرورة: شراء شركة، أو بيع وحدة، أو فصل قسم إلى شركة مستقلة، أو إعادة تمويل بالدين.",
+      "الأنواع وأثرها: والدوافع المشروعة: تكامل أفقي (نفس النشاط)، وتكامل رأسي (سلسلة التوريد)، وتآزر تكلفة أو إيراد، وتحسين إدارة…",
+      "أثر الاستحواذ على نصيب السهم: القاعدة: الشراء نقدًا أو بالدين يُحسّن نصيب السهم إذا كان عائد ربح الهدف أعلى من تكلفة التمويل بعد الضريبة.",
+      "قاعدة الحكم: فرق السعر المدفوع عن القيمة السوقية (علاوة الاستحواذ) يذهب إلى مساهمي الشركة المستهدفة، ولا يُنشئ قيمة…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Restructuring changes the shape of the company, not necessarily its activity: buying another, selling a unit, separating a…",
+      "The forms and their effects: Legitimate motives: horizontal integration (same activity), vertical integration (the supply chain), cost or…",
+      "The effect on earnings per share: The rule: a cash or debt purchase improves earnings per share where the target's earnings yield exceeds the…",
+      "The rule: the premium paid over market value goes to the target's shareholders, and creates nothing for the buyer…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "إعادة هيكلة الشركات",
+  "sub": "المستوى الثاني · جهات الإصدار — أنواع إعادة الهيكلة ودوافعها، واختبار تحسين أو تخفيف نصيب السهم، والفرق بين خلق القيمة ونقلها.",
+  "tree": [
+   {
+    "t": "الأنواع",
+    "kids": [
+     "اندماج واستحواذ",
+     "بيع وحدة",
+     "دوران",
+     "اكتتاب جزئي",
+     "LBO"
+    ]
+   },
+   {
+    "t": "الدوافع",
+    "kids": [
+     "تكامل أفقي",
+     "تكامل رأسي",
+     "تآزر",
+     "تحسين الإدارة",
+     "تنويع"
+    ]
+   },
+   {
+    "t": "التحليل",
+    "kids": [
+     "عائد ربح الهدف",
+     "تكلفة التمويل",
+     "التحسين والتخفيف",
+     "العلاوة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "القيمة في إعادة الهيكلة تُخلق بـ:",
+    "opts": [
+     "الأثر المحاسبي",
+     "التدفقات والمخاطر والكفاءة",
+     "زيادة الحجم",
+     "التنويع"
+    ],
+    "a": 1,
+    "why": "المحاسبة تنقل ولا تخلق."
+   },
+   {
+    "q": "علاوة الاستحواذ تذهب إلى:",
+    "opts": [
+     "مساهمي المشتري",
+     "مساهمي الهدف",
+     "الإدارة",
+     "الدائنين"
+    ],
+    "a": 1,
+    "why": "يدفعها المشتري للمستهدف."
+   },
+   {
+    "q": "الدوران (spin-off) يتم:",
+    "opts": [
+     "بنقد للمساهمين",
+     "بتوزيع أسهم القسم عليهم",
+     "ببيع القسم لطرف ثالث",
+     "بإصدار دين"
+    ],
+    "a": 1,
+    "why": "بلا نقد."
+   },
+   {
+    "q": "الاكتتاب الجزئي (carve-out) يعني:",
+    "opts": [
+     "بيع كل الوحدة",
+     "طرح جزء من الأسهم مع بقاء السيطرة",
+     "توزيع أسهم",
+     "إعادة رسملة"
+    ],
+    "a": 1,
+    "why": "نقد مع سيطرة."
+   },
+   {
+    "q": "عائد ربح الهدف ٣٫٣٣٪ وتكلفة الدين بعد الضريبة ٤٫٥٪. النتيجة:",
+    "opts": [
+     "تحسين",
+     "تخفيف",
+     "تعادل",
+     "لا أثر"
+    ],
+    "a": 1,
+    "why": "العائد أقل من التكلفة."
+   },
+   {
+    "q": "الشراء بالأسهم يُحسّن نصيب السهم إذا:",
+    "opts": [
+     "مكرر المشتري أعلى من المكرر المدفوع",
+     "مكرر المشتري أقل",
+     "تساوى المكرران",
+     "كان العائد صفرًا"
+    ],
+    "a": 0,
+    "why": "قاعدة التحسين بالأسهم."
+   },
+   {
+    "q": "LBO يتميز بـ:",
+    "opts": [
+     "دين قليل",
+     "رفع عالٍ ومخاطرة إفلاس",
+     "لا تغيير في الهيكل",
+     "بيع أصول فقط"
+    ],
+    "a": 1,
+    "why": "تمويل معظمه دين."
+   },
+   {
+    "q": "تحسين نصيب السهم مع انخفاض العائد على رأس المال:",
+    "opts": [
+     "خلق قيمة",
+     "ليس خلق قيمة",
+     "دليل تآزر",
+     "أمر مستحيل"
+    ],
+    "a": 1,
+    "why": "الأثر محاسبي."
+   }
+  ]
+ },
+ "en": {
+  "title": "Corporate restructuring",
+  "sub": "Level II · Corporate issuers — the forms and motives of restructuring, the test for accretive or dilutive earnings per share, and the difference between creating and transferring value.",
+  "tree": [
+   {
+    "t": "Forms",
+    "kids": [
+     "Merger and acquisition",
+     "Divestiture",
+     "Spin-off",
+     "Carve-out",
+     "LBO"
+    ]
+   },
+   {
+    "t": "Motives",
+    "kids": [
+     "Horizontal integration",
+     "Vertical integration",
+     "Synergy",
+     "Better management",
+     "Diversification"
+    ]
+   },
+   {
+    "t": "Analysis",
+    "kids": [
+     "Target earnings yield",
+     "Financing cost",
+     "Accretion and dilution",
+     "The premium"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Value in restructuring is created by:",
+    "opts": [
+     "The accounting effect",
+     "Cash flows, risk and efficiency",
+     "Growth in size",
+     "Diversification"
+    ],
+    "a": 1,
+    "why": "Accounting transfers, it does not create."
+   },
+   {
+    "q": "The acquisition premium goes to:",
+    "opts": [
+     "The buyer's shareholders",
+     "The target's shareholders",
+     "Management",
+     "Creditors"
+    ],
+    "a": 1,
+    "why": "The buyer pays it to the target."
+   },
+   {
+    "q": "A spin-off is done:",
+    "opts": [
+     "With cash to shareholders",
+     "By distributing the division's shares to them",
+     "By selling the division to a third party",
+     "By issuing debt"
+    ],
+    "a": 1,
+    "why": "With no cash."
+   },
+   {
+    "q": "A carve-out means:",
+    "opts": [
+     "Selling the whole unit",
+     "Listing part of the shares while keeping control",
+     "Distributing shares",
+     "Recapitalisation"
+    ],
+    "a": 1,
+    "why": "Cash while keeping control."
+   },
+   {
+    "q": "A target earnings yield of 3.33% against a 4.5% after-tax cost of debt gives:",
+    "opts": [
+     "Accretion",
+     "Dilution",
+     "Break-even",
+     "No effect"
+    ],
+    "a": 1,
+    "why": "The yield is below the cost."
+   },
+   {
+    "q": "A share purchase is accretive where:",
+    "opts": [
+     "The buyer's multiple exceeds the multiple paid",
+     "The buyer's multiple is lower",
+     "The multiples are equal",
+     "The yield is zero"
+    ],
+    "a": 0,
+    "why": "The share accretion rule."
+   },
+   {
+    "q": "An LBO is characterised by:",
+    "opts": [
+     "Little debt",
+     "High leverage and bankruptcy risk",
+     "No change in structure",
+     "Asset sales only"
+    ],
+    "a": 1,
+    "why": "Financed mostly by debt."
+   },
+   {
+    "q": "Rising earnings per share with a falling return on capital is:",
+    "opts": [
+     "Value creation",
+     "Not value creation",
+     "Proof of synergy",
+     "Impossible"
+    ],
+    "a": 1,
+    "why": "The effect is accounting."
+   }
+  ]
+ }
+}

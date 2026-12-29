@@ -406,6 +406,198 @@
    ]
   },
   {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "محفظة من أصلين",
+     "lines": [
+      [
+       "الوزن ٦٠٪ في أصل عائده المتوقع ١٢٪، و٤٠٪ في أصل عائده ٧٪",
+       "بيانات"
+      ],
+      [
+       "العائد المتوقع = (٠٫٦ × ١٢) + (٠٫٤ × ٧) = ٧٫٢ + ٢٫٨",
+       "حساب"
+      ],
+      [
+       "العائد المتوقع = ١٠٪",
+       "نتيجة"
+      ],
+      [
+       "مجموع الأوزان يجب أن يساوي ١ (١٠٠٪)",
+       "تحقق"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "معادلة المحفظة ذات الأصلين",
+     "lines": [
+      [
+       "تباين المحفظة = (و١² × ع١²) + (و٢² × ع٢²) + (٢ × و١ × و٢ × ار١٢ × ع١ × ع٢)",
+       "المعادلة"
+      ],
+      [
+       "التباين المشترك = الارتباط × ع١ × ع٢",
+       "تعريف"
+      ],
+      [
+       "مثال: ٠٫٣ × ٢٠٪ × ١٠٪ = ٦٠ (٪ مربعة) = ٠٫٠٠٦",
+       "حساب"
+      ],
+      [
+       "والمخاطرة = الجذر التربيعي للتباين",
+       "تحويل"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الأثر بالأرقام: ع١ = ٢٠٪، ع٢ = ١٠٪، الأوزان ٦٠/٤٠",
+     "lines": [
+      [
+       "ارتباط ١٫٠ → المخاطرة ١٦٪ (متوسط موزون بلا فائدة)",
+       "تام"
+      ],
+      [
+       "ارتباط ٠٫٣ → التباين ٠٫٠١٨٩ → المخاطرة ١٣٫٧٤٪",
+       "واقعي"
+      ],
+      [
+       "ارتباط ٠ → التباين ٠٫٠١٦ → المخاطرة ١٢٫٦٥٪",
+       "مستقل"
+      ],
+      [
+       "ارتباط −١ → المخاطرة ٨٪ (أدنى حد ممكن)",
+       "عكسي"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "حدود التنويع",
+     "lines": [
+      [
+       "مخاطرة أصل واحد = مخاطرة منتظمة + مخاطرة غير منتظمة",
+       "تفكيك"
+      ],
+      [
+       "محفظة متنوعة = مخاطرة منتظمة تقريبًا",
+       "بعد التنويع"
+      ],
+      [
+       "زيادة عدد الأوراق تقلل الجزء غير المنتظم",
+       "أثر"
+      ],
+      [
+       "الجزء المنتظم لا يُزال بأي عدد من الأوراق",
+       "حد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "A two-asset portfolio",
+     "lines": [
+      [
+       "60% in an asset expected to return 12% and 40% in one expected to return 7%",
+       "Data"
+      ],
+      [
+       "Expected return = (0.6 x 12) + (0.4 x 7) = 7.2 + 2.8",
+       "Computation"
+      ],
+      [
+       "Expected return = 10%",
+       "Result"
+      ],
+      [
+       "The weights must sum to one",
+       "Check"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The two-asset formula",
+     "lines": [
+      [
+       "Portfolio variance = (w1 squared x s1 squared) + (w2 squared x s2 squared) + (2 x w1 x w2 x rho12 x s1 x s2)",
+       "Formula"
+      ],
+      [
+       "Covariance = correlation x s1 x s2",
+       "Definition"
+      ],
+      [
+       "Example: 0.3 x 20% x 10% = 60 in squared percent, or 0.006",
+       "Computation"
+      ],
+      [
+       "Risk is the square root of the variance",
+       "Conversion"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "What the numbers do: s1 20%, s2 10%, weights 60/40",
+     "lines": [
+      [
+       "Correlation 1.0 gives 16%, the weighted average with no benefit",
+       "Perfect"
+      ],
+      [
+       "Correlation 0.3 gives variance 0.0189, so risk is 13.74%",
+       "Realistic"
+      ],
+      [
+       "Correlation 0 gives variance 0.016, so risk is 12.65%",
+       "Independent"
+      ],
+      [
+       "Correlation -1 gives 8%, the lowest possible",
+       "Opposite"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The limits of diversification",
+     "lines": [
+      [
+       "One asset's risk = systematic risk + unsystematic risk",
+       "Decomposition"
+      ],
+      [
+       "A diversified portfolio carries systematic risk almost alone",
+       "After diversifying"
+      ],
+      [
+       "More holdings cut the unsystematic part",
+       "Effect"
+      ],
+      [
+       "The systematic part is untouched by any number of holdings",
+       "Limit"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
    "h_ar": "ملخص وقواعد",
    "h_en": "Summary and rules",
    "ar": [

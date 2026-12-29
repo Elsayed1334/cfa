@@ -594,6 +594,210 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "بنية الشجرة",
+     "lines": [
+      [
+       "الخطوة صفر",
+       "r₀ معروف من السوق"
+      ],
+      [
+       "الخطوة واحدة",
+       "r₁u و r₁d، والعلاقة بينهما تحدد التقلب"
+      ],
+      [
+       "التقويم",
+       "اختيار المعاملات حتى تُعيد الشجرة إنتاج منحنى الفوري نفسه"
+      ],
+      [
+       "الاحتمال",
+       "٠٫٥ لكل فرع في الشجرة المتعادلة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "القاعدة",
+     "lines": [
+      [
+       "V(عقدة) = [٠٫٥ × V(صعود) + ٠٫٥ × V(هبوط) + التدفق] ÷ (١ + r العقدة)",
+       "—"
+      ],
+      [
+       "عند آخر خطوة",
+       "V = التدفق الأخير وحده"
+      ],
+      [
+       "ثم نعود حتى الجذر",
+       "القيمة هي سعر السند"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أولًا: التسعير بمنحنى الفوري",
+     "lines": [
+      [
+       "٦ ÷ ١٫٠٤",
+       "٥٫٧٦٩"
+      ],
+      [
+       "١٠٦ ÷ ١٫٠٥² = ١٠٦ ÷ ١٫١٠٢٥",
+       "٩٦٫١٤٥"
+      ],
+      [
+       "القيمة الخالية من المراجحة",
+       "١٠١٫٩١٤"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "ثانيًا: الاستقراء العكسي",
+     "lines": [
+      [
+       "عقدة الصعود: ١٠٦ ÷ ١٫٠٧",
+       "٩٩٫٠٦٥"
+      ],
+      [
+       "عقدة الهبوط: ١٠٦ ÷ ١٫٠٥",
+       "١٠٠٫٩٥٢"
+      ],
+      [
+       "الجذر: [٠٫٥ × (٩٩٫٠٦٥ + ٦) + ٠٫٥ × (١٠٠٫٩٥٢ + ٦)] ÷ ١٫٠٤",
+       "١٠١٫٩٣٢"
+      ],
+      [
+       "الفرق عن التسعير بالفوري",
+       "٠٫٠١٨ من تدوير أسعار العقد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The structure",
+     "lines": [
+      [
+       "Step zero",
+       "r0, known from the market"
+      ],
+      [
+       "Step one",
+       "r1u and r1d, with the gap between them setting volatility"
+      ],
+      [
+       "Calibration",
+       "choose the parameters so the tree reproduces the spot curve"
+      ],
+      [
+       "Probability",
+       "0.5 on each branch in an equal-probability tree"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The rule",
+     "lines": [
+      [
+       "V(node) = [0.5 x V(up) + 0.5 x V(down) + cash flow] / (1 + the node's rate)",
+       "-"
+      ],
+      [
+       "At the last step",
+       "V is the final cash flow alone"
+      ],
+      [
+       "Continue back to the root",
+       "that value is the bond price"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "First: pricing off the spot curve",
+     "lines": [
+      [
+       "6 / 1.04",
+       "5.769"
+      ],
+      [
+       "106 / 1.05^2, so 106 / 1.1025",
+       "96.145"
+      ],
+      [
+       "The arbitrage-free value",
+       "101.914"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Second: backward induction",
+     "lines": [
+      [
+       "The up node: 106 / 1.07",
+       "99.065"
+      ],
+      [
+       "The down node: 106 / 1.05",
+       "100.952"
+      ],
+      [
+       "The root: [0.5 x (99.065 + 6) + 0.5 x (100.952 + 6)] / 1.04",
+       "101.932"
+      ],
+      [
+       "The gap from spot pricing",
+       "0.018, from rounding the node rates"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: التقييم الخالي من المراجحة يعني أن سعر السند يجب أن يساوي مجموع القيم الحالية لتدفقاته مخصومة بالأسعار الفورية.",
+      "الشجرة الثنائية والتقويم: الشجرة الثنائية تفترض أن السعر القصير في كل خطوة يتحرك إلى قيمتين، صعودًا أو هبوطًا، باحتمال النصف لكل منهما…",
+      "الاستقراء العكسي والمسارات: الاستقراء العكسي هو طريقة التقييم: نبدأ من آخر خطوة حيث التدفق معروف، ثم نعود خطوة إلى الوراء ونحسب القيمة…",
+      "النماذج والمقارنة: وأخيرًا: النموذج أداة لا حقيقة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Arbitrage-free valuation means a bond's price must equal the sum of the present values of its cash flows discounted at the spot…",
+      "The binomial tree and calibration: A binomial tree assumes the short rate at each step moves to one of two values, up or down, with equal…",
+      "Backward induction and paths: Backward induction is the valuation method: start at the last step where the cash flow is known, then step…",
+      "Models and comparison: Finally: a model is a tool, not a truth.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -441,6 +441,60 @@
      "t": "Review the common mistakes."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "نقاط",
+     "lines": ""
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Common mistake",
+     "lines": []
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المعيار الأول «المهنية» هو باب المدونة: يعالج المعرفة بالقانون، والاستقلالية والموضوعية، وعدم التضليل، والسلوك غير المهني.",
+      "المعرفة بالقانون: العضو يجب أن يعرف القواعد المنطبقة على نشاطه، وأن يلتزم بالأشد صرامة بين القانون والمعيار عندما يختلفان، وألا…",
+      "الاستقلالية والموضوعية: يجب ألا يقبل العضو هدايا أو مزايا أو ضغوطًا تُضعف موضوعية رأيه، وأن يفصل بين رأيه المهني ومصالح جهة أخرى.",
+      "عدم التضليل والسلوك غير المهني: عدم التضليل يشمل ضمان الأداء، والادعاء الكاذب بالشهادة، والاستشهاد بنتائج غير ممثلة، والاستلال (وهو نقل عمل…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Standard I, Professionalism, covers knowledge of the law, independence and objectivity, misrepresentation and misconduct, and it…",
+      "Knowledge of the law: A member must know the rules governing the activity, follow the stricter of law and standard, and not…",
+      "Independence and objectivity: A member must not accept gifts, benefits or pressure that weaken objectivity, and must separate professional…",
+      "Misrepresentation and misconduct: Misrepresentation covers guaranteeing performance, false claims of credentials, selective presentation and…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

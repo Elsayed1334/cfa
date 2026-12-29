@@ -412,6 +412,154 @@
      "t": "Remember that the assumptions sheet is the first thing a financier reads and the first thing they ask about: where did these numbers come from? A model that answers in one line is accepted, and one that answers \"that is how they were set\" is rejected."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "السنة الأولى",
+     "lines": [
+      [
+       "الإيراد = ١٠٬٠٠٠٬٠٠٠ × ١٫١٢",
+       "١١٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "الهامش الإجمالي ٤٠٪",
+       "٤٬٤٨٠٬٠٠٠"
+      ],
+      [
+       "المصروف التشغيلي ٢٢٪",
+       "(٢٬٤٦٤٬٠٠٠)"
+      ],
+      [
+       "EBITDA",
+       "٢٬٠١٦٬٠٠٠"
+      ],
+      [
+       "هامش EBITDA",
+       "١٨٪"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "السيناريو المتحفظ",
+     "lines": [
+      [
+       "الإيراد = ١٠٬٠٠٠٬٠٠٠ × ١٫٠٥",
+       "١٠٬٥٠٠٬٠٠٠"
+      ],
+      [
+       "الهامش الإجمالي ٤٠٪",
+       "٤٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "المصروف ٢٢٪",
+       "(٢٬٣١٠٬٠٠٠)"
+      ],
+      [
+       "EBITDA",
+       "١٬٨٩٠٬٠٠٠"
+      ],
+      [
+       "الفرق عن الأساس",
+       "١٢٦٬٠٠٠ أقل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Year one",
+     "lines": [
+      [
+       "Revenue = 10,000,000 x 1.12",
+       "11,200,000"
+      ],
+      [
+       "Gross margin at 40%",
+       "4,480,000"
+      ],
+      [
+       "Operating expense at 22%",
+       "(2,464,000)"
+      ],
+      [
+       "EBITDA",
+       "2,016,000"
+      ],
+      [
+       "The EBITDA margin",
+       "18%"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The conservative scenario",
+     "lines": [
+      [
+       "Revenue = 10,000,000 x 1.05",
+       "10,500,000"
+      ],
+      [
+       "Gross margin at 40%",
+       "4,200,000"
+      ],
+      [
+       "Expense at 22%",
+       "(2,310,000)"
+      ],
+      [
+       "EBITDA",
+       "1,890,000"
+      ],
+      [
+       "The gap to base",
+       "126,000 lower"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: صفحة الافتراضات هي عقد النموذج: كل ما يمكن تغييره موجود فيها مرة واحدة، وكل ورقة أخرى تقرأ منها.",
+      "القواعد: كل افتراض يحمل ثلاثة أعمدة على الأقل: القيمة، والوحدة، والمصدر أو السند.",
+      "أخطاء شائعة: واحفظ أن صفحة الافتراضات هي أول ما يقرأه الممول وأول ما يسأل عنه: من أين جاءت هذه الأرقام؟",
+      "قاعدة: إذا احتجت أن تسأل «من أين جاء هذا الرقم؟» ولم تجد جوابًا في صفحة الافتراضات، فالنموذج غير مكتمل لا أنت.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The assumptions sheet is the model's contract: everything that can change sits there once, and every other sheet reads from it.",
+      "The rules: Every assumption carries at least three columns: the value, the unit and the source or support.",
+      "Common mistakes: Remember that the assumptions sheet is the first thing a financier reads and the first thing they ask about:…",
+      "The rule: if you need to ask \"where did this figure come from?\" and the answer is not on the assumptions sheet, the…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

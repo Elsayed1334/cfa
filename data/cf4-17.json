@@ -404,6 +404,162 @@
      "t": "Remember the matching: a flow to the firm with a rate for the firm, and a flow to equity with the cost of equity. That matching is what makes the result defensible."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "WACC",
+     "lines": [
+      [
+       "وزن الحقوق = ٨ ÷ ١١",
+       "٧٢٫٧٣٪"
+      ],
+      [
+       "وزن الدين = ٣ ÷ ١١",
+       "٢٧٫٢٧٪"
+      ],
+      [
+       "تكلفة الدين بعد الضريبة = ٨٪ × ٠٫٧٧٥",
+       "٦٫٢٪"
+      ],
+      [
+       "٧٢٫٧٣٪ × ١٤٪",
+       "١٠٫١٨٪"
+      ],
+      [
+       "٢٧٫٢٧٪ × ٦٫٢٪",
+       "١٫٦٩٪"
+      ],
+      [
+       "WACC",
+       "١١٫٨٧٪"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "FCFF",
+     "lines": [
+      [
+       "EBIT بعد الضريبة = ١٬٣٠٠٬٠٠٠ × ٠٫٧٧٥",
+       "١٬٠٠٧٬٥٠٠"
+      ],
+      [
+       "+ إهلاك",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "− إنفاق رأسمالي",
+       "(١٬٢٠٠٬٠٠٠)"
+      ],
+      [
+       "− تغير رأس المال العامل",
+       "(١٦٩٬٥٥٩)"
+      ],
+      [
+       "FCFF",
+       "١٣٧٬٩٤١"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "WACC",
+     "lines": [
+      [
+       "Equity weight = 8 / 11",
+       "72.73%"
+      ],
+      [
+       "Debt weight = 3 / 11",
+       "27.27%"
+      ],
+      [
+       "After-tax cost of debt = 8% x 0.775",
+       "6.2%"
+      ],
+      [
+       "72.73% x 14%",
+       "10.18%"
+      ],
+      [
+       "27.27% x 6.2%",
+       "1.69%"
+      ],
+      [
+       "WACC",
+       "11.87%"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "FCFF",
+     "lines": [
+      [
+       "After-tax EBIT = 1,300,000 x 0.775",
+       "1,007,500"
+      ],
+      [
+       "+ Depreciation",
+       "500,000"
+      ],
+      [
+       "- Capital expenditure",
+       "(1,200,000)"
+      ],
+      [
+       "- The change in working capital",
+       "(169,559)"
+      ],
+      [
+       "FCFF",
+       "137,941"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: التقييم يقوم على رقمين: تدفق نقدي حر ومعدل خصم.",
+      "القواعد: FCFF = EBIT × (١ − الضريبة) + الإهلاك − الإنفاق الرأسمالي − التغير في رأس المال العامل.",
+      "أخطاء شائعة: واحفظ التوافق: تدفق للمنشأة مع معدل للمنشأة، وتدفق للمساهم مع تكلفة الحقوق.",
+      "قاعدة: لا تخصم FCFF بـKe ولا FCFE بـWACC.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Valuation rests on two numbers: a free cash flow and a discount rate.",
+      "The rules: FCFF = EBIT x (1 - tax) + depreciation - capital expenditure - the change in working capital.",
+      "Common mistakes: Remember the matching: a flow to the firm with a rate for the firm, and a flow to equity with the cost of…",
+      "The rule: never discount FCFF at Ke or FCFE at WACC.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

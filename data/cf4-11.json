@@ -380,6 +380,154 @@
      "t": "Remember that a good forecast reads bottom up: volume from capacity or market, price from pricing power, and cost from its behaviour."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "السنة القادمة",
+     "lines": [
+      [
+       "الكمية الجديدة = ٥٠٬٠٠٠ × ١٫١",
+       "٥٥٬٠٠٠ وحدة"
+      ],
+      [
+       "السعر الجديد = ٢٠٠ × ١٫٠٢",
+       "٢٠٤"
+      ],
+      [
+       "الإيراد = ٥٥٬٠٠٠ × ٢٠٤",
+       "١١٬٢٢٠٬٠٠٠"
+      ],
+      [
+       "التكلفة المتغيرة ٦٠٪",
+       "(٦٬٧٣٢٬٠٠٠)"
+      ],
+      [
+       "الهامش الإجمالي",
+       "٤٬٤٨٨٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الربح والهامش",
+     "lines": [
+      [
+       "التكاليف الثابتة",
+       "(٢٬٢٠٠٬٠٠٠)"
+      ],
+      [
+       "EBITDA",
+       "٢٬٢٨٨٬٠٠٠"
+      ],
+      [
+       "هامش EBITDA = ٢٬٢٨٨ ÷ ١١٬٢٢٠",
+       "٢٠٫٤٪"
+      ],
+      [
+       "السنة الحالية: ٢٬٠٠٠٬٠٠٠ على ١٠٬٠٠٠٬٠٠٠",
+       "٢٠٪"
+      ],
+      [
+       "التحسن",
+       "من الرفع التشغيلي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Next year",
+     "lines": [
+      [
+       "New volume = 50,000 x 1.1",
+       "55,000 units"
+      ],
+      [
+       "New price = 200 x 1.02",
+       "204"
+      ],
+      [
+       "Revenue = 55,000 x 204",
+       "11,220,000"
+      ],
+      [
+       "Variable cost at 60%",
+       "(6,732,000)"
+      ],
+      [
+       "Gross margin",
+       "4,488,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Profit and margin",
+     "lines": [
+      [
+       "Fixed costs",
+       "(2,200,000)"
+      ],
+      [
+       "EBITDA",
+       "2,288,000"
+      ],
+      [
+       "EBITDA margin = 2,288 / 11,220",
+       "20.4%"
+      ],
+      [
+       "Current year: 2,000,000 on 10,000,000",
+       "20%"
+      ],
+      [
+       "The improvement",
+       "From operating leverage"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: توقع الإيراد ليس رقمًا تُختاره، بل محرك تُختبره: كمية × سعر، أو عدد عملاء × متوسط إنفاق، أو طاقة إنتاج × نسبة استخدام.",
+      "القواعد: التكلفة تُفصل إلى متغيرة وثابتة، لأن سلوكها مختلف عند تغير الحجم.",
+      "أخطاء شائعة: واحفظ أن التوقع الجيد يُقرأ من أسفل لأعلى: الكمية من الطاقة أو السوق، والسعر من القدرة التسعيرية، والتكلفة من…",
+      "قاعدة: أي توقع بلا قيد طاقة أو سوق هو أمنية.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A revenue forecast is not a number you choose but a driver you test: quantity x price, or customers x average spend, or capacity…",
+      "The rules: Cost is split into variable and fixed because they behave differently as volume changes.",
+      "Common mistakes: Remember that a good forecast reads bottom up: volume from capacity or market, price from pricing power, and…",
+      "The rule: a forecast with no capacity or market constraint is a wish.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

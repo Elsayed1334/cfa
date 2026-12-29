@@ -438,6 +438,70 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "ثلاثة أرقام تكفي: التدفق الحر، ومعدل الخصم، والقيمة الحالية الصافية.",
+      "عند تعارض NPV وIRR في مشروعات متعارضة، الحكم لـNPV لأنه يقيس القيمة المضافة.",
+      "لا تخصم فوائد الدين في التدفق وتضيفها في معدل الخصم: ازدواج.",
+      "إعادة الشراء في سهم مبالغ في تقييمه تهدر قيمة: القرار يعتمد على التقييم لا على توفير النقد.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Free cash flow, discount rate, NPV.",
+      "When NPV and IRR conflict, NPV wins.",
+      "Do not double count financing.",
+      "Buying back an overvalued share destroys value.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: قرار الاستثمار الرأسمالي هو: هل نضخ مالًا الآن مقابل تدفقات لاحقة؟",
+      "معايير القرار: القيمة الحالية الصافية: الفرق بين القيمة الحالية للتدفقات والتكلفة؛ تُقبل إذا كانت موجبة.",
+      "التدفق النقدي المناسب والخصم: التدفق المناسب هو التدفق الإضافي بعد الضريبة، ويشمل الإنفاق الرأسمالي وتغيرات رأس المال العامل وقيمة الإنقاذ،…",
+      "تخصيص رأس المال: الشركة توزع رأس المال بين: نمو عضوي، واستحواذ، وسداد دين، وتوزيعات، وإعادة شراء أسهم.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A capital investment decision asks whether to spend now for later cash flows, settled by NPV or IRR, and capital allocation is…",
+      "Decision criteria: NPV is the difference between present value of flows and cost, accepted when positive; IRR is the rate making…",
+      "Relevant cash flow and discounting: The relevant flow is incremental after-tax cash flow including capex, working capital changes and salvage,…",
+      "Capital allocation: Capital is allocated among organic growth, acquisitions, debt repayment, dividends and buybacks, comparing…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -412,6 +412,162 @@
      "t": "Remember that formatting is part of accuracy: a figure with no unit, or thousands in one place and millions in another, produces a wrong decision even where the formula is right."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "من الافتراضات إلى صافي الدخل",
+     "lines": [
+      [
+       "الإيراد",
+       "٢٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "التكلفة المتغيرة ٦٠٪",
+       "(١٬٢٠٠٬٠٠٠)"
+      ],
+      [
+       "الهامش الإجمالي",
+       "٨٠٠٬٠٠٠"
+      ],
+      [
+       "التكاليف الثابتة",
+       "(٥٠٠٬٠٠٠)"
+      ],
+      [
+       "EBITDA",
+       "٣٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "تكملة القائمة",
+     "lines": [
+      [
+       "الإهلاك",
+       "(١٠٠٬٠٠٠)"
+      ],
+      [
+       "EBIT",
+       "٢٠٠٬٠٠٠"
+      ],
+      [
+       "الفوائد",
+       "(٥٠٬٠٠٠)"
+      ],
+      [
+       "الربح قبل الضريبة",
+       "١٥٠٬٠٠٠"
+      ],
+      [
+       "الضريبة ٢٢٫٥٪",
+       "(٣٣٬٧٥٠)"
+      ],
+      [
+       "صافي الدخل",
+       "١١٦٬٢٥٠"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "From assumptions to net income",
+     "lines": [
+      [
+       "Revenue",
+       "2,000,000"
+      ],
+      [
+       "Variable cost at 60%",
+       "(1,200,000)"
+      ],
+      [
+       "Gross margin",
+       "800,000"
+      ],
+      [
+       "Fixed costs",
+       "(500,000)"
+      ],
+      [
+       "EBITDA",
+       "300,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Completing the statement",
+     "lines": [
+      [
+       "Depreciation",
+       "(100,000)"
+      ],
+      [
+       "EBIT",
+       "200,000"
+      ],
+      [
+       "Interest",
+       "(50,000)"
+      ],
+      [
+       "Profit before tax",
+       "150,000"
+      ],
+      [
+       "Tax at 22.5%",
+       "(33,750)"
+      ],
+      [
+       "Net income",
+       "116,250"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: النموذج المالي الجيد ليس الذي يعطي رقمًا، بل الذي يستطيع شخص آخر أن يتبعه ويصححه.",
+      "القواعد: الألوان في النماذج ليست ذوقًا: أزرق للإدخال، أسود للصيغة، أخضر للربط بين الأوراق.",
+      "أخطاء شائعة: واحفظ أن التنسيق جزء من الدقة: رقم بلا وحدة أو بآلاف في مكان وملايين في آخر يُنتج قرارًا خاطئًا حتى لو كانت…",
+      "قاعدة: النموذج الذي لا يعرف قارئه من أين يبدأ ليس نموذجًا، بل جدولًا كبيرًا.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A good financial model is not the one that produces a number but the one another person can follow and correct.",
+      "The rules: Colours in a model are not taste: blue for input, black for formula, green for a link between sheets.",
+      "Common mistakes: Remember that formatting is part of accuracy: a figure with no unit, or thousands in one place and millions…",
+      "The rule: a model whose reader does not know where to start is not a model but a large table.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

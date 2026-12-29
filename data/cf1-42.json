@@ -412,6 +412,70 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "دورة التحويل النقدي = أيام المخزون + أيام الذمم − أيام الدائنين.",
+      "الدورة السالبة تعني أن العملاء يموّلون التشغيل: ميزة نموذج أعمال لا خطأ.",
+      "حدود الائتمان غير المسحوبة سيولة حقيقية لكنها ليست مضمونة وقت الأزمة.",
+      "الشركة الصغيرة بلا وصول للتمويل تحتاج سياسة أكثر تحفظًا من شركة كبيرة.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Cash conversion cycle = inventory days + receivable days - payable days.",
+      "A negative cycle means customers fund operations.",
+      "Undrawn lines are real but not assured in a crisis.",
+      "Small firms with limited access need more conservatism.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: رأس المال العامل هو الفرق بين الأصول المتداولة والالتزامات المتداولة، ويقيس قدرة الشركة على تشغيل يومها.",
+      "دورة التحويل النقدي: الدورة تقيس المدة بين دفع الموردين وتحصيل العملاء.",
+      "السيولة ومصادرها: مصادر السيولة: النقد والاحتياطيات، والتدفق التشغيلي، وحدود الائتمان غير المسحوبة، وبيع أصول.",
+      "السياسات والمقايضة: سياسة رأس المال العامل: متحفظة (سيولة أعلى وربحية أقل) أو هجومية (ربحية أعلى ومخاطرة سيولة أكبر).",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Working capital is current assets less current liabilities; managing it balances liquidity and profitability.",
+      "The cash conversion cycle: The cycle measures the time between paying suppliers and collecting from customers.",
+      "Liquidity and its sources: Sources of liquidity are cash, operating cash flow, undrawn credit lines and asset sales, and relying on one…",
+      "Policies and the trade-off: Working capital policy is conservative, moderate or aggressive, chosen by activity nature and access to…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

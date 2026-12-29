@@ -348,6 +348,110 @@
    "en": []
   },
   {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "أثر طريقة المخزون",
+     "lines": [
+      [
+       "ارتفاع أسعار المدخلات خلال السنة",
+       "نعم"
+      ],
+      [
+       "الوارد أولًا صادر أولًا",
+       "تكلفة مبيعات أقل ← ربح أعلى ومخزون أعلى"
+      ],
+      [
+       "المتوسط المرجح",
+       "تكلفة مبيعات أعلى ← ربح أقل ومخزون أقل"
+      ],
+      [
+       "الأثر التحليلي",
+       "فرق في الهامش ليس فرقًا في الكفاءة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "القراءة",
+     "lines": [
+      [
+       "التغير",
+       "تقدير عمر إنتاجي أطول"
+      ],
+      [
+       "الأثر",
+       "إهلاك سنوي أقل ← ربح أعلى"
+      ],
+      [
+       "التدفق النقدي",
+       "لم يتغير"
+      ],
+      [
+       "الاستنتاج",
+       "تحسن الربح محاسبي لا تشغيلي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Inventory method effect",
+     "lines": [
+      [
+       "Input prices rose during the year",
+       "Yes"
+      ],
+      [
+       "FIFO",
+       "Lower cost of sales, so higher profit and higher inventory"
+      ],
+      [
+       "Weighted average",
+       "Higher cost of sales, so lower profit and lower inventory"
+      ],
+      [
+       "Analytical effect",
+       "A margin difference that is not an efficiency difference"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Reading",
+     "lines": [
+      [
+       "Change",
+       "A longer useful-life estimate"
+      ],
+      [
+       "Effect",
+       "Lower annual depreciation, so higher profit"
+      ],
+      [
+       "Cash flow",
+       "Unchanged"
+      ],
+      [
+       "Conclusion",
+       "The profit improvement is accounting, not operational"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
    "h_ar": "ملخص وقواعد",
    "h_en": "Summary and rules",
    "ar": [

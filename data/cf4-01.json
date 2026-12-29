@@ -404,6 +404,154 @@
      "t": "Remember the clean model triad: coloured inputs, one formula across the row, a check at zero. Anyone who keeps it can hand the model to someone else without explaining it."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "من الجدول إلى النتيجة",
+     "lines": [
+      [
+       "إجمالي المبيعات = SUM",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الهامش الإجمالي ٤٠٪",
+       "٤٠٠٬٠٠٠"
+      ],
+      [
+       "التكاليف الثابتة",
+       "(٣٠٠٬٠٠٠)"
+      ],
+      [
+       "الربح التشغيلي",
+       "١٠٠٬٠٠٠"
+      ],
+      [
+       "هامش الربح = ١٠٠ ÷ ١٬٠٠٠",
+       "١٠٪"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "التحقق من الاتساق",
+     "lines": [
+      [
+       "مجموع الصفوف",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الإجمالي المستخدم في قائمة الدخل",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "فرق التحقق",
+       "صفر"
+      ],
+      [
+       "إن ظهر فرق",
+       "خطأ في الربط لا في الحساب"
+      ],
+      [
+       "القاعدة",
+       "خانة تحقق واحدة تكشف عشرين خطأ"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "From the table to the result",
+     "lines": [
+      [
+       "Total sales = SUM",
+       "1,000,000"
+      ],
+      [
+       "Gross margin at 40%",
+       "400,000"
+      ],
+      [
+       "Fixed costs",
+       "(300,000)"
+      ],
+      [
+       "Operating profit",
+       "100,000"
+      ],
+      [
+       "Profit margin = 100 / 1,000",
+       "10%"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The consistency check",
+     "lines": [
+      [
+       "Sum of the rows",
+       "1,000,000"
+      ],
+      [
+       "The total used in the income statement",
+       "1,000,000"
+      ],
+      [
+       "The check difference",
+       "Zero"
+      ],
+      [
+       "If a difference appears",
+       "A linking error, not a calculation error"
+      ],
+      [
+       "The rule",
+       "One check cell catches twenty errors"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: إكسيل للمحلل ليس برنامج حساب، بل أداة بناء نموذج يفهمه غيرك بعد سنة.",
+      "القواعد: النموذج الجيد يُقرأ من أعلى لأسفل ومن اليسار لليمين: نفس ترتيب القوائم المالية في كل ورقة، وسطر واحد لكل…",
+      "أخطاء شائعة: واحفظ ثلاثية النموذج النظيف: إدخال ملوّن، صيغة موحدة على السطر، تحقق بصفر.",
+      "قاعدة: كل خلية إدخال تُلوَّن بلون مختلف عن الصيغة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Excel for an analyst is not a calculator but a tool for building a model someone else can understand a year later.",
+      "The rules: A good model reads top to bottom and left to right: the same order as the statements on every sheet, one row…",
+      "Common mistakes: Remember the clean model triad: coloured inputs, one formula across the row, a check at zero.",
+      "The rule: every input cell is coloured differently from a formula.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

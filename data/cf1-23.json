@@ -614,6 +614,36 @@
      "t": "Six formulas cover Level I: compounding, discounting, annuity, perpetuity, effective rate, net present value."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: القيمة الزمنية للنقود هي الفكرة التي يقوم عليها كل تقييم: مبلغ اليوم أكبر من نفس المبلغ غدًا، لأن اليوم يمكن استثماره.",
+      "التراكم والخصم: التراكم هو الانتقال من اليوم إلى المستقبل، والخصم هو العودة من المستقبل إلى اليوم.",
+      "الأقساط والدفعات المتساوية: القسط سلسلة دفعات متساوية على فترات منتظمة.",
+      "التدفقات غير المتساوية ومعدل العائد الداخلي: حين تختلف الدفعات، لا يصلح معامل القسط: تُخصم كل دفعة بمعاملها ثم تُجمع.",
+      "التطبيق المهني: في العمل تُستخدم القيمة الزمنية في ثلاثة مواضع: تسعير الأدوات (سندات وأسهم)، تقييم المشاريع، وحساب الالتزامات…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The time value of money is the idea every valuation rests on: an amount today is worth more than the same amount tomorrow,…",
+      "Compounding and discounting: Compounding moves from today to the future; discounting returns from the future to today.",
+      "Annuities and level payments: An annuity is a series of equal payments at regular intervals.",
+      "Uneven cash flows and IRR: When payments differ, the annuity factor does not apply: each payment is discounted with its own factor and…",
+      "In practice: In practice the time value appears in three places: pricing instruments (bonds and shares), appraising…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

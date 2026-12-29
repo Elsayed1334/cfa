@@ -172,6 +172,64 @@
      "t": "A rule written before the decision is the best defence."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "التحيز ليس نقص معرفة: من يعرفه يقع فيه أيضًا.",
+      "كره الخسارة يفسر بيع الرابح والاحتفاظ بالخاسر.",
+      "القاعدة المكتوبة قبل القرار أفضل وسيلة ضد التحيز."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Knowing a bias does not remove it.",
+      "Loss aversion explains selling winners and keeping losers.",
+      "A rule written before the decision is the best defence."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المستثمر ليس آلة حساب.",
+      "التعامل معها: العلاج العملي: قواعد مكتوبة مسبقًا، ومراجعة دورية، وتحويل القرار إلى عملية تُفحص لا إلى حدس يُدافع عنه.",
+      "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Behavioural biases are systematic errors of judgement and choice; cognitive biases concern interpretation, emotional biases…",
+      "Handling them: Practical remedies: written rules in advance, periodic review, and a decision process that can be checked…",
+      "These are the chapter's rules as stated in its body, gathered in one place for a quick review.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

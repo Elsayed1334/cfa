@@ -308,6 +308,108 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "السعر = Σ كوبون ÷ (١+ر)^ن + الأصل ÷ (١+ر)^ن",
+       "تقييم"
+      ],
+      [
+       "العائد الحالي = الكوبون السنوي ÷ السعر",
+       "مقياس بسيط"
+      ],
+      [
+       "YTM = معدل الخصم الذي يساوي السعر بالتدفقات",
+       "تعريف"
+      ],
+      [
+       "سعر ١٠٠٠ وكوبون ٦٠ ⇒ عائد حالي ٦٪",
+       "مثال"
+      ],
+      [
+       "سعر ٩٠٠ وكوبون ٦٠ ⇒ عائد حالي ٦٫٦٧٪",
+       "مثال"
+      ],
+      [
+       "سعر فوق الأصل ⇒ YTM أقل من الكوبون",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Price = sum of coupon/(1+r)^n + principal/(1+r)^n",
+       "Valuation"
+      ],
+      [
+       "Current yield = annual coupon / price",
+       "Simple measure"
+      ],
+      [
+       "YTM is the discount rate equating price to cash flows",
+       "Definition"
+      ],
+      [
+       "Price 1000 with a 60 coupon gives 6%",
+       "Example"
+      ],
+      [
+       "Price 900 with a 60 coupon gives 6.67%",
+       "Example"
+      ],
+      [
+       "A premium price means YTM below the coupon",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: قيمة السند = القيمة الحالية لكل الكوبونات + القيمة الحالية لأصل المبلغ، مخصومة بمعدل يعكس مخاطرته.",
+      "السعر والاستحقاق والحساسية: السند المبيع بأعلى من قيمته الاسمية (علاوة) عائده حتى الاستحقاق أقل من كوبونه، والمبيع بأقل (خصم) عائده أعلى…",
+      "لا يوجد سند «آمن» من تغير السعر: حتى السند الحكومي يتغير سعره مع الفائدة.",
+      "المدة (duration) هي المقياس الأدق للحساسية، لا الاستحقاق وحده.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Bond value is the present value of coupons plus principal, discounted at a risk-reflecting rate.",
+      "Price, maturity and sensitivity: A premium bond yields below its coupon and a discount bond above it; sensitivity rises with maturity and…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

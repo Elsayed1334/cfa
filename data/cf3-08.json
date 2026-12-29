@@ -412,6 +412,154 @@
      "t": "Remember that an integrated case is judged on order and consistency: do the numbers serve the objectives, does the recommendation serve the diagnosis, and does the monitoring serve the recommendation? A break anywhere in the chain loses marks."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "تشخيص الطلب",
+     "lines": [
+      [
+       "الإنفاق السنوي المطلوب",
+       "٢٠٠٬٠٠٠"
+      ],
+      [
+       "نسبته إلى الثروة = ٢٠٠ ÷ ٤٬٠٠٠",
+       "٥٪"
+      ],
+      [
+       "التضخم المفترض",
+       "٢٫٥٪"
+      ],
+      [
+       "العائد المطلوب الحقيقي",
+       "٧٫٥٪ قبل التكاليف"
+      ],
+      [
+       "طلب العميل ١٢٪",
+       "أعلى من الحاجة ومعه خطر أعلى"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "التوصية",
+     "lines": [
+      [
+       "احتياطي سيولة ٣ سنوات = ٢٠٠٬٠٠٠ × ٣",
+       "٦٠٠٬٠٠٠ نقد وأجل قصير"
+      ],
+      [
+       "المتبقي ٣٬٤٠٠٬٠٠٠",
+       "محفظة نمو متوازن"
+      ],
+      [
+       "العائد المستهدف",
+       "٧٫٥٪ إلى ٨٪"
+      ],
+      [
+       "شرط الإبطال",
+       "إن تجاوز الإنفاق ٦٪ من الثروة يُعاد التخطيط"
+      ],
+      [
+       "المتابعة",
+       "مراجعة سنوية وحدود إعادة توازن"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Diagnosing the request",
+     "lines": [
+      [
+       "Required annual spending",
+       "200,000"
+      ],
+      [
+       "As a share of wealth = 200 / 4,000",
+       "5%"
+      ],
+      [
+       "Assumed inflation",
+       "2.5%"
+      ],
+      [
+       "Required real return",
+       "7.5% before costs"
+      ],
+      [
+       "The client's 12% request",
+       "Above the need, with more risk"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The recommendation",
+     "lines": [
+      [
+       "A liquidity reserve of three years = 200,000 x 3",
+       "600,000 in cash and short maturities"
+      ],
+      [
+       "The remaining 3,400,000",
+       "A balanced growth portfolio"
+      ],
+      [
+       "Target return",
+       "7.5% to 8%"
+      ],
+      [
+       "The invalidation condition",
+       "If spending exceeds 6% of wealth, the plan is redone"
+      ],
+      [
+       "Monitoring",
+       "An annual review and rebalancing bands"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الحالة المتكاملة تختبر ما لا تختبره الأسئلة المنفصلة: هل تستطيع أن تنتقل من حقائق العميل إلى توصية مكتوبة يمكن الدفاع عنها؟",
+      "الأدوات: في الحالة المتكاملة تُطلب منك أرقام قليلة وترتيب واضح.",
+      "أخطاء شائعة: واحفظ أن الحالة المتكاملة تُقاس بالترتيب والاتساق: هل الأرقام تخدم الأهداف؟",
+      "قاعدة: التوصية التي لا تذكر ما قد يجعلها خاطئة ليست توصية مهنية.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: An integrated case tests what separate questions cannot: can you move from the client's facts to a written recommendation you can…",
+      "The tools: An integrated case asks for few numbers and a clear order.",
+      "Common mistakes: Remember that an integrated case is judged on order and consistency: do the numbers serve the objectives,…",
+      "The rule: a recommendation that does not state what would make it wrong is not a professional recommendation.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

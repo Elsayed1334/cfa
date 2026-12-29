@@ -366,6 +366,66 @@
    "en": []
   },
   {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "التحليل",
+     "lines": [
+      [
+       "ارتفاع التكلفة",
+       "٢٠٪ على المدخلات"
+      ],
+      [
+       "مرونة الطلب",
+       "منخفضة قصير الأجل"
+      ],
+      [
+       "هيكل السوق",
+       "احتكار قلة بثلاث شركات"
+      ],
+      [
+       "الاستنتاج",
+       "قدرة على تمرير معظم التكلفة مع مراقبة رد فعل المنافسين"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Analysis",
+     "lines": [
+      [
+       "Cost increase",
+       "20% on inputs"
+      ],
+      [
+       "Demand elasticity",
+       "Low in the short run"
+      ],
+      [
+       "Market structure",
+       "Oligopoly of three firms"
+      ],
+      [
+       "Conclusion",
+       "Ability to pass on most of the cost while watching competitors' response"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
    "h_ar": "ملخص وقواعد",
    "h_en": "Summary and rules",
    "ar": [

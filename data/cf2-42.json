@@ -852,6 +852,252 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "تسلسل سليم",
+     "lines": [
+      [
+       "١. فرضية مكتوبة قبل التجربة",
+       "سبب اقتصادي أو سلوكي"
+      ],
+      [
+       "٢. بيانات نظيفة بلا تسرب زمني",
+       "تواريخ الإفصاح لا تواريخ الفترة"
+      ],
+      [
+       "٣. قواعد تنفيذ واضحة",
+       "سعر التنفيذ والتأخير والسيولة"
+      ],
+      [
+       "٤. تكاليف واقعية",
+       "عمولة وفرق سعر وأثر سوق"
+      ],
+      [
+       "٥. تقسيم العينة",
+       "داخل وخارج العينة وفترات فرعية"
+      ],
+      [
+       "٦. اختبارات قوة",
+       "تغيير الافتراضات قليلًا"
+      ],
+      [
+       "٧. توثيق كل التجارب",
+       "لا سيما الفاشلة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال على الحساب",
+     "lines": [
+      [
+       "عائد شهري متوسط ٠٫٨٪ وانحراف ٣٫٥٪",
+       "—"
+      ],
+      [
+       "شارب سنوي = (٠٫٨ ÷ ٣٫٥) × √١٢",
+       "٠٫٧٩٢"
+      ],
+      [
+       "بعد تكاليف ٠٫١٪ شهريًا: (٠٫٧ ÷ ٣٫٥) × √١٢",
+       "٠٫٦٩٣"
+      ],
+      [
+       "الفرق من التكاليف وحدها",
+       "٠٫١٠ نقطة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أثر عدد المحاولات",
+     "lines": [
+      [
+       "محاولة واحدة بشارب ٠٫٨",
+       "نتيجة قابلة للتفسير"
+      ],
+      [
+       "مئة محاولة وأفضلها ٠٫٨",
+       "متوقع بالحظ لا بالاكتشاف"
+      ],
+      [
+       "كلما زاد العدد ارتفع الحد المطلوب للدلالة",
+       "—"
+      ],
+      [
+       "الإفصاح عن العدد شرط لا نهاية",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قبل التكاليف",
+     "lines": [
+      [
+       "العائد السنوي التقريبي = ٠٫٨ × ١٢",
+       "٩٫٦٪"
+      ],
+      [
+       "شارب = (٠٫٨ ÷ ٣٫٥) × √١٢",
+       "٠٫٧٩٢"
+      ],
+      [
+       "أقصى تراجع",
+       "١٨٪"
+      ],
+      [
+       "نسبة التراجع إلى العائد",
+       "١٫٨٨"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "A sound sequence",
+     "lines": [
+      [
+       "1. A written hypothesis before the run",
+       "an economic or behavioural reason"
+      ],
+      [
+       "2. Clean data with no time leak",
+       "disclosure dates, not period dates"
+      ],
+      [
+       "3. Explicit execution rules",
+       "price, delay and liquidity"
+      ],
+      [
+       "4. Realistic costs",
+       "commission, spread and market impact"
+      ],
+      [
+       "5. Sample splitting",
+       "in-sample, out-of-sample and sub-periods"
+      ],
+      [
+       "6. Robustness tests",
+       "small changes in assumptions"
+      ],
+      [
+       "7. A record of every trial",
+       "including the failures"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "A worked calculation",
+     "lines": [
+      [
+       "A mean monthly return of 0.8% and 3.5% volatility",
+       "-"
+      ],
+      [
+       "Annual Sharpe = (0.8 / 3.5) x the root of 12",
+       "0.792"
+      ],
+      [
+       "After 0.1% monthly costs, (0.7 / 3.5) x the root of 12",
+       "0.693"
+      ],
+      [
+       "The gap from costs alone",
+       "0.10"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The effect of the number of trials",
+     "lines": [
+      [
+       "One attempt with a Sharpe of 0.8",
+       "a result open to interpretation"
+      ],
+      [
+       "A hundred attempts with a best of 0.8",
+       "expected from luck, not discovery"
+      ],
+      [
+       "As the count rises the threshold for significance rises",
+       "-"
+      ],
+      [
+       "Disclosing the count is a condition, not an epilogue",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Before costs",
+     "lines": [
+      [
+       "Approximate annual return, 0.8 x 12",
+       "9.6%"
+      ],
+      [
+       "Sharpe, (0.8 / 3.5) x the root of 12",
+       "0.792"
+      ],
+      [
+       "Maximum drawdown",
+       "18%"
+      ],
+      [
+       "The drawdown to return ratio",
+       "1.88"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الاختبار الخلفي هو تشغيل استراتيجية على بيانات تاريخية لمعرفة كيف كانت ستؤدي.",
+      "الخطوات: والتوثيق الكامل لكل التجارب ليس بيروقراطية: من جرّب عشرين نسخة ووثّق واحدة ناجحة لا يستطيع أن يعرف إن كانت…",
+      "المقاييس والرسوم: والرسوم لا تقل أهمية: منحنى تراكمي يقفز في شهر واحد ثم يثبت يعني أن النتيجة من حدث لا من استراتيجية، ومنحنى…",
+      "مشكلات الاختبار: والتنقيب في البيانات هو الأخطر لأنه لا يظهر في النتيجة: من جرّب ألف استراتيجية سيجد بعضها بشارب مرتفع بالحظ،…",
+      "المحاكاة والسيناريو: والسيناريو التاريخي مفيد لأنه لا يفترض توزيعًا: يعيد تشغيل يوم أو شهر بعينه على المحفظة الحالية.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A backtest runs a strategy on historical data to see how it would have performed.",
+      "The steps: A full record of every trial is not bureaucracy: someone who tried twenty versions and documented one success…",
+      "Metrics and visuals: The visuals matter as much: a cumulative curve that jumps in one month and then flattens means the result…",
+      "What goes wrong: Data snooping is the most dangerous because it leaves no trace in the result: someone who tried a thousand…",
+      "Simulation and scenarios: A historical scenario is useful because it assumes no distribution: it replays one day or month on the…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

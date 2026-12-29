@@ -268,6 +268,99 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "السبريد",
+     "lines": [
+      [
+       "سبريد العائد = عائد السند − عائد مرجعي (حكومي)",
+       "تعريف"
+      ],
+      [
+       "عائد ٨٪ ومرجع ٥٪ ⇒ سبريد ٣٪ = ٣٠٠ نقطة أساس",
+       "مثال"
+      ],
+      [
+       "سبريد أوسع ⇒ مخاطرة ائتمانية أو سيولة أعلى",
+       "تفسير"
+      ],
+      [
+       "سبريد المدة الصفرية يُقاس على منحنى الخزانة",
+       "تطبيق"
+      ],
+      [
+       "اتساع السبريد في الأزمات يسبق تعثرًا",
+       "إشارة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Spreads",
+     "lines": [
+      [
+       "Spread = bond yield - benchmark yield",
+       "Definition"
+      ],
+      [
+       "A yield of 8% against a 5% benchmark is a 300 basis point spread",
+       "Example"
+      ],
+      [
+       "A wider spread means more credit or liquidity risk",
+       "Interpretation"
+      ],
+      [
+       "Zero-volatility spread is measured off the Treasury curve",
+       "Application"
+      ],
+      [
+       "Spreads widen before defaults in stress",
+       "Signal"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: منحنى العائد يرسم العائد على الاستحقاقات المختلفة لنفس المُصدر.",
+      "المنحنى يعبّر عن توقعات الفائدة والتضخم، لا عن نوايا البنك المركزي وحده.",
+      "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The yield curve plots yield against maturity for one issuer; its shape is upward, inverted or flat.",
+      "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

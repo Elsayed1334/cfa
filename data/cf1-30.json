@@ -422,6 +422,70 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "ثلاثية: متقدم ينبئ، متزامن يصف، متأخر يؤكد.",
+      "المرحلة تُقرأ من مجموعة مؤشرات لا من مؤشر واحد.",
+      "البطالة مؤشر متأخر لا متزامن: هذا سؤال متكرر في المستوى الأول.",
+      "لا تبنِ القرار على مرحلة واحدة: التنويع يحمي من خطأ التوقيت.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Leading, coincident, lagging.",
+      "Read the phase from a set of indicators.",
+      "Unemployment is lagging, not coincident.",
+      "Do not rely on one phase call.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الدورة الاقتصادية تذبذب في النشاط الكلي حول اتجاه نمو طويل الأجل: توسع، ثم قمة، ثم انكماش، ثم قاع، ثم توسع.",
+      "مراحل الدورة وخصائصها: في التوسع يزيد الإنتاج والتوظيف والأرباح والأسعار.",
+      "المؤشرات: المؤشرات المتقدمة تتغير قبل النشاط (طلبات إعانة البطالة، تصاريح البناء، الطلبات الجديدة، منحنى الفائدة، ثقة…",
+      "أثر الدورة على الاستثمار: قطاعات تتفوق في مراحل معينة: الاستهلاك الأساسي في الانكماش، والدورات الحساسة للاقتصاد في التعافي، والسلع في…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The business cycle is fluctuation of aggregate activity around a long-run growth trend: expansion, peak, contraction, trough.",
+      "Phases and features: Expansion lifts output, employment, profits and prices; the peak brings inflation and tightening; contraction…",
+      "Indicators: Leading indicators move before activity, coincident with it, and lagging after it.",
+      "Investing across the cycle: Some sectors lead in certain phases: staples in contraction, cyclicals in recovery, commodities in inflation;…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

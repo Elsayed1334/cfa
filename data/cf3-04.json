@@ -408,6 +408,154 @@
      "t": "Learn the sequence: measure, set a limit, respond, then monitor. A response without measurement is a decision without a basis, and a measurement without a limit is information with no effect."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قيمة معرضة للخطر",
+     "lines": [
+      [
+       "قيمة المحفظة",
+       "١٠٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "التقلب اليومي",
+       "١٫٢٪"
+      ],
+      [
+       "المعامل عند ٩٥٪",
+       "١٫٦٥"
+      ],
+      [
+       "القيمة المعرضة = ١٠٠ × ١٫٢٪ × ١٫٦٥",
+       "١٬٩٨٠٬٠٠٠"
+      ],
+      [
+       "المعنى",
+       "خسارة يومية محتملة تُتجاوز في ٥٪ من الأيام"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "عدد العقود",
+     "lines": [
+      [
+       "الفرق في بيتا = ١٫٢ − ٠٫٨",
+       "٠٫٤"
+      ],
+      [
+       "قيمة المحفظة × الفرق = ١٠٠٬٠٠٠٬٠٠٠ × ٠٫٤",
+       "٤٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "قيمة العقد",
+       "٢٥٠٬٠٠٠"
+      ],
+      [
+       "عدد العقود = ٤٠٬٠٠٠٬٠٠٠ ÷ ٢٥٠٬٠٠٠",
+       "١٦٠ عقدًا تُباع"
+      ],
+      [
+       "الأثر",
+       "خفض الحساسية إلى ٠٫٨"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Value at risk",
+     "lines": [
+      [
+       "Portfolio value",
+       "100,000,000"
+      ],
+      [
+       "Daily volatility",
+       "1.2%"
+      ],
+      [
+       "The factor at 95%",
+       "1.65"
+      ],
+      [
+       "VaR = 100 x 1.2% x 1.65",
+       "1,980,000"
+      ],
+      [
+       "Meaning",
+       "A daily loss likely to be exceeded on 5% of days"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The number of contracts",
+     "lines": [
+      [
+       "Change in beta = 1.2 - 0.8",
+       "0.4"
+      ],
+      [
+       "Portfolio value x the change = 100,000,000 x 0.4",
+       "40,000,000"
+      ],
+      [
+       "Contract value",
+       "250,000"
+      ],
+      [
+       "Contracts = 40,000,000 / 250,000",
+       "160 contracts sold"
+      ],
+      [
+       "The effect",
+       "Sensitivity reduced to 0.8"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: إدارة المخاطر في المحفظة ليست تجنب الخسارة، بل معرفة الخسارة المحتملة قبل حدوثها، وتحديد ما يُقبل منها وما يُغطى وما يُترك.",
+      "الأدوات: قيمة معرضة للخطر تجيب على سؤال واحد: بأي خسارة قد أُفاجأ في يوم عادي عند مستوى ثقة محدد؟",
+      "أخطاء شائعة: واحفظ التسلسل: قِس، حدّد، استجب، ثم راقب.",
+      "قاعدة: التغطية الكاملة تلغي الخطر الخاص بالسعر وتترك خطرًا آخر: أساسي أو سيولة أو طرف مقابل.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Risk management in a portfolio is not the avoidance of loss but knowing the likely loss before it happens, and deciding what is…",
+      "The tools: Value at risk answers one question: what loss might surprise me on an ordinary day at a given confidence…",
+      "Common mistakes: Learn the sequence: measure, set a limit, respond, then monitor.",
+      "The rule: a full hedge removes price risk and leaves another risk: basis, liquidity or counterparty.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

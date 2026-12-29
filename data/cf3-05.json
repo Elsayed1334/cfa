@@ -406,6 +406,154 @@
      "t": "Remember the double question: is the gap from the weight or from the security? And then: was the return worth the risk taken? Both answers together are performance measurement."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "ثلاث نسب",
+     "lines": [
+      [
+       "شارب = (٩ − ٢) ÷ ١٢",
+       "٠٫٥٨٣"
+      ],
+      [
+       "إنفورميشن = (٩ − ٧) ÷ ٤",
+       "٠٫٥٠"
+      ],
+      [
+       "تريبور = ٩ ÷ ١٫١",
+       "٨٫١٨"
+      ],
+      [
+       "القيمة المضافة",
+       "٢٪ فوق المعيار"
+      ],
+      [
+       "القراءة",
+       "٠٫٥٠ يعني نصف وحدة عائد لكل وحدة خطر نسبي"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "تفكيك الفرق",
+     "lines": [
+      [
+       "أثر التخصيص = (٠٫٧ − ٠٫٦) × (٨ − ٧)",
+       "+٠٫١٪"
+      ],
+      [
+       "أثر الاختيار = ٠٫٧ × (١٠ − ٨)",
+       "+١٫٤٪"
+      ],
+      [
+       "مجموع الأثر على الأسهم",
+       "+١٫٥٪"
+      ],
+      [
+       "المتبقي من الفرق الكلي ٢٪",
+       "من فئات أخرى وتفاعل"
+      ],
+      [
+       "الخلاصة",
+       "الأغلب من الاختيار لا التخصيص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Three ratios",
+     "lines": [
+      [
+       "Sharpe = (9 - 2) / 12",
+       "0.583"
+      ],
+      [
+       "Information = (9 - 7) / 4",
+       "0.50"
+      ],
+      [
+       "Treynor = 9 / 1.1",
+       "8.18"
+      ],
+      [
+       "Value added",
+       "2% above the benchmark"
+      ],
+      [
+       "The reading",
+       "0.50 means half a unit of return per unit of relative risk"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Decomposing the gap",
+     "lines": [
+      [
+       "Allocation effect = (0.7 - 0.6) x (8 - 7)",
+       "+0.1%"
+      ],
+      [
+       "Selection effect = 0.7 x (10 - 8)",
+       "+1.4%"
+      ],
+      [
+       "Total effect on equity",
+       "+1.5%"
+      ],
+      [
+       "The remainder of the 2% total",
+       "Other classes and interaction"
+      ],
+      [
+       "The conclusion",
+       "Most of it comes from selection, not allocation"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: قياس الأداء يجيب على سؤالين مختلفين: ماذا حقق المدير فعلًا (عائد موزون بالزمن)، وماذا حقق العميل على أمواله (عائد موزون بالمال).",
+      "الأدوات: الانتساب يفصل الفرق عن المعيار إلى قرار تخصيص (وزن فئة مختلف) وقرار اختيار (أوراق مختلفة داخل الفئة).",
+      "أخطاء شائعة: واحفظ السؤال المزدوج: هل الفرق من الوزن أم من الورقة؟",
+      "قاعدة: العائد الموزون بالزمن هو المقياس الصحيح لمقارنة مديرين، لأن التدفقات قرار العميل لا قرار المدير.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Performance measurement answers two different questions: what did the manager actually produce (time-weighted return), and what…",
+      "The tools: Attribution separates the gap to the benchmark into an allocation decision (a different weight per class) and…",
+      "Common mistakes: Remember the double question: is the gap from the weight or from the security? And then: was the return worth…",
+      "The rule: the time-weighted return is the right measure for comparing managers, because the flows are the client's…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

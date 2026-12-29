@@ -332,6 +332,186 @@
    ]
   },
   {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الخطوات",
+     "lines": [
+      [
+       "١) اختر التوزيع ومعلماته (متوسط، انحراف)",
+       "تحديد"
+      ],
+      [
+       "٢) اسحب عددًا كبيرًا من السيناريوهات",
+       "سحب"
+      ],
+      [
+       "٣) احسب قيمة المحفظة أو الأداة في كل سيناريو",
+       "حساب"
+      ],
+      [
+       "٤) رتّب النتائج واقرأ المئينات",
+       "تلخيص"
+      ],
+      [
+       "قيمة المعرض للخطر عند ٥٪ = المئين الخامس للخسائر",
+       "تطبيق"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "ما يجب أن يُحفظ",
+     "lines": [
+      [
+       "المحاكاة = توزيع مفترض + سحب عشوائي + تقييم + تلخيص",
+       "المنهج"
+      ],
+      [
+       "طبيعي للعائد، لوغاريتمي للثمن",
+       "توزيعات"
+      ],
+      [
+       "قيمة المعرض للخطر = مئين من توزيع الخسائر",
+       "تطبيق"
+      ],
+      [
+       "المحاكاة التاريخية تحفظ شكل التوزيع الفعلي",
+       "مقارنة"
+      ],
+      [
+       "السيناريو يختبر حدثًا محددًا",
+       "مقارنة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "اكتب الافتراضات قبل النتيجة",
+       "قاعدة"
+      ],
+      [
+       "لا تستخدم الطبيعي للأسعار",
+       "قاعدة"
+      ],
+      [
+       "المئين ليس حدًّا أقصى",
+       "قاعدة"
+      ],
+      [
+       "ارتباط ثابت = تنويع مبالغ فيه",
+       "قاعدة"
+      ],
+      [
+       "زد السيناريوهات عند تقدير الذيول",
+       "قاعدة"
+      ],
+      [
+       "المحاكاة لا تعوّض بيانات سيئة",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The steps",
+     "lines": [
+      [
+       "1) Choose the distribution and its parameters",
+       "Define"
+      ],
+      [
+       "2) Draw a large number of scenarios",
+       "Draw"
+      ],
+      [
+       "3) Value the portfolio or instrument in each",
+       "Compute"
+      ],
+      [
+       "4) Sort the results and read the percentiles",
+       "Summarise"
+      ],
+      [
+       "Value at risk at 5% is the fifth percentile of the losses",
+       "Application"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "What must be known",
+     "lines": [
+      [
+       "Simulation = assumed distribution + random draws + valuation + summary",
+       "Method"
+      ],
+      [
+       "Normal for returns, lognormal for prices",
+       "Distributions"
+      ],
+      [
+       "Value at risk is a percentile of the loss distribution",
+       "Application"
+      ],
+      [
+       "Historical simulation keeps the real shape",
+       "Comparison"
+      ],
+      [
+       "A scenario tests one named event",
+       "Comparison"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Write the assumptions before the result",
+       "Rule"
+      ],
+      [
+       "Never use the normal for prices",
+       "Rule"
+      ],
+      [
+       "A percentile is not a maximum",
+       "Rule"
+      ],
+      [
+       "Constant correlation means overstated diversification",
+       "Rule"
+      ],
+      [
+       "More scenarios when estimating tails",
+       "Rule"
+      ],
+      [
+       "Simulation does not fix bad data",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
    "h_ar": "ملخص وقواعد",
    "h_en": "Summary and rules",
    "ar": [

@@ -1018,6 +1018,244 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "مثال على التسوية",
+     "lines": [
+      [
+       "صافي الربح المعلن",
+       "٩٠٠"
+      ],
+      [
+       "تعويض المالك ٣٠٠ وأجر السوق ١٨٠ ← خصم ١٢٠",
+       "٧٨٠"
+      ],
+      [
+       "إضافة تقاضٍ غير متكرر ٦٠",
+       "٨٤٠"
+      ],
+      [
+       "إضافة مصاريف شخصية ٢٥",
+       "٨٦٥"
+      ],
+      [
+       "استبعاد إيجار غير تشغيلي ٤٠",
+       "٨٢٥"
+      ],
+      [
+       "الأرباح المسوّاة",
+       "٨٢٥"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "بناء معدل الخصم",
+     "lines": [
+      [
+       "عائد خالٍ من المخاطر",
+       "٤٪"
+      ],
+      [
+       "علاوة مخاطر السوق",
+       "٥٪"
+      ],
+      [
+       "علاوة حجم",
+       "٣٪"
+      ],
+      [
+       "علاوة خاصة بالشركة (اعتماد على عميل كبير)",
+       "٢٪"
+      ],
+      [
+       "معدل الخصم",
+       "١٤٪"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أسلوب الدخل",
+     "lines": [
+      [
+       "الرسملة: ٨٢٥ × ١٫٠٣ ÷ (٠٫١٤ − ٠٫٠٣)",
+       "٧٬٧٢٥"
+      ],
+      [
+       "القيمة للسهم على ١٬٠٠٠ سهم",
+       "٧٫٧٢٥"
+      ],
+      [
+       "الأساس: قيمة سيطرة، لأن الأرباح سُوّيت بافتراض السيطرة",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أسلوب السوق",
+     "lines": [
+      [
+       "١٠ × ٨٢٥",
+       "٨٬٢٥٠"
+      ],
+      [
+       "الأساس: حصة أقلية قابلة للتداول",
+       "—"
+      ],
+      [
+       "+ علاوة سيطرة ٢٥٪ ← ٨٬٢٥٠ × ١٫٢٥",
+       "١٠٬٣١٢٫٥"
+      ],
+      [
+       "لمقارنته بأسلوب الدخل يجب أن يكون على أساس السيطرة نفسه",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "A normalization",
+     "lines": [
+      [
+       "Reported net income",
+       "900"
+      ],
+      [
+       "Owner pay 300 against a market rate of 180, so remove 120",
+       "780"
+      ],
+      [
+       "Add back non-recurring litigation of 60",
+       "840"
+      ],
+      [
+       "Add back personal expenses of 25",
+       "865"
+      ],
+      [
+       "Remove non-operating rent of 40",
+       "825"
+      ],
+      [
+       "Normalized earnings",
+       "825"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Building the rate",
+     "lines": [
+      [
+       "Risk-free rate",
+       "4%"
+      ],
+      [
+       "Equity risk premium",
+       "5%"
+      ],
+      [
+       "Size premium",
+       "3%"
+      ],
+      [
+       "Company-specific premium, one large customer",
+       "2%"
+      ],
+      [
+       "Discount rate",
+       "14%"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Income approach",
+     "lines": [
+      [
+       "Capitalization: 825 x 1.03 / (0.14 - 0.03)",
+       "7,725"
+      ],
+      [
+       "Value per share across 1,000 shares",
+       "7.725"
+      ],
+      [
+       "Basis: a controlling value, since earnings were normalized on a control premise",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Market approach",
+     "lines": [
+      [
+       "10 x 825",
+       "8,250"
+      ],
+      [
+       "Basis: a marketable minority interest",
+       "-"
+      ],
+      [
+       "Add a 25% control premium, so 8,250 x 1.25",
+       "10,312.5"
+      ],
+      [
+       "Comparing it with the income result requires the same control basis",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: تقييم الشركة الخاصة يبدأ من فرق واحد كبير: لا يوجد سعر سوق.",
+      "تسوية الأرباح: أهم خطوة في التقييم ليست المعادلة بل الرقم الذي تدخله فيها.",
+      "معدل الخصم: معدل الخصم في الشركة الخاصة يحمل مخاطر لا يراها نموذج السوق: تركّز الثروة عند المالك، واعتماد على شخص واحد،…",
+      "الخصومات والعلاوات: خصم السيولة (DLOM) يعوّض صعوبة بيع الحصة، وخصم الرقابة (DLOC) يعوّض غياب القدرة على توجيه الشركة.",
+      "الطرق الثلاث: والطريقة بالأصول تعطي أرضية لا سقفًا في الشركات التشغيلية، لأنها تتجاهل القدرة على توليد أرباح من الأصول نفسها.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Private company valuation starts from one large difference: there is no market price.",
+      "Normalized earnings: The most important step in the valuation is not the formula but the number fed into it.",
+      "The discount rate: The discount rate for a private company carries risks the market model does not see: concentrated owner…",
+      "Discounts and premiums: The discount for lack of marketability (DLOM) pays for the difficulty of selling the stake, and the discount…",
+      "The three approaches: The asset approach gives a floor, not a ceiling, for an operating company, because it ignores the ability to…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

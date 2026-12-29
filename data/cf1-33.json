@@ -458,6 +458,70 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الترتيب: هدف ← بيانات ← معالجة ← استنتاج. ومصدر واحد لا يكفي.",
+      "الإيضاحات جزء من القوائم لا ملحق اختياري: أكثر المعلومات الحاسمة فيها.",
+      "الفرق بين التحليل والوصف: الوصف يقول «النسبة ٢»، والتحليل يقول «لماذا وماذا يعني».",
+      "رأي معدل ليس تفصيلًا: هو إشارة إلى مشكلة تحتاج قراءة الإيضاحات.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Objective, data, processing, conclusion.",
+      "The notes are part of the statements.",
+      "Analysis explains; description reports.",
+      "A modified opinion points to a problem.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: تحليل القوائم المالية عملية منظمة تبدأ من الهدف: من المحلل؟",
+      "المصادر ومحتواها: القوائم الأساسية: الميزانية، وقائمة الدخل، وقائمة التدفقات النقدية، وقائمة التغير في حقوق الملكية، والإيضاحات…",
+      "خطوات التحليل: الخطوات: تحديد الهدف والسياق، جمع البيانات والتحقق منها، معالجة (نسب واتجاهات ومقارنات)، تحليل، استنتاج…",
+      "المعايير والمراجع: تختلف القوائم بحسب المعايير المطبقة (محلية أو دولية)، وبحسب مهنة المراجع ورأيه.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Financial statement analysis is a structured process: objectives, data, processing, conclusion.",
+      "Sources and content: Core statements are the balance sheet, income statement, cash flow statement, statement of changes in equity…",
+      "Steps of analysis: Steps: set the objective and context, gather and verify data, process with ratios and trends, analyse,…",
+      "Standards and the auditor: Statements differ by the standards applied and by the auditor opinion; adjust comparability when standards or…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

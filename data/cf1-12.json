@@ -1,184 +1,981 @@
 {
-  "slug": "cf1-12",
-  "crumb_ar": "المستوى الأول · إدارة المحافظ",
-  "crumb_en": "Level I · Portfolio management",
-  "chips": [["الفكرة ببساطة", "The idea"], ["العائد والمخاطر", "Return and risk"], ["التنويع والارتباط", "Diversification and correlation"], ["CAPM والبيتا", "CAPM and beta"], ["حالة عملية", "Practice case"], ["نقاط للحفظ وأخطاء", "Memory and mistakes"], ["أسئلة", "Questions"], ["ملخص", "Summary"]],
-  "sections": [
-    {
-      "h_ar": "الفكرة ببساطة",
-      "h_en": "The idea",
-      "ar": [
-        {"type": "p", "t": "المحفظة ليست قائمة أصول، بل مجموعة مخاطر مجمعة. والقرار الأساسي فيها ليس أي سهم تشتري، بل كيف تتوزع بين أصول لا تتحرك معًا. التنويع هو الأداة الوحيدة التي تخفض المخاطرة دون التخلي عن العائد المتوقع."},
-        {"type": "p", "t": "المخاطرة تُقاس بتقلب العائد حول المتوقع، ويُعبّر عنها بالانحراف المعياري. ولأن المستثمر يكره التقلب في الاتجاهين، فإن العائد الأعلى لا يُقبل إلا مقابل مخاطرة أعلى، وهذا هو جوهر العلاقة بين العائد والمخاطرة."},
-        {"type": "ul", "items": ["عائد المحفظة = المتوسط المرجح لعوائد الأصول.", "مخاطرة المحفظة ليست المتوسط المرجح للانحرافات، بل تتأثر بالارتباط.", "التنويع يخفض المخاطرة غير المنتظمة ويترك المخاطرة المنتظمة، وهي التي يُكافأ عليها السوق."]}
-      ],
-      "en": [
-        {"type": "p", "t": "A portfolio is not a list of assets but a set of combined risks. The central decision is not which share to buy but how to spread across assets that do not move together. Diversification is the only tool that lowers risk without giving up expected return."},
-        {"type": "p", "t": "Risk is measured by the variability of return around the expected value, expressed as standard deviation. Because investors dislike variability in both directions, a higher return is accepted only for higher risk, which is the essence of the return-risk relationship."},
-        {"type": "ul", "items": ["Portfolio return is the weighted average of asset returns.", "Portfolio risk is not the weighted average of standard deviations; correlation drives it.", "Diversification removes unsystematic risk and leaves systematic risk, which is the risk the market rewards."]}
-      ]
-    },
-    {
-      "h_ar": "العائد والمخاطر",
-      "h_en": "Return and risk",
-      "ar": [
-        {"type": "h", "t": "١) قياس العائد"},
-        {"type": "ul", "items": ["عائد الفترة = (قيمة النهاية + التوزيعات − قيمة البداية) ÷ قيمة البداية.", "العائد الحسابي هو المتوسط البسيط، والهندسي هو معدل النمو المركب.", "العائد المتوقع هو المتوسط المرجح للسيناريوهات باحتمالاتها.", "المعدل الخالي من المخاطر هو أساس المقارنة لكل عائد إضافي."]},
-        {"type": "h", "t": "٢) قياس المخاطرة"},
-        {"type": "p", "t": "التباين هو متوسط مربعات الانحرافات عن العائد المتوقع، والانحراف المعياري جذره التربيعي. كلما زاد التشتت زاد احتمال انحراف النتيجة عن التوقع، وهذا هو المعنى العملي للمخاطرة."},
-        {"type": "h", "t": "٣) العائد المعدل بالمخاطرة"},
-        {"type": "p", "t": "نسبة شارب = (عائد المحفظة − المعدل الخالي من المخاطر) ÷ الانحراف المعياري. تقيس العائد الزائد لكل وحدة مخاطرة كلية، ولذلك تصلح لمقارنة محافظ متنوعة لا لاختيار أصل واحد داخل محفظة."},
-        {"type": "h", "t": "٤) تفضيلات المستثمر"},
-        {"type": "p", "t": "المستثمر الذي يكره المخاطرة يطلب عائدًا زائدًا أكبر لتحمل وحدة مخاطرة إضافية، وقراره يوازن بين العائد المتوقع والتقلب. ولهذا لا توجد محفظة «أفضل» بمعزل عن تفضيلات صاحبها وأفقه الزمني."}
-      ],
-      "en": [
-        {"type": "h", "t": "1) Measuring return"},
-        {"type": "ul", "items": ["Holding period return = (ending value + distributions - beginning value) / beginning value.", "The arithmetic mean is a simple average, while the geometric mean is the compound growth rate.", "Expected return is the probability-weighted average of scenarios.", "The risk-free rate is the benchmark for every additional return."]},
-        {"type": "h", "t": "2) Measuring risk"},
-        {"type": "p", "t": "Variance is the average squared deviation from expected return, and standard deviation is its square root. The wider the dispersion, the greater the chance the outcome differs from the expectation, and that is what risk means in practice."},
-        {"type": "h", "t": "3) Risk-adjusted return"},
-        {"type": "p", "t": "Sharpe ratio = (portfolio return - risk-free rate) / standard deviation. It measures excess return per unit of total risk, which suits comparing diversified portfolios rather than choosing one asset inside a portfolio."},
-        {"type": "h", "t": "4) Investor preferences"},
-        {"type": "p", "t": "A risk-averse investor demands a larger excess return for bearing an extra unit of risk, and the decision balances expected return against volatility. That is why no portfolio is best in isolation from its owner's preferences and horizon."}
-      ]
-    },
-    {
-      "h_ar": "التنويع والارتباط",
-      "h_en": "Diversification and correlation",
-      "ar": [
-        {"type": "h", "t": "١) أثر الارتباط"},
-        {"type": "p", "t": "مخاطرة المحفظة تعتمد على الارتباط بين الأصول لا على مخاطرة كل أصل منفردًا. ارتباط أقل يعني مخاطرة أقل لنفس العائد المتوقع، وهذا هو المكسب المجاني الوحيد في إدارة المحافظ."},
-        {"type": "h", "t": "٢) الحالات الحدية"},
-        {"type": "ul", "items": ["ارتباط +١: لا فائدة من التنويع، ومخاطرة المحفظة هي المتوسط المرجح للانحرافات.", "ارتباط صفر: فائدة تنويع كاملة دون إلغاء.", "ارتباط −١: إمكانية الوصول إلى مخاطرة صفرية بتوزيع مناسب، وهو نادر عمليًا."]},
-        {"type": "h", "t": "٣) نوعا المخاطرة"},
-        {"type": "p", "t": "المخاطرة غير المنتظمة تخص الشركة أو القطاع وتُزال بالتنويع، والمخاطرة المنتظمة تخص السوق كله ولا تُزال. السوق لا يكافئ إلا المخاطرة المنتظمة لأن غير المنتظمة يمكن تجنبها مجانًا."},
-        {"type": "h", "t": "٤) حدود التنويع"},
-        {"type": "p", "t": "عدد الأصول الكبير لا يعني تنويعًا إن كانت كلها في قطاع واحد أو سوق واحد. والتنويع الحقيقي يحتاج اختلافًا في المحركات: قطاعات، وأجال، وعملات، وأدوات. وفي الأزمات ترتفع الارتباطات فتقل الفائدة وقت الحاجة إليها."},
-        {"type": "note", "t": "قاعدة التشخيص: إذا كانت كل أصول المحفظة ترتفع وتنخفض مع خبر واحد، فهي محفظة واحدة بأسماء متعددة، لا محفظة متنوعة."}
-      ],
-      "en": [
-        {"type": "h", "t": "1) The effect of correlation"},
-        {"type": "p", "t": "Portfolio risk depends on the correlation between assets rather than on each asset's risk alone. Lower correlation means lower risk for the same expected return, and that is the only free gain in portfolio management."},
-        {"type": "h", "t": "2) The limiting cases"},
-        {"type": "ul", "items": ["Correlation of +1: no benefit from diversification, and portfolio risk is the weighted average of deviations.", "Correlation of zero: full diversification benefit without elimination.", "Correlation of -1: risk can be driven to zero with the right weights, though this is rare in practice."]},
-        {"type": "h", "t": "3) Two kinds of risk"},
-        {"type": "p", "t": "Unsystematic risk belongs to a company or sector and is removed by diversification, while systematic risk belongs to the whole market and cannot be. The market rewards only systematic risk, because the unsystematic part can be avoided for free."},
-        {"type": "h", "t": "4) Limits of diversification"},
-        {"type": "p", "t": "A large number of assets is not diversification if they all sit in one sector or one market. Real diversification needs different drivers: sectors, maturities, currencies and instruments. In a crisis correlations rise, so the benefit shrinks exactly when it is needed."},
-        {"type": "note", "t": "A diagnostic rule: if every asset in the portfolio rises and falls on the same news, it is one portfolio with several names rather than a diversified one."}
-      ]
-    },
-    {
-      "h_ar": "CAPM والبيتا",
-      "h_en": "CAPM and beta",
-      "ar": [
-        {"type": "h", "t": "١) بيتا"},
-        {"type": "p", "t": "بيتا تقيس حساسية عائد الأصل لحركة السوق: بيتا ١ يتحرك مع السوق، وأعلى من ١ أكثر تقلبًا، وأقل من ١ أقل تقلبًا. وهي مقياس المخاطرة المنتظمة لا الكلية."},
-        {"type": "h", "t": "٢) نموذج تسعير الأصول الرأسمالية"},
-        {"type": "p", "t": "العائد المتوقع = المعدل الخالي من المخاطر + بيتا × (عائد السوق − المعدل الخالي من المخاطر). الجزء بين القوسين هو علاوة مخاطرة السوق، وهو التعويض عن تحمل المخاطرة المنتظمة."},
-        {"type": "h", "t": "٣) خط سوق الأوراق المالية"},
-        {"type": "p", "t": "العلاقة بين بيتا والعائد المتوقع خطية، وتُعرض كخط سوق الأوراق المالية. الأصل الذي يقع فوق الخط مُقيَّم بأقل من قيمته، والذي يقع تحته مُقيَّم بأعلى من قيمته، بحسب النموذج."},
-        {"type": "h", "t": "٤) حدود النموذج"},
-        {"type": "ul", "items": ["يفترض إمكانية الاقتراض والإقراض بالمعدل الخالي من المخاطر بلا قيود.", "يفترض عدم وجود تكاليف معاملات أو ضرائب.", "يعتمد على بيانات تاريخية لتقدير بيتا، وقد تتغير مع تغير هيكل الشركة.", "يشرح العائد المتوقع ولا يفسر كل فرق فعلي بين محفظتين."]},
-        {"type": "note", "t": "الفرق العملي بين المقاييس: الانحراف المعياري يقيس المخاطرة الكلية لمحفظة، وبيتا تقيس المساهمة في مخاطرة سوق متنوع. استخدم كلًا منهما في موضعه."}
-      ],
-      "en": [
-        {"type": "h", "t": "1) Beta"},
-        {"type": "p", "t": "Beta measures the sensitivity of an asset's return to market moves: a beta of 1 moves with the market, above 1 is more volatile, below 1 less volatile. It measures systematic rather than total risk."},
-        {"type": "h", "t": "2) The capital asset pricing model"},
-        {"type": "p", "t": "Expected return = risk-free rate + beta x (market return - risk-free rate). The bracketed term is the market risk premium, the compensation for bearing systematic risk."},
-        {"type": "h", "t": "3) The security market line"},
-        {"type": "p", "t": "The relation between beta and expected return is linear and is drawn as the security market line. Under the model, an asset above the line is underpriced and one below it is overpriced."},
-        {"type": "h", "t": "4) Limits of the model"},
-        {"type": "ul", "items": ["It assumes borrowing and lending at the risk-free rate without limit.", "It assumes no transaction costs or taxes.", "It relies on historical data to estimate beta, which can change as a company's structure changes.", "It explains expected return and does not account for every actual difference between two portfolios."]},
-        {"type": "note", "t": "The practical split: standard deviation measures a portfolio's total risk, while beta measures its contribution to the risk of a diversified market portfolio. Use each in its place."}
-      ]
-    },
-    {
-      "h_ar": "حالة عملية",
-      "h_en": "Practice case",
-      "ar": [
-        {"type": "p", "t": "محفظة من أصلين: الأول بوزن ٦٠٪ وعائد متوقع ١٢٪ وانحراف معياري ٢٠٪، والثاني بوزن ٤٠٪ وعائد متوقع ٦٪ وانحراف معياري ١٠٪، والارتباط بينهما ٠٫٣."},
-        {"type": "ul", "items": ["العائد المتوقع للمحفظة = (٠٫٦ × ١٢) + (٠٫٤ × ٦) = ٧٫٢ + ٢٫٤ = ٩٫٦٪.", "التباين = (٠٫٦² × ٢٠²) + (٠٫٤² × ١٠²) + (٢ × ٠٫٦ × ٠٫٤ × ٠٫٣ × ٢٠ × ١٠) = ١٤٤ + ١٦ + ٢٨٫٨ = ١٨٨٫٨.", "الانحراف المعياري للمحفظة = جذر ١٨٨٫٨ ≈ ١٣٫٧٤٪، وهو أقل من المتوسط المرجح ١٦٪.", "لو كان الارتباط +١: التباين ٢٥٦ والانحراف ١٦٪، أي لا فائدة تنويع.", "لو كان الارتباط −١: التباين ٦٤ والانحراف ٨٪، أي فائدة تنويع كاملة."]},
-        {"type": "p", "t": "وعلى جانب التسعير: المعدل الخالي من المخاطر ٥٪، وعائد السوق المتوقع ١١٪، وبيتا السهم ١٫٢. العائد المتوقع وفق النموذج = ٥ + ١٫٢ × (١١ − ٥) = ٥ + ٧٫٢ = ١٢٫٢٪."},
-        {"type": "ul", "items": ["سهم بنفس المخاطرة يُتوقع له ١٢٫٢٪؛ إذا كان السعر الحالي يوحي بعائد ١٤٪ فهو مُقيَّم بأقل من قيمته بحسب النموذج.", "لو ارتفعت بيتا إلى ١٫٥ لعلا العائد المطلوب إلى ٥ + ٩ = ١٤٪، فيصبح نفس السهم عادل التقييم.", "نسبة شارب للمحفظة بمعدل خالٍ من المخاطر ٥٪ = (٩٫٦ − ٥) ÷ ١٣٫٧٤ = ٠٫٣٣."]}
-      ],
-      "en": [
-        {"type": "p", "t": "A two-asset portfolio: the first with a 60% weight, 12% expected return and 20% standard deviation; the second with 40%, 6% and 10%, and a correlation of 0.3."},
-        {"type": "ul", "items": ["Expected return = (0.6 x 12) + (0.4 x 6) = 7.2 + 2.4 = 9.6%.", "Variance = (0.6 squared x 20 squared) + (0.4 squared x 10 squared) + (2 x 0.6 x 0.4 x 0.3 x 20 x 10) = 144 + 16 + 28.8 = 188.8.", "Portfolio standard deviation = the square root of 188.8, about 13.74%, below the weighted average of 16%.", "At a correlation of +1 the variance is 256 and the deviation 16%, so there is no diversification benefit.", "At a correlation of -1 the variance is 64 and the deviation 8%, the full diversification benefit."]},
-        {"type": "p", "t": "On pricing: the risk-free rate is 5%, the expected market return 11% and the share's beta 1.2. Expected return under the model = 5 + 1.2 x (11 - 5) = 5 + 7.2 = 12.2%."},
-        {"type": "ul", "items": ["A share of the same risk is expected to return 12.2%; if the current price implies 14%, the model says it is underpriced.", "If beta rose to 1.5 the required return would rise to 5 + 9 = 14%, making the same share fairly priced.", "The portfolio's Sharpe ratio at a 5% risk-free rate = (9.6 - 5) / 13.74 = 0.33."]}
-      ]
-    },
-    {
-      "h_ar": "نقاط للحفظ وأخطاء شائعة",
-      "h_en": "Memory and mistakes",
-      "ar": [
-        {"type": "ul", "items": ["حساب مخاطرة المحفظة كمتوسط مرجح للانحرافات وإغفال الارتباط.", "استخدام الانحراف المعياري لمقارنة أصل منفرد داخل محفظة متنوعة بدل بيتا.", "اعتبار أن عددًا كبيرًا من الأسهم في قطاع واحد تنويعًا.", "استخدام العائد الحسابي لقياس نمو طويل الأجل بدل الهندسي.", "نسيان أن نسبة شارب تقيس العائد الزائد لا العائد الخام.", "افتراض أن بيتا ثابتة أبدًا، بينما تتغير مع تغير نشاط الشركة وتمويلها.", "اعتبار الأصل فوق خط سوق الأوراق المالية مضمون الربح، وهو مجرد استنتاج من نموذج."]},
-        {"type": "note", "t": "قبل أي سؤال محفظة اسأل: هل المطلوب عائد أم مخاطرة؟ وهل الأصول متنوعة فعلًا؟ وهل المقياس لكلية المخاطرة أم للمنتظمة؟"}
-      ],
-      "en": [
-        {"type": "ul", "items": ["Computing portfolio risk as a weighted average of deviations and ignoring correlation.", "Using standard deviation to compare a single asset inside a diversified portfolio instead of beta.", "Treating many shares in one sector as diversification.", "Using the arithmetic mean to measure long-term growth instead of the geometric mean.", "Forgetting that the Sharpe ratio measures excess return rather than raw return.", "Assuming beta is permanent when it changes with a company's activity and financing.", "Treating an asset above the security market line as a guaranteed profit rather than a model inference."]},
-        {"type": "note", "t": "Before any portfolio question ask: is the question about return or risk, are the assets genuinely diverse, and is the measure for total or systematic risk?"}
-      ]
-    },
-    {
-      "h_ar": "ملخص",
-      "h_en": "Summary",
-      "ar": [
-        {"type": "ul", "items": ["عائد المحفظة متوسط مرجح، ومخاطرها ليست كذلك.", "الارتباط هو ما يحدد فائدة التنويع، وحدوده عند +١.", "التنويع يزيل المخاطرة غير المنتظمة ويترك المنتظمة.", "بيتا تقيس المخاطرة المنتظمة، والنموذج يحدد العائد المطلوب منها.", "نسبة شارب تقيس العائد الزائد لكل وحدة مخاطرة كلية.", "المحتوى هنا من تأليفنا ومبني على المهارات التي يغطيها المنهج، وليس منقولًا من مواد محمية الحقوق."]}
-      ],
-      "en": [
-        {"type": "ul", "items": ["Portfolio return is a weighted average, and portfolio risk is not.", "Correlation determines the benefit of diversification, and the benefit disappears at +1.", "Diversification removes unsystematic risk and leaves systematic risk.", "Beta measures systematic risk, and the model sets the required return from it.", "The Sharpe ratio measures excess return per unit of total risk.", "This content is our own, built on the skills the curriculum covers, and is not reproduced from copyrighted materials."]}
-      ]
-    }
+ "slug": "cf1-12",
+ "crumb_ar": "المستوى الأول · إدارة المحافظ",
+ "crumb_en": "Level I · Portfolio management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
   ],
-  "ar": {
-    "title": "أساسيات المحفظة والمخاطر",
-    "sub": "قياس العائد والمخاطرة، وأثر الارتباط في التنويع، وبيتا ونموذج تسعير الأصول الرأسمالية.",
-    "tree": [
-      {"t": "العائد", "kids": [{"t": "فترة", "kids": ["سعر", "توزيعات"]}, {"t": "متوسط", "kids": ["حسابي", "هندسي"]}, {"t": "متوقع", "kids": ["سيناريوهات", "احتمالات"]}]},
-      {"t": "المخاطرة", "kids": [{"t": "تباين", "kids": ["انحرافات"]}, {"t": "انحراف معياري", "kids": ["تشتت"]}, {"t": "شارب", "kids": ["عائد زائد ÷ مخاطرة"]}]},
-      {"t": "التنويع", "kids": [{"t": "ارتباط", "kids": ["+١", "صفر", "−١"]}, {"t": "غير منتظمة", "kids": ["تُزال"]}, {"t": "منتظمة", "kids": ["تبقى"]}]},
-      {"t": "التسعير", "kids": [{"t": "بيتا", "kids": ["حساسية للسوق"]}, {"t": "CAPM", "kids": ["خالي من المخاطر", "علاوة سوق"]}, {"t": "SML", "kids": ["فوق الخط", "تحت الخط"]}]}
-    ],
-    "mcq": [
-      {"q": "أوزان ٦٠٪ و٤٠٪ بعوائد متوقعة ١٢٪ و٦٪. العائد المتوقع للمحفظة:", "opts": ["٨٪", "٩٪", "٩٫٦٪", "١٢٪"], "a": 2, "why": "(٠٫٦ × ١٢) + (٠٫٤ × ٦) = ٩٫٦٪، وهو متوسط مرجح بسيط."},
-      {"q": "انحرافات ٢٠٪ و١٠٪ بنفس الأوزان والارتباط +١. مخاطرة المحفظة:", "opts": ["١٣٫٧٤٪", "١٦٪", "١٥٪", "٣٠٪"], "a": 1, "why": "عند الارتباط +١ تكون المخاطرة هي المتوسط المرجح: ٠٫٦×٢٠ + ٠٫٤×١٠ = ١٦٪."},
-      {"q": "نفس الأصول بارتباط ٠٫٣. مخاطرة المحفظة:", "opts": ["١٦٪", "١٣٫٧٤٪", "١٠٪", "٢٠٪"], "a": 1, "why": "التباين ١٨٨٫٨ وجذره ١٣٫٧٤٪، أي أقل من المتوسط المرجح بفضل التنويع."},
-      {"q": "بارتباط −١، أفضل تنويع ممكن ينتج مخاطرة:", "opts": ["صفرية عند التوزيع المناسب", "مساوية للمتوسط المرجح", "أعلى من الأصل الأعلى مخاطرة", "لا تتأثر بالارتباط"], "a": 0, "why": "الارتباط −١ يسمح بإلغاء المخاطرة تمامًا بتوزيع محدد، وهو حالة نظرية نادرة عمليًا."},
-      {"q": "المخاطرة التي تُزال بالتنويع هي:", "opts": ["المنتظمة", "غير المنتظمة", "مخاطرة السوق", "مخاطرة الفائدة"], "a": 1, "why": "غير المنتظمة تخص الشركة أو القطاع وتُزال بالتنويع، والمنتظمة تخص السوق كله."},
-      {"q": "المخاطرة التي يكافئها السوق هي:", "opts": ["غير المنتظمة", "المنتظمة", "الكلية", "مخاطرة السيولة فقط"], "a": 1, "why": "لا مكافأة على مخاطرة يمكن تجنبها مجانًا بالتنويع، فالمكافأة للمخاطرة المنتظمة."},
-      {"q": "معدل خالٍ من المخاطر ٥٪ وعائد سوق ١١٪ وبيتا ١٫٢. العائد المتوقع:", "opts": ["١١٪", "١٢٫٢٪", "١٣٫٢٪", "١٦٪"], "a": 1, "why": "٥ + ١٫٢ × ٦ = ١٢٫٢٪، والفرق ٦٪ هو علاوة مخاطرة السوق."},
-      {"q": "بيتا ١ تعني أن الأصل:", "opts": ["لا مخاطرة له", "يتحرك مع السوق", "أقل تقلبًا من السوق", "يتحرك عكس السوق"], "a": 1, "why": "بيتا ١ تعني حساسية مساوية للسوق، وأعلى من ١ أكثر تقلبًا، وأقل من ١ أقل تقلبًا."},
-      {"q": "أصل يقع فوق خط سوق الأوراق المالية يُعد بحسب النموذج:", "opts": ["مقيَّمًا بأعلى من قيمته", "مقيَّمًا بأقل من قيمته", "عادل التقييم", "بلا مخاطرة"], "a": 1, "why": "عائده المتوقع أعلى من المطلوب لمستوى بيتا، فيبدو مُقيَّمًا بأقل من قيمته بحسب النموذج."},
-      {"q": "نسبة شارب تُحسب بقسمة:", "opts": ["العائد الخام على الانحراف", "العائد الزائد على الانحراف المعياري", "بيتا على العائد", "الانحراف على العائد"], "a": 1, "why": "البسط هو العائد فوق المعدل الخالي من المخاطر، والمقام المخاطرة الكلية."},
-      {"q": "محفظة من ٣٠ سهمًا كلها في قطاع واحد:", "opts": ["متنوعة تنويعًا كاملًا", "غير متنوعة فعليًا لاتحاد المحرك", "أقل مخاطرة من محفظة سوق", "بلا مخاطرة منتظمة"], "a": 1, "why": "التنويع يحتاج اختلاف المحركات، وعدد الأسماء في قطاع واحد لا ينوّع المخاطرة القطاعية."},
-      {"q": "في الأزمات تميل الارتباطات بين الأصول إلى:", "opts": ["الانخفاض فتزيد فائدة التنويع", "الارتفاع فتقل فائدة التنويع", "الثبات", "الاقتراب من −١"], "a": 1, "why": "الارتباطات ترتفع وقت الضغط، فتضعف الحماية التنويعية في الوقت الذي تُحتاج فيه أكثر."}
-    ]
+  [
+   "العائد والمخاطر",
+   "Return and risk"
+  ],
+  [
+   "التنويع والارتباط",
+   "Diversification and correlation"
+  ],
+  [
+   "CAPM والبيتا",
+   "CAPM and beta"
+  ],
+  [
+   "حالة عملية",
+   "Practice case"
+  ],
+  [
+   "نقاط للحفظ وأخطاء",
+   "Memory and mistakes"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المحفظة ليست قائمة أصول، بل مجموعة مخاطر مجمعة. والقرار الأساسي فيها ليس أي سهم تشتري، بل كيف تتوزع بين أصول لا تتحرك معًا. التنويع هو الأداة الوحيدة التي تخفض المخاطرة دون التخلي عن العائد المتوقع."
+    },
+    {
+     "type": "p",
+     "t": "المخاطرة تُقاس بتقلب العائد حول المتوقع، ويُعبّر عنها بالانحراف المعياري. ولأن المستثمر يكره التقلب في الاتجاهين، فإن العائد الأعلى لا يُقبل إلا مقابل مخاطرة أعلى، وهذا هو جوهر العلاقة بين العائد والمخاطرة."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "عائد المحفظة = المتوسط المرجح لعوائد الأصول.",
+      "مخاطرة المحفظة ليست المتوسط المرجح للانحرافات، بل تتأثر بالارتباط.",
+      "التنويع يخفض المخاطرة غير المنتظمة ويترك المخاطرة المنتظمة، وهي التي يُكافأ عليها السوق."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A portfolio is not a list of assets but a set of combined risks. The central decision is not which share to buy but how to spread across assets that do not move together. Diversification is the only tool that lowers risk without giving up expected return."
+    },
+    {
+     "type": "p",
+     "t": "Risk is measured by the variability of return around the expected value, expressed as standard deviation. Because investors dislike variability in both directions, a higher return is accepted only for higher risk, which is the essence of the return-risk relationship."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Portfolio return is the weighted average of asset returns.",
+      "Portfolio risk is not the weighted average of standard deviations; correlation drives it.",
+      "Diversification removes unsystematic risk and leaves systematic risk, which is the risk the market rewards."
+     ]
+    }
+   ]
   },
-  "en": {
-    "title": "Portfolio and risk basics",
-    "sub": "Measuring return and risk, how correlation drives diversification, and beta with the capital asset pricing model.",
-    "tree": [
-      {"t": "Return", "kids": [{"t": "Holding period", "kids": ["Price", "Distributions"]}, {"t": "Average", "kids": ["Arithmetic", "Geometric"]}, {"t": "Expected", "kids": ["Scenarios", "Probabilities"]}]},
-      {"t": "Risk", "kids": [{"t": "Variance", "kids": ["Deviations"]}, {"t": "Standard deviation", "kids": ["Dispersion"]}, {"t": "Sharpe", "kids": ["Excess return / risk"]}]},
-      {"t": "Diversification", "kids": [{"t": "Correlation", "kids": ["+1", "Zero", "-1"]}, {"t": "Unsystematic", "kids": ["Removed"]}, {"t": "Systematic", "kids": ["Remains"]}]},
-      {"t": "Pricing", "kids": [{"t": "Beta", "kids": ["Market sensitivity"]}, {"t": "CAPM", "kids": ["Risk-free", "Market premium"]}, {"t": "SML", "kids": ["Above the line", "Below the line"]}]}
-    ],
-    "mcq": [
-      {"q": "Weights of 60% and 40% with expected returns of 12% and 6%. The portfolio's expected return is:", "opts": ["8%", "9%", "9.6%", "12%"], "a": 2, "why": "(0.6 x 12) + (0.4 x 6) = 9.6%, a simple weighted average."},
-      {"q": "Deviations of 20% and 10% at the same weights with a correlation of +1. Portfolio risk is:", "opts": ["13.74%", "16%", "15%", "30%"], "a": 1, "why": "At +1 the risk is the weighted average: 0.6 x 20 + 0.4 x 10 = 16%."},
-      {"q": "The same assets with a correlation of 0.3 give portfolio risk of:", "opts": ["16%", "13.74%", "10%", "20%"], "a": 1, "why": "Variance is 188.8 and its root is 13.74%, below the weighted average thanks to diversification."},
-      {"q": "At a correlation of -1, the best possible diversification produces risk of:", "opts": ["Zero with the right weights", "The weighted average", "More than the riskiest asset", "Unaffected by correlation"], "a": 0, "why": "A correlation of -1 allows risk to be eliminated with specific weights, a theoretical case that is rare in practice."},
-      {"q": "The risk removed by diversification is:", "opts": ["Systematic", "Unsystematic", "Market risk", "Interest rate risk"], "a": 1, "why": "Unsystematic risk belongs to a company or sector and is removed by diversification, while systematic risk belongs to the whole market."},
-      {"q": "The risk the market rewards is:", "opts": ["Unsystematic", "Systematic", "Total", "Liquidity risk only"], "a": 1, "why": "There is no reward for risk that can be avoided for free through diversification, so the reward attaches to systematic risk."},
-      {"q": "A 5% risk-free rate, an 11% market return and a beta of 1.2 give an expected return of:", "opts": ["11%", "12.2%", "13.2%", "16%"], "a": 1, "why": "5 + 1.2 x 6 = 12.2%, and the 6% difference is the market risk premium."},
-      {"q": "A beta of 1 means the asset:", "opts": ["Has no risk", "Moves with the market", "Is less volatile than the market", "Moves against the market"], "a": 1, "why": "A beta of 1 means market-level sensitivity, above 1 is more volatile and below 1 less volatile."},
-      {"q": "An asset above the security market line is, under the model:", "opts": ["Overpriced", "Underpriced", "Fairly priced", "Risk-free"], "a": 1, "why": "Its expected return exceeds what its beta requires, so the model reads it as underpriced."},
-      {"q": "The Sharpe ratio divides:", "opts": ["Raw return by deviation", "Excess return by standard deviation", "Beta by return", "Deviation by return"], "a": 1, "why": "The numerator is return above the risk-free rate and the denominator is total risk."},
-      {"q": "A portfolio of 30 shares all in one sector is:", "opts": ["Fully diversified", "Not genuinely diversified because the driver is shared", "Less risky than the market portfolio", "Free of systematic risk"], "a": 1, "why": "Diversification needs different drivers, and many names in one sector leave sector risk untouched."},
-      {"q": "In a crisis, correlations between assets tend to:", "opts": ["Fall, increasing the diversification benefit", "Rise, reducing the diversification benefit", "Stay constant", "Approach -1"], "a": 1, "why": "Correlations rise under stress, weakening the diversification protection exactly when it is most needed."}
-    ]
+  {
+   "h_ar": "العائد والمخاطر",
+   "h_en": "Return and risk",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) قياس العائد"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "عائد الفترة = (قيمة النهاية + التوزيعات − قيمة البداية) ÷ قيمة البداية.",
+      "العائد الحسابي هو المتوسط البسيط، والهندسي هو معدل النمو المركب.",
+      "العائد المتوقع هو المتوسط المرجح للسيناريوهات باحتمالاتها.",
+      "المعدل الخالي من المخاطر هو أساس المقارنة لكل عائد إضافي."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "٢) قياس المخاطرة"
+    },
+    {
+     "type": "p",
+     "t": "التباين هو متوسط مربعات الانحرافات عن العائد المتوقع، والانحراف المعياري جذره التربيعي. كلما زاد التشتت زاد احتمال انحراف النتيجة عن التوقع، وهذا هو المعنى العملي للمخاطرة."
+    },
+    {
+     "type": "h",
+     "t": "٣) العائد المعدل بالمخاطرة"
+    },
+    {
+     "type": "p",
+     "t": "نسبة شارب = (عائد المحفظة − المعدل الخالي من المخاطر) ÷ الانحراف المعياري. تقيس العائد الزائد لكل وحدة مخاطرة كلية، ولذلك تصلح لمقارنة محافظ متنوعة لا لاختيار أصل واحد داخل محفظة."
+    },
+    {
+     "type": "h",
+     "t": "٤) تفضيلات المستثمر"
+    },
+    {
+     "type": "p",
+     "t": "المستثمر الذي يكره المخاطرة يطلب عائدًا زائدًا أكبر لتحمل وحدة مخاطرة إضافية، وقراره يوازن بين العائد المتوقع والتقلب. ولهذا لا توجد محفظة «أفضل» بمعزل عن تفضيلات صاحبها وأفقه الزمني."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Measuring return"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Holding period return = (ending value + distributions - beginning value) / beginning value.",
+      "The arithmetic mean is a simple average, while the geometric mean is the compound growth rate.",
+      "Expected return is the probability-weighted average of scenarios.",
+      "The risk-free rate is the benchmark for every additional return."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "2) Measuring risk"
+    },
+    {
+     "type": "p",
+     "t": "Variance is the average squared deviation from expected return, and standard deviation is its square root. The wider the dispersion, the greater the chance the outcome differs from the expectation, and that is what risk means in practice."
+    },
+    {
+     "type": "h",
+     "t": "3) Risk-adjusted return"
+    },
+    {
+     "type": "p",
+     "t": "Sharpe ratio = (portfolio return - risk-free rate) / standard deviation. It measures excess return per unit of total risk, which suits comparing diversified portfolios rather than choosing one asset inside a portfolio."
+    },
+    {
+     "type": "h",
+     "t": "4) Investor preferences"
+    },
+    {
+     "type": "p",
+     "t": "A risk-averse investor demands a larger excess return for bearing an extra unit of risk, and the decision balances expected return against volatility. That is why no portfolio is best in isolation from its owner's preferences and horizon."
+    }
+   ]
+  },
+  {
+   "h_ar": "التنويع والارتباط",
+   "h_en": "Diversification and correlation",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) أثر الارتباط"
+    },
+    {
+     "type": "p",
+     "t": "مخاطرة المحفظة تعتمد على الارتباط بين الأصول لا على مخاطرة كل أصل منفردًا. ارتباط أقل يعني مخاطرة أقل لنفس العائد المتوقع، وهذا هو المكسب المجاني الوحيد في إدارة المحافظ."
+    },
+    {
+     "type": "h",
+     "t": "٢) الحالات الحدية"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "ارتباط +١: لا فائدة من التنويع، ومخاطرة المحفظة هي المتوسط المرجح للانحرافات.",
+      "ارتباط صفر: فائدة تنويع كاملة دون إلغاء.",
+      "ارتباط −١: إمكانية الوصول إلى مخاطرة صفرية بتوزيع مناسب، وهو نادر عمليًا."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "٣) نوعا المخاطرة"
+    },
+    {
+     "type": "p",
+     "t": "المخاطرة غير المنتظمة تخص الشركة أو القطاع وتُزال بالتنويع، والمخاطرة المنتظمة تخص السوق كله ولا تُزال. السوق لا يكافئ إلا المخاطرة المنتظمة لأن غير المنتظمة يمكن تجنبها مجانًا."
+    },
+    {
+     "type": "h",
+     "t": "٤) حدود التنويع"
+    },
+    {
+     "type": "p",
+     "t": "عدد الأصول الكبير لا يعني تنويعًا إن كانت كلها في قطاع واحد أو سوق واحد. والتنويع الحقيقي يحتاج اختلافًا في المحركات: قطاعات، وأجال، وعملات، وأدوات. وفي الأزمات ترتفع الارتباطات فتقل الفائدة وقت الحاجة إليها."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة التشخيص: إذا كانت كل أصول المحفظة ترتفع وتنخفض مع خبر واحد، فهي محفظة واحدة بأسماء متعددة، لا محفظة متنوعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) The effect of correlation"
+    },
+    {
+     "type": "p",
+     "t": "Portfolio risk depends on the correlation between assets rather than on each asset's risk alone. Lower correlation means lower risk for the same expected return, and that is the only free gain in portfolio management."
+    },
+    {
+     "type": "h",
+     "t": "2) The limiting cases"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Correlation of +1: no benefit from diversification, and portfolio risk is the weighted average of deviations.",
+      "Correlation of zero: full diversification benefit without elimination.",
+      "Correlation of -1: risk can be driven to zero with the right weights, though this is rare in practice."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "3) Two kinds of risk"
+    },
+    {
+     "type": "p",
+     "t": "Unsystematic risk belongs to a company or sector and is removed by diversification, while systematic risk belongs to the whole market and cannot be. The market rewards only systematic risk, because the unsystematic part can be avoided for free."
+    },
+    {
+     "type": "h",
+     "t": "4) Limits of diversification"
+    },
+    {
+     "type": "p",
+     "t": "A large number of assets is not diversification if they all sit in one sector or one market. Real diversification needs different drivers: sectors, maturities, currencies and instruments. In a crisis correlations rise, so the benefit shrinks exactly when it is needed."
+    },
+    {
+     "type": "note",
+     "t": "A diagnostic rule: if every asset in the portfolio rises and falls on the same news, it is one portfolio with several names rather than a diversified one."
+    }
+   ]
+  },
+  {
+   "h_ar": "CAPM والبيتا",
+   "h_en": "CAPM and beta",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) بيتا"
+    },
+    {
+     "type": "p",
+     "t": "بيتا تقيس حساسية عائد الأصل لحركة السوق: بيتا ١ يتحرك مع السوق، وأعلى من ١ أكثر تقلبًا، وأقل من ١ أقل تقلبًا. وهي مقياس المخاطرة المنتظمة لا الكلية."
+    },
+    {
+     "type": "h",
+     "t": "٢) نموذج تسعير الأصول الرأسمالية"
+    },
+    {
+     "type": "p",
+     "t": "العائد المتوقع = المعدل الخالي من المخاطر + بيتا × (عائد السوق − المعدل الخالي من المخاطر). الجزء بين القوسين هو علاوة مخاطرة السوق، وهو التعويض عن تحمل المخاطرة المنتظمة."
+    },
+    {
+     "type": "h",
+     "t": "٣) خط سوق الأوراق المالية"
+    },
+    {
+     "type": "p",
+     "t": "العلاقة بين بيتا والعائد المتوقع خطية، وتُعرض كخط سوق الأوراق المالية. الأصل الذي يقع فوق الخط مُقيَّم بأقل من قيمته، والذي يقع تحته مُقيَّم بأعلى من قيمته، بحسب النموذج."
+    },
+    {
+     "type": "h",
+     "t": "٤) حدود النموذج"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "يفترض إمكانية الاقتراض والإقراض بالمعدل الخالي من المخاطر بلا قيود.",
+      "يفترض عدم وجود تكاليف معاملات أو ضرائب.",
+      "يعتمد على بيانات تاريخية لتقدير بيتا، وقد تتغير مع تغير هيكل الشركة.",
+      "يشرح العائد المتوقع ولا يفسر كل فرق فعلي بين محفظتين."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الفرق العملي بين المقاييس: الانحراف المعياري يقيس المخاطرة الكلية لمحفظة، وبيتا تقيس المساهمة في مخاطرة سوق متنوع. استخدم كلًا منهما في موضعه."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Beta"
+    },
+    {
+     "type": "p",
+     "t": "Beta measures the sensitivity of an asset's return to market moves: a beta of 1 moves with the market, above 1 is more volatile, below 1 less volatile. It measures systematic rather than total risk."
+    },
+    {
+     "type": "h",
+     "t": "2) The capital asset pricing model"
+    },
+    {
+     "type": "p",
+     "t": "Expected return = risk-free rate + beta x (market return - risk-free rate). The bracketed term is the market risk premium, the compensation for bearing systematic risk."
+    },
+    {
+     "type": "h",
+     "t": "3) The security market line"
+    },
+    {
+     "type": "p",
+     "t": "The relation between beta and expected return is linear and is drawn as the security market line. Under the model, an asset above the line is underpriced and one below it is overpriced."
+    },
+    {
+     "type": "h",
+     "t": "4) Limits of the model"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "It assumes borrowing and lending at the risk-free rate without limit.",
+      "It assumes no transaction costs or taxes.",
+      "It relies on historical data to estimate beta, which can change as a company's structure changes.",
+      "It explains expected return and does not account for every actual difference between two portfolios."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The practical split: standard deviation measures a portfolio's total risk, while beta measures its contribution to the risk of a diversified market portfolio. Use each in its place."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية",
+   "h_en": "Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "محفظة من أصلين: الأول بوزن ٦٠٪ وعائد متوقع ١٢٪ وانحراف معياري ٢٠٪، والثاني بوزن ٤٠٪ وعائد متوقع ٦٪ وانحراف معياري ١٠٪، والارتباط بينهما ٠٫٣."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "العائد المتوقع للمحفظة = (٠٫٦ × ١٢) + (٠٫٤ × ٦) = ٧٫٢ + ٢٫٤ = ٩٫٦٪.",
+      "التباين = (٠٫٦² × ٢٠²) + (٠٫٤² × ١٠²) + (٢ × ٠٫٦ × ٠٫٤ × ٠٫٣ × ٢٠ × ١٠) = ١٤٤ + ١٦ + ٢٨٫٨ = ١٨٨٫٨.",
+      "الانحراف المعياري للمحفظة = جذر ١٨٨٫٨ ≈ ١٣٫٧٤٪، وهو أقل من المتوسط المرجح ١٦٪.",
+      "لو كان الارتباط +١: التباين ٢٥٦ والانحراف ١٦٪، أي لا فائدة تنويع.",
+      "لو كان الارتباط −١: التباين ٦٤ والانحراف ٨٪، أي فائدة تنويع كاملة."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وعلى جانب التسعير: المعدل الخالي من المخاطر ٥٪، وعائد السوق المتوقع ١١٪، وبيتا السهم ١٫٢. العائد المتوقع وفق النموذج = ٥ + ١٫٢ × (١١ − ٥) = ٥ + ٧٫٢ = ١٢٫٢٪."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "سهم بنفس المخاطرة يُتوقع له ١٢٫٢٪؛ إذا كان السعر الحالي يوحي بعائد ١٤٪ فهو مُقيَّم بأقل من قيمته بحسب النموذج.",
+      "لو ارتفعت بيتا إلى ١٫٥ لعلا العائد المطلوب إلى ٥ + ٩ = ١٤٪، فيصبح نفس السهم عادل التقييم.",
+      "نسبة شارب للمحفظة بمعدل خالٍ من المخاطر ٥٪ = (٩٫٦ − ٥) ÷ ١٣٫٧٤ = ٠٫٣٣."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A two-asset portfolio: the first with a 60% weight, 12% expected return and 20% standard deviation; the second with 40%, 6% and 10%, and a correlation of 0.3."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Expected return = (0.6 x 12) + (0.4 x 6) = 7.2 + 2.4 = 9.6%.",
+      "Variance = (0.6 squared x 20 squared) + (0.4 squared x 10 squared) + (2 x 0.6 x 0.4 x 0.3 x 20 x 10) = 144 + 16 + 28.8 = 188.8.",
+      "Portfolio standard deviation = the square root of 188.8, about 13.74%, below the weighted average of 16%.",
+      "At a correlation of +1 the variance is 256 and the deviation 16%, so there is no diversification benefit.",
+      "At a correlation of -1 the variance is 64 and the deviation 8%, the full diversification benefit."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "On pricing: the risk-free rate is 5%, the expected market return 11% and the share's beta 1.2. Expected return under the model = 5 + 1.2 x (11 - 5) = 5 + 7.2 = 12.2%."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A share of the same risk is expected to return 12.2%; if the current price implies 14%, the model says it is underpriced.",
+      "If beta rose to 1.5 the required return would rise to 5 + 9 = 14%, making the same share fairly priced.",
+      "The portfolio's Sharpe ratio at a 5% risk-free rate = (9.6 - 5) / 13.74 = 0.33."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory and mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "حساب مخاطرة المحفظة كمتوسط مرجح للانحرافات وإغفال الارتباط.",
+      "استخدام الانحراف المعياري لمقارنة أصل منفرد داخل محفظة متنوعة بدل بيتا.",
+      "اعتبار أن عددًا كبيرًا من الأسهم في قطاع واحد تنويعًا.",
+      "استخدام العائد الحسابي لقياس نمو طويل الأجل بدل الهندسي.",
+      "نسيان أن نسبة شارب تقيس العائد الزائد لا العائد الخام.",
+      "افتراض أن بيتا ثابتة أبدًا، بينما تتغير مع تغير نشاط الشركة وتمويلها.",
+      "اعتبار الأصل فوق خط سوق الأوراق المالية مضمون الربح، وهو مجرد استنتاج من نموذج."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قبل أي سؤال محفظة اسأل: هل المطلوب عائد أم مخاطرة؟ وهل الأصول متنوعة فعلًا؟ وهل المقياس لكلية المخاطرة أم للمنتظمة؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Computing portfolio risk as a weighted average of deviations and ignoring correlation.",
+      "Using standard deviation to compare a single asset inside a diversified portfolio instead of beta.",
+      "Treating many shares in one sector as diversification.",
+      "Using the arithmetic mean to measure long-term growth instead of the geometric mean.",
+      "Forgetting that the Sharpe ratio measures excess return rather than raw return.",
+      "Assuming beta is permanent when it changes with a company's activity and financing.",
+      "Treating an asset above the security market line as a guaranteed profit rather than a model inference."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Before any portfolio question ask: is the question about return or risk, are the assets genuinely diverse, and is the measure for total or systematic risk?"
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة التشخيص: إذا كانت كل أصول المحفظة ترتفع وتنخفض مع خبر واحد، فهي محفظة واحدة بأسماء متعددة، لا محفظة متنوعة.",
+      "الفرق العملي بين المقاييس: الانحراف المعياري يقيس المخاطرة الكلية لمحفظة، وبيتا تقيس المساهمة في مخاطرة سوق متنوع. استخدم كلًا منهما في موضعه.",
+      "قبل أي سؤال محفظة اسأل: هل المطلوب عائد أم مخاطرة؟ وهل الأصول متنوعة فعلًا؟ وهل المقياس لكلية المخاطرة أم للمنتظمة؟"
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "A diagnostic rule: if every asset in the portfolio rises and falls on the same news, it is one portfolio with several names rather than a diversified one.",
+      "The practical split: standard deviation measures a portfolio's total risk, while beta measures its contribution to the risk of a diversified market portfolio. Use each in its place.",
+      "Before any portfolio question ask: is the question about return or risk, are the assets genuinely diverse, and is the measure for total or systematic risk?"
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "عائد المحفظة متوسط مرجح، ومخاطرها ليست كذلك.",
+      "الارتباط هو ما يحدد فائدة التنويع، وحدوده عند +١.",
+      "التنويع يزيل المخاطرة غير المنتظمة ويترك المنتظمة.",
+      "بيتا تقيس المخاطرة المنتظمة، والنموذج يحدد العائد المطلوب منها.",
+      "نسبة شارب تقيس العائد الزائد لكل وحدة مخاطرة كلية.",
+      "المحتوى هنا من تأليفنا ومبني على المهارات التي يغطيها المنهج، وليس منقولًا من مواد محمية الحقوق."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Portfolio return is a weighted average, and portfolio risk is not.",
+      "Correlation determines the benefit of diversification, and the benefit disappears at +1.",
+      "Diversification removes unsystematic risk and leaves systematic risk.",
+      "Beta measures systematic risk, and the model sets the required return from it.",
+      "The Sharpe ratio measures excess return per unit of total risk.",
+      "This content is our own, built on the skills the curriculum covers, and is not reproduced from copyrighted materials."
+     ]
+    }
+   ]
   }
+ ],
+ "ar": {
+  "title": "أساسيات المحفظة والمخاطر",
+  "sub": "قياس العائد والمخاطرة، وأثر الارتباط في التنويع، وبيتا ونموذج تسعير الأصول الرأسمالية.",
+  "tree": [
+   {
+    "t": "العائد",
+    "kids": [
+     {
+      "t": "فترة",
+      "kids": [
+       "سعر",
+       "توزيعات"
+      ]
+     },
+     {
+      "t": "متوسط",
+      "kids": [
+       "حسابي",
+       "هندسي"
+      ]
+     },
+     {
+      "t": "متوقع",
+      "kids": [
+       "سيناريوهات",
+       "احتمالات"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "المخاطرة",
+    "kids": [
+     {
+      "t": "تباين",
+      "kids": [
+       "انحرافات"
+      ]
+     },
+     {
+      "t": "انحراف معياري",
+      "kids": [
+       "تشتت"
+      ]
+     },
+     {
+      "t": "شارب",
+      "kids": [
+       "عائد زائد ÷ مخاطرة"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "التنويع",
+    "kids": [
+     {
+      "t": "ارتباط",
+      "kids": [
+       "+١",
+       "صفر",
+       "−١"
+      ]
+     },
+     {
+      "t": "غير منتظمة",
+      "kids": [
+       "تُزال"
+      ]
+     },
+     {
+      "t": "منتظمة",
+      "kids": [
+       "تبقى"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "التسعير",
+    "kids": [
+     {
+      "t": "بيتا",
+      "kids": [
+       "حساسية للسوق"
+      ]
+     },
+     {
+      "t": "CAPM",
+      "kids": [
+       "خالي من المخاطر",
+       "علاوة سوق"
+      ]
+     },
+     {
+      "t": "SML",
+      "kids": [
+       "فوق الخط",
+       "تحت الخط"
+      ]
+     }
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أوزان ٦٠٪ و٤٠٪ بعوائد متوقعة ١٢٪ و٦٪. العائد المتوقع للمحفظة:",
+    "opts": [
+     "٨٪",
+     "٩٪",
+     "٩٫٦٪",
+     "١٢٪"
+    ],
+    "a": 2,
+    "why": "(٠٫٦ × ١٢) + (٠٫٤ × ٦) = ٩٫٦٪، وهو متوسط مرجح بسيط."
+   },
+   {
+    "q": "انحرافات ٢٠٪ و١٠٪ بنفس الأوزان والارتباط +١. مخاطرة المحفظة:",
+    "opts": [
+     "١٣٫٧٤٪",
+     "١٦٪",
+     "١٥٪",
+     "٣٠٪"
+    ],
+    "a": 1,
+    "why": "عند الارتباط +١ تكون المخاطرة هي المتوسط المرجح: ٠٫٦×٢٠ + ٠٫٤×١٠ = ١٦٪."
+   },
+   {
+    "q": "نفس الأصول بارتباط ٠٫٣. مخاطرة المحفظة:",
+    "opts": [
+     "١٦٪",
+     "١٣٫٧٤٪",
+     "١٠٪",
+     "٢٠٪"
+    ],
+    "a": 1,
+    "why": "التباين ١٨٨٫٨ وجذره ١٣٫٧٤٪، أي أقل من المتوسط المرجح بفضل التنويع."
+   },
+   {
+    "q": "بارتباط −١، أفضل تنويع ممكن ينتج مخاطرة:",
+    "opts": [
+     "صفرية عند التوزيع المناسب",
+     "مساوية للمتوسط المرجح",
+     "أعلى من الأصل الأعلى مخاطرة",
+     "لا تتأثر بالارتباط"
+    ],
+    "a": 0,
+    "why": "الارتباط −١ يسمح بإلغاء المخاطرة تمامًا بتوزيع محدد، وهو حالة نظرية نادرة عمليًا."
+   },
+   {
+    "q": "المخاطرة التي تُزال بالتنويع هي:",
+    "opts": [
+     "المنتظمة",
+     "غير المنتظمة",
+     "مخاطرة السوق",
+     "مخاطرة الفائدة"
+    ],
+    "a": 1,
+    "why": "غير المنتظمة تخص الشركة أو القطاع وتُزال بالتنويع، والمنتظمة تخص السوق كله."
+   },
+   {
+    "q": "المخاطرة التي يكافئها السوق هي:",
+    "opts": [
+     "غير المنتظمة",
+     "المنتظمة",
+     "الكلية",
+     "مخاطرة السيولة فقط"
+    ],
+    "a": 1,
+    "why": "لا مكافأة على مخاطرة يمكن تجنبها مجانًا بالتنويع، فالمكافأة للمخاطرة المنتظمة."
+   },
+   {
+    "q": "معدل خالٍ من المخاطر ٥٪ وعائد سوق ١١٪ وبيتا ١٫٢. العائد المتوقع:",
+    "opts": [
+     "١١٪",
+     "١٢٫٢٪",
+     "١٣٫٢٪",
+     "١٦٪"
+    ],
+    "a": 1,
+    "why": "٥ + ١٫٢ × ٦ = ١٢٫٢٪، والفرق ٦٪ هو علاوة مخاطرة السوق."
+   },
+   {
+    "q": "بيتا ١ تعني أن الأصل:",
+    "opts": [
+     "لا مخاطرة له",
+     "يتحرك مع السوق",
+     "أقل تقلبًا من السوق",
+     "يتحرك عكس السوق"
+    ],
+    "a": 1,
+    "why": "بيتا ١ تعني حساسية مساوية للسوق، وأعلى من ١ أكثر تقلبًا، وأقل من ١ أقل تقلبًا."
+   },
+   {
+    "q": "أصل يقع فوق خط سوق الأوراق المالية يُعد بحسب النموذج:",
+    "opts": [
+     "مقيَّمًا بأعلى من قيمته",
+     "مقيَّمًا بأقل من قيمته",
+     "عادل التقييم",
+     "بلا مخاطرة"
+    ],
+    "a": 1,
+    "why": "عائده المتوقع أعلى من المطلوب لمستوى بيتا، فيبدو مُقيَّمًا بأقل من قيمته بحسب النموذج."
+   },
+   {
+    "q": "نسبة شارب تُحسب بقسمة:",
+    "opts": [
+     "العائد الخام على الانحراف",
+     "العائد الزائد على الانحراف المعياري",
+     "بيتا على العائد",
+     "الانحراف على العائد"
+    ],
+    "a": 1,
+    "why": "البسط هو العائد فوق المعدل الخالي من المخاطر، والمقام المخاطرة الكلية."
+   },
+   {
+    "q": "محفظة من ٣٠ سهمًا كلها في قطاع واحد:",
+    "opts": [
+     "متنوعة تنويعًا كاملًا",
+     "غير متنوعة فعليًا لاتحاد المحرك",
+     "أقل مخاطرة من محفظة سوق",
+     "بلا مخاطرة منتظمة"
+    ],
+    "a": 1,
+    "why": "التنويع يحتاج اختلاف المحركات، وعدد الأسماء في قطاع واحد لا ينوّع المخاطرة القطاعية."
+   },
+   {
+    "q": "في الأزمات تميل الارتباطات بين الأصول إلى:",
+    "opts": [
+     "الانخفاض فتزيد فائدة التنويع",
+     "الارتفاع فتقل فائدة التنويع",
+     "الثبات",
+     "الاقتراب من −١"
+    ],
+    "a": 1,
+    "why": "الارتباطات ترتفع وقت الضغط، فتضعف الحماية التنويعية في الوقت الذي تُحتاج فيه أكثر."
+   }
+  ]
+ },
+ "en": {
+  "title": "Portfolio and risk basics",
+  "sub": "Measuring return and risk, how correlation drives diversification, and beta with the capital asset pricing model.",
+  "tree": [
+   {
+    "t": "Return",
+    "kids": [
+     {
+      "t": "Holding period",
+      "kids": [
+       "Price",
+       "Distributions"
+      ]
+     },
+     {
+      "t": "Average",
+      "kids": [
+       "Arithmetic",
+       "Geometric"
+      ]
+     },
+     {
+      "t": "Expected",
+      "kids": [
+       "Scenarios",
+       "Probabilities"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Risk",
+    "kids": [
+     {
+      "t": "Variance",
+      "kids": [
+       "Deviations"
+      ]
+     },
+     {
+      "t": "Standard deviation",
+      "kids": [
+       "Dispersion"
+      ]
+     },
+     {
+      "t": "Sharpe",
+      "kids": [
+       "Excess return / risk"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Diversification",
+    "kids": [
+     {
+      "t": "Correlation",
+      "kids": [
+       "+1",
+       "Zero",
+       "-1"
+      ]
+     },
+     {
+      "t": "Unsystematic",
+      "kids": [
+       "Removed"
+      ]
+     },
+     {
+      "t": "Systematic",
+      "kids": [
+       "Remains"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Pricing",
+    "kids": [
+     {
+      "t": "Beta",
+      "kids": [
+       "Market sensitivity"
+      ]
+     },
+     {
+      "t": "CAPM",
+      "kids": [
+       "Risk-free",
+       "Market premium"
+      ]
+     },
+     {
+      "t": "SML",
+      "kids": [
+       "Above the line",
+       "Below the line"
+      ]
+     }
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Weights of 60% and 40% with expected returns of 12% and 6%. The portfolio's expected return is:",
+    "opts": [
+     "8%",
+     "9%",
+     "9.6%",
+     "12%"
+    ],
+    "a": 2,
+    "why": "(0.6 x 12) + (0.4 x 6) = 9.6%, a simple weighted average."
+   },
+   {
+    "q": "Deviations of 20% and 10% at the same weights with a correlation of +1. Portfolio risk is:",
+    "opts": [
+     "13.74%",
+     "16%",
+     "15%",
+     "30%"
+    ],
+    "a": 1,
+    "why": "At +1 the risk is the weighted average: 0.6 x 20 + 0.4 x 10 = 16%."
+   },
+   {
+    "q": "The same assets with a correlation of 0.3 give portfolio risk of:",
+    "opts": [
+     "16%",
+     "13.74%",
+     "10%",
+     "20%"
+    ],
+    "a": 1,
+    "why": "Variance is 188.8 and its root is 13.74%, below the weighted average thanks to diversification."
+   },
+   {
+    "q": "At a correlation of -1, the best possible diversification produces risk of:",
+    "opts": [
+     "Zero with the right weights",
+     "The weighted average",
+     "More than the riskiest asset",
+     "Unaffected by correlation"
+    ],
+    "a": 0,
+    "why": "A correlation of -1 allows risk to be eliminated with specific weights, a theoretical case that is rare in practice."
+   },
+   {
+    "q": "The risk removed by diversification is:",
+    "opts": [
+     "Systematic",
+     "Unsystematic",
+     "Market risk",
+     "Interest rate risk"
+    ],
+    "a": 1,
+    "why": "Unsystematic risk belongs to a company or sector and is removed by diversification, while systematic risk belongs to the whole market."
+   },
+   {
+    "q": "The risk the market rewards is:",
+    "opts": [
+     "Unsystematic",
+     "Systematic",
+     "Total",
+     "Liquidity risk only"
+    ],
+    "a": 1,
+    "why": "There is no reward for risk that can be avoided for free through diversification, so the reward attaches to systematic risk."
+   },
+   {
+    "q": "A 5% risk-free rate, an 11% market return and a beta of 1.2 give an expected return of:",
+    "opts": [
+     "11%",
+     "12.2%",
+     "13.2%",
+     "16%"
+    ],
+    "a": 1,
+    "why": "5 + 1.2 x 6 = 12.2%, and the 6% difference is the market risk premium."
+   },
+   {
+    "q": "A beta of 1 means the asset:",
+    "opts": [
+     "Has no risk",
+     "Moves with the market",
+     "Is less volatile than the market",
+     "Moves against the market"
+    ],
+    "a": 1,
+    "why": "A beta of 1 means market-level sensitivity, above 1 is more volatile and below 1 less volatile."
+   },
+   {
+    "q": "An asset above the security market line is, under the model:",
+    "opts": [
+     "Overpriced",
+     "Underpriced",
+     "Fairly priced",
+     "Risk-free"
+    ],
+    "a": 1,
+    "why": "Its expected return exceeds what its beta requires, so the model reads it as underpriced."
+   },
+   {
+    "q": "The Sharpe ratio divides:",
+    "opts": [
+     "Raw return by deviation",
+     "Excess return by standard deviation",
+     "Beta by return",
+     "Deviation by return"
+    ],
+    "a": 1,
+    "why": "The numerator is return above the risk-free rate and the denominator is total risk."
+   },
+   {
+    "q": "A portfolio of 30 shares all in one sector is:",
+    "opts": [
+     "Fully diversified",
+     "Not genuinely diversified because the driver is shared",
+     "Less risky than the market portfolio",
+     "Free of systematic risk"
+    ],
+    "a": 1,
+    "why": "Diversification needs different drivers, and many names in one sector leave sector risk untouched."
+   },
+   {
+    "q": "In a crisis, correlations between assets tend to:",
+    "opts": [
+     "Fall, increasing the diversification benefit",
+     "Rise, reducing the diversification benefit",
+     "Stay constant",
+     "Approach -1"
+    ],
+    "a": 1,
+    "why": "Correlations rise under stress, weakening the diversification protection exactly when it is most needed."
+   }
+  ]
+ }
 }

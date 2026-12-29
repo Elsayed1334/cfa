@@ -753,6 +753,242 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "مثال على الحياد السوقي",
+     "lines": [
+      [
+       "شراء ١٠٠ مليون وبيع مكشوف ١٠٠ مليون",
+       "إجمالي ٢٠٠ مليون"
+      ],
+      [
+       "صافي التعرض للسوق",
+       "صفر"
+      ],
+      [
+       "الرفع الإجمالي",
+       "٢ مرة"
+      ],
+      [
+       "مصدر العائد",
+       "الفرق بين السلة الطويلة والقصيرة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "هيكل الأتعاب",
+     "lines": [
+      [
+       "أتعاب إدارة على الأصول",
+       "نسبة سنوية مهما كان الأداء"
+      ],
+      [
+       "حافز الأداء",
+       "نسبة من الربح فوق حد أدنى"
+      ],
+      [
+       "حد أدنى صلب",
+       "الحافز على ما يزيد عن الحد فقط"
+      ],
+      [
+       "حد أدنى لين",
+       "الحافز على كل الربح بعد تجاوز الحد"
+      ],
+      [
+       "علامة مائية عالية",
+       "لا حافز حتى يتجاوز الصندوق أعلى قيمة سابقة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أثر القيود على المخاطرة",
+     "lines": [
+      [
+       "فترة إغلاق",
+       "تمنع الخروج في بداية الاستثمار"
+      ],
+      [
+       "إشعار سحب",
+       "مهلة قبل التنفيذ"
+      ],
+      [
+       "بوابة سحب",
+       "تقييد نسبة الخروج في وقت واحد"
+      ],
+      [
+       "النتيجة",
+       "السيولة أقل مما يظهر في التقرير الشهري"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "ما يُختبر",
+     "lines": [
+      [
+       "عامل السوق",
+       "بيتا صريح أو خفي عبر مراكز مشتقة"
+      ],
+      [
+       "الحجم والقيمة والزخم",
+       "تعرضات أسهم معروفة"
+      ],
+      [
+       "الائتمان",
+       "فرق السبريد والترتيب"
+      ],
+      [
+       "السيولة",
+       "حساسية الصفقات الكبيرة للخروج"
+      ],
+      [
+       "الرفع",
+       "إجمالي مقابل صافي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "A market-neutral example",
+     "lines": [
+      [
+       "100 million long and 100 million short",
+       "200 million gross"
+      ],
+      [
+       "Net exposure to the market",
+       "zero"
+      ],
+      [
+       "Gross leverage",
+       "2 times"
+      ],
+      [
+       "The return source",
+       "the gap between the long and the short book"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The fee structure",
+     "lines": [
+      [
+       "A management fee on assets",
+       "an annual percentage whatever the performance"
+      ],
+      [
+       "A performance fee",
+       "a share of profit above a hurdle"
+      ],
+      [
+       "A hard hurdle",
+       "the fee applies only to what exceeds the hurdle"
+      ],
+      [
+       "A soft hurdle",
+       "the fee applies to all profit once the hurdle is passed"
+      ],
+      [
+       "A high-water mark",
+       "no fee until the fund exceeds its previous peak"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "How the constraints affect risk",
+     "lines": [
+      [
+       "A lockup",
+       "prevents exit at the start of the investment"
+      ],
+      [
+       "A notice period",
+       "a delay before redemption is executed"
+      ],
+      [
+       "A redemption gate",
+       "limits the share that can leave at once"
+      ],
+      [
+       "The result",
+       "liquidity lower than the monthly report suggests"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "What gets tested",
+     "lines": [
+      [
+       "The market factor",
+       "explicit beta or hidden through derivatives"
+      ],
+      [
+       "Size, value and momentum",
+       "known equity exposures"
+      ],
+      [
+       "Credit",
+       "spread and seniority"
+      ],
+      [
+       "Liquidity",
+       "how sensitive a large position is to exiting"
+      ],
+      [
+       "Leverage",
+       "gross against net"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: صندوق التحوط وعاء استثماري خاص يدار بنشاط، وهدفه عائد مطلق لا عائد نسبي إلى مؤشر.",
+      "التصنيفات الستة: وكل تصنيف يعطي تعرضًا مختلفًا: المحايد سوقيًا يعتمد على الفرق بين مركزين لا على اتجاه السوق، وتحكيم الاندماج…",
+      "الأتعاب والقيود: والعلامة المائية تحمي المستثمر من دفع حوافز مرتين على الربح نفسه: إن خسر الصندوق سنة ثم عاد إلى قيمته…",
+      "عوامل المخاطرة: التصنيف لا يكفي لإدارة المخاطرة، فالصندوق قد يحمل تعرضات خفية لعوامل معروفة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A hedge fund is a private, actively managed pool whose aim is an absolute return rather than a return relative to an index.",
+      "The six categories: Each category gives a different exposure: a market-neutral fund depends on the gap between two positions…",
+      "Fees and constraints: The high-water mark protects the investor from paying twice on the same profit: after a losing year the fund…",
+      "Factor exposures: A category is not enough to manage risk, since a fund may carry hidden exposures to known factors.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

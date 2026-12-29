@@ -276,6 +276,102 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المدة والتغير السعري",
+     "lines": [
+      [
+       "التغير في السعر ٪ ≈ − المدة × التغير في العائد",
+       "تقريب"
+      ],
+      [
+       "مدة ٥ وتغير عائد ١٪ ⇒ السعر يهبط ~٥٪",
+       "مثال"
+      ],
+      [
+       "مدة ٥ وتغير عائد ٠٫٥٪ ⇒ ~٢٫٥٪",
+       "مثال"
+      ],
+      [
+       "المدة المعدلة = مدة ماكولي ÷ (١ + العائد/عدد الدفعات)",
+       "تعديل"
+      ],
+      [
+       "التحدب يصحح التقريب عند التغيرات الكبيرة",
+       "تحدب"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Duration and price change",
+     "lines": [
+      [
+       "Price change % is roughly minus duration x yield change",
+       "Approximation"
+      ],
+      [
+       "Duration 5 with a 1% yield rise cuts the price by about 5%",
+       "Example"
+      ],
+      [
+       "Duration 5 with a 0.5% rise gives about 2.5%",
+       "Example"
+      ],
+      [
+       "Modified duration = Macaulay duration / (1 + yield/periods)",
+       "Adjustment"
+      ],
+      [
+       "Convexity corrects the approximation for large moves",
+       "Convexity"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المدة (duration) تقيس حساسية سعر السند لتغير صغير في العائد: هي متوسط الوقت المرجّح لاستلام التدفقات.",
+      "الأمثلة محسوبة من المعادلة الخطية: ٥ × ١ = ٥٪، و٥ × ٠٫٥ = ٢٫٥٪.",
+      "ارتفاع العائد يقلل المدة لأن القيمة الحالية للتدفقات البعيدة تنخفض أكثر.",
+      "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Duration measures a bond price sensitivity to a small yield change, as the weighted average time to cash flows.",
+      "5x1 = 5% and 5x0.5 = 2.5%.",
+      "A higher yield shortens duration.",
+      "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -364,6 +364,74 @@
    "en": []
   },
   {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "القراءة",
+     "lines": [
+      [
+       "نمو الإيراد",
+       "٢٥٪"
+      ],
+      [
+       "نمو المدينين",
+       "٦٠٪ أعلى بكثير"
+      ],
+      [
+       "نمو المخزون",
+       "٥٥٪"
+      ],
+      [
+       "التدفق التشغيلي",
+       "-٣٠٪"
+      ],
+      [
+       "الاستنتاج",
+       "ربح ضعيف الجودة: نمو بلا تحصيل ومخزون متراكم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Reading",
+     "lines": [
+      [
+       "Revenue growth",
+       "25%"
+      ],
+      [
+       "Receivables growth",
+       "60%, far higher"
+      ],
+      [
+       "Inventory growth",
+       "55%"
+      ],
+      [
+       "Operating cash flow",
+       "-30%"
+      ],
+      [
+       "Conclusion",
+       "Low-quality earnings: growth without collection and inventory building up"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
    "h_ar": "ملخص وقواعد",
    "h_en": "Summary and rules",
    "ar": [

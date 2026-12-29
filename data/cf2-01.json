@@ -298,6 +298,101 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "مفاهيم",
+     "lines": [
+      [
+       "المعامل = أثر وحدة في X على Y مع ثبات الباقي",
+       "تفسير"
+      ],
+      [
+       "القيمة الاحتمالية الصغيرة ⇒ المعامل معنوي",
+       "اختبار"
+      ],
+      [
+       "R² = نسبة التباين المفسر",
+       "جودة التملّق"
+      ],
+      [
+       "R² المعدل يعاقب إضافة متغيرات بلا قيمة",
+       "مقارنة نماذج"
+      ],
+      [
+       "مثال: معامل ١٫٥ يعني زيادة ١٫٥ في Y لكل وحدة X",
+       "مثال"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Concepts",
+     "lines": [
+      [
+       "A coefficient is the effect of one unit of X on Y, others constant",
+       "Interpretation"
+      ],
+      [
+       "A small p-value supports significance",
+       "Test"
+      ],
+      [
+       "R-squared is the share of variance explained",
+       "Fit"
+      ],
+      [
+       "Adjusted R-squared penalises useless variables",
+       "Model comparison"
+      ],
+      [
+       "Example: a coefficient of 1.5 means Y rises 1.5 per unit of X",
+       "Example"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الانحدار المتعدد يفسّر متغيرًا تابعًا (عائد سهم مثلًا) بمجموعة متغيرات مستقلة (السوق، القطاع، الحجم).",
+      "ثبات الباقي هو جوهر التفسير المتعدد، وهو أكثر ما يُخطئ فيه القارئ.",
+      "التباين غير المتجانس لا يبطل المعاملات، بل يبطل الأخطاء المعيارية والاختبارات.",
+      "R² المرتفع لا يعني نموذجًا صحيحًا: قد يكون تعددًا خطيًا أو تلاعبًا في المتغيرات.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Multiple regression explains a dependent variable with several independent variables; a coefficient is the effect of one variable…",
+      "Heteroskedasticity does not bias coefficients; it breaks the standard errors.",
+      "A high R-squared does not prove a correct model.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

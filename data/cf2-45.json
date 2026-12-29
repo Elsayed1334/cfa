@@ -544,6 +544,130 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "اختباران قبل أي قرار",
+     "lines": [
+      [
+       "هل هي جوهرية؟",
+       "هل يغيّر معقولية المستثمر قراره أو السعر لو عرفها"
+      ],
+      [
+       "هل هي غير عامة؟",
+       "لم تُنشر ولم تصل إلى السوق بعد"
+      ],
+      [
+       "الاثنان معًا ← لا تداول",
+       "واحد فقط ← ليست محظورة بهذا المعيار"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "خطوات عند الشك",
+     "lines": [
+      [
+       "توقف عن التداول فورًا",
+       "—"
+      ],
+      [
+       "لا تنقل المعلومة لأحد",
+       "حتى داخل الشركة بلا سبب عمل"
+      ],
+      [
+       "سجّل ما سمعته ومتى",
+       "لحماية نفسك"
+      ],
+      [
+       "أبلغ الالتزام وانتظر القرار",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Two tests before any decision",
+     "lines": [
+      [
+       "Is it material?",
+       "would a reasonable investor change the decision or would the price move if it were known"
+      ],
+      [
+       "Is it nonpublic?",
+       "it has not been disseminated and has not reached the market"
+      ],
+      [
+       "Both together means no trading",
+       "one alone is not barred by this standard"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Steps when in doubt",
+     "lines": [
+      [
+       "Stop trading at once",
+       "-"
+      ],
+      [
+       "Tell nobody, even internally, without a business reason",
+       "-"
+      ],
+      [
+       "Record what you heard and when",
+       "to protect yourself"
+      ],
+      [
+       "Escalate to compliance and wait for a decision",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المعيار الثاني يحمي السوق نفسه لا العميل فقط.",
+      "المعلومة الجوهرية غير العامة: ونظرية الفسيفساء تسمح بالجمع: تحليل معلومات عامة ومعلومات غير جوهرية غير عامة معًا للوصول إلى استنتاج.",
+      "التلاعب بالسوق: والفرق بين التلاعب والاستراتيجية المشروعة في النية والوسيلة: إعادة شراء الشركة لأسهمها إجراء معلن ومشروع،…",
+      "قاعدة: المعيار لا يمنعك من أن تكون أذكى من السوق، بل من أن تكون داخل المعلومة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Standard II protects the market itself, not only the client.",
+      "Material nonpublic information: The mosaic theory permits assembly: combining public information and nonmaterial nonpublic information to…",
+      "Market manipulation: The line between manipulation and a legitimate strategy is in intent and means: a company buying back its own…",
+      "The rule: the standard does not stop you being smarter than the market, but being inside the information.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

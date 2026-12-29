@@ -308,6 +308,67 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "السيولة المحدودة ليست عيبًا صغيرًا: هي سبب رئيسي لارتفاع العائد المطلوب.",
+      "صناديق التحوط قد تكون أقل ارتباطًا بالسوق، ولهذا تُضاف للتنويع لا للعائد وحده.",
+      "الشراء بالرفع يعتمد على الدين: العائد يتحسن بالرفع وتزداد المخاطرة معه.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Illiquidity is the main reason for the higher required return.",
+      "Lower correlation supports diversification.",
+      "LBO returns are levered in both directions.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الاستثمارات البديلة ليست سهمًا ولا سندًا: صناديق تحوط، وملكية خاصة، وعقارات، وبنية تحتية، وسلع.",
+      "صناديق التحوط: صناديق تحوط تستخدم استراتيجيات متعددة: طويلة/قصيرة، وأحداث، ومراجحة، وماكرو.",
+      "السيولة المحدودة ليست عيبًا صغيرًا: هي سبب رئيسي لارتفاع العائد المطلوب.",
+      "صناديق التحوط قد تكون أقل ارتباطًا بالسوق، ولهذا تُضاف للتنويع لا للعائد وحده.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Alternatives cover hedge funds, private capital, real estate, infrastructure and commodities, adding diversification at the cost…",
+      "Hedge funds: Hedge funds run long/short, event-driven, arbitrage and macro strategies, judged on alpha rather than beta.",
+      "Lower correlation supports diversification.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

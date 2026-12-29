@@ -380,6 +380,154 @@
      "t": "Remember that the value of the analysis is not the expected number but knowing what moves the result: which assumption changes it by 10% and which barely moves it by 1%."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "حساسية السعر −١٠٪",
+     "lines": [
+      [
+       "الإيراد الجديد",
+       "٩٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "التكلفة المتغيرة ٦٠٪",
+       "(٥٬٤٠٠٬٠٠٠)"
+      ],
+      [
+       "التكاليف الثابتة",
+       "(٢٬٢٠٠٬٠٠٠)"
+      ],
+      [
+       "EBITDA",
+       "١٬٤٠٠٬٠٠٠"
+      ],
+      [
+       "التغير",
+       "−٦٠٠٬٠٠٠ أي −٣٠٪"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "نقطة التعادل",
+     "lines": [
+      [
+       "هامش المساهمة = ١ − ٦٠٪",
+       "٤٠٪"
+      ],
+      [
+       "نقطة التعادل = ٢٬٢٠٠٬٠٠٠ ÷ ٠٫٤",
+       "٥٬٥٠٠٬٠٠٠ إيرادًا"
+      ],
+      [
+       "أي ٥٥٪ من الإيراد الحالي",
+       "هامش أمان ٤٥٪"
+      ],
+      [
+       "معنى ذلك",
+       "انخفاض الإيراد ٤٥٪ يصل بالربح إلى الصفر"
+      ],
+      [
+       "الاستخدام",
+       "حد أدنى للتحذير المبكر"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "A price sensitivity of -10%",
+     "lines": [
+      [
+       "The new revenue",
+       "9,000,000"
+      ],
+      [
+       "Variable cost at 60%",
+       "(5,400,000)"
+      ],
+      [
+       "Fixed costs",
+       "(2,200,000)"
+      ],
+      [
+       "EBITDA",
+       "1,400,000"
+      ],
+      [
+       "The change",
+       "-600,000, which is -30%"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Break-even",
+     "lines": [
+      [
+       "Contribution margin = 1 - 60%",
+       "40%"
+      ],
+      [
+       "Break-even = 2,200,000 / 0.4",
+       "5,500,000 of revenue"
+      ],
+      [
+       "That is 55% of current revenue",
+       "A margin of safety of 45%"
+      ],
+      [
+       "What it means",
+       "A 45% fall in revenue takes profit to zero"
+      ],
+      [
+       "Its use",
+       "An early warning threshold"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: السيناريو ليس تخمينًا، بل مجموعة افتراضات متسقة تُختبر معًا.",
+      "القواعد: مفتاح السيناريو في صفحة الافتراضات يجعل التبديل بنقرة واحدة.",
+      "أخطاء شائعة: واحفظ أن قيمة التحليل ليست في الرقم المتوقع، بل في معرفة ما يحرك النتيجة: أي افتراض يغيّرها ١٠٪ وأيها لا…",
+      "قاعدة: السيناريو المتسق هو الذي تتحرك فيه الافتراضات معًا بمنطق: انخفاض السعر مع انخفاض الحجم، وارتفاع التكلفة مع…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A scenario is not a guess but a consistent set of assumptions tested together.",
+      "The rules: A scenario switch on the assumptions sheet makes the change one click away.",
+      "Common mistakes: Remember that the value of the analysis is not the expected number but knowing what moves the result: which…",
+      "The rule: a consistent scenario moves assumptions together with logic: a lower price with lower volume, a higher cost…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

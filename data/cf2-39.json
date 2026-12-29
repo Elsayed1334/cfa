@@ -778,6 +778,234 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "مثال على التحكيم",
+     "lines": [
+      [
+       "قيمة سلة الأصول لوحدة إنشاء (١٬٠٠٠ سهم)",
+       "١٠٠٬٠٠٠"
+      ],
+      [
+       "قيمة السهم الواحد",
+       "١٠٠٫٠٠"
+      ],
+      [
+       "سعر التداول ١٠٠٫٢٠",
+       "الوحدة بـ١٠٠٬٢٠٠"
+      ],
+      [
+       "الربح الإجمالي من الإنشاء والبيع",
+       "٢٠٠"
+      ],
+      [
+       "بعد التكاليف والعمولة",
+       "قد يصبح صفرًا أو سالبًا"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مصادر خطأ التتبع",
+     "lines": [
+      [
+       "المصاريف",
+       "تخفض عائد الصندوق عن المؤشر"
+      ],
+      [
+       "الاحتفاظ بالنقد",
+       "يخفض العائد في سوق صاعد"
+      ],
+      [
+       "إعادة التوازن والتداول",
+       "تكاليف وفرق توقيت"
+      ],
+      [
+       "الاقتراض بالأوراق",
+       "تكلفة إضافية عند الحاجة"
+      ],
+      [
+       "الضريبة والتحويلات",
+       "تؤثر في بعض الأسواق"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الفرق بين التتبع والانحراف",
+     "lines": [
+      [
+       "عائد الصندوق ٧٫٨٪ والمؤشر ٨٫٠٪",
+       "فرق −٠٫٢٪ سنويًا"
+      ],
+      [
+       "خطأ التتبع = انحراف الفرق الشهري",
+       "مقياس التقلب حول الفرق"
+      ],
+      [
+       "الفرق قد يكون ثابتًا وخطأ التتبع صغيرًا",
+       "الأهم هو الاستقرار لا الحجم"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "التحكيم والتكلفة",
+     "lines": [
+      [
+       "قيمة السهم ١٠٠٫٠٠ والسعر ١٠٠٫٢٠",
+       "علاوة ٠٫٢٠٪"
+      ],
+      [
+       "تكلفة التحكيم (عمولة وتنفيذ) ٠٫١٠٪",
+       "الفرصة متاحة ٠٫١٠٪"
+      ],
+      [
+       "التكلفة الكلية للملكية = ٠٫٢٠ + ٠٫٠٦",
+       "٠٫٢٦٪ سنويًا"
+      ],
+      [
+       "عائد الصندوق المتوقع = ٨٪ − ٠٫٢٦٪",
+       "٧٫٧٤٪"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "An arbitrage example",
+     "lines": [
+      [
+       "The basket value for a creation unit of 1,000 shares",
+       "100,000"
+      ],
+      [
+       "Value per share",
+       "100.00"
+      ],
+      [
+       "A market price of 100.20 a share",
+       "100,200 for the unit"
+      ],
+      [
+       "The gross profit from creating and selling",
+       "200"
+      ],
+      [
+       "After costs and commission",
+       "it may fall to zero or below"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Sources of tracking error",
+     "lines": [
+      [
+       "Expenses",
+       "lower the fund's return against the index"
+      ],
+      [
+       "Holding cash",
+       "lowers the return in a rising market"
+      ],
+      [
+       "Rebalancing and trading",
+       "costs and timing gaps"
+      ],
+      [
+       "Securities lending",
+       "an extra cost where needed"
+      ],
+      [
+       "Tax and conversions",
+       "they matter in some markets"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Difference against deviation",
+     "lines": [
+      [
+       "A fund at 7.8% and an index at 8.0%",
+       "a -0.2% annual difference"
+      ],
+      [
+       "Tracking error is the deviation of the monthly difference",
+       "a measure of dispersion around it"
+      ],
+      [
+       "The difference can be steady with a small tracking error",
+       "stability matters more than size"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Arbitrage and cost",
+     "lines": [
+      [
+       "A share value of 100.00 against a price of 100.20",
+       "a 0.20% premium"
+      ],
+      [
+       "An arbitrage cost of 0.10% in commission and execution",
+       "a 0.10% opportunity left"
+      ],
+      [
+       "Total cost of ownership, 0.20 + 0.06",
+       "0.26% a year"
+      ],
+      [
+       "The fund's expected return, 8% - 0.26%",
+       "7.74%"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الصندوق المتداول ورقة تُشترى في البورصة مثل السهم، لكنه وعاء يحمل محفظة أصول.",
+      "الإنشاء والاسترداد: المتعامل المعتمد هو طرف مخوَّل بتسليم سلة الأصول مقابل وحدات جديدة، أو بإعادة وحدات مقابل السلة.",
+      "أنواع المخاطرة والاستخدامات: والقيمة العملية للصندوق المتداول في إدارة المحفظة أنه يجعل التعرض قابلًا للقياس والتعديل السريع: من يريد…",
+      "قاعدة: آلية الإنشاء والاسترداد هي ما يمنع انحراف السعر عن القيمة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: An exchange-traded fund is a security bought on an exchange like a share, but its wrapper holds a portfolio of assets.",
+      "Creation and redemption: An authorized participant is a party allowed to deliver a basket of assets for new units, or to return units…",
+      "Risks and portfolio uses: The practical value of an ETF in portfolio management is that it makes exposure measurable and quickly…",
+      "The rule: the creation and redemption mechanism is what stops the price drifting from value.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

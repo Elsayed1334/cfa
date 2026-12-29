@@ -320,6 +320,67 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الأصل الرقمي ليس نقدًا قانونيًا بالضرورة، وقيمته من الطلب لا من ضمان مُصدر.",
+      "العملة المستقرة تحاول تثبيت القيمة، لكن استقرارها يعتمد على جودة الاحتياطي وشفافيته.",
+      "فقد المفاتيح الخاصة يعني فقد الأصل نهائيًا: لا جهة تُعيده.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Its value comes from demand, not an issuer guarantee.",
+      "A stablecoin is only as stable as its reserve.",
+      "Lost keys mean a permanently lost asset.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الأصل الرقمي سجل على شبكة موزعة (blockchain): التحويل يُسجَّل ويُتحقق منه دون وسيط مركزي، ويُؤمَّن بالتشفير.",
+      "الأصل الرقمي ليس نقدًا قانونيًا بالضرورة، وقيمته من الطلب لا من ضمان مُصدر.",
+      "العملة المستقرة تحاول تثبيت القيمة، لكن استقرارها يعتمد على جودة الاحتياطي وشفافيته.",
+      "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A digital asset is a record on a distributed ledger, verified without a central intermediary and secured by cryptography.",
+      "A stablecoin is only as stable as its reserve.",
+      "These are the chapter's rules as stated in its body, gathered in one place for a quick review.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

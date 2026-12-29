@@ -336,6 +336,67 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "أربعة أسئلة: من العميل، ما القيمة، كيف تُحصَّل، لماذا لا تُقلَّد.",
+      "الاشتراك يرفع قابلية التنبؤ لكنه يحتاج تكلفة استحواذ عميل منخفضة.",
+      "قيمة عمر العميل مقارنة بتكلفة استحواذه هي مقياس جدوى نموذج الاشتراك.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Customer, value, monetisation, defensibility.",
+      "Subscriptions raise predictability but need low acquisition cost.",
+      "Lifetime value against acquisition cost tests a subscription model.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: نموذج الأعمال هو كيف تحصل الشركة على الإيراد وتخلق القيمة وتحميها: من العميل؟",
+      "أنواع النماذج: النماذج الشائعة: بيع المنتج، والاشتراك، والترخيص، والعمولة (سوق وسيط)، والخدمة المُدارة، والبيع المباشر مقابل…",
+      "التقييم والمخاطر: كل نموذج يُقاس بمقاييسه: هامش إجمالي، وتكلفة استحواذ العميل، وقيمة عمر العميل، ومعدل التسرّب (لنماذج…",
+      "أربعة أسئلة: من العميل، ما القيمة، كيف تُحصَّل، لماذا لا تُقلَّد.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A business model is how a firm generates revenue, creates and protects value: customer, value proposition, monetisation, cost…",
+      "Model types: Common models: product sale, subscription, licensing, marketplace commission, managed service and…",
+      "Valuation and risk: Each model is measured by its own metrics: gross margin, customer acquisition cost, customer lifetime value,…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

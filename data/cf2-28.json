@@ -654,6 +654,218 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "القواعد",
+     "lines": [
+      [
+       "القابل للاستدعاء: V(عقدة) = الأقل بين (القيمة المحسوبة، سعر الاستدعاء)",
+       "—"
+      ],
+      [
+       "القابل للطرح: V(عقدة) = الأكبر بين (القيمة المحسوبة، سعر الطرح)",
+       "—"
+      ],
+      [
+       "ثم الاستقراء العكسي كما في السند العادي",
+       "—"
+      ],
+      [
+       "قيمة الخيار = قيمة السند العادي − قيمة القابل للاستدعاء",
+       "أو + للقابل للطرح"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "العائد المعدَّل بالخيار",
+     "lines": [
+      [
+       "OAS = سبريد Z − تكلفة الخيار",
+       "للتعريف"
+      ],
+      [
+       "القابل للاستدعاء: الحامل بائع للخيار ← OAS أقل من سبريد Z",
+       "—"
+      ],
+      [
+       "القابل للطرح: الحامل مشترٍ للخيار ← OAS أعلى من سبريد Z",
+       "—"
+      ],
+      [
+       "OAS يقيس سبريد الائتمان بعد استبعاد أثر الخيار",
+       "للمقارنة بين سندات مختلفة الخيارات"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "السند العادي",
+     "lines": [
+      [
+       "عقدة الصعود: ١٠٦ ÷ ١٫٠٧",
+       "٩٩٫٠٦٥"
+      ],
+      [
+       "عقدة الهبوط: ١٠٦ ÷ ١٫٠٥",
+       "١٠٠٫٩٥٢"
+      ],
+      [
+       "الجذر: [٠٫٥ × ١٠٥٫٠٦٥ + ٠٫٥ × ١٠٦٫٩٥٢] ÷ ١٫٠٤",
+       "١٠١٫٩٣٢"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "السند القابل للاستدعاء",
+     "lines": [
+      [
+       "عقدة الصعود: ٩٩٫٠٦٥ أقل من ١٠٠ ← لا استدعاء",
+       "٩٩٫٠٦٥"
+      ],
+      [
+       "عقدة الهبوط: ١٠٠٫٩٥٢ أعلى من ١٠٠ ← استدعاء",
+       "١٠٠٫٠٠٠"
+      ],
+      [
+       "الجذر: [٠٫٥ × (٩٩٫٠٦٥ + ٦) + ٠٫٥ × (١٠٠ + ٦)] ÷ ١٫٠٤",
+       "١٠١٫٤٧٤"
+      ],
+      [
+       "قيمة خيار الاستدعاء = ١٠١٫٩٣٢ − ١٠١٫٤٧٤",
+       "٠٫٤٥٨"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The rules",
+     "lines": [
+      [
+       "Callable: V(node) = the lower of the computed value and the call price",
+       "-"
+      ],
+      [
+       "Putable: V(node) = the higher of the computed value and the put price",
+       "-"
+      ],
+      [
+       "Then backward induction as for a plain bond",
+       "-"
+      ],
+      [
+       "Option value = straight value - callable value",
+       "or plus, for a putable"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The option-adjusted spread",
+     "lines": [
+      [
+       "OAS = the Z-spread - the option cost",
+       "by definition"
+      ],
+      [
+       "Callable: the holder is short the option, so OAS is below the Z-spread",
+       "-"
+      ],
+      [
+       "Putable: the holder is long the option, so OAS is above the Z-spread",
+       "-"
+      ],
+      [
+       "OAS measures credit spread after removing the option's effect",
+       "for comparing bonds with different options"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The straight bond",
+     "lines": [
+      [
+       "The up node: 106 / 1.07",
+       "99.065"
+      ],
+      [
+       "The down node: 106 / 1.05",
+       "100.952"
+      ],
+      [
+       "The root: [0.5 x 105.065 + 0.5 x 106.952] / 1.04",
+       "101.932"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The callable bond",
+     "lines": [
+      [
+       "The up node: 99.065 is below 100, so no call",
+       "99.065"
+      ],
+      [
+       "The down node: 100.952 is above 100, so it is called",
+       "100.000"
+      ],
+      [
+       "The root: [0.5 x (99.065 + 6) + 0.5 x (100 + 6)] / 1.04",
+       "101.474"
+      ],
+      [
+       "The call option value, 101.932 - 101.474",
+       "0.458"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: السند بخيار مدمج هو سند عادي زائد أو ناقص خيار.",
+      "التقييم على الشجرة: في كل عقدة نحسب أولًا قيمة السند لو لم يُمارَس الخيار، ثم نطبّق شرط الخيار: في السند القابل للاستدعاء تُقارن…",
+      "التقلب والعائد المعدَّل بالخيار: التقلب هو ما يعطي الخيار قيمته.",
+      "المدة والتحدب: المدة الفعلية للسند بخيار أقل من المدة الفعلية للسند العادي، لأن الخيار يقطع جزءًا من الحركة السعرية:…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A bond with an embedded option is a plain bond plus or minus an option.",
+      "Valuing on a tree: At each node, first compute the bond's value as if the option were not exercised, then apply the option…",
+      "Volatility and the OAS: Volatility is what gives the option its value.",
+      "Duration and convexity: A bond with an option has a lower effective duration than the straight bond, because the option cuts off part…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

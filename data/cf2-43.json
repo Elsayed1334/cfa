@@ -604,6 +604,154 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "مسار المعالجة",
+     "lines": [
+      [
+       "١. إفصاح ذاتي أو معلومات خارجية",
+       "نقطة البداية"
+      ],
+      [
+       "٢. موظفو البرنامج يجمعون المعلومات",
+       "فحص أولي"
+      ],
+      [
+       "٣. إشعار للمعني وطلب تفسير مكتوب",
+       "حق الرد"
+      ],
+      [
+       "٤. قرار: لا إجراء أو إحالة إلى لجنة المراجعة",
+       "—"
+      ],
+      [
+       "٥. جلسة مراجعة وقد تُدعى للشهادة",
+       "—"
+      ],
+      [
+       "٦. قرار وعقوبة إن ثبتت المخالفة",
+       "ثم حق الاستئناف"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أسئلة القرار الأربعة",
+     "lines": [
+      [
+       "هل المعلومة عامة؟",
+       "إن لا فهي جوهرية محتملة"
+      ],
+      [
+       "هل يوجد تضارب؟",
+       "إن نعم فالإفصاح قبل العمل"
+      ],
+      [
+       "هل يعلم العميل وصاحب العمل؟",
+       "إن لا فالإفصاح مطلوب"
+      ],
+      [
+       "هل يتحمل الغير الخسارة؟",
+       "إن نعم فتوقف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The path",
+     "lines": [
+      [
+       "1. A self-disclosure or outside information",
+       "the starting point"
+      ],
+      [
+       "2. Program staff gather information",
+       "a preliminary review"
+      ],
+      [
+       "3. Notice to the person with a written explanation requested",
+       "the right of reply"
+      ],
+      [
+       "4. A decision: no action, or referral to a review panel",
+       "-"
+      ],
+      [
+       "5. A review session, where testimony may be heard",
+       "-"
+      ],
+      [
+       "6. A finding and a sanction where a violation is established",
+       "with a right of appeal"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The four decision questions",
+     "lines": [
+      [
+       "Is the information public?",
+       "if not, it may be material and nonpublic"
+      ],
+      [
+       "Is there a conflict?",
+       "if so, disclose before acting"
+      ],
+      [
+       "Do the client and the employer know?",
+       "if not, disclosure is required"
+      ],
+      [
+       "Does someone else bear the loss?",
+       "if so, stop"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المعايير الأخلاقية في هذا المستوى ليست قائمة تُحفظ بل إطار قرار.",
+      "برنامج السلوك المهني: البرنامج هو الجهة التي تُنفِّذ المدونة: يتلقى إفصاحات الأعضاء والمرشحين عن أنفسهم، ويستقبل الشكاوى والمعلومات…",
+      "المعايير السبعة: والترتيب ليس عشوائيًا: يبدأ المعيار من الشخص (المهنية)، ثم من السوق (سلامة الأسواق)، ثم من العميل، ثم من صاحب…",
+      "حالات تطبيقية: ولاحظ النمط: معظم المخالفات ليست كذبًا صريحًا بل إغفال أو ترتيب أو استخدام معلومة في غير موضعها.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The ethical standards at this level are not a list to memorize but a decision framework.",
+      "The conduct program: The program is the body that enforces the code: it receives members' and candidates' self-disclosures, takes…",
+      "The seven standards: The order is not arbitrary: it starts with the person, then the market, then the client, then the employer,…",
+      "Applied situations: Note the pattern: most violations are not outright lies but an omission, an ordering, or the use of…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

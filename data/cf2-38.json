@@ -656,6 +656,234 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الأساسيات",
+     "lines": [
+      [
+       "العائد النشط = R(p) − R(b)",
+       "—"
+      ],
+      [
+       "المخاطرة النشطة = الانحراف المعياري للعائد النشط",
+       "تتبع الخطأ"
+      ],
+      [
+       "نسبة المعلومات = العائد النشط ÷ المخاطرة النشطة",
+       "IR"
+      ],
+      [
+       "نسبة شارب = (عائد المحفظة − الخالي من المخاطر) ÷ الانحراف الكلي",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الصيغة",
+     "lines": [
+      [
+       "IR = TC × IC × √BR",
+       "—"
+      ],
+      [
+       "IC = معامل المعلومات: دقة التوقع في كل قرار",
+       "—"
+      ],
+      [
+       "BR = عدد القرارات المستقلة في السنة",
+       "—"
+      ],
+      [
+       "TC = معامل التحويل: نسبة التوقع التي تصل فعلًا إلى المحفظة",
+       "—"
+      ],
+      [
+       "المخاطرة النشطة = درجة العدوانية",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "اختيار مستوى المخاطرة النشطة",
+     "lines": [
+      [
+       "القيمة المضافة المتوقعة = IR × المخاطرة النشطة",
+       "—"
+      ],
+      [
+       "IR ٠٫٤ ومخاطرة نشطة ٢٪",
+       "+٠٫٨٪ قيمة مضافة"
+      ],
+      [
+       "IR ٠٫٤ ومخاطرة نشطة ٥٪",
+       "+٢٫٠٪"
+      ],
+      [
+       "الحد: عند مستوى معين تبدأ التكاليف والقيود في خفض IR",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "نسبة المعلومات وشارب",
+     "lines": [
+      [
+       "العائد النشط = ٩ − ٧٫٥",
+       "١٫٥٪"
+      ],
+      [
+       "نسبة المعلومات = ١٫٥ ÷ ٤",
+       "٠٫٣٧٥"
+      ],
+      [
+       "شارب المحفظة = (٩ − ٢) ÷ ١٢",
+       "٠٫٥٨٣"
+      ],
+      [
+       "شارب المؤشر = (٧٫٥ − ٢) ÷ ١٥",
+       "٠٫٣٦٧"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The basics",
+     "lines": [
+      [
+       "Active return = R(p) - R(b)",
+       "-"
+      ],
+      [
+       "Active risk = the standard deviation of the active return",
+       "tracking error"
+      ],
+      [
+       "The information ratio = active return / active risk",
+       "IR"
+      ],
+      [
+       "The Sharpe ratio = (portfolio return - the risk-free rate) / total standard deviation",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The formula",
+     "lines": [
+      [
+       "IR = TC x IC x the square root of BR",
+       "-"
+      ],
+      [
+       "IC, the information coefficient: forecast accuracy per decision",
+       "-"
+      ],
+      [
+       "BR, breadth: the number of independent decisions a year",
+       "-"
+      ],
+      [
+       "TC, the transfer coefficient: the share of the forecast that reaches the portfolio",
+       "-"
+      ],
+      [
+       "Active risk is the aggressiveness",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Choosing the level of active risk",
+     "lines": [
+      [
+       "Expected value added = IR x active risk",
+       "-"
+      ],
+      [
+       "An IR of 0.4 and 2% active risk",
+       "+0.8% of value added"
+      ],
+      [
+       "An IR of 0.4 and 5% active risk",
+       "+2.0%"
+      ],
+      [
+       "The limit: beyond some level, costs and constraints lower the IR",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The information ratio and Sharpe",
+     "lines": [
+      [
+       "Active return, 9 - 7.5",
+       "1.5%"
+      ],
+      [
+       "The information ratio, 1.5 / 4",
+       "0.375"
+      ],
+      [
+       "The portfolio's Sharpe, (9 - 2) / 12",
+       "0.583"
+      ],
+      [
+       "The benchmark's Sharpe, (7.5 - 2) / 15",
+       "0.367"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الإدارة النشطة تُقاس بقيمتها المضافة: العائد النشط = عائد المحفظة − عائد المؤشر، والمخاطرة النشطة = انحراف هذا الفرق.",
+      "القانون الأساسي للإدارة النشطة: المعنى الاقتصادي واضح: النتيجة تتحسن بدقة التوقع، وبتكرار القرارات المستقلة، وبمدى قدرة المدير على ترجمة…",
+      "الانتقاء والتوقيت: ولهذا يكون أثر تحسين الانتقاء على نسبة المعلومات أكبر عادةً من أثر تحسين التوقيت: الأول يعمل على BR مرتفع،…",
+      "اختيار المدير ومستوى المخاطرة: نسبة المعلومات أداة اختيار مدير: مدير بنسبة ٠٫٦ أفضل من مدير بنسبة ٠٫٣ على المدى الطويل، لأن النسبة تعبّر عن…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Active management is measured by the value it adds: active return is the portfolio return minus the benchmark return, and active…",
+      "The fundamental law: The economics are plain: the result improves with forecast accuracy, with the number of independent…",
+      "Selection and timing: Improving selection therefore usually lifts the information ratio more than improving timing: the first works…",
+      "Manager choice and risk level: The information ratio is a selection tool: a manager at 0.6 beats one at 0.3 over time, because the ratio…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

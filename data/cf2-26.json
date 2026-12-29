@@ -800,6 +800,34 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: منحنى العائد يصف اليوم أسعار الفائدة لأجل كل استحقاق.",
+      "المقايضة والسبريدات قصيرة الأجل: منحنى معدلات المقايضة أصبح مرجعًا عمليًا في التسعير لأنه: متاح لكل الاستحقاقات، وقابل للمقارنة بين العملات،…",
+      "نظريات هيكل المهلة: والفرق العملي بين النظريات يظهر في سؤال واحد: إذا كان المنحنى صاعدًا، فهل السوق يتوقع ارتفاع الأسعار، أم أن…",
+      "مخاطر المنحنى والتقلب: المدة الفعلية تقيس الحساسية لتحرك متوازٍ في المنحنى، لكن المنحنى لا يتحرك متوازيًا: يتغير مستواه، وانحداره،…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The yield curve describes today's interest rates for every maturity.",
+      "Swaps and short-term spreads: The swap rate curve has become a practical pricing reference because it exists at every maturity, compares…",
+      "Theories of the term structure: The practical difference shows up in one question: if the curve slopes up, is the market expecting higher…",
+      "Curve risk and volatility: Effective duration measures sensitivity to a parallel move in the curve, but the curve does not move in…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

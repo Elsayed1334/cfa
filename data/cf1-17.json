@@ -428,6 +428,70 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "أربعة أجزاء: الأساس المعقول، التواصل، حفظ السجلات، استقلال الرأي.",
+      "الاعتماد على آخرين مسموح، لكن تفويض المسؤولية غير مسموح.",
+      "السجل ليس أرشيفًا: هو دليل أن الرأي كان له أساس وقت إصداره.",
+      "من حق المنشأة أن تراجع، وليس من حقها أن تُغيِّر النتيجة بلا سبب مهني.",
+      "خمس نقاط متكررة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Basis, communication, records, independence.",
+      "Relying is allowed; delegating responsibility is not.",
+      "The record is evidence of the basis at the time.",
+      "Review is a right; changing the conclusion without reason is not.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المعيار الخامس يحكم جودة العمل نفسه: أساس معقول، وتواصل أمين مع العميل، وحفظ للسجلات، واستقلال في الرأي لا يخضع لمراجعة تُغيِّر…",
+      "الأساس المعقول والعناية: أي توصية أو إجراء استثماري يجب أن يقوم على بحث وعناية كافيين، مع فهم طبيعة الورقة والسوق والعميل.",
+      "التواصل مع العملاء وحفظ السجلات: يجب تمييز الحقيقة عن الرأي في كل تواصل، وتوضيح القيود والمخاطر والرسوم، وعدم إخفاء ما يغيّر القرار.",
+      "استقلال الرأي: لا يجوز أن يخضع الرأي المهني لمراجعة تُغيِّر نتيجته بلا مبرر، ولا أن يُنسب للعضو رأي لم يقبله.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Standard V governs the quality of the work: a reasonable basis, honest client communication, record retention and independent…",
+      "Diligence and a reasonable basis: Any recommendation needs sufficient research and care, understanding the security, the market and the client;…",
+      "Communication and records: Distinguish fact from opinion in every communication, state limits, risks and fees, and keep a record showing…",
+      "Independence of opinion: A professional opinion must not be changed without justification, and a view the member did not accept must…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

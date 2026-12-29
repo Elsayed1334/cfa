@@ -388,6 +388,154 @@
      "t": "Remember that a balanced sheet is a test rather than a goal: if it does not balance there is an error in a link or a roll-forward, and finding it is the work rather than hiding it."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "الأيام",
+     "lines": [
+      [
+       "أيام التحصيل = ١٬٥٠٠ ÷ ١٠٬٠٠٠ × ٣٦٥",
+       "٥٤٫٧٥ يومًا"
+      ],
+      [
+       "أيام المخزون = ١٬٢٠٠ ÷ ٦٬٠٠٠ × ٣٦٥",
+       "٧٣ يومًا"
+      ],
+      [
+       "أيام السداد = ٩٠٠ ÷ ٦٬٠٠٠ × ٣٦٥",
+       "٥٤٫٧٥ يومًا"
+      ],
+      [
+       "دورة التحويل = ٥٤٫٧٥ + ٧٣ − ٥٤٫٧٥",
+       "٧٣ يومًا"
+      ],
+      [
+       "المعنى",
+       "النقد يخرج ٧٣ يومًا قبل أن يعود"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أثر تقصير التحصيل",
+     "lines": [
+      [
+       "المدينون قبل",
+       "١٬٥٠٠٬٠٠٠"
+      ],
+      [
+       "المدينون بعد ٤٥ يومًا",
+       "١٬٢٣٢٬٨٧٧"
+      ],
+      [
+       "النقد المتحرر",
+       "٢٦٧٬١٢٣"
+      ],
+      [
+       "دورة التحويل الجديدة",
+       "٦٣ يومًا"
+      ],
+      [
+       "الأثر",
+       "سيولة أفضل بلا تمويل جديد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The days",
+     "lines": [
+      [
+       "Collection days = 1,500 / 10,000 x 365",
+       "54.75 days"
+      ],
+      [
+       "Inventory days = 1,200 / 6,000 x 365",
+       "73 days"
+      ],
+      [
+       "Payment days = 900 / 6,000 x 365",
+       "54.75 days"
+      ],
+      [
+       "The cycle = 54.75 + 73 - 54.75",
+       "73 days"
+      ],
+      [
+       "Meaning",
+       "Cash leaves 73 days before it returns"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The effect of faster collection",
+     "lines": [
+      [
+       "Receivables before",
+       "1,500,000"
+      ],
+      [
+       "Receivables at 45 days",
+       "1,232,877"
+      ],
+      [
+       "Cash released",
+       "267,123"
+      ],
+      [
+       "The new cycle",
+       "63 days"
+      ],
+      [
+       "The effect",
+       "Better liquidity with no new funding"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الميزانية صورة في لحظة: ما تملكه، وما عليك، وما يبقى للمالك.",
+      "القواعد: رأس المال العامل يُبنى بأيام لا بأرقام: أيام التحصيل، وأيام المخزون، وأيام السداد.",
+      "أخطاء شائعة: واحفظ أن توازن الميزانية اختبار لا هدف: إن لم تتوازن فثمة خطأ في الربط أو في دورة، والبحث عنه هو العمل لا…",
+      "قاعدة: الميزانية لا تُوازن نفسها.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The balance sheet is a snapshot: what you own, what you owe, and what remains for the owner.",
+      "The rules: Working capital is built in days rather than figures: collection days, inventory days and payment days.",
+      "Common mistakes: Remember that a balanced sheet is a test rather than a goal: if it does not balance there is an error in a…",
+      "The rule: the balance sheet does not balance itself.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

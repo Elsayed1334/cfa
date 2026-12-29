@@ -280,6 +280,93 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "العائد",
+     "lines": [
+      [
+       "العائد المطلوب = عائد بلا مخاطرة + علاوة سيولة + علاوة حجم + علاوة تنفيذ",
+       "بناء"
+      ],
+      [
+       "مثال: ٤٪ + ٥٪ + ٣٪ = ١٢٪",
+       "مثال"
+      ],
+      [
+       "صافي IRR = (القيمة النهائية ÷ الاستثمار)^(١÷السنوات) − ١",
+       "قياس"
+      ],
+      [
+       "مضاعف رأس المال = التوزيعات ÷ الاستثمار",
+       "قياس"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Return",
+     "lines": [
+      [
+       "Required return = risk-free + liquidity + size + execution premiums",
+       "Build-up"
+      ],
+      [
+       "Example: 4% + 5% + 3% = 12%",
+       "Example"
+      ],
+      [
+       "Net IRR = (terminal value / investment)^(1/years) - 1",
+       "Measure"
+      ],
+      [
+       "Capital multiple = distributions / investment",
+       "Measure"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: تقييم شركة غير مدرجة يحتاج تقديرًا: خصم التدفقات، أو مضاعفات شركات مدرجة مشابهة مع خصم سيولة، أو مضاعفات صفقات سابقة.",
+      "خصم السيولة ليس تفصيلًا: قد يبلغ ٢٠–٣٠٪ أو أكثر في الحصص الصغيرة.",
+      "خصم انعدام السيطرة يُطبَّق على حصة أقلية لأنها لا تستطيع توجيه الشركة.",
+      "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Private company valuation uses DCF, listed comparables with a liquidity discount, or prior transaction multiples.",
+      "A control discount applies to minority stakes.",
+      "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

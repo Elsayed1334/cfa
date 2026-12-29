@@ -592,6 +592,94 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قائمة تحقق قبل نشر توصية",
+     "lines": [
+      [
+       "هل قرأت المصادر بنفسي؟",
+       "لا اعتماد على السمعة"
+      ],
+      [
+       "هل اختبرت الافتراض الحساس؟",
+       "—"
+      ],
+      [
+       "هل ذكرت المخاطر والقيود؟",
+       "—"
+      ],
+      [
+       "هل حفظت النموذج وإصداره؟",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "A checklist before publishing",
+     "lines": [
+      [
+       "Did I read the sources myself?",
+       "no reliance on reputation"
+      ],
+      [
+       "Did I test the sensitive assumption?",
+       "-"
+      ],
+      [
+       "Did I state the risks and limits?",
+       "-"
+      ],
+      [
+       "Did I keep the model and its version?",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المعيار الخامس يحمي جودة العمل نفسه: أن يكون التحليل مبنيًا على أساس معقول، وأن يكون التواصل مع العميل صادقًا وكاملًا، وأن تبقى…",
+      "الاجتهاد والأساس المعقول: والقاعدة العملية: قبل التوصية يجب أن تستطيع الإجابة على ثلاثة أسئلة — ما الفرضية التي أقوم عليها، وما الذي…",
+      "التواصل والسجلات: والتواصل الجيد لا يعني الإفصاح عن كل تفصيل تقني، بل الإفصاح عمّا يحتاجه العميل ليتخذ قرارًا: الفكرة،…",
+      "قاعدة: الأساس المعقول يُقاس بالعملية لا بالنتيجة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Standard V protects the quality of the work itself: analysis built on a reasonable basis, communication with the client that is…",
+      "Diligence and a reasonable basis: The working rule: before a recommendation you should be able to answer three questions, what is the thesis,…",
+      "Communication and records: Good communication does not mean disclosing every technical detail but what the client needs to decide: the…",
+      "The rule: a reasonable basis is measured by the process rather than the outcome.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

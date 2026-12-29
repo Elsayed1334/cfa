@@ -272,6 +272,92 @@
      "t": "Four staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "فحوص",
+     "lines": [
+      [
+       "التدفق الحر = EBITDA − الضريبة − رأس المال العامل − الاستثمار",
+       "بناء"
+      ],
+      [
+       "مثال: ١٠٠ − ٢٠ − ١٠ − ٢٥ = ٤٥",
+       "مثال"
+      ],
+      [
+       "النمو المستدام ≈ ROE × (١ − نسبة التوزيع)",
+       "قيد"
+      ],
+      [
+       "الدين/EBITDA يبقى في نطاق منطقي",
+       "فحص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Checks",
+     "lines": [
+      [
+       "FCF = EBITDA - tax - working capital - capex",
+       "Build"
+      ],
+      [
+       "Example: 100 - 20 - 10 - 25 = 45",
+       "Example"
+      ],
+      [
+       "Sustainable growth is roughly ROE x retention",
+       "Constraint"
+      ],
+      [
+       "Debt/EBITDA stays in a plausible range",
+       "Check"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: التقييم يبدأ بتوقّع القوائم لا بضرب مضاعف: الإيراد ثم الهامش ثم رأس المال العامل والاستثمار، وتنتهي السلسلة بتدفق نقدي حر.",
+      "رأس المال العامل أكثر بند يُهمل وأكثر بند يستهلك النقد في النمو.",
+      "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Valuation starts from forecast statements: revenue, margin, working capital, investment, then free cash flow.",
+      "Working capital is the most overlooked cash consumer.",
+      "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

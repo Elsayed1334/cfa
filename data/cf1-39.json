@@ -442,6 +442,70 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "النموذج الجيد يُبنى بالترتيب، ويُختبر بالتدفق النقدي.",
+      "أيام التحصيل والمخزون هي التي تربط الدخل بالميزانية: أهم ما يُمتحن فيه.",
+      "الدائرة التمويلية تُحل بالتكرار لا بالتخمين.",
+      "نموذج لا يتوازن ليس نموذجًا: أول اختبار هو معادلة الميزانية.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Assumptions, income statement, balance sheet, cash flow as the check.",
+      "Days link income to the balance sheet.",
+      "The financing loop is solved by iteration.",
+      "A model that does not balance is not a model.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: نمذجة القوائم تعني بناء نموذج يربط القوائم الثلاث ببعضها بحيث يتغير كل شيء تلقائيًا عند تغيير افتراض واحد.",
+      "الافتراضات ومحركات القيمة: الافتراضات تُبنى على محركات النشاط: حجم المبيعات وسعرها، ونسبة تكلفة المبيعات، ونمو المصروفات، وأيام الذمم…",
+      "بناء القوائم الثلاث: قائمة الدخل تُبنى أولًا من الافتراضات، ثم تُستخدم الأرباح المحتجزة لربط الميزانية، ثم تُشتق التدفقات من…",
+      "الاختبار والسيناريو: اختبارات الاتساق: مجموع الأصول = الالتزامات + الملكية، والنقد النهائي يطابق الميزانية، ولا أرصدة سالبة غير…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Statement modelling links the three statements so that one assumption drives everything, to test scenarios rather than produce…",
+      "Assumptions and drivers: Assumptions rest on business drivers: volume and price, cost ratio, expense growth, receivable and inventory…",
+      "Building the three statements: Build the income statement first, use retained earnings to link the balance sheet, then derive cash flows…",
+      "Checking and scenarios: Checks: assets equal liabilities plus equity, ending cash ties to the balance sheet, no unexplained negative…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

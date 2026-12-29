@@ -524,6 +524,94 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قائمة تحقق قبل أي إشارة",
+     "lines": [
+      [
+       "هل أنا حامل للقب فعليًا؟",
+       "إن لا فلا استخدام"
+      ],
+      [
+       "هل الوصف دقيق وكامل؟",
+       "—"
+      ],
+      [
+       "هل يوحي بتأييد المعهد؟",
+       "إن نعم فاحذفه"
+      ],
+      [
+       "هل يمكن قراءته على أنه أكثر مما هو؟",
+       "إن نعم فأعد الصياغة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "A checklist before any reference",
+     "lines": [
+      [
+       "Do I actually hold the designation?",
+       "if not, no use"
+      ],
+      [
+       "Is the description accurate and complete?",
+       "-"
+      ],
+      [
+       "Does it imply institute endorsement?",
+       "if so, remove it"
+      ],
+      [
+       "Could it be read as more than it is?",
+       "if so, reword"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المعيار السابع يحمي قيمة اللقب نفسه: أن يكون من يحمله قد استحقه، وأن يُستخدم بدقة لا بمبالغة، وأن يكون سلوك المرشح في البرنامج…",
+      "السلوك في البرنامج: والسبب في تشديد هذا الفرع أن نزاهة الاختبار شرط لمعنى اللقب: إن انتشرت الأسئلة صار اللقب يقيس القدرة على…",
+      "الإشارة إلى اللقب: والقاعدة اللغوية جزء من المعيار: اللقب يُستخدم صفةً تصف المؤهل، لا اسمًا يعرّف الشخص.",
+      "قاعدة: اللقب يُستخدم وصفًا لا ترويجًا.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Standard VII protects the value of the designation itself: that whoever holds it earned it, that it is used accurately rather…",
+      "Conduct in the program: The reason this subsection is strict is that exam integrity is a condition of what the designation means: if…",
+      "Referring to the designation: The grammar is part of the standard: the designation is used as an adjective describing a qualification…",
+      "The rule: the designation is used as a description, not as marketing.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

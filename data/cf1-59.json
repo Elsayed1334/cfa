@@ -310,6 +310,67 @@
      "t": "Five staples."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "التقلب هو المتغير الوحيد غير المرئي، ولهذا هو محور تسعير الخيارات.",
+      "التقلب يرفع قيمة النوعين: يزيد احتمال النتيجة الكبيرة في الاتجاهين.",
+      "ثيتا سالب للمشتري: الوقت عدو من يدفع العلاوة وحليف من يقبضها.",
+      "خمس نقاط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Volatility is the only unobserved input.",
+      "Volatility raises both types.",
+      "Theta is the buyer enemy.",
+      "Five staples."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: سعر الخيار يعتمد على: سعر الأصل، وسعر التنفيذ، ووقت الاستحقاق، وتقلب الأصل، وسعر الفائدة، والتوزيعات.",
+      "التقلب هو المتغير الوحيد غير المرئي، ولهذا هو محور تسعير الخيارات.",
+      "التقلب يرفع قيمة النوعين: يزيد احتمال النتيجة الكبيرة في الاتجاهين.",
+      "ثيتا سالب للمشتري: الوقت عدو من يدفع العلاوة وحليف من يقبضها.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Option price depends on the underlying, strike, time, volatility, rates and dividends; volatility matters most.",
+      "Volatility raises both types.",
+      "Theta is the buyer enemy.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

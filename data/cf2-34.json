@@ -878,6 +878,244 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "صافي الدخل التشغيلي",
+     "lines": [
+      [
+       "الإيراد الإجمالي المحتمل = الإيجار السوقي × المساحة",
+       "—"
+      ],
+      [
+       "− خسارة الشواغر وخسائر التحصيل",
+       "—"
+      ],
+      [
+       "+ إيرادات أخرى (مواقف، خدمات)",
+       "—"
+      ],
+      [
+       "− مصاريف التشغيل (صيانة، تأمين، ضرائب عقارية، إدارة)",
+       "—"
+      ],
+      [
+       "= صافي الدخل التشغيلي (NOI)",
+       "قبل التمويل والاستهلاك والضرائب"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "ما يُفحص في العقود",
+     "lines": [
+      [
+       "مدة العقد وخيارات التجديد",
+       "تحدد استمرار الدخل"
+      ],
+      [
+       "الزيادات المتفق عليها",
+       "تحدد النمو التعاقدي"
+      ],
+      [
+       "من يدفع المصاريف والتأمين والضرائب",
+       "تحدد صافي الدخل"
+      ],
+      [
+       "شروط الإنهاء والضمانات",
+       "تحدد مخاطر الشواغر"
+      ],
+      [
+       "حقوق التطوير والاستخدام",
+       "تحدد القيمة البديلة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الرسملة المباشرة",
+     "lines": [
+      [
+       "٨٥٠٬٠٠٠ ÷ ٠٫٠٦٥",
+       "١٣٬٠٧٦٬٩٢٣"
+      ],
+      [
+       "القيمة لكل وحدة لو كان ٢٠ وحدة",
+       "٦٥٣٬٨٤٦"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "خصم التدفقات",
+     "lines": [
+      [
+       "السنة ١: ٨٥٠٬٠٠٠ ÷ ١٫٠٨",
+       "٧٨٧٬٠٣٧"
+      ],
+      [
+       "السنة ٢: ٨٧٥٬٥٠٠ ÷ ١٫١٦٦٤",
+       "٧٥٠٬٦٠٠"
+      ],
+      [
+       "السنة ٣: ٩٠١٬٧٦٥ ÷ ١٫٢٥٩٧",
+       "٧١٥٬٨٥٠"
+      ],
+      [
+       "السنة ٤: ٩٢٨٬٨١٨ ÷ ١٫٣٦٠٥",
+       "٦٨٢٬٧٠٩"
+      ],
+      [
+       "السنة ٥ + البيع: (٩٥٦٬٦٨٢ + ١٤٬٥٩٨٬٢٦٦) ÷ ١٫٤٦٩٣",
+       "١٠٬٥٨٦٬٤٣٧"
+      ],
+      [
+       "الإجمالي",
+       "١٣٬٥٢٢٬٦٣٣"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في أمثلة الفصل؛ الأرقام للتوضيح، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Net operating income",
+     "lines": [
+      [
+       "Potential gross income = market rent x area",
+       "-"
+      ],
+      [
+       "Less vacancy and collection loss",
+       "-"
+      ],
+      [
+       "Plus other income, parking and services",
+       "-"
+      ],
+      [
+       "Less operating expenses, maintenance, insurance, property tax, management",
+       "-"
+      ],
+      [
+       "Equals net operating income (NOI)",
+       "before financing, depreciation and tax"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "What the leases are checked for",
+     "lines": [
+      [
+       "Term and renewal options",
+       "they set the continuity of income"
+      ],
+      [
+       "Agreed rent steps",
+       "they set contractual growth"
+      ],
+      [
+       "Who pays expenses, insurance and tax",
+       "it sets net income"
+      ],
+      [
+       "Termination clauses and guarantees",
+       "they set vacancy risk"
+      ],
+      [
+       "Development and use rights",
+       "they set the alternative value"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Direct capitalization",
+     "lines": [
+      [
+       "850,000 / 0.065",
+       "13,076,923"
+      ],
+      [
+       "Value per unit across 20 units",
+       "653,846"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Discounted cash flow",
+     "lines": [
+      [
+       "Year 1: 850,000 / 1.08",
+       "787,037"
+      ],
+      [
+       "Year 2: 875,500 / 1.1664",
+       "750,600"
+      ],
+      [
+       "Year 3: 901,765 / 1.2597",
+       "715,850"
+      ],
+      [
+       "Year 4: 928,818 / 1.3605",
+       "682,709"
+      ],
+      [
+       "Year 5 plus the sale: (956,682 + 14,598,266) / 1.4693",
+       "10,586,437"
+      ],
+      [
+       "The total",
+       "13,522,633"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; figures are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: العقار أصل غير متجانس: كل عقار فريد في موقعه وحالته وعقوده، وتكلفة بيعه مرتفعة، وسعره لا يُقرأ من شاشة بل يُقدَّر بالتقييم.",
+      "محركات القيمة: ومعدل الرسملة هو الجسر بين الدخل والقيمة: القيمة = صافي الدخل التشغيلي ÷ معدل الرسملة.",
+      "أنواع العقارات التجارية: والفرق الجوهري بين الأنواع هو مدة العقد وسرعة إعادة التسعير: العقار ذو العقود الطويلة يعطي تدفقًا مستقرًا…",
+      "التقييم والعناية الواجبة: والعناية الواجبة ليست شكليًا: تُفحص ملكية العقار وسنداته، والعقود وشروطها وحقوق المستأجرين، والحالة الفنية…",
+      "المؤشرات والتحيزات: مؤشرات العقار نوعان: مؤشرات مبنية على التقييم الدوري، ومؤشرات مبنية على بيوع فعلية.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Real estate is a heterogeneous asset: every property is unique in location, condition and leases, the cost of selling is high,…",
+      "Value drivers: The cap rate is the bridge between income and value: value = net operating income / cap rate.",
+      "Commercial property types: The essential difference between the types is lease length and the speed of repricing: a building with long…",
+      "Valuation and due diligence: Due diligence is not a formality: title and deeds are checked, along with the leases and their terms and…",
+      "Indexes and biases: Real estate indexes come in two kinds: those built on periodic appraisals and those built on actual sales.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {
