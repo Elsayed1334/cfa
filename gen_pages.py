@@ -43,6 +43,12 @@ def gen_index():
         body.append(card(_lbl_ar, _lbl_en, 'part%d.html' % p['n'],
                          p['ar'].split(': ', 1)[1], p['en'].split(': ', 1)[1]))
     body.append('</div><p class="fine"><span class="ar">%s موضوعًا مشروحًا حتى الآن، كل موضوع بصفحة كاملة وملف PDF.</span><span class="en">%d topics explained so far, each with a full page and a PDF.</span></p></section>' % (ad(pub), pub))
+    _fmva = [t for p in PARTS if p['n'] == 4 for s in p['sections'] for t in s['topics'] if published(t[0])]
+    if _fmva:
+        body.append('<section class="sec"><h2><span class="ar">مسار FMVA — %s موضوعًا بروابط مباشرة</span><span class="en">The FMVA path — %d topics, linked directly</span></h2><div class="grid">' % (ad(len(_fmva)), len(_fmva)))
+        for _t in _fmva:
+            body.append(card(_t[1], _t[2], _t[0] + '.html'))
+        body.append('</div><p class="fine"><span class="ar">مسار النمذجة المالية والتقييم (FMVA) مسار مهني من CFI، وليس جزءًا من امتحان CFA ولا يمثل امتحانًا رسميًا من أي جهة. الشرح والأمثلة من تأليفنا.</span><span class="en">The FMVA path is a CFI professional credential, not part of the CFA exam and not an official exam of any body. Explanations and examples are ours.</span></p></section>')
     body.append('<section class="sec"><h2><span class="ar">كل موضوع فيه إيه</span><span class="en">What every topic contains</span></h2><div class="grid">')
     for a, e, d_ar, d_en in [
         ('شجرة الفهم', 'Understanding tree', 'خريطة الموضوع كاملة قبل أي تفصيل', 'The whole topic mapped before the detail'),
