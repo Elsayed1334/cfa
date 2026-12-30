@@ -92,16 +92,19 @@ def page(title, desc, url, body):
     foot = FOOT.replace('__FOOTLINKS__', foot_links())
     return head + body + foot
 
+STY = ' style="overflow-wrap:anywhere;word-break:break-word"'
+
+
 def block(b, lang):
     t = b.get('type')
     if t == 'p':
-        return '<p>%s</p>' % esc(b['t'])
+        return '<p%s>%s</p>' % (STY, esc(b['t']))
     if t == 'h':
         return '<h3>%s</h3>' % esc(b['t'])
     if t == 'ul':
-        return '<ul>%s</ul>' % ''.join('<li>%s</li>' % esc(x) for x in b['items'])
+        return '<ul%s>%s</ul>' % (STY, ''.join('<li>%s</li>' % esc(x) for x in b['items']))
     if t == 'ol':
-        return '<ol>%s</ol>' % ''.join('<li>%s</li>' % esc(x) for x in b['items'])
+        return '<ol%s>%s</ol>' % (STY, ''.join('<li>%s</li>' % esc(x) for x in b['items']))
     if t == 'note':
         return '<div class="note" style="overflow-wrap:anywhere;word-break:break-word">%s</div>' % esc(b['t'])
     if t == 'table':
