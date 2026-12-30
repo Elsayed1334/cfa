@@ -73,6 +73,7 @@ def nav_links():
             out.append('<a class="l" href="part%d.html"><span class="ar">%s</span><span class="en">%s</span></a>' % (n, short_ar, short_en))
     out.append('<a class="l" href="plan.html"><span class="ar">خطة المذاكرة</span><span class="en">Study plan</span></a>')
     out.append('<a class="l" href="exams.html"><span class="ar">الامتحان</span><span class="en">Exam</span></a>')
+    out.append('<a class="l" href="fpac.html"><span class="ar">FPAC</span><span class="en">FPAC</span></a>')
     return '\n'.join(out)
 
 def foot_links():
@@ -81,6 +82,7 @@ def foot_links():
         if n in live_parts():
             out.append('<a href="part%d.html"><span class="ar">%s</span><span class="en">%s</span></a>' % (n, ar, en))
     out.append('<a href="plan.html"><span class="ar">خطة المذاكرة</span><span class="en">Study plan</span></a>')
+    out.append('<a href="fpac.html"><span class="ar">FPAC</span><span class="en">FPAC</span></a>')
     out.append('<a href="exams.html"><span class="ar">الامتحان</span><span class="en">Exam</span></a>')
     return '<p style="margin:0 0 10px;display:flex;gap:14px;flex-wrap:wrap">%s</p>' % ''.join(out)
 
