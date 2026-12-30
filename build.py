@@ -15,11 +15,11 @@ HEAD = '''<!doctype html>
 <meta name="description" content="__DESC__">
 <link rel="canonical" href="__URL__">
 <meta property="og:title" content="__TITLE__"><meta property="og:description" content="__DESC__"><meta property="og:type" content="article">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.png" type="image/png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/explain.css?v=2">
 </head><body>
 <header class="top"><div class="nav">
-<a class="brand" href="index.html"><img src="assets/logo.svg" alt="CFA · FMVA"><span class="ar">إتقان CFA · FMVA</span><span class="en">Itqan CFA · FMVA</span></a>
+<a class="brand" href="index.html"><img src="assets/logo-square.jpg" alt="إتقان CFA · FMVA"><span class="ar">إتقان CFA · FMVA</span><span class="en">Itqan CFA · FMVA</span></a>
 <span class="sp"></span>
 __NAVLINKS__
 <a class="l" href="plan.html"><span class="ar">خطة المذاكرة</span><span class="en">Study plan</span></a>

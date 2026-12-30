@@ -21,6 +21,7 @@ def gen_index():
     total = sum(len(s['topics']) for p in PARTS for s in p['sections'])
     pub = sum(1 for p in PARTS for s in p['sections'] for t in s['topics'] if published(t[0]))
     body = []
+    body.append('<div class="hero-banner"><img src="assets/logo-banner.jpg" alt="إتقان CFA · FMVA — LEARN · PREPARE · EXCEL" width="1672" height="941" style="display:block;width:100%;height:auto"></div>')
     body.append('<h1><span class="ar">إتقان CFA · FMVA — المحلل المالي المعتمد والنمذجة المالية بالعربي</span><span class="en">Itqan CFA · FMVA — the CFA charter and financial modeling, explained properly</span></h1>')
     body.append('<p class="sub"><span class="ar">شرح مفصّل لمواضيع CFA: حالات عملية بالأرقام، أسئلة بإجابات مشروحة، قواعد وملخصات وملف PDF لكل موضوع. المحتوى من تأليفنا ومبني على المهارات التي يغطيها المنهج الرسمي، وليس منقولًا من مواد محمية الحقوق.</span>'
                 '<span class="en">Detailed CFA topic coverage: numeric practice cases, questions with explained answers, rules, summaries and a PDF per topic. Original content built on the skills the official curriculum covers; no copyrighted materials reproduced.</span></p>')
