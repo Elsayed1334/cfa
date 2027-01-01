@@ -23,8 +23,16 @@ def sec(title_ar, title_en, blocks_ar, blocks_en, sid=None):
 
 def write(name, title, desc, body):
     html = B.page(title, desc, '%s/%s' % (SITE, name), body)
-    open(os.path.join(ROOT, name), 'w', encoding='utf-8').write(html)
-    print('written', name, len(html))
+    out = os.path.join(ROOT, name)
+    open(out, 'w', encoding='utf-8').write(html)
+    pdfdir = os.path.join(ROOT, 'pdfs')
+    os.makedirs(pdfdir, exist_ok=True)
+    pdf = os.path.join(pdfdir, name.replace('.html', '.pdf'))
+    import subprocess
+    subprocess.run(['google-chrome', '--headless', '--disable-gpu', '--no-sandbox', '--no-pdf-header-footer',
+                    '--virtual-time-budget=6000', '--print-to-pdf=' + pdf, 'file://' + out],
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=180)
+    print('written', name, len(html), 'pdf', os.path.getsize(pdf) if os.path.exists(pdf) else 0)
 
 
 DOMAINS = [
@@ -168,7 +176,8 @@ def domain_page(slug, crumb_ar, crumb_en, t_ar, t_en, sub_ar, sub_en, tree_ar, t
     chips = ''.join('<a class="chip" href="#s%d"><span class="ar">%s</span><span class="en">%s</span></a>' % (i, s[0], s[1])
                     for i, s in enumerate(sections, 1))
     chips += ('<a class="chip" href="#q"><span class="ar">أسئلة</span><span class="en">Questions</span></a>'
-              '<a class="chip" href="fpac.html"><span class="ar">قسم FPAC</span><span class="en">FPAC section</span></a>')
+              '<a class="chip" href="fpac.html"><span class="ar">قسم FPAC</span><span class="en">FPAC section</span></a>'
+              '<a class="chip" href="pdfs/%s.pdf" target="_blank" rel="noopener"><span class="ar">تحميل PDF</span><span class="en">Download PDF</span></a>' % slug)
     body.append('<div class="chips">%s</div>' % chips)
     body.append('<section class="sec"><h2><span class="ar">شجرة الفهم</span><span class="en">Understanding tree</span></h2>'
                 '<div class="ar">%s</div><div class="en">%s</div></section>' % (
@@ -176,6 +185,9 @@ def domain_page(slug, crumb_ar, crumb_en, t_ar, t_en, sub_ar, sub_en, tree_ar, t
                     B.block({'type': 'tree', 'items': tree_en}, 'en')))
     for i, s in enumerate(sections, 1):
         body.append(sec(s[0], s[1], s[2], s[3], sid='s%d' % i))
+    fx = FORMULAS.get(slug)
+    if fx:
+        body.append(sec(fx[0], fx[1], fx[2], fx[3]))
     body.append(sec('ملخص المجال', 'Domain summary',
                     [{'type': 'ul', 'items': summary_ar}], [{'type': 'ul', 'items': summary_en}]))
     qa = []
@@ -210,6 +222,127 @@ def build_domain(idx):
                 mod.SUMMARY_AR, mod.SUMMARY_EN, mod.MCQS, d[3], d[4], prev=prev, nxt=nxt)
 
 
+# ---------------------------------------------------------------- المعادلات والقوانين لكل مجال
+def _calc(title, lines):
+    return {'type': 'calc', 'title': title, 'lines': lines}
+
+
+FORMULAS = {
+ 'fpac-p1a.html': (
+  'المعادلات والقوانين', 'Formulas and rules',
+  [_calc('أدوات القرار المالي', [
+     ['صافي القيمة الحالية = مجموع (التدفق ÷ (١+معدل الخصم)^السنة) − الاستثمار الابتدائي', 'قرار'],
+     ['معدل العائد الداخلي = المعدل الذي يجعل صافي القيمة الحالية صفرًا', 'قرار'],
+     ['فترة الاسترداد = الاستثمار ÷ التدفق النقدي السنوي (لتدفقات متساوية)', 'سيولة'],
+     ['نقطة التعادل بالوحدات = التكاليف الثابتة ÷ هامش المساهمة للوحدة', 'تعادل'],
+     ['هامش المساهمة للوحدة = سعر البيع − التكلفة المتغيرة للوحدة', 'أساس'],
+     ['المتوسط المرجح لتكلفة رأس المال = (حقوق الملكية ÷ القيمة الكلية) × تكلفة حقوق الملكية + (الدين ÷ القيمة الكلية) × تكلفة الدين × (١ − الضريبة)', 'تمويل'],
+     ['الربح الاقتصادي = الربح التشغيلي بعد الضريبة − (المتوسط المرجح × رأس المال المستثمر)', 'أداء']]),
+   {'type': 'note', 't': 'القاعدة: التدفق يُخصم بمعدل يعكس مخاطرة المشروع، لا بمعدل القرض. ولو المشروع حساس للمعدل فاذكر المعدل ومصدره على الشريحة نفسها.'}],
+  [_calc('Capital decision tools', [
+     ['NPV = sum of (CF / (1+r)^t) - initial investment', 'Decision'],
+     ['IRR = the rate at which NPV equals zero', 'Decision'],
+     ['Payback = investment / annual cash flow (equal flows)', 'Liquidity'],
+     ['Break-even units = fixed costs / contribution margin per unit', 'Break-even'],
+     ['Contribution margin per unit = price - variable cost per unit', 'Basis'],
+     ['WACC = (E/V) x cost of equity + (D/V) x cost of debt x (1 - tax)', 'Funding'],
+     ['Economic profit = NOPAT - (WACC x invested capital)', 'Performance']]),
+   {'type': 'note', 't': 'Rule: discount at a rate that reflects the project risk, not the loan rate, and state the rate and its source on the same slide.'}]
+ ),
+ 'fpac-p1b.html': (
+  'القواعد والمقاييس', 'Rules and measures',
+  [{'type': 'ul', 'items': [
+     'نسبة الاكتمال = الحقول المكتملة ÷ الحقول المطلوبة — تُقاس عند الإدخال لا بعد الترحيل.',
+     'معدل التكرار = السجلات المكررة ÷ إجمالي السجلات — يُقاس على المفتاح الأساسي.',
+     'فرق المطابقة = الرصيد في المصدر − الرصيد في النظام الجديد، ولازم يكون صفرًا قبل الاعتماد.',
+     'اختبار قبول المستخدم يسبق التشغيل الكامل، ولا يُغني عن مطابقة أول دورة إقفال.',
+     'لا تقرير بلا تحقق من المصدر: كل رقم يُسحب آليًا من جدول معروف لا يدويًا من ملف جانبي.',
+     'ضبط الإصدارات: اسم الملف وتاريخه ومالكه، والنسخة المعتمدة واحدة فقط.']}],
+  [{'type': 'ul', 'items': [
+     'Completeness % = completed fields / required fields, measured at entry, not after posting.',
+     'Duplicate rate = duplicate records / total records, measured on the primary key.',
+     'Reconciliation gap = source balance - new system balance; it must be zero before sign-off.',
+     'User acceptance testing precedes full go-live and never replaces reconciling the first close.',
+     'No report without source verification: every figure is pulled from a known table, never typed in by hand.',
+     'Version control: file name, date and owner, with exactly one approved copy.']}]
+ ),
+ 'fpac-p1c.html': (
+  'القواعد والمقاييس', 'Rules and measures',
+  [{'type': 'ul', 'items': [
+     'دقة التوقع = ١ − (|الفعلي − المتوقع| ÷ الفعلي).',
+     'نسبة الإنجاز = الفعلي ÷ المستهدف.',
+     'الانحراف = الفعلي − الموازنة، ويُفسَّر بسبب واحد قابل للقياس لا بقائمة أسباب.',
+     'كل افتراض في النموذج يُكتب ويُتفق عليه مع قائد التشغيل قبل بناء الأرقام.',
+     'كل رقم في العرض يُترجم إلى قرار: ماذا نفعل، ومن يقرر، ومتى.',
+     'التوقعات تُدار صراحةً: قل ما هو خارج سيطرتك وما تحتاجه من الآخرين.']}],
+  [{'type': 'ul', 'items': [
+     'Forecast accuracy = 1 - (|actual - forecast| / actual).',
+     'Achievement % = actual / target.',
+     'Variance = actual - budget, explained by one measurable cause, not a list.',
+     'Every model assumption is written down and agreed with the business owner before the numbers are built.',
+     'Every figure in the deck maps to a decision: what we do, who decides, by when.',
+     'Expectations are managed openly: say what is outside your control and what you need from others.']}]
+ ),
+ 'fpac-p2a.html': (
+  'المعادلات والقوانين', 'Formulas and rules',
+  [_calc('تحليل الانحراف والتوقع', [
+     ['انحراف السعر = (السعر الفعلي − السعر المعياري) × الكمية الفعلية', 'مواد'],
+     ['انحراف الكمية = (الكمية الفعلية − الكمية المعيارية) × السعر المعياري', 'مواد'],
+     ['انحراف الموازنة المرنة = النتيجة الفعلية − الموازنة المرنة', 'رقابة'],
+     ['انحراف الحجم = الموازنة المرنة − الموازنة الثابتة', 'تخطيط'],
+     ['معدل النمو = (الحالي − السابق) ÷ السابق', 'اتجاه'],
+     ['معدل النمو السنوي المركب = (القيمة النهائية ÷ القيمة الابتدائية)^(١ ÷ عدد السنوات) − ١', 'اتجاه'],
+     ['التدفق الحر = التشغيل − الاستثمار الرأسمالي', 'تقدير']]),
+   {'type': 'note', 't': 'القاعدة: افصل انحراف السعر عن انحراف الكمية قبل أي تفسير؛ الخلط بينهما يجعل الإجراء العلاجي خاطئًا.'}],
+  [_calc('Variance and forecasting', [
+     ['Price variance = (actual price - standard price) x actual quantity', 'Materials'],
+     ['Quantity variance = (actual quantity - standard quantity) x standard price', 'Materials'],
+     ['Flexible budget variance = actual result - flexible budget', 'Control'],
+     ['Volume variance = flexible budget - static budget', 'Planning'],
+     ['Growth rate = (current - prior) / prior', 'Trend'],
+     ['CAGR = (ending / beginning)^(1 / years) - 1', 'Trend'],
+     ['Free cash flow = operating cash flow - capital expenditure', 'Forecast']]),
+   {'type': 'note', 't': 'Rule: separate price from quantity variance before explaining; mixing them points to the wrong action.'}]
+ ),
+ 'fpac-p2b.html': (
+  'المعادلات والقوانين', 'Formulas and rules',
+  [_calc('النموذج والتحليلات', [
+     ['مرونة الحساسية = نسبة التغير في المخرج ÷ نسبة التغير في المدخل', 'حساسية'],
+     ['أيام المدينين = المدينون ÷ الإيراد × ٣٦٥', 'رأس مال عامل'],
+     ['أيام المخزون = المخزون ÷ تكلفة المبيعات × ٣٦٥', 'رأس مال عامل'],
+     ['أيام الدائنين = الدائنون ÷ تكلفة المبيعات × ٣٦٥', 'رأس مال عامل'],
+     ['دورة التحويل النقدي = أيام المدينين + أيام المخزون − أيام الدائنين', 'سيولة'],
+     ['معدل دوران المخزون = تكلفة المبيعات ÷ متوسط المخزون', 'كفاءة']]),
+   {'type': 'note', 't': 'قواعد جودة النموذج: المدخلات في صفحة واحدة، ولا رقم مدسوس داخل صيغة، وفحص توازن الميزانية = صفر، وكل صيغة لها مالك.'}],
+  [_calc('Model and analytics', [
+     ['Sensitivity elasticity = % change in output / % change in input', 'Sensitivity'],
+     ['Days sales outstanding = receivables / revenue x 365', 'Working capital'],
+     ['Days inventory = inventory / cost of sales x 365', 'Working capital'],
+     ['Days payable = payables / cost of sales x 365', 'Working capital'],
+     ['Cash conversion cycle = DSO + DIO - DPO', 'Liquidity'],
+     ['Inventory turnover = cost of sales / average inventory', 'Efficiency']]),
+   {'type': 'note', 't': 'Model integrity rules: one input sheet, no hard-coded numbers inside formulas, balance sheet check equals zero, and every formula has an owner.'}]
+ ),
+ 'fpac-p2c.html': (
+  'القواعد والمقاييس', 'Rules and measures',
+  [{'type': 'ul', 'items': [
+     'رسالة واحدة لكل عرض، ورقم واحد يقودها.',
+     'بنية الرسالة: القرار المطلوب، ثم الخيارات، ثم التوصية، ثم الأثر المالي.',
+     'كل شريحة تحمل مصدر رقمها وتاريخه.',
+     'الافتراض الحساس يُعرض صراحةً: ماذا يحدث لو تغيّر ١٠٪؟',
+     'اللغة الكمية أولًا: رقم ومقارنة، ثم تفسير في سطر واحد.',
+     'العرض يُعدّل بحسب الجمهور: مجلس الإدارة يريد القرار، والتشغيل يريد التفصيل.']}],
+  [{'type': 'ul', 'items': [
+     'One message per deck, carried by one number.',
+     'Message structure: the decision needed, the options, the recommendation, the financial impact.',
+     'Every slide carries the source and date of its number.',
+     'The sensitive assumption is shown explicitly: what happens if it moves 10%?',
+     'Quantify first: a number and a comparison, then one line of explanation.',
+     'Adapt the deck to the audience: the board wants the decision, operations wants the detail.']}]
+ ),
+}
+
+
 if __name__ == '__main__':
     import sys
     what = sys.argv[1] if len(sys.argv) > 1 else 'hub'
@@ -221,3 +354,5 @@ if __name__ == '__main__':
         hub()
         for i in range(6):
             build_domain(i)
+
+
