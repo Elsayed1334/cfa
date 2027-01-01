@@ -250,7 +250,7 @@ FORMULAS = {
    {'type': 'note', 't': 'Rule: discount at a rate that reflects the project risk, not the loan rate, and state the rate and its source on the same slide.'}]
  ),
  'fpac-p1b.html': (
-  'القواعد والمقاييس', 'Rules and measures',
+  'القواعد والمعادلات', 'Rules and formulas',
   [{'type': 'ul', 'items': [
      'نسبة الاكتمال = الحقول المكتملة ÷ الحقول المطلوبة — تُقاس عند الإدخال لا بعد الترحيل.',
      'معدل التكرار = السجلات المكررة ÷ إجمالي السجلات — يُقاس على المفتاح الأساسي.',
@@ -267,7 +267,7 @@ FORMULAS = {
      'Version control: file name, date and owner, with exactly one approved copy.']}]
  ),
  'fpac-p1c.html': (
-  'القواعد والمقاييس', 'Rules and measures',
+  'القواعد والمعادلات', 'Rules and formulas',
   [{'type': 'ul', 'items': [
      'دقة التوقع = ١ − (|الفعلي − المتوقع| ÷ الفعلي).',
      'نسبة الإنجاز = الفعلي ÷ المستهدف.',
@@ -324,7 +324,7 @@ FORMULAS = {
    {'type': 'note', 't': 'Model integrity rules: one input sheet, no hard-coded numbers inside formulas, balance sheet check equals zero, and every formula has an owner.'}]
  ),
  'fpac-p2c.html': (
-  'القواعد والمقاييس', 'Rules and measures',
+  'القواعد والمعادلات', 'Rules and formulas',
   [{'type': 'ul', 'items': [
      'رسالة واحدة لكل عرض، ورقم واحد يقودها.',
      'بنية الرسالة: القرار المطلوب، ثم الخيارات، ثم التوصية، ثم الأثر المالي.',
